@@ -10,9 +10,9 @@ import re
 from pathlib import Path
 from uuid import uuid4
 
-from backend.config import Settings
-from backend.store import Neo4jStore
-from backend.travel_store import Neo4jTravelRepository
+from backend.core.config import Settings
+from backend.auth.store import Neo4jStore
+from backend.travel.store import Neo4jTravelRepository
 
 
 def main():
@@ -85,7 +85,7 @@ def main():
             print("RELEASE_FIXTURE_REMOVED")
             return
 
-        from backend.retrieval import SearchService
+        from backend.retrieval.service import SearchService
 
         search = SearchService(settings, travel)
         search.initialize()
@@ -110,8 +110,8 @@ def main():
         )
         print("RELEASE_SEARCH_GRAPH_ISOLATION_OK")
         if args.with_ai:
-            from backend.conversation import ConversationService
-            from backend.conversation_store import Neo4jConversationStore
+            from backend.conversation.service import ConversationService
+            from backend.conversation.store import Neo4jConversationStore
 
             conversations = Neo4jConversationStore(store.driver, store.database)
             conversations.initialize()

@@ -30,8 +30,8 @@ def main():
     if args.command == "localize-photo-summaries":
         import json
 
-        from backend.config import get_settings
-        from backend.photo_localization import localize_photo_summaries
+        from backend.core.config import get_settings
+        from backend.photos.localization import localize_photo_summaries
 
         try:
             result = localize_photo_summaries(get_settings(), args.email, args.batch_size, args.apply)
@@ -43,8 +43,8 @@ def main():
     elif args.command == "seed-demo":
         import json
 
-        from backend.config import get_settings
-        from backend.demo_data import DemoImportError, seed_demo
+        from backend.core.config import get_settings
+        from backend.demo.demo_data import DemoImportError, seed_demo
 
         if not args.email:
             parser.error("seed-demo requires --email")
@@ -56,7 +56,7 @@ def main():
     elif args.command == "serve":
         import uvicorn
 
-        from backend.config import get_settings
+        from backend.core.config import get_settings
 
         settings = get_settings()
 
@@ -70,17 +70,17 @@ def main():
             workers=1,
         )
     elif args.command == "init-db":
-        from backend.config import get_settings
-        from backend.store import Neo4jStore
+        from backend.core.config import get_settings
+        from backend.auth.store import Neo4jStore
 
         store = Neo4jStore(get_settings())
         try:
             store.initialize()
-            from backend.travel_store import Neo4jTravelRepository
+            from backend.travel.store import Neo4jTravelRepository
 
             Neo4jTravelRepository(store.driver, store.database).initialize()
-            from backend.conversation_store import Neo4jConversationStore
-            from backend.retrieval import SearchService
+            from backend.conversation.store import Neo4jConversationStore
+            from backend.retrieval.service import SearchService
 
             search = SearchService(
                 get_settings(), Neo4jTravelRepository(store.driver, store.database)
@@ -88,10 +88,10 @@ def main():
             search.initialize()
             conversations = Neo4jConversationStore(store.driver, store.database)
             conversations.initialize()
-            from backend.footprint_store import FootprintStore
-            from backend.photo_search import PhotoSearchService
-            from backend.photo_store import Neo4jPhotoStore
-            from backend.photos import PhotoService
+            from backend.travel.footprint_store import FootprintStore
+            from backend.photos.search import PhotoSearchService
+            from backend.photos.store import Neo4jPhotoStore
+            from backend.photos.api import PhotoService
 
             photos = PhotoService(get_settings(), Neo4jPhotoStore(store.driver, store.database),
                                   search.repository, conversations)
@@ -102,17 +102,17 @@ def main():
         finally:
             store.close()
     elif args.command == "download-model":
-        from backend.config import get_settings
-        from backend.embedding import EmbeddingModel
+        from backend.core.config import get_settings
+        from backend.retrieval.embedding import EmbeddingModel
 
         if EmbeddingModel(get_settings()).download() is False:
             raise SystemExit("Model download failed; inspect network and model directory.")
         print("Pinned E5 model downloaded.")
     elif args.command == "rebuild-index":
-        from backend.config import get_settings
-        from backend.retrieval import SearchService
-        from backend.store import Neo4jStore
-        from backend.travel_store import Neo4jTravelRepository
+        from backend.core.config import get_settings
+        from backend.retrieval.service import SearchService
+        from backend.auth.store import Neo4jStore
+        from backend.travel.store import Neo4jTravelRepository
 
         settings = get_settings()
         store = Neo4jStore(settings)
@@ -120,9 +120,9 @@ def main():
             service = SearchService(settings, Neo4jTravelRepository(store.driver, store.database))
             service.initialize()
             service.rebuild()
-            from backend.photo_search import PhotoSearchService
-            from backend.photo_store import Neo4jPhotoStore
-            from backend.photos import PhotoService
+            from backend.photos.search import PhotoSearchService
+            from backend.photos.store import Neo4jPhotoStore
+            from backend.photos.api import PhotoService
 
             photos = PhotoService(settings, Neo4jPhotoStore(store.driver, store.database), service.repository)
             photos.initialize()
@@ -136,7 +136,7 @@ def main():
         finally:
             store.close()
     elif args.command == "evaluate":
-        from experiments.evaluate import evaluate
+        from experiments.mobility.evaluate import evaluate
 
         output = args.output
         if args.explicit_adjacency and output == "data/evaluation":
@@ -149,7 +149,7 @@ def main():
             explicit_adjacency=args.explicit_adjacency,
         )
     else:
-        from backend.config import get_settings
+        from backend.core.config import get_settings
 
         config = get_settings()
         print(

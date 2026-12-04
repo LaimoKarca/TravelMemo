@@ -9,10 +9,10 @@ from fastapi.responses import JSONResponse, Response
 from neo4j.exceptions import Neo4jError, ServiceUnavailable
 from pydantic import BaseModel, EmailStr, Field
 
-from backend.auth import AuthError, AuthService
-from backend.config import get_settings
-from backend.mail import smtp_sender
-from backend.store import Neo4jStore
+from backend.auth.service import AuthError, AuthService
+from backend.core.config import get_settings
+from backend.auth.mail import smtp_sender
+from backend.auth.store import Neo4jStore
 
 
 class EmailInput(BaseModel):
@@ -41,20 +41,20 @@ def create_app(
     owned = store is None
     store = store if store is not None else Neo4jStore(settings)
     auth = AuthService(settings, store, sender or smtp_sender(settings), clock)
-    from backend.chat_jobs import ChatJobService, create_chat_job_router
-    from backend.conversation import ConversationService, create_conversation_router
-    from backend.conversation_store import MemoryConversationStore, Neo4jConversationStore
-    from backend.footprint_assist import FootprintAssistant, create_footprint_router
-    from backend.photo_analysis import PhotoAnalysisWorker
-    from backend.photo_search import PhotoSearchService
-    from backend.photo_store import MemoryPhotoStore, Neo4jPhotoStore
-    from backend.photos import PhotoService, create_photo_router
-    from backend.retrieval import SearchService
-    from backend.search import create_search_router
-    from backend.temporal_recall import TemporalRecall
-    from backend.travel import create_travel_router
-    from backend.travel_store import MemoryTravelRepository, Neo4jTravelRepository
-    from backend.writing import WritingService, create_writing_router
+    from backend.conversation.jobs import ChatJobService, create_chat_job_router
+    from backend.conversation.service import ConversationService, create_conversation_router
+    from backend.conversation.store import MemoryConversationStore, Neo4jConversationStore
+    from backend.travel.footprint_assist import FootprintAssistant, create_footprint_router
+    from backend.photos.analysis import PhotoAnalysisWorker
+    from backend.photos.search import PhotoSearchService
+    from backend.photos.store import MemoryPhotoStore, Neo4jPhotoStore
+    from backend.photos.api import PhotoService, create_photo_router
+    from backend.retrieval.service import SearchService
+    from backend.retrieval.api import create_search_router
+    from backend.recall.temporal_recall import TemporalRecall
+    from backend.travel.api import create_travel_router
+    from backend.travel.store import MemoryTravelRepository, Neo4jTravelRepository
+    from backend.travel.writing import WritingService, create_writing_router
 
     if travel_repository is None:
         travel_repository = (
@@ -70,7 +70,7 @@ def create_app(
     two_stage = temporal_enabled and getattr(settings, "temporal_recall_anchor_exploration_enabled", False)
     expansion = None
     if getattr(settings, "temporal_recall_luna_expansion_enabled", False):
-        from backend.recall_expansion import OpenAIRecallExpansion, RecallExpansion
+        from backend.recall.recall_expansion import OpenAIRecallExpansion, RecallExpansion
 
         expansion = RecallExpansion(OpenAIRecallExpansion(
             settings.openai_api_key, settings.openai_model, timeout=min(8.0, settings.openai_timeout),

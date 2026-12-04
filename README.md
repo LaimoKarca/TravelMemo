@@ -11,7 +11,7 @@ TravelMemo 是可自行部署的旅遊回憶管理 Web App。你可以依旅程�
 TravelMemo is a self-hosted travel memory app with private journals, event timelines,
 hybrid search, and evidence-backed AI conversations.
 
-[功能介紹](#功能介紹) · [使用與部署文件](#使用與部署) · [研究基礎](#研究基礎)
+[本機快速啟動](docs/getting-started/GETTING_STARTED.md) · [文件索引](docs/README.md) · [研究基礎](#研究基礎)
 
 ## 功能介紹
 
@@ -65,22 +65,24 @@ hybrid search, and evidence-backed AI conversations.
 E5 在自己的主機編碼；啟用 AI 對話時，必要的對話歷史與檢索證據會送至 OpenAI。
 未設定 OpenAI Key 時仍可管理旅程與搜尋。
 
+開發者可從[後端模組](backend/README.md)查找路由、檢索及對話的實作，從[研究工具](experiments/README.md)重現指定資料上的比較。產品驗收、環境需求與部署入口請見[測試](tests/README.md)及[部署](deploy/README.md)。
+
 ## 使用與部署
 
 設定指令與操作細節集中於 `docs/`，依需求選擇入口：
 
 | 我想要… | 文件 |
 | --- | --- |
-| 用繁中假資料試問功能、查看問題與預期依據 | [示範資料與功能試問](docs/DEMO_GUIDE.md) |
-| 在電腦上啟動專案、進行開發 | [本機開發與啟動](docs/GETTING_STARTED.md) |
-| 用 Gmail 寄送登入驗證碼 | [Google 帳戶與 Gmail SMTP 設定](docs/GMAIL_SMTP.md) |
-| 部署自己的公開網站 | [Cloudflare Tunnel 與 Docker 逐步教學](docs/CLOUDFLARE_TUNNEL.md) |
-| 調整帳號、設定或排查錯誤 | [操作與排錯](docs/OPERATIONS.md) |
-| 使用搜尋、對話或重建向量索引 | [回憶搜尋與 AI 對話](docs/RECALL.md) |
-| 使用足跡整理助手、手記篩選與手機介面 | [前端介面說明](docs/FRONTEND.md) |
-| 瞭解安全分流、上下文壓縮與時區資料 | [後端處理流程](docs/BACKEND.md) |
-| 備份、還原或回退版本 | [備份與還原](docs/BACKUP_RESTORE.md) |
-| 重現檢索比較實驗 | [評估說明](docs/EVALUATION.md) |
+| 用繁中假資料試問功能、查看問題與預期依據 | [示範資料與功能試問](docs/getting-started/DEMO_GUIDE.md) |
+| 在電腦上啟動專案、進行開發 | [本機開發與啟動](docs/getting-started/GETTING_STARTED.md) |
+| 用 Gmail 寄送登入驗證碼 | [Google 帳戶與 Gmail SMTP 設定](docs/operations/GMAIL_SMTP.md) |
+| 部署自己的公開網站 | [Cloudflare Tunnel 與 Docker 逐步教學](docs/deployment/CLOUDFLARE_TUNNEL.md) |
+| 調整帳號、設定或排查錯誤 | [操作與排錯](docs/operations/OPERATIONS.md) |
+| 使用搜尋、對話或重建向量索引 | [回憶搜尋與 AI 對話](docs/features/RECALL.md) |
+| 使用足跡整理助手、手記篩選與手機介面 | [前端介面說明](docs/architecture/FRONTEND.md) |
+| 瞭解安全分流、上下文壓縮與時區資料 | [後端處理流程](docs/architecture/BACKEND.md) |
+| 備份、還原或回退版本 | [備份與還原](docs/operations/BACKUP_RESTORE.md) |
+| 重現檢索比較實驗 | [評估說明](docs/research/EVALUATION.md) |
 | 查閱系統架構與文件清單 | [文件索引](docs/README.md) |
 
 ## 研究基礎
@@ -90,11 +92,11 @@ E5 在自己的主機編碼；啟用 AI 對話時，必要的對話歷史與檢�
 
 benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向延伸成可使用的旅遊回憶管理系統。
 本系統以固定公開資料、文字表示、模型設定與參數另行評估；既有 benchmark 分數不直接視為本系統的成績。
-檢索評估方法論與重現步驟見[檢索評估說明](docs/EVALUATION.md)。
+檢索評估方法論與重現步驟見[檢索評估說明](docs/research/EVALUATION.md)。
 
 ## 授權與私人資料
 
 本專案以 [MIT License](LICENSE) 發佈，第三方依賴依各自授權使用。
 `.env`、秘密備份、`docs/reference/`、私人資料、原始研究資料、模型權重與本機測試產物不隨原始碼公開。
-可公開重用的原創繁中示範手記、題庫與示意圖卡另放在 [examples/demo](examples/demo/)，用途見[示範指南](docs/DEMO_GUIDE.md)。
+可公開重用的原創繁中示範手記、題庫與示意圖卡另放在 [examples/demo](examples/demo/)，用途見[示範指南](docs/getting-started/DEMO_GUIDE.md)。
 自行部署時請使用自己的服務帳密；公開設定範例見 [.env.example](.env.example)。

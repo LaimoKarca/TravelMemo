@@ -3,7 +3,7 @@
 import smtplib
 import ssl
 
-from backend.config import Settings
+from backend.core.config import Settings
 
 settings = Settings()
 try:
