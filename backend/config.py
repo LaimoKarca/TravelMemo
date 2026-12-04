@@ -68,6 +68,12 @@ class Settings(BaseSettings):
     retrieval_top_k: int = Field(default=50, ge=1, le=200)
     rrf_k: int = Field(default=60, ge=1, le=1000)
     relation_weight: float = Field(default=0.5, ge=0, le=1)
+    temporal_recall_enabled: bool = False
+    adaptive_recall_b_enabled: bool = False
+    temporal_recall_multi_anchor_enabled: bool = False
+    temporal_recall_structured_query_enabled: bool = False
+    temporal_recall_anchor_exploration_enabled: bool = False
+    temporal_recall_luna_expansion_enabled: bool = False
     cloudflare_tunnel_id: str = ""
     cloudflare_tunnel_token: str = Field(default="", repr=False)
 

@@ -1,5 +1,6 @@
 import type { Event } from './travel'
 import type { PhotoDTO } from './photo'
+import type { TemporalEvidence } from './temporalEvidence'
 
 export interface SearchEvent extends Event {
   trip_name?: string
@@ -17,6 +18,7 @@ export interface SearchItem {
   score: number
   reasons: string[]
   relation: SearchRelation | null
+  temporal_evidence?: TemporalEvidence
 }
 
 export interface SearchPhotoItem {
@@ -44,6 +46,10 @@ export interface SearchResponse {
   photo_items?: SearchPhotoItem[]
   clarification: string | null
   vector_status: string
+  recall_status?: 'answered' | 'insufficient_evidence' | 'needs_clarification' | 'unavailable'
+  recall_summary?: string
+  range_complete?: boolean
+  total_matches?: number
 }
 
 export function createRecallState() {

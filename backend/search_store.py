@@ -179,7 +179,7 @@ class MemorySearchStore:
         owner_id: str,
         query: str,
         filters: dict[str, Any] | None = None,
-        limit: int = 50,
+        limit: int | None = 50,
         include_zero_scores: bool = False,
     ) -> list[tuple[dict[str, Any], float]]:
         with self.repository.lock:
@@ -231,26 +231,35 @@ class MemorySearchStore:
         anchor_id: str,
         direction: str = "next",
     ) -> list[dict[str, Any]]:
+        return self.get_adjacent_events_batch(owner_id, [anchor_id], direction).get(anchor_id, [])
+
+    def get_adjacent_events_batch(
+        self, owner_id: str, anchor_ids: list[str], direction: str,
+    ) -> dict[str, list[dict[str, Any]]]:
+        if not anchor_ids or direction not in {"next", "prev"}:
+            return {}
+        offset = 1 if direction == "next" else -1
+        result: dict[str, list[dict[str, Any]]] = {}
         with self.repository.lock:
-            anchor = self.repository.events.get(anchor_id)
-            if not anchor or anchor.get("owner_id") != owner_id or not anchor.get("trip_id"):
-                return []
-
-            trip_events = [
-                e
-                for e in self.repository.events.values()
-                if e.get("trip_id") == anchor["trip_id"] and e.get("owner_id") == owner_id
-            ]
-            trip_events.sort(key=lambda e: (e.get("position", 0), e["id"]))
-
-            for idx, ev in enumerate(trip_events):
-                if ev["id"] == anchor_id:
-                    if direction == "next" and idx + 1 < len(trip_events):
-                        return [trip_events[idx + 1]]
-                    if direction == "prev" and idx - 1 >= 0:
-                        return [trip_events[idx - 1]]
-                    break
-        return []
+            trip_ids = {
+                event["trip_id"]
+                for anchor_id in anchor_ids
+                if (event := self.repository.events.get(anchor_id))
+                and event.get("owner_id") == owner_id
+                and event.get("trip_id")
+            }
+            trips: dict[str, list[dict[str, Any]]] = {trip_id: [] for trip_id in trip_ids}
+            for event in self.repository.events.values():
+                if event.get("owner_id") == owner_id and event.get("trip_id") in trips:
+                    trips[event["trip_id"]].append(event)
+            anchors = set(anchor_ids)
+            for events in trips.values():
+                events.sort(key=lambda event: (event.get("position", 0), event["id"]))
+                for index, event in enumerate(events):
+                    target = index + offset
+                    if event["id"] in anchors and 0 <= target < len(events):
+                        result[event["id"]] = [events[target]]
+        return result
 
     def get_owned_categories(self, owner_id: str) -> set[str]:
         with self.repository.lock:
@@ -509,7 +518,7 @@ class Neo4jSearchStore:
         owner_id: str,
         query: str,
         filters: dict[str, Any] | None = None,
-        limit: int = 50,
+        limit: int | None = 50,
         include_zero_scores: bool = False,
     ) -> list[tuple[dict[str, Any], float]]:
         filters = filters or {}
@@ -552,16 +561,28 @@ class Neo4jSearchStore:
         anchor_id: str,
         direction: str = "next",
     ) -> list[dict[str, Any]]:
+        return self.get_adjacent_events_batch(owner_id, [anchor_id], direction).get(anchor_id, [])
+
+    def get_adjacent_events_batch(
+        self, owner_id: str, anchor_ids: list[str], direction: str,
+    ) -> dict[str, list[dict[str, Any]]]:
+        if not anchor_ids or direction not in {"next", "prev"}:
+            return {}
         edge = "-[:NEXT]->" if direction == "next" else "<-[:NEXT]-"
         cypher = f"""
-        MATCH (u:User {{id: $owner_id}})-[:OWNS_EVENT]->(a:Event {{id: $anchor_id, owner_id: $owner_id}})
+        UNWIND $anchor_ids AS anchor_id
+        MATCH (u:User {{id: $owner_id}})-[:OWNS_EVENT]->(a:Event {{id: anchor_id, owner_id: $owner_id}})
         MATCH (a){edge}(t:Event {{owner_id: $owner_id}})<-[:OWNS_EVENT]-(u)
         WHERE a.trip_id IS NOT NULL AND t.trip_id = a.trip_id
-        RETURN DISTINCT t
+        RETURN DISTINCT anchor_id, t
+        ORDER BY anchor_id, t.id
         """
         with self.driver.session(database=self.database) as session:
-            res = session.run(cypher, parameters={"anchor_id": anchor_id, "owner_id": owner_id}).data()
-            return [dict(r["t"]) for r in res]
+            rows = session.run(cypher, parameters={"anchor_ids": anchor_ids, "owner_id": owner_id})
+            result: dict[str, list[dict[str, Any]]] = {}
+            for row in rows:
+                result.setdefault(row["anchor_id"], []).append(dict(row["t"]))
+            return result
 
     def get_owned_categories(self, owner_id: str) -> set[str]:
         cypher = """

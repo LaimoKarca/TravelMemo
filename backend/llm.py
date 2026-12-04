@@ -152,6 +152,33 @@ class OpenAILLM(BaseLLM):
         self._last_safety_input_tokens: int = 0
         self._last_safety_output_tokens: int = 0
 
+    def generate_adaptive_recall(self, packet: dict):
+        from openai import OpenAI, OpenAIError
+
+        from backend.adaptive_recall import Response
+        from backend.adaptive_recall_prompt import PROMPT
+
+        if not self.api_key:
+            raise RuntimeError("Configuration B provider is unavailable")
+        try:
+            with OpenAI(api_key=self.api_key, timeout=self.timeout, max_retries=0) as client:
+                response = client.responses.parse(
+                    model="gpt-6-luna",
+                    instructions=PROMPT,
+                    input=json.dumps(packet, ensure_ascii=False),
+                    text_format=Response,
+                    store=False,
+                    service_tier="default",
+                    reasoning={"effort": "none"},
+                    max_output_tokens=4000,
+                )
+        except OpenAIError as exc:
+            raise RuntimeError(f"Configuration B provider failed ({type(exc).__name__})") from None
+        if response.status != "completed" or response.output_parsed is None:
+            raise RuntimeError("Configuration B response did not complete")
+        usage = response.usage
+        return response.output_parsed, (usage.input_tokens, usage.output_tokens) if usage else None
+
     def generate(self, instructions: str, input_text: str) -> LLMResult:
         if not self.api_key:
             return LLMResult(

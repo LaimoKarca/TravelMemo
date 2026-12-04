@@ -8,6 +8,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 
 from backend.auth import AuthError, AuthService
 from backend.dependencies import authenticate
+from backend.temporal_recall import TemporalEvidence, TemporalRecall
 from backend.travel import Event
 
 
@@ -64,6 +65,7 @@ class SearchResultItem(BaseModel):
     score: float
     reasons: list[str]
     relation: RelationContext | None = None
+    temporal_evidence: TemporalEvidence | None = Field(default=None, exclude_if=lambda value: value is None)
 
 
 class SearchResponse(BaseModel):
@@ -72,6 +74,12 @@ class SearchResponse(BaseModel):
     clarification: str | None = None
     vector_status: str
     photo_items: list[dict] = Field(default_factory=list)
+    recall_status: Literal["answered", "needs_clarification", "insufficient_evidence", "unavailable"] | None = Field(
+        default=None, exclude_if=lambda value: value is None,
+    )
+    recall_summary: str | None = Field(default=None, exclude_if=lambda value: value is None)
+    range_complete: bool | None = Field(default=None, exclude_if=lambda value: value is None)
+    total_matches: int | None = Field(default=None, exclude_if=lambda value: value is None)
 
 
 class EventDetailResponse(Event):
@@ -79,7 +87,10 @@ class EventDetailResponse(Event):
     trip_name: str | None = None
 
 
-def create_search_router(auth: AuthService, service: Any, prefix: str = "/api/v1", photo_search: Any = None) -> APIRouter:
+def create_search_router(
+    auth: AuthService, service: Any, prefix: str = "/api/v1", photo_search: Any = None, *,
+    temporal_recall: TemporalRecall | None = None,
+) -> APIRouter:
     router = APIRouter(prefix=prefix)
 
     def _auth(request: Request, write: bool = False) -> str:
@@ -107,12 +118,19 @@ def create_search_router(auth: AuthService, service: Any, prefix: str = "/api/v1
             photo_search.photo_service.ready_evidence(owner_id, body.photo_ids)
             clues = photo_search.get_query_text(owner_id, body.photo_ids)
             query = f"{query}\n{clues}".strip()[:2000]
-        res = service.search(
-            owner_id=owner_id,
-            query=query,
-            filters=filters,
-            limit=body.limit,
-        )
+        structured = temporal_recall.resolve(
+            owner_id, body.query, filters=filters, limit=body.limit, retrieval_query=query,
+        ) if temporal_recall is not None and body.query else None
+        if structured is not None:
+            res = structured.as_search()
+        elif (temporal_recall is not None and temporal_recall.expansion is not None
+              and body.query and temporal_recall.classify(body.query, filters).task == "direct"):
+            res = temporal_recall.expanded_search(
+                owner_id, body.query, filters=filters, limit=body.limit, retrieval_query=query,
+            )
+        else:
+            mode = {"method": "rrf"} if temporal_recall is not None and temporal_recall.temporal_enabled else {}
+            res = service.search(owner_id=owner_id, query=query, filters=filters, limit=body.limit, **mode)
         if photo_search is not None:
             res["photo_items"] = photo_search.search(owner_id, query, limit=body.limit, **filters)
         return res

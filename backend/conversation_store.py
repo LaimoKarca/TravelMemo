@@ -121,6 +121,7 @@ class MemoryConversationStore:
         photo_citations: list[dict[str, Any]] | None = None,
         answer_scope: str = "memory",
         trip_citations: list[dict[str, Any]] | None = None,
+        recall_state: dict[str, Any] | None = None,
     ) -> dict[str, Any] | None:
         with self.lock:
             conv = self.conversations.get(conversation_id)
@@ -144,6 +145,7 @@ class MemoryConversationStore:
                 "answer_scope": answer_scope or "memory",
                 "trip_citations": copy.deepcopy(trip_citations or []),
                 "request_id": CURRENT_CHAT_REQUEST.get(),
+                "recall_state": copy.deepcopy(recall_state),
             }
             self.messages.setdefault(conversation_id, []).append(msg)
             return {
@@ -158,6 +160,7 @@ class MemoryConversationStore:
                 "answer_scope": msg["answer_scope"],
                 "trip_citations": copy.deepcopy(msg["trip_citations"]),
                 "request_id": msg.get("request_id"),
+                "recall_state": copy.deepcopy(msg.get("recall_state")),
             }
 
     def get_messages(
@@ -185,6 +188,7 @@ class MemoryConversationStore:
                 "answer_scope": m.get("answer_scope", "memory"),
                 "trip_citations": m.get("trip_citations", []),
                 "request_id": m.get("request_id"),
+                "recall_state": m.get("recall_state"),
             }
             for m in msgs
         ]
@@ -384,6 +388,7 @@ class Neo4jConversationStore:
         photo_citations: list[dict[str, Any]] | None = None,
         answer_scope: str = "memory",
         trip_citations: list[dict[str, Any]] | None = None,
+        recall_state: dict[str, Any] | None = None,
     ) -> dict[str, Any] | None:
         msg_id = _message_id(owner_id, conversation_id, role)
         created_at_val = created_at or ""
@@ -411,7 +416,8 @@ class Neo4jConversationStore:
                     photo_citations: $photo_citations,
                     answer_scope: $answer_scope,
                     trip_citations: $trip_citations,
-                    request_id: $request_id
+                    request_id: $request_id,
+                    recall_state: $recall_state
                 }
                 MERGE (c)-[:HAS_MESSAGE]->(m)
                 RETURN m.id AS id
@@ -429,6 +435,7 @@ class Neo4jConversationStore:
                 answer_scope=answer_scope_val,
                 trip_citations=json.dumps(trip_citations or []),
                 request_id=CURRENT_CHAT_REQUEST.get(),
+                recall_state=json.dumps(recall_state) if recall_state is not None else None,
             ).single()
             if not record:
                 return None
@@ -444,6 +451,7 @@ class Neo4jConversationStore:
                 "answer_scope": answer_scope_val,
                 "trip_citations": copy.deepcopy(trip_citations or []),
                 "request_id": CURRENT_CHAT_REQUEST.get(),
+                "recall_state": copy.deepcopy(recall_state),
             }
 
     def get_messages(
@@ -468,7 +476,7 @@ class Neo4jConversationStore:
                        m.citations AS citations, m.created_at AS created_at,
                        m.photo_ids AS photo_ids, m.photo_citations AS photo_citations,
                        m.answer_scope AS answer_scope, m.trip_citations AS trip_citations,
-                       m.request_id AS request_id
+                       m.request_id AS request_id, m.recall_state AS recall_state
                 ORDER BY coalesce(m.sequence, 0) ASC, m.created_at ASC, m.id ASC
                 """,
                 conversation_id=conversation_id,
@@ -496,6 +504,7 @@ class Neo4jConversationStore:
                         "answer_scope": answer_scope,
                         "trip_citations": json.loads(r.get("trip_citations") or "[]"),
                         "request_id": r.get("request_id"),
+                        "recall_state": json.loads(r["recall_state"]) if r.get("recall_state") else None,
                     }
                 )
             return messages

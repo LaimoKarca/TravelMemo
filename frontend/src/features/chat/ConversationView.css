@@ -840,3 +840,19 @@
 }
 
 .chat-save-dialog { --dialog-width: 480px; }
+.recall-feedback {
+  display: grid;
+  gap: 0.35rem;
+  margin-block: 0.6rem;
+}
+
+.recall-feedback-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.7rem;
+}
+
+.recall-feedback-row small {
+  opacity: 0.8;
+}

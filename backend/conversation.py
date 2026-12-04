@@ -11,15 +11,29 @@ from typing import Any, Literal
 from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+from backend.adaptive_recall import AdaptiveRecallB
 from backend.assistant_tools import AssistantTools, is_greeting, standalone_question
 from backend.auth import AuthError, AuthService
 from backend.context_memory import pack_prompt, prepare_memory
 from backend.conversation_store import MemoryConversationStore
 from backend.dependencies import authenticate as authenticate_dep
+from backend.directional_retrieval import classify_recall_intent
+from backend.evidence_sufficiency import (
+    reported_relation_supported,
+    reported_values_supported,
+    select_factual_candidates,
+)
 from backend.llm import BaseLLM, LLMResult, OpenAILLM
 from backend.locations import location_reference
 from backend.photo_conversation import handle_photo_conversation, resolve_photo_references
+from backend.recall_session import (
+    RecallFeedback,
+    RecallInteraction,
+    RecallSession,
+    RecallStateSummary,
+)
 from backend.safety import SafetyUnavailable, check_request
+from backend.temporal_recall import RecallResult, TemporalEvidence, TemporalRecall
 
 logger = logging.getLogger(__name__)
 
@@ -99,13 +113,16 @@ class MessageCreate(BaseModel):
     content: str = Field(default="", max_length=10000)
     photo_ids: list[str] = Field(default_factory=list, max_length=4)
     review_photo_id: str | None = Field(default=None)
+    recall_feedback: RecallFeedback | None = None
 
     @model_validator(mode="after")
     def validate_content_or_photos(self) -> "MessageCreate":
         has_content = bool(self.content and self.content.strip())
         has_photos = bool(self.photo_ids)
-        if not has_content and not has_photos:
+        if not has_content and not has_photos and self.recall_feedback is None:
             raise ValueError("必須提供對話內容或照片。")
+        if self.recall_feedback and (has_photos or (self.recall_feedback.action == "new" and not has_content)):
+            raise ValueError("回憶回饋不接受附圖，開始新任務需提供問題。")
         if len(self.photo_ids) > 4:
             raise ValueError("每則訊息最多附加 4 張照片。")
         return self
@@ -130,6 +147,7 @@ class Citation(BaseModel):
     relation: CitationRelation | None = None
     address: str = ""
     map_url: str | None = None
+    temporal_evidence: TemporalEvidence | None = Field(default=None, exclude_if=lambda value: value is None)
 
 
 class PhotoCitation(BaseModel):
@@ -165,6 +183,7 @@ class Message(BaseModel):
     photo_citations: list[PhotoCitation] = Field(default_factory=list)
     trip_citations: list[TripCitation] = Field(default_factory=list)
     answer_scope: Literal["memory", "image", "mixed", "general"] = "memory"
+    recall_session: RecallStateSummary | None = Field(default=None, exclude_if=lambda value: value is None)
 
 
 class MessageListResponse(BaseModel):
@@ -192,6 +211,9 @@ class ConversationService:
         llm: BaseLLM | None = None,
         photo_service: Any = None,
         photo_analyzer: Any = None,
+        *,
+        evidence_gate: bool = False,
+        temporal_recall: TemporalRecall | None = None,
     ):
         self.settings = settings
         self.search_service = search_service
@@ -199,6 +221,9 @@ class ConversationService:
         self.clock = clock
         self.photo_service = photo_service
         self.photo_analyzer = photo_analyzer or getattr(photo_service, "analyzer", None)
+        self.evidence_gate = evidence_gate
+        self.temporal_recall = temporal_recall
+        self.recall_interaction = RecallInteraction(temporal_recall) if temporal_recall is not None else None
         self.model_name = getattr(settings, "openai_model", "gpt-6-luna")
         self.timeout = float(getattr(settings, "openai_timeout", 45.0))
         self.max_output_tokens = int(getattr(settings, "openai_max_output_tokens", 2000))
@@ -222,6 +247,15 @@ class ConversationService:
                 timeout=self.timeout,
                 max_output_tokens=self.max_output_tokens,
             )
+        self.adaptive_recall = None
+        self.adaptive_interaction = None
+        if getattr(settings, "adaptive_recall_b_enabled", False) is True:
+            retrieval = TemporalRecall(search_service, temporal_enabled=False)
+            self.adaptive_recall = AdaptiveRecallB(
+                retrieval, lambda packet: self.llm.generate_adaptive_recall(packet),
+                max_chars=self.prompt_max_chars,
+            )
+            self.adaptive_interaction = RecallInteraction(retrieval)
 
     def _iso_now(self) -> str:
         return datetime.datetime.fromtimestamp(
@@ -277,6 +311,8 @@ class ConversationService:
             )
             if "anchor_id" in sig.parameters or accepts_kwargs:
                 kwargs["anchor_id"] = anchor_id
+            if self.temporal_recall is not None and ("method" in sig.parameters or accepts_kwargs):
+                kwargs["method"] = "rrf"
             if record_scope and ("filters" in sig.parameters or accepts_kwargs):
                 kwargs["filters"] = {"record_scope": record_scope}
         except (ValueError, TypeError):
@@ -287,9 +323,10 @@ class ConversationService:
         self, owner_id: str, anchor_id: str, target_id: str, direction: str
     ) -> bool:
         """Revalidates relationship evidence using SearchService.verify_relation or graph fallback."""
-        if hasattr(self.search_service, "verify_relation"):
+        verify_relation = getattr(self.search_service, "verify_relation", None)
+        if callable(verify_relation):
             return bool(
-                self.search_service.verify_relation(
+                verify_relation(
                     owner_id=owner_id,
                     anchor_id=anchor_id,
                     target_id=target_id,
@@ -320,7 +357,21 @@ class ConversationService:
                 return (target_id, anchor_id) in edge_set
             return False
 
-        return True
+        return not self.evidence_gate
+
+    def _verified_pair(
+        self, owner_id: str, anchor: dict[str, Any], target: dict[str, Any], direction: str,
+    ) -> bool:
+        """Require both scoped versions as well as the live directed edge."""
+        trip_id = target.get("trip_id")
+        if not trip_id or trip_id != anchor.get("trip_id") or direction not in {"next", "prev"}:
+            return False
+        for snapshot in (anchor, target):
+            event = self.search_service.get_event(owner_id, snapshot["id"])
+            current = event if isinstance(event, dict) else event.model_dump() if event else {}
+            if not current or current.get("version") != snapshot.get("version") or current.get("trip_id") != trip_id:
+                return False
+        return self._verify_relation(owner_id, anchor["id"], target["id"], direction)
 
     def _verify_citation(self, owner_id: str, citation: dict[str, Any]) -> dict[str, Any]:
         event_id = citation["event_id"]
@@ -388,6 +439,15 @@ class ConversationService:
             res_citation["relation"] = (
                 rel_val.model_dump() if hasattr(rel_val, "model_dump") else rel_val
             )
+        evidence = citation.get("temporal_evidence")
+        if state == "current" and evidence:
+            verifier = self.temporal_recall or TemporalRecall(self.search_service)
+            if verifier.verify_evidence(owner_id, evidence):
+                res_citation["temporal_evidence"] = evidence
+            else:
+                res_citation["state"] = "changed"
+                res_citation.pop("address", None)
+                res_citation.pop("map_url", None)
         return res_citation
 
     def _verify_photo_citation(
@@ -491,6 +551,12 @@ class ConversationService:
                     "trip_citations": [self._verify_trip_citation(owner_id, c) for c in msg.get("trip_citations", [])],
                 }
             )
+            interaction = self.adaptive_interaction or self.recall_interaction
+            if interaction and msg.get("recall_state"):
+                state = RecallSession.model_validate(msg["recall_state"])
+                state.candidates = [row for row in state.candidates if interaction.current(owner_id, row)]
+                state.seen = {key: row for key, row in state.seen.items() if interaction.current(owner_id, row)}
+                result_messages[-1]["recall_session"] = state.public()
         return result_messages
 
     def _verify_trip_citation(self, owner_id, citation):
@@ -500,7 +566,7 @@ class ConversationService:
         return {k: citation.get(k) for k in ("trip_id", "name", "start_date", "end_date", "version")} | {"state": state}
 
     def _check_followup_ambiguity(
-        self, owner_id: str, query: str, previous_messages: list[dict[str, Any]]
+        self, owner_id: str, query: str, previous_messages: list[dict[str, Any]], *, adaptive=False,
     ) -> tuple[bool, str | None, dict[str, Any] | None]:
         """Checks if multi-turn reference refers to multiple candidates or a single anchor event."""
         # Find the last assistant message with citations
@@ -537,6 +603,8 @@ class ConversationService:
             return False, None, cur_event
 
         if has_followup_word:
+            if adaptive and self.adaptive_recall.has_named_event(owner_id, query):
+                return False, None, None
             if len(last_assistant_citations) > 1:
                 # Multiple candidates -> must clarify first
                 clarify_msg = "請問您指的是上述提到的哪一個地點呢？請明確指明地點或行程。"
@@ -556,6 +624,35 @@ class ConversationService:
 
         return False, None, None
 
+    @staticmethod
+    def _temporal_context(messages: list[dict]) -> dict | None:
+        for message in reversed(messages):
+            if message.get("role") != "assistant" or not message.get("citations"):
+                continue
+            if message.get("status", "answered") != "answered":
+                return None
+            candidates = {citation["event_id"]: citation for citation in message["citations"]}
+            return next(iter(candidates.values())) if len(candidates) == 1 else None
+        return None
+
+    @staticmethod
+    def _temporal_citations(result: RecallResult) -> list[dict]:
+        citations = []
+        for item in result.items:
+            event = item["event"]
+            cite = {
+                "event_id": event["id"], "trip_id": event.get("trip_id"), "date": event["date"],
+                "place_name": event["place_name"], "version": event["version"], "state": "current",
+                **location_reference(event),
+            }
+            if item.get("temporal_evidence"):
+                evidence = item["temporal_evidence"]
+                cite["temporal_evidence"] = evidence.model_dump() if hasattr(evidence, "model_dump") else evidence
+            if item.get("relation"):
+                cite["relation"] = item["relation"]
+            citations.append(cite)
+        return citations
+
     def post_message(
         self,
         owner_id: str,
@@ -563,6 +660,9 @@ class ConversationService:
         content: str = "",
         photo_ids: list[str] | None = None,
         review_photo_id: str | None = None,
+        recall_feedback: RecallFeedback | dict | None = None,
+        *,
+        evidence_trace: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         # 1. Verify conversation exists and belongs to owner
         conv = self.store.get_conversation(owner_id, conversation_id)
@@ -571,8 +671,11 @@ class ConversationService:
 
         content_val = content if content is not None else ""
         pids = list(photo_ids) if photo_ids else []
+        feedback = RecallFeedback.model_validate(recall_feedback) if recall_feedback is not None else None
+        if feedback and self.recall_interaction is None and self.adaptive_interaction is None:
+            raise HTTPException(status_code=422, detail="互動回憶目前未啟用。")
 
-        if not content_val.strip() and not pids:
+        if not content_val.strip() and not pids and not feedback:
             raise HTTPException(status_code=422, detail="必須提供對話內容或照片。")
 
         if len(pids) > 4:
@@ -580,6 +683,31 @@ class ConversationService:
 
         if len(json.dumps(content_val, ensure_ascii=False)) > self.prompt_max_chars - 6000:
             raise HTTPException(status_code=422, detail="問題內容過長，請縮短後再試。")
+
+        trace = {} if evidence_trace is None else evidence_trace
+        elapsed_start = time.perf_counter()
+        product_calls = {}
+
+        def measured(stage, call, *args):
+            if self.adaptive_recall is None:
+                return call(*args)
+            started = time.perf_counter()
+            count, elapsed = product_calls.get(stage, (0, 0.0))
+            try:
+                return call(*args)
+            finally:
+                product_calls[stage] = (count + 1, elapsed + (time.perf_counter() - started) * 1000)
+
+        def decide(reason: str, status: str, message: str, citations=None, recall_state=None):
+            trace["decision_reason"] = reason
+            saved = self.store.add_message(
+                owner_id, conversation_id, "assistant", message, status=status,
+                citations=citations or [], created_at=self._iso_now(),
+                **({"recall_state": recall_state.model_dump(mode="json")} if recall_state else {}),
+            )
+            if saved and saved.get("recall_state"):
+                saved["recall_session"] = RecallSession.model_validate(saved["recall_state"]).public()
+            return saved
 
         # Bound screening and answering together; rejected requests never add history.
         today_utc = self._today_utc()
@@ -597,7 +725,7 @@ class ConversationService:
             # 2. Safety check BEFORE adding message or binding photos
             if content_val.strip() and not is_greeting(content_val):
                 try:
-                    decision = check_request(content_val, self.llm.classify_safety)
+                    decision = check_request(content_val, lambda text: measured("safety", self.llm.classify_safety, text))
                 except SafetyUnavailable:
                     raise HTTPException(status_code=503, detail="安全檢查暫時無法完成，請稍後再試。") from None
                 if decision.decision == "block":
@@ -617,7 +745,11 @@ class ConversationService:
                 owner_id=owner_id,
                 conversation_id=conversation_id,
                 role="user",
-                content=content_val,
+                content=content_val or ({
+                    "unknown": "我不知道", "stop": "先到這裡", "confirm_event": "我確認這筆足跡",
+                    "exclude_event": "這筆不是我要找的", "exclude_trip": "這趟不是我要找的",
+                    "restore_event": "重新納入這筆足跡", "restore_trip": "重新納入這趟旅程",
+                }.get(feedback.action, "") if feedback else ""),
                 status="answered",
                 citations=[],
                 created_at=self._iso_now(),
@@ -639,11 +771,17 @@ class ConversationService:
             existing_messages = self.store.get_messages(owner_id, conversation_id) or []
             # exclude the latest user message just appended
             prev_messages = existing_messages[:-1]
+            last_assistant = next((msg for msg in reversed(prev_messages) if msg["role"] == "assistant"), {})
+            previous_recall = (RecallSession.model_validate(last_assistant["recall_state"])
+                               if (self.recall_interaction or self.adaptive_interaction)
+                               and last_assistant.get("recall_state") else None)
             if not prev_messages and conv.get("title") in {None, "", "新對話", "無標題對話"}:
                 if content_val.strip():
                     fallback = " ".join(content_val.split())[:40] or "新對話"
                     try:
-                        title = fallback if is_greeting(content_val) else self.llm.summarize_title(content_val)
+                        title = fallback if is_greeting(content_val) else measured(
+                            "title", self.llm.summarize_title, content_val
+                        )
                         title = " ".join(title.split())[:40] if isinstance(title, str) else fallback
                     except Exception:  # noqa: BLE001 - optional metadata must not prevent an answer
                         title = fallback
@@ -654,7 +792,7 @@ class ConversationService:
                     title = "圖片回憶"
                     if first_summary:
                         try:
-                            cand_title = self.llm.summarize_title(first_summary)
+                            cand_title = measured("title", self.llm.summarize_title, first_summary)
                             cand_title = " ".join(cand_title.split())[:40] if isinstance(cand_title, str) else ""
                             if cand_title and cand_title != "新對話":
                                 title = cand_title
@@ -664,15 +802,17 @@ class ConversationService:
                             title = first_summary[:40]
                     self.store.set_conversation_title(owner_id, conversation_id, title or "圖片回憶")
 
-            old_memory = self.store.get_memory(owner_id, conversation_id)
-            memory_summary, prev_messages, new_memory = prepare_memory(
-                prev_messages, old_memory, self.llm.summarize_context,
-                recent_limit=self.history_limit,
-                trigger_messages=self.summary_trigger,
-                trigger_chars=self.summary_chars_trigger,
-            )
-            if new_memory != old_memory:
-                self.store.set_memory(owner_id, conversation_id, new_memory)
+            memory_summary = ""
+            if not (self.adaptive_interaction and feedback and feedback.action == "confirm_event" and not pids):
+                old_memory = self.store.get_memory(owner_id, conversation_id)
+                memory_summary, prev_messages, new_memory = prepare_memory(
+                    prev_messages, old_memory, lambda *args: measured("context", self.llm.summarize_context, *args),
+                    recent_limit=self.history_limit,
+                    trigger_messages=self.summary_trigger,
+                    trigger_chars=self.summary_chars_trigger,
+                )
+                if new_memory != old_memory:
+                    self.store.set_memory(owner_id, conversation_id, new_memory)
 
             # 7. Check if this query refers to photos
             target_photo_ids: list[str] = []
@@ -703,8 +843,39 @@ class ConversationService:
                 if resolved_pids:
                     target_photo_ids = resolved_pids
 
+            if (self.recall_interaction is not None and self.adaptive_recall is None and not target_photo_ids and
+                    (feedback or (content_val.strip() and not is_greeting(content_val)))):
+                try:
+                    recall_state, temporal = self.recall_interaction.step(
+                        owner_id, content_val, previous_recall, feedback=feedback,
+                        context=self._temporal_context(prev_messages), limit=self.evidence_limit,
+                    )
+                    cites = []
+                    if temporal and temporal.status in {"answered", "insufficient_evidence"}:
+                        cites = [self._verify_citation(owner_id, cite) for cite in self._temporal_citations(temporal)]
+                    stale = any(cite["state"] != "current" for cite in cites)
+                except Exception as exc:  # noqa: BLE001 - preserve dependency-failure status
+                    logger.error("Temporal recall failed: %s", type(exc).__name__)
+                    return decide("temporal_unavailable", "unavailable", "暫時無法讀取足跡，請稍後再試。")
+                if temporal is not None:
+                    if stale:
+                        return decide("temporal_stale", "needs_clarification", "足跡已更新。請確認起點後再查一次。")
+                    trace["intent"] = temporal.task
+                    trace["retrieved_ids"] = [item["event"]["id"] for item in temporal.items]
+                    return decide("temporal_recall", temporal.status, temporal.message, cites, recall_state)
+
+            # Explicit itinerary claims pass through verified event evidence,
+            # including when a photo or a journal mention is in the question.
+            intent = classify_recall_intent(
+                content_val, has_anchor=any(msg.get("citations") for msg in prev_messages),
+            ) if self.evidence_gate else None
+            if intent:
+                trace["intent"] = intent.kind
+            itinerary_question = intent is not None and intent.kind != "semantic"
+
             # 8. If photo targets identified -> run Photo Conversation Pipeline!
-            if target_photo_ids and self.photo_service:
+            if target_photo_ids and self.photo_service and not itinerary_question:
+                trace["decision_reason"] = "photo_route"
                 return handle_photo_conversation(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -725,12 +896,61 @@ class ConversationService:
                 )
 
             if is_greeting(content_val):
+                trace["decision_reason"] = "greeting"
                 return self.store.add_message(owner_id, conversation_id, "assistant",
                     "嗨！今天想翻翻哪段旅程？也可以問我有哪些旅行手記，或傳張照片一起回想。",
                     status="answered", created_at=self._iso_now(), answer_scope="general")
-            tool_answer = AssistantTools(self.search_service).answer(self, owner_id, conversation_id, content_val, prev_messages)
-            if tool_answer is not None:
-                return tool_answer
+            continuing_b = self.adaptive_interaction and (
+                feedback or (previous_recall and previous_recall.is_followup(content_val, adaptive=True))
+            )
+            if not itinerary_question and not continuing_b:
+                tool_answer = AssistantTools(self.search_service, evidence_gate=self.evidence_gate).answer(
+                    self, owner_id, conversation_id, content_val, prev_messages,
+                )
+                if tool_answer is not None:
+                    trace["decision_reason"] = "tool_route"
+                    return tool_answer
+
+            if self.adaptive_interaction is not None and not target_photo_ids:
+                trace.update(b_generation_calls=0, b_outcome="session_only")
+                try:
+                    reference = None
+                    if not continuing_b and not RecallSession.starts_new_task(content_val):
+                        needs_clarify, message, reference = self._check_followup_ambiguity(
+                            owner_id, content_val, prev_messages, adaptive=True,
+                        )
+                        if needs_clarify:
+                            trace["b_outcome"] = "unresolved_reference"
+                            return decide("adaptive_b_reference", "needs_clarification", message)
+                        if reference:
+                            previous_cites = next(
+                                (msg["citations"] for msg in reversed(prev_messages)
+                                 if msg.get("role") == "assistant" and msg.get("citations")), [],
+                            )
+                            if not any(cite["event_id"] == reference["id"]
+                                       and cite.get("trip_id") == reference.get("trip_id")
+                                       and cite.get("version") == reference["version"] for cite in previous_cites):
+                                trace["b_outcome"] = "stale_reference"
+                                return decide("adaptive_b_reference", "needs_clarification", "先前的足跡已更新，請重新指明。")
+                            reference = {**reference, "event_id": reference["id"], "recall_selected": True}
+                    recall_state, result = self.adaptive_interaction.step(
+                        owner_id, content_val, previous_recall, feedback=feedback,
+                        context=self._temporal_context(prev_messages),
+                        answerer=lambda owner, question, filters, ctx: self.adaptive_recall.answer(
+                            owner, question, filters, ctx or reference, trace,
+                        ),
+                    )
+                    citations = [self._verify_citation(owner_id, cite) for cite in self._temporal_citations(result)]
+                    if any(cite["state"] != "current" for cite in citations):
+                        trace["b_outcome"] = "stale_at_publish"
+                        return decide("adaptive_b_stale", "insufficient_evidence", "足跡已更新，請再查一次。")
+                except Exception as exc:  # noqa: BLE001 - dependency failures cannot publish an answer
+                    logger.error("Configuration B failed: %s", type(exc).__name__)
+                    trace["b_outcome"] = "dependency_failure"
+                    return decide("adaptive_b_unavailable", "unavailable", "暫時無法讀取足跡，請稍後再試。")
+                if usage := trace.get("b_token_usage"):
+                    self.store.record_tokens(owner_id, today_utc, *usage)
+                return decide("adaptive_b", result.status, result.message, citations, recall_state)
 
             # 9. Otherwise: Existing text response flow (fully preserved)
             content = content_val
@@ -741,6 +961,7 @@ class ConversationService:
             )
 
             if needs_clarify:
+                trace["decision_reason"] = "unresolved_reference"
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -766,6 +987,12 @@ class ConversationService:
                 if anchor_place and anchor_place not in search_query:
                     search_query = f"{anchor_place} {search_query}"
 
+            if self.evidence_gate and intent.kind == "broad_relation":
+                return decide(
+                    "unspecified_relation", "needs_clarification",
+                    "您是指緊接的上一站或下一站，還是旅程中較早或較晚的其他行程？",
+                )
+
             search_result = {}
             try:
                 search_result = self._call_search(
@@ -777,10 +1004,13 @@ class ConversationService:
                 )
             except Exception as exc:  # noqa: BLE001
                 logger.error("Search execution error: %s", type(exc).__name__)
+                if self.evidence_gate:
+                    return decide("search_unavailable", "unavailable", "暫時無法讀取行程紀錄，請稍後再試。")
                 search_result = {"items": [], "clarification": None}
 
             # If search returned clarification directly (e.g. ambiguous direction query)
             if search_result.get("clarification"):
+                trace["decision_reason"] = "search_clarification"
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -802,9 +1032,75 @@ class ConversationService:
                 rel = item.get("relation") if isinstance(item, dict) else None
                 if ev:
                     ev_dict = ev if isinstance(ev, dict) else ev.model_dump()
-                    candidates_map[ev_dict["id"]] = ev_dict
+                    candidates_map[ev_dict["id"]] = ev_dict.copy() if self.evidence_gate else ev_dict
                     if rel:
                         relations_map[ev_dict["id"]] = rel
+            trace["retrieved_ids"] = list(candidates_map)
+
+            if itinerary_question:
+                verified_relations = {}
+                verified_events = {}
+                try:
+                    for target_id, relation in relations_map.items():
+                        reference_id = relation.get("anchor_id")
+                        direction = relation.get("direction")
+                        if not reference_id or reference_id == target_id or direction != intent.direction:
+                            continue
+                        if anchor_id and reference_id != anchor_id:
+                            continue
+                        record = self.search_service.get_event(owner_id, reference_id)
+                        anchor = record.copy() if isinstance(record, dict) else record.model_dump() if record else None
+                        if anchor and self._verified_pair(owner_id, anchor, candidates_map[target_id], direction):
+                            verified_events[target_id] = candidates_map[target_id]
+                            verified_events[reference_id] = anchor
+                            verified_relations[target_id] = {
+                                "anchor_id": reference_id, "direction": direction,
+                                "anchor_date": anchor.get("date"),
+                                "target_date": candidates_map[target_id].get("date"),
+                            }
+                except Exception as exc:  # noqa: BLE001
+                    logger.warning("Relation evidence unavailable: %s", type(exc).__name__)
+                    return decide("relation_unavailable", "unavailable", "暫時無法查核行程順序，請稍後再試。")
+                if not verified_relations:
+                    return decide("no_verified_relation", "insufficient_evidence", "目前的紀錄不足以確認相鄰的行程。")
+                candidates_map, relations_map = verified_events, verified_relations
+                trace["verified_pairs"] = {
+                    target: relation["anchor_id"] for target, relation in relations_map.items()
+                }
+            elif self.evidence_gate:
+                # Legacy retrieval may surface graph candidates on semantic
+                # questions. Their rank can be evaluated independently of
+                # what the candidate answer policy treats as a verified edge.
+                relations_map = {}
+                if candidates_map:
+                    selection = select_factual_candidates(content, candidates_map.values())
+                    if selection.reason == "multiple_matching_visits":
+                        return decide(
+                            selection.reason, "needs_clarification",
+                            "找到不只一筆可能的到訪紀錄。您還記得是哪一次旅行，或大概是哪一天嗎？",
+                        )
+                    if not selection.ids:
+                        return decide(
+                            selection.reason or "insufficient_evidence", "insufficient_evidence",
+                            "目前的行程紀錄沒有足夠的資訊可以確認這個問題。",
+                        )
+                    candidates_map = {eid: candidates_map[eid] for eid in candidates_map if eid in selection.ids}
+                    if selection.correction_id:
+                        record = candidates_map[selection.correction_id]
+                        citation = self._verify_citation(owner_id, {
+                            "event_id": record["id"], "trip_id": record.get("trip_id"),
+                            "date": record.get("date", ""), "place_name": record.get("place_name", ""),
+                            "version": record.get("version", 1),
+                        })
+                        if citation["state"] != "current":
+                            return decide("citation_changed", "insufficient_evidence", "這筆足跡已變更，請重新查詢。")
+                        when = f"在 {record['date']} " if record.get("date") else ""
+                        where = f"（{record['city']}）" if record.get("city") else ""
+                        trace["supported_citation_ids"] = [record["id"]]
+                        return decide(
+                            "corrected_premise", "answered",
+                            f"手記顯示，你{when}造訪了{record['place_name']}{where}。", [citation],
+                        )
 
             # Also ensure any relation anchor event is loaded and in candidates_map
             for rel in list(relations_map.values()):
@@ -818,10 +1114,11 @@ class ConversationService:
                     except Exception as exc:  # noqa: BLE001
                         logger.debug("Could not resolve anchor event: %s", type(exc).__name__)
 
-            if anc_dict and len(candidates_map) < self.evidence_limit:
+            if anc_dict and not self.evidence_gate and len(candidates_map) < self.evidence_limit:
                 candidates_map.setdefault(anc_dict["id"], anc_dict)
 
             if not candidates_map:
+                trace["decision_reason"] = "no_candidates"
                 # 無有效引用不得呈現有把握答案；缺證據不用LLM補造
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
@@ -875,8 +1172,10 @@ class ConversationService:
                 user_input, supplied_ids = pack_prompt(
                     content, memory_summary, prev_messages, evidence_lines,
                     max_chars=self.prompt_max_chars,
+                    evidence_pairs=trace.get("verified_pairs") if itinerary_question else None,
                 )
             except ValueError:
+                trace["decision_reason"] = "prompt_budget_unavailable"
                 return self.store.add_message(
                     owner_id=owner_id, conversation_id=conversation_id,
                     role="assistant", content="問題或手記內容過長，請縮短問題或指定較小的查詢範圍。",
@@ -884,9 +1183,24 @@ class ConversationService:
                 )
             # A token/character budget may exclude evidence; only sent IDs are citable.
             candidates_map = {key: value for key, value in candidates_map.items() if key in supplied_ids}
+            trace["packed_ids"] = sorted(supplied_ids)
+            if self.evidence_gate and (not candidates_map or (itinerary_question and not any(
+                target in supplied_ids and relation["anchor_id"] in supplied_ids
+                for target, relation in relations_map.items()
+            ))):
+                return decide("evidence_budget", "insufficient_evidence", "目前無法保留足夠的行程證據來確認答案。")
 
             # 7. Call LLM
-            llm_res: LLMResult = self.llm.generate(SYSTEM_INSTRUCTIONS, user_input)
+            instructions = SYSTEM_INSTRUCTIONS
+            if self.evidence_gate:
+                instructions += (
+                    "\nDistinguish a wrong premise from missing evidence. When the records contradict the user's "
+                    "stated premise, explain only what the supplied records actually show. If several recorded "
+                    "visits fit a request for one, ask one question that distinguishes them. Cite a verified "
+                    "target for a next/previous answer. Never infer an unrecorded time, place or activity."
+                )
+            llm_res: LLMResult = self.llm.generate(instructions, user_input)
+            trace["generation_status"] = llm_res.status
 
             # Record token usage
             if llm_res.input_tokens > 0 or llm_res.output_tokens > 0:
@@ -898,6 +1212,7 @@ class ConversationService:
                 )
 
             if llm_res.status == "unavailable":
+                trace["decision_reason"] = "generation_unavailable"
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -910,6 +1225,7 @@ class ConversationService:
                 return assistant_msg
 
             if llm_res.status == "needs_clarification":
+                trace["decision_reason"] = "model_clarification"
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -922,6 +1238,7 @@ class ConversationService:
                 return assistant_msg
 
             if llm_res.status == "insufficient_evidence":
+                trace["decision_reason"] = "model_insufficient_evidence"
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -938,6 +1255,7 @@ class ConversationService:
             # 2. If ANY cited_event_id is not in candidates_map -> fail closed (never merely drop invalid IDs)
             # 3. Recheck versions from search_service at response completion; if ANY event is missing or changed -> fail closed
             if not llm_res.cited_event_ids:
+                trace["decision_reason"] = "missing_citations"
                 assistant_msg = self.store.add_message(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
@@ -952,6 +1270,7 @@ class ConversationService:
             valid_citations: list[dict[str, Any]] = []
             for eid in llm_res.cited_event_ids:
                 if eid not in candidates_map:
+                    trace["decision_reason"] = "citation_not_supplied"
                     # ANY cited ID not in current evidence -> fail closed
                     assistant_msg = self.store.add_message(
                         owner_id=owner_id,
@@ -968,6 +1287,7 @@ class ConversationService:
                 cur_event = self.search_service.get_event(owner_id, eid)
 
                 if cur_event is None:
+                    trace["decision_reason"] = "citation_deleted"
                     # Concurrent delete or missing -> fail closed
                     assistant_msg = self.store.add_message(
                         owner_id=owner_id,
@@ -987,6 +1307,7 @@ class ConversationService:
                 )
                 snapshot_ver = candidates_map[eid].get("version", 1)
                 if cur_ver != snapshot_ver:
+                    trace["decision_reason"] = "citation_changed"
                     # Concurrent update -> fail closed
                     assistant_msg = self.store.add_message(
                         owner_id=owner_id,
@@ -1014,8 +1335,18 @@ class ConversationService:
                     anc_id = rel_dict.get("anchor_id")
                     direction = rel_dict.get("direction")
                     if anc_id and direction:
-                        is_rel_valid = self._verify_relation(owner_id, anc_id, eid, direction)
+                        if self.evidence_gate:
+                            try:
+                                is_rel_valid = anc_id in candidates_map and self._verified_pair(
+                                    owner_id, candidates_map[anc_id], candidates_map[eid], direction,
+                                )
+                            except Exception as exc:  # noqa: BLE001
+                                logger.warning("Relation recheck unavailable: %s", type(exc).__name__)
+                                return decide("relation_unavailable", "unavailable", "暫時無法查核行程順序，請稍後再試。")
+                        else:
+                            is_rel_valid = self._verify_relation(owner_id, anc_id, eid, direction)
                         if not is_rel_valid:
+                            trace["decision_reason"] = "relation_changed"
                             # Concurrent reordering or changed relationship -> fail closed!
                             assistant_msg = self.store.add_message(
                                 owner_id=owner_id,
@@ -1059,6 +1390,34 @@ class ConversationService:
                         }
                 valid_citations.append(citation_dict)
 
+            if self.evidence_gate:
+                cited = set(llm_res.cited_event_ids)
+                cited_relations = {
+                    eid: relations_map[eid] for eid in cited & relations_map.keys()
+                }
+                pair_anchors = {relation["anchor_id"] for relation in cited_relations.values()}
+                if itinerary_question and not pair_anchors:
+                    return decide("missing_relation_citation", "insufficient_evidence", "回答未引用能確認相鄰順序的足跡。")
+                if any(
+                    not reported_relation_supported(
+                        llm_res.content, candidates_map[relation["anchor_id"]],
+                        candidates_map[eid], relation["direction"],
+                    )
+                    for eid, relation in cited_relations.items()
+                ):
+                    return decide(
+                        "unsupported_relation", "insufficient_evidence",
+                        "回答中的先後順序或日期與引用紀錄不一致。",
+                    )
+                sections = json.loads(user_input)["untrusted_evidence"].split("\n---\n")
+                supporting = cited | pair_anchors
+                if not reported_values_supported(
+                    content, llm_res.content, (candidates_map[eid] for eid in cited),
+                    (line for line in sections if any(line.startswith(f"[Event ID: {eid}]\n") for eid in supporting)),
+                ):
+                    return decide("unsupported_value", "insufficient_evidence", "回答中的部分細節無法從已引用的足跡確認。")
+            trace["decision_reason"] = "supported_citations"
+            trace["supported_citation_ids"] = [citation["event_id"] for citation in valid_citations]
             assistant_msg = self.store.add_message(
                 owner_id=owner_id,
                 conversation_id=conversation_id,
@@ -1073,6 +1432,19 @@ class ConversationService:
         finally:
             # 正確釋放並行
             self.store.release_slot(owner_id)
+            if "b_outcome" in trace:
+                trace["product_model_calls"] = trace["b_generation_calls"] + sum(n for n, _ in product_calls.values())
+                trace["product_elapsed_ms"] = round((time.perf_counter() - elapsed_start) * 1000, 2)
+                trace["product_model_stages"] = {
+                    stage: {"calls": count, "ms": round(ms, 2)} for stage, (count, ms) in product_calls.items()
+                }
+                logger.info(
+                    "Configuration B outcome=%s answer_calls=%d answer_ms=%s b_elapsed_ms=%s "
+                    "product_calls=%d product_ms=%s stages=%s",
+                    trace["b_outcome"], trace["b_generation_calls"], trace.get("b_generation_ms"),
+                    trace.get("b_elapsed_ms"), trace["product_model_calls"], trace["product_elapsed_ms"],
+                    trace["product_model_stages"],
+                )
 
     def get_usage(self, owner_id: str) -> dict[str, Any]:
         today_utc = self._today_utc()
@@ -1135,6 +1507,7 @@ def create_conversation_router(
             content=body.content,
             photo_ids=body.photo_ids,
             review_photo_id=body.review_photo_id,
+            recall_feedback=body.recall_feedback,
         )
         return msg
 

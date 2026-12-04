@@ -56,6 +56,7 @@ export async function sendMessage(conversationId: string, payload: SendMessagePa
   if (payload.photo_ids && payload.photo_ids.length > 0) {
     body.photo_ids = payload.photo_ids
   }
+  if (payload.recall_feedback) body.recall_feedback = payload.recall_feedback
   return request<Message>(`/conversations/${encodeURIComponent(conversationId)}/messages`, {
     method: 'POST',
     body: JSON.stringify(body)

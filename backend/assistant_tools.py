@@ -91,9 +91,10 @@ def tool_definitions():
 
 
 class AssistantTools:
-    def __init__(self, search):
+    def __init__(self, search, *, evidence_gate=False):
         self.search = search
         self.repository = getattr(search, "repository", None)
+        self.evidence_gate = evidence_gate
 
     @staticmethod
     def trip_data(trip):
@@ -129,6 +130,19 @@ class AssistantTools:
         if call.name == "search_events":
             result = self.search.search(owner_id=owner, query=args.query, limit=min(args.limit, 8))
             fields = ("id", "trip_id", "date", "place_name", "version")
+            if self.evidence_gate:
+                # A tool result is never citable proof of itinerary order.
+                # Pass the clarification through and avoid presenting its
+                # fallback results alongside confirmed journal headers.
+                if result.get("clarification"):
+                    return {"events": [], "clarification": result["clarification"]}
+                return {
+                    "events": [
+                        {field: event.get(field) for field in fields} | location_reference(event)
+                        for item in result.get("items", [])[:8]
+                        if not item.get("relation") and (event := item.get("event"))
+                    ],
+                }
             return {"events": [{field: event.get(field) for field in fields} | location_reference(event)
                                for item in result.get("items", [])[:8] if (event := item.get("event"))]}
         photos = getattr(self.search, "photo_search", None)

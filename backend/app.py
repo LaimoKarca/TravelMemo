@@ -51,6 +51,7 @@ def create_app(
     from backend.photos import PhotoService, create_photo_router
     from backend.retrieval import SearchService
     from backend.search import create_search_router
+    from backend.temporal_recall import TemporalRecall
     from backend.travel import create_travel_router
     from backend.travel_store import MemoryTravelRepository, Neo4jTravelRepository
     from backend.writing import WritingService, create_writing_router
@@ -63,6 +64,24 @@ def create_app(
         )
 
     search_service = search_service or SearchService(settings, travel_repository, embedder=embedder)
+    temporal_recall = None
+    temporal_enabled = getattr(settings, "temporal_recall_enabled", False)
+    structured = getattr(settings, "temporal_recall_structured_query_enabled", False)
+    two_stage = temporal_enabled and getattr(settings, "temporal_recall_anchor_exploration_enabled", False)
+    expansion = None
+    if getattr(settings, "temporal_recall_luna_expansion_enabled", False):
+        from backend.recall_expansion import OpenAIRecallExpansion, RecallExpansion
+
+        expansion = RecallExpansion(OpenAIRecallExpansion(
+            settings.openai_api_key, settings.openai_model, timeout=min(8.0, settings.openai_timeout),
+        ))
+    if temporal_enabled or structured or expansion is not None:
+        temporal_recall = TemporalRecall(
+            search_service,
+            anchor_limit=5 if temporal_enabled and getattr(settings, "temporal_recall_multi_anchor_enabled", False)
+            else None,
+            structured=structured, two_stage=two_stage, expansion=expansion, temporal_enabled=temporal_enabled,
+        )
     if conversation_store is None:
         conversation_store = (
             Neo4jConversationStore(store.driver, store.database)
@@ -77,7 +96,8 @@ def create_app(
     photo_worker = PhotoAnalysisWorker(settings, photo_service, analyzer=photo_analyzer, embedder=shared_embedder)
     search_service.photo_search = photo_search
     conversations = ConversationService(
-        settings, search_service, conversation_store, clock=clock, llm=llm
+        settings, search_service, conversation_store, clock=clock, llm=llm,
+        temporal_recall=temporal_recall,
     )
     conversations.photo_service = photo_service
     conversations.photo_analyzer = photo_worker.analyzer
@@ -251,7 +271,8 @@ def create_app(
         return response
 
     app.include_router(create_travel_router(auth, travel_repository, photo_service=photo_service))
-    app.include_router(create_search_router(auth, search_service, photo_search=photo_search))
+    app.include_router(create_search_router(auth, search_service, photo_search=photo_search,
+                                            temporal_recall=temporal_recall))
     app.include_router(create_photo_router(auth, photo_service))
     app.include_router(create_conversation_router(auth, conversations))
     return app

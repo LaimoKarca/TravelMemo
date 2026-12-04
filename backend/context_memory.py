@@ -160,6 +160,8 @@ def pack_prompt(
     recent: list[dict[str, Any]],
     evidence: list[tuple[str, str]],
     max_chars: int = 24000,
+    *,
+    evidence_pairs: dict[str, str] | None = None,
 ) -> tuple[str, set[str]]:
     """Pack context, evidence, and question into a valid bounded JSON envelope.
 
@@ -169,6 +171,7 @@ def pack_prompt(
         recent: Recent messages list (total history <= 6000, content <= 1000).
         evidence: List of (event_id, event_text) pairs.
         max_chars: Upper bound for serialized JSON envelope.
+        evidence_pairs: Optional target-to-anchor dependencies packed as a single group.
 
     Returns:
         tuple of (serialized_json_envelope, allowed_citation_event_ids)
@@ -204,11 +207,6 @@ def pack_prompt(
         else:
             break
 
-    # Process evidence: per-event <= 1400 initially
-    cur_evidence: list[tuple[str, str]] = [
-        (str(ev_id), str(ev_text)[:1400]) for ev_id, ev_text in (evidence or [])
-    ]
-
     def build_envelope(s: str, h_lines: list[str], ev_list: list[tuple[str, str]]) -> str:
         ev_str = "\n---\n".join(t for _, t in ev_list)
         env = {
@@ -219,6 +217,41 @@ def pack_prompt(
         }
         return json.dumps(env, ensure_ascii=False)
 
+    if evidence_pairs:
+        # A verified relation is useful only when both endpoints fit. Preserve
+        # the whole header of each event even when cutting long journal notes.
+        headers = {}
+        bounded = {}
+        for ev_id, text in evidence:
+            header, notes = extract_header_and_notes(text)
+            headers[ev_id] = header
+            bounded[ev_id] = header + notes[:max(0, 1400 - len(header))]
+        groups = [
+            (target, anchor)
+            for target, anchor in evidence_pairs.items()
+            if target in bounded and anchor in bounded
+        ]
+        packed: dict[str, str] = {}
+        # Include complete pairs before using the remaining budget for context.
+        for group in groups:
+            with_notes = packed | {ev_id: bounded[ev_id] for ev_id in group if ev_id not in packed}
+            if len(build_envelope("", [], list(with_notes.items()))) <= max_chars:
+                packed = with_notes
+                continue
+            headers_only = packed | {ev_id: headers[ev_id] for ev_id in group if ev_id not in packed}
+            if len(build_envelope("", [], list(headers_only.items()))) <= max_chars:
+                packed = headers_only
+        entries = list(packed.items())
+        serialized = build_envelope(summary_str, recent_lines, entries)
+        while recent_lines and len(serialized) > max_chars:
+            recent_lines.pop(0)
+            serialized = build_envelope(summary_str, recent_lines, entries)
+        if len(serialized) > max_chars:
+            serialized = build_envelope("", [], entries)
+        return serialized, set(packed)
+
+    # Process evidence: per-event <= 1400 initially
+    cur_evidence = [(str(ev_id), str(ev_text)[:1400]) for ev_id, ev_text in (evidence or [])]
     serialized = build_envelope(summary_str, recent_lines, cur_evidence)
 
     # 1. Drop trailing evidence if len > 1 and over budget

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import TemporalPath from '@/components/ui/TemporalPath.vue'
 import { onBeforeUnmount, reactive, ref, toRefs } from 'vue'
 import type { EventDestination, Trip } from '@/types/travel'
 import { createRecallState, type RecallState, type SearchItem, type SearchPayload, type SearchPhotoItem } from '@/types/search'
@@ -270,6 +271,10 @@ function handleResetFilters() {
       </div>
     </div>
 
+    <p v-if="searchResult?.recall_summary && !searchResult.clarification" role="status">
+      {{ searchResult.recall_summary }}
+    </p>
+
     <!-- Results Context Toolbar: Limit moved to results context per brief -->
     <div class="results-toolbar">
       <span class="results-count">
@@ -295,7 +300,7 @@ function handleResetFilters() {
     <!-- Results Container -->
     <div v-else-if="searchResult" class="results-container">
       <!-- Empty Results -->
-      <div v-if="searchResult.items.length === 0 && (!searchResult.photo_items || searchResult.photo_items.length === 0)" class="empty-results">
+      <div v-if="searchResult.items.length === 0 && !searchResult.recall_summary && (!searchResult.photo_items || searchResult.photo_items.length === 0)" class="empty-results">
         <div class="empty-icon" aria-hidden="true">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8" />
@@ -381,7 +386,8 @@ function handleResetFilters() {
               <!-- Reasons list: Quiet collapsed metadata -->
 
               <!-- Relation Context -->
-              <div v-if="item.relation" class="relation-block">
+              <TemporalPath v-if="item.temporal_evidence" :evidence="item.temporal_evidence" />
+              <div v-else-if="item.relation" class="relation-block">
                 <span class="relation-label">時間關係脈絡：</span>
                 <span class="relation-text">
                   基準日期 {{ item.relation.anchor_date }} ➔ {{ item.relation.direction === 'next' ? '下一站' : '上一站' }} ➔ 目標日期 {{ item.relation.target_date }}

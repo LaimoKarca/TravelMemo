@@ -37,7 +37,7 @@ Python 入口固定單一 API process，模型共用並限制編碼並行；不�
 
 - items 每筆包含既有 Event 欄位、score、reasons，以及選填 relation。
 - relation 為 `{anchor_id,direction,anchor_date,target_date}`，direction 是 next 或 prev。
-- clarification 非空時，需先確認使用者的相鄰語意。
+- clarification 非空時，需要釐清問題範圍或使用者所指的足跡。
 - vector_status 顯示向量可用性；無法使用模型時仍回傳 BM25 結果。
 - photo_items 為圖片來源結果，每筆含 photo、score、reasons、可空的 `trip_id` 及選填 event；只在相簿中的照片可沒有事件。
 
@@ -47,6 +47,24 @@ Python 入口固定單一 API process，模型共用並限制編碼並行；不�
 
 照片回應的 `analysis.summary` 為繁體中文顯示摘要，生成標籤與不確定資訊也採繁中；OCR 與專有名稱保留原字。
 英文摘要副本只供後端組合檢索文字，不納入公開照片 DTO；其他搜尋回應欄位保持不變。
+
+### 選用時間檢索欄位
+
+使用 `TEMPORAL_RECALL_ENABLED=true` 時，結構化搜尋可帶 `recall_status`、`recall_summary`、`range_complete` 和 `total_matches`。狀態值與助理訊息一致。`total_matches` 是指定範圍可確認的筆數，`range_complete=false` 表示顯示上限、搜尋界線或缺少欄位影響了完整性。缺省欄位可省略。
+
+同時啟用 `TEMPORAL_RECALL_MULTI_ANCHOR_ENABLED=true` 時，搜尋與對話會分別核對同一本手記中的候選路徑。搜尋澄清仍透過既有欄位回傳，對話沿用 `recall_session` 及原有回饋動作。若數條路徑均支持相同答案，公開引用保留其中一條可核對路徑，內部保留其他路徑供比對。
+
+結構化解析、兩階段探索及 Luna 擴寫沿用同一份回覆契約。啟用 Luna 後，直接回憶的搜尋結果可能因擴寫而調整順序。助理仍依原問題與本人手記驗證答案及引用。各設定見[回憶搜尋](RECALL.md)。
+
+起訖足跡查詢的 `temporal_evidence` 可帶選填的 `end_steps`，從目前結果到結束足跡，含兩端。`steps` 仍由起點到目前結果。`source=NEXT` 表示兩段路徑的相鄰邊均已核對。`position` 表示依手記位置核對順序。
+
+啟用時間回憶後，AI 對話的 `POST /api/v1/conversations/{id}/messages` 與排隊的 `POST /api/v1/conversations/{id}/requests` 接受選填的 `recall_feedback`。填寫 `session_id`、`action`，以及識別事件或旅程時的 `subject_id`。操作包括 `confirm_event`、`exclude_event`、`exclude_trip`、`restore_event`、`restore_trip`、`unknown`、`stop` 和 `new`。`new` 需附新問題。回饋仍需登入和原本的 CSRF 驗證。
+
+助手訊息可能帶有 `recall_session`，包含任務 ID、狀態、澄清次數、可操作候選和可撤回項目。候選使用版本化的私人事件引用，有記錄時提供到訪時間 `time`。回饋限於目前對話任務，伺服器會重新核對候選歸屬與版本。尚待確認的候選與答案引用分開提供。
+
+能確認足跡而缺少使用者詢問的事實時，狀態可為 `insufficient_evidence` 並附搜尋結果或聊天引用。例如已找到餐館足跡，但手記沒有寫金額。客戶端可照常展示已確認的來源與不足說明。
+
+搜尋項目與聊天足跡引用可帶 `temporal_evidence`。欄位包含 `source`（`position` 或 `NEXT`）、`anchor_id`、`trip_id`、`trip_version`、`direction`、`hops` 及 `steps`。`steps` 從錨點起按遍歷方向排序，每步有 `event_id`、`place_name`、`date`、`position` 與 `version`。多跳證據使用此選填欄位；既有 `relation` 保留一跳語意。歷史引用重新核對旅程版本、位置及實際足跡後才顯示目前路徑。
 
 ## 對話
 
@@ -93,6 +111,12 @@ trip_citations 每筆為 `{trip_id,name,start_date,end_date,version,state}`；
 
 不設每日次數上限。安全分類拒絕或並行名額不足的要求不新增訊息，處理結束時釋放名額。
 首則問題自動產生標題，較舊內容採滾動摘要；詳見 [後端處理流程](BACKEND.md)。
+
+啟用 `ADAPTIVE_RECALL_B_ENABLED` 時，文字回憶沿用訊息、請求輪詢與引用格式。內部候選的短來源 ID 會轉為事件引用，回饋與續讀沿用選填的 `recall_session`。檢索或生成無法完成時可回傳 `needs_clarification`、`insufficient_evidence` 或 `unavailable`。
+
+有效的 `confirm_event` 核對目前候選的身分、歸屬與版本後，即可將回憶狀態更新為 `confirmed`。確認請求沿用背景輪詢，並附回該筆足跡引用。
+
+對可完整核對的指定站次或同日後續足跡，後端可回傳 `answered` 並附帶既有的 `temporal_evidence`。完整清單中的每次造訪都有自己的事件引用。
 OpenAI 使用 Responses 結構化輸出、store=false；
 回覆完成驗證後才顯示，不串流未驗證內容。
 

@@ -1,4 +1,5 @@
 import type { PhotoDTO } from './photo'
+import type { TemporalEvidence } from './temporalEvidence'
 
 export interface ChatDraft {
   text: string
@@ -27,6 +28,29 @@ export type CitationState = 'current' | 'changed' | 'deleted'
 export type AnswerScope = 'memory' | 'image' | 'mixed' | 'general'
 export interface TripCitation { trip_id: string; name: string; start_date: string; end_date: string; version: number; state: CitationState }
 export interface ChatRequest { id: string; conversation_id: string; status: 'queued' | 'running' | 'completed' | 'failed'; message: Message | null; error: string | null }
+export type RecallFeedbackAction = 'exclude_event' | 'exclude_trip' | 'restore_event' | 'restore_trip' | 'confirm_event' | 'unknown' | 'stop' | 'new'
+export interface RecallFeedback {
+  session_id: string
+  action: RecallFeedbackAction
+  subject_id?: string
+}
+export interface RecallCandidate {
+  event_id: string
+  trip_id: string | null
+  trip_name: string | null
+  place_name: string
+  date: string
+  time?: string | null
+  exclusion_scope?: 'event' | 'trip' | null
+}
+export interface RecallSession {
+  id: string
+  status: 'active' | 'proposed' | 'confirmed' | 'unresolved'
+  clarification_turns: number
+  candidates: RecallCandidate[]
+  reversible: RecallCandidate[]
+  confirmable?: boolean
+}
 
 export interface PhotoCitation {
   photo_id: string
@@ -46,6 +70,7 @@ export interface Citation {
   map_url?: string | null
   version: number
   state: CitationState
+  temporal_evidence?: TemporalEvidence
   relation?: {
     anchor_id: string
     direction: string
@@ -65,6 +90,7 @@ export interface Message {
   photo_citations?: PhotoCitation[]
   answer_scope?: AnswerScope
   trip_citations?: TripCitation[]
+  recall_session?: RecallSession
 }
 
 export interface ConversationSummary {
@@ -88,6 +114,7 @@ export interface MessageListResponse {
 export interface SendMessagePayload {
   content?: string
   photo_ids?: string[]
+  recall_feedback?: RecallFeedback
 }
 
 export interface UsageMeResponse {

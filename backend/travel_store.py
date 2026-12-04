@@ -635,7 +635,7 @@ class Neo4jTravelRepository:
             ).single()
             return dict(res) if res else None
 
-    def get_trip_detail(self, owner_id: str, trip_id: str) -> dict | None:
+    def get_trip_detail(self, owner_id: str, trip_id: str, *, verify_next: bool = False) -> dict | None:
         with (
             self.driver.session(database=self.database) as session,
             session.begin_transaction() as tx,
@@ -679,7 +679,21 @@ class Neo4jTravelRepository:
                 trip_id=trip_id,
             )
             next_edges = [dict(r) for r in next_res]
-            return {"trip": trip, "events": events, "next_edges": next_edges}
+            detail = {"trip": trip, "events": events, "next_edges": next_edges}
+            if verify_next:
+                degrees = tx.run(
+                    """
+                    MATCH (u:User {id: $owner_id})-[:OWNS]->(t:Trip {id: $trip_id, owner_id: $owner_id})
+                    MATCH (t)-[:HAS_EVENT]->(e:Event {owner_id: $owner_id, trip_id: $trip_id})<-[:OWNS_EVENT]-(u)
+                    WITH DISTINCT e
+                    RETURN e.id AS id, COUNT { MATCH (e)-[:NEXT]->() } AS outgoing,
+                           COUNT { MATCH ()-[:NEXT]->(e) } AS incoming
+                    """,
+                    owner_id=owner_id, trip_id=trip_id,
+                )
+                detail["next_degrees"] = {row["id"]: {"outgoing": row["outgoing"], "incoming": row["incoming"]}
+                                          for row in degrees}
+            return detail
 
     def create_trip(self, owner_id: str, data: dict) -> dict:
         trip_id = str(uuid4())

@@ -7,6 +7,14 @@ import logging
 import re
 from typing import Any
 
+from backend.directional_retrieval import (
+    RecallIntent,
+    RetrievalOptions,
+    classify_recall_intent,
+    explicit_date,
+    mentions_anchor_name,
+    normalize_hint,
+)
 from backend.embedding import EmbeddingModel, event_to_passage_text
 from backend.search_store import (
     MemorySearchStore,
@@ -171,7 +179,10 @@ def compute_rrf(
 class SearchService:
     """Core search service coordinating BM25, E5 embeddings, and 1-hop relationship reranking."""
 
-    def __init__(self, settings: Any, travel_repository: Any, embedder: Any = None):
+    def __init__(
+        self, settings: Any, travel_repository: Any, embedder: Any = None, *,
+        retrieval_options: RetrievalOptions | None = None,
+    ):
         self.settings = settings
         self.repository = travel_repository
         self.embedder = embedder or EmbeddingModel(settings)
@@ -179,6 +190,7 @@ class SearchService:
         self.top_k = getattr(settings, "retrieval_top_k", 50)
         self.rrf_k = getattr(settings, "rrf_k", 60)
         self.relation_weight = getattr(settings, "relation_weight", 0.5)
+        self.retrieval_options = retrieval_options
 
         # Select appropriate search store
         if hasattr(travel_repository, "driver") and hasattr(travel_repository, "database"):
@@ -282,6 +294,9 @@ class SearchService:
         limit: int = 10,
         method: str = "next",
         anchor_id: str | None = None,
+        *,
+        trace: dict[str, Any] | None = None,
+        anchor_probe_depth: int = 0,
     ) -> dict[str, Any]:
         """Searches events for owner_id.
 
@@ -385,7 +400,15 @@ class SearchService:
         # RRF Fusion
         hybrid_ranked = compute_rrf(bm25_items, vector_items, k=self.rrf_k)
 
-        # Directional Query Resolution & Relationship Reranking
+        options = self.retrieval_options
+        if options is not None and options.intent_gate:
+            intent = classify_recall_intent(query, has_anchor=bool(anchor_id))
+            return self._search_directional(
+                owner_id, query, intent, hybrid_ranked, filters, limit, anchor_id, vector_status,
+                options, trace, anchor_probe_depth,
+            )
+
+        # Preserve the benchmark baseline, including its historic follow-up parser.
         dir_info = parse_directional_query(query)
         if not dir_info and anchor_id:
             q_lower = query.casefold().strip()
@@ -408,6 +431,33 @@ class SearchService:
                     "target_query": "",
                 }
 
+        if options is not None:
+            if dir_info:
+                broad = dir_info["is_ambiguous_after"]
+                word = dir_info["direction_word"]
+                intent = RecallIntent(
+                    "broad_relation" if broad else "explicit_relation", dir_info["direction"],
+                    dir_info["anchor_query"], dir_info["target_query"],
+                    "en" if word.isascii() else "zh",
+                )
+            else:
+                intent = RecallIntent("semantic")
+            return self._search_directional(
+                owner_id, query, intent, hybrid_ranked, filters, limit, anchor_id, vector_status,
+                options, trace, anchor_probe_depth,
+            )
+
+        if trace is not None:
+            trace.clear()
+            trace.update(
+                intent=(
+                    "semantic" if not dir_info else
+                    "broad_relation" if dir_info["is_ambiguous_after"] else "explicit_relation"
+                ),
+                direction=dir_info["direction"] if dir_info else None,
+                anchor_ids=[], diagnostic_anchor_ids=[], adjacency=[],
+                outcome="semantic" if not dir_info else "no_edge",
+            )
         clarification: str | None = None
         final_items: list[dict[str, Any]] = []
 
@@ -428,8 +478,12 @@ class SearchService:
                 "vector_status": vector_status,
             }
             if filters.get("record_scope") == "standalone":
+                if trace is not None:
+                    trace["outcome"] = "standalone"
                 return independent_visit
             if dir_info["is_ambiguous_after"]:
+                if trace is not None:
+                    trace["outcome"] = "scope_ambiguous"
                 clarification = (
                     "Do you mean the immediately adjacent stop, or later events after this place?"
                     if is_eng_query
@@ -516,7 +570,19 @@ class SearchService:
                     if str(ev.get("place_name", "")).casefold() == anchor_query.casefold()
                 ]
                 if exact_anchors and all(not ev.get("trip_id") for ev in exact_anchors):
+                    if trace is not None:
+                        trace["outcome"] = "standalone"
                     return independent_visit
+                if trace is not None and anchor_probe_depth > 5:
+                    ranked_probe = self._query_hybrid_candidates(
+                        owner_id, anchor_query, anchor_filters, vector_status, min(anchor_probe_depth, 20),
+                    )[0]
+                    trace["diagnostic_anchor_ids"] = [ev["id"] for ev, _, _ in ranked_probe]
+
+            if trace is not None:
+                trace["anchor_ids"] = [ev["id"] for ev in anchors if ev.get("trip_id")]
+                if not trace["diagnostic_anchor_ids"]:
+                    trace["diagnostic_anchor_ids"] = trace["anchor_ids"]
 
             # Find 1-hop adjacent candidates from anchors (enforcing target_category if recognized)
             relation_candidates: dict[str, dict[str, Any]] = {}
@@ -527,10 +593,17 @@ class SearchService:
                     owner_id, anchor_ev["id"], direction=direction
                 )
                 for cand in adj_list:
-                    if (
+                    category_mismatch = (
                         target_category
                         and cand.get("category", "").casefold() != target_category.casefold()
-                    ):
+                    )
+                    if trace is not None:
+                        trace["adjacency"].append({
+                            "anchor_id": anchor_ev["id"], "target_id": cand["id"],
+                            "direction": direction,
+                            "eligible": not category_mismatch and passes_filters(cand, filters),
+                        })
+                    if category_mismatch:
                         continue
                     cand_id = cand["id"]
                     if cand_id not in relation_candidates:
@@ -543,6 +616,8 @@ class SearchService:
 
             # If relation candidates found, apply (1-w) H + w R reranking
             if relation_candidates:
+                if trace is not None and any(path["eligible"] for path in trace["adjacency"]):
+                    trace["outcome"] = "ranked"
                 w = self.relation_weight
                 h_weight = 1.0 - w
 
@@ -654,6 +729,217 @@ class SearchService:
             "clarification": clarification,
             "vector_status": vector_status,
         }
+
+    def _query_hybrid_candidates(
+        self, owner_id, query, filters, vector_status, depth, *, include_named=False,
+    ):
+        lexical_rows = self.store.query_bm25(
+            owner_id, query, filters=filters,
+            limit=None if include_named else depth, include_zero_scores=include_named,
+        )
+        named = [
+            event for event, _ in lexical_rows
+            if include_named and mentions_anchor_name(query, event.get("place_name") or "")
+        ]
+        lexical = [(event, score) for event, score in lexical_rows if score > 0][:depth]
+        dense = []
+        if vector_status == "ready":
+            try:
+                vector = self.embedder.encode_query(query)
+                dense = self.store.query_vector(owner_id, vector, filters=filters, limit=depth)
+            except Exception as exc:  # noqa: BLE001
+                logger.debug("Directional vector query fallback: %s", exc)
+        return compute_rrf(lexical, dense, k=self.rrf_k)[:depth], lexical, dense, named
+
+    def _rank_anchors(self, owner_id, query, filters, vector_status, depth, rerank):
+        ranked, lexical, dense, named = self._query_hybrid_candidates(
+            owner_id, query, filters, vector_status, depth, include_named=rerank,
+        )
+        ranked_ids = {event["id"] for event, _, _ in ranked}
+        ranked += [(event, 0.0, []) for event in named if event["id"] not in ranked_ids]
+        lexical_scores = {event["id"]: score for event, score in lexical}
+        dense_scores = {event["id"]: score for event, score in dense}
+        anchors = []
+        for event, rrf_score, _ in ranked:
+            exact = mentions_anchor_name(query, event.get("place_name") or "")
+            city = mentions_anchor_name(query, event.get("city") or "")
+            channels = int(event["id"] in lexical_scores) + int(event["id"] in dense_scores)
+            lexical_score = lexical_scores.get(event["id"], 0.0)
+            dense_score = dense_scores.get(event["id"])
+            strength = 1.0 if exact else 0.7 if channels == 2 else 0.35
+            anchors.append((event, strength, exact, city, rrf_score, lexical_score, dense_score))
+        if rerank:
+            anchors.sort(key=lambda row: (-row[2], -row[3], -row[4], row[0]["id"]))
+        return anchors[:depth]
+
+    @staticmethod
+    def _clarify_anchor(anchors, language):
+        choices = []
+        for event in anchors[:2]:
+            detail = " ".join(
+                str(event[field]) for field in ("date", "time", "city") if event.get(field)
+            )
+            choices.append(f"{event.get('place_name', '')} ({detail})" if detail else event.get("place_name", ""))
+        if language == "en":
+            if len(set(choices)) < 2:
+                return "Which visit did you mean? An approximate date, time, or trip would help."
+            return f"Which visit did you mean: {choices[0]} or {choices[1]}?"
+        if len(set(choices)) < 2:
+            return "你指的是哪次到訪？可以補充大約日期、時間或是哪一趟手記。"
+        return f"你指的是哪次到訪？是 {choices[0]}，還是 {choices[1]}？"
+
+    def _search_directional(
+        self, owner_id, query, intent, hybrid, filters, limit, anchor_id, vector_status,
+        options, trace, anchor_probe_depth,
+    ):
+        def result(items=hybrid, *, clarification=None, outcome):
+            if trace is not None:
+                trace["outcome"] = outcome
+            return {
+                "items": [
+                    {"event": format_event(event), "score": round(score, 4), "reasons": reasons, "relation": None}
+                    for event, score, reasons in items[:limit]
+                ],
+                "clarification": clarification,
+                "vector_status": vector_status,
+            }
+
+        if trace is not None:
+            trace.clear()
+            trace.update(
+                intent=intent.kind, direction=intent.direction, anchor_ids=[],
+                diagnostic_anchor_ids=[], adjacency=[],
+            )
+        if intent.kind == "semantic":
+            return result(outcome="semantic")
+        if filters.get("record_scope") == "standalone":
+            return result([], clarification=(
+                "Independent visits do not have previous or next stops." if intent.language == "en"
+                else "日常足跡各自獨立，沒有上一站或下一站。"
+            ), outcome="standalone")
+        if intent.kind == "broad_relation":
+            return result(clarification=(
+                "Do you mean the adjacent stop, or another visit in the itinerary?" if intent.language == "en"
+                else "你想找緊鄰的一站，還是同一趟行程中的其他足跡？"
+            ), outcome="scope_ambiguous")
+
+        anchor_query = intent.anchor_query if options.decompose_query else query
+        target_query = intent.target_query if options.decompose_query else ""
+        anchor_filters = {"record_scope": "trip"}
+        if filters.get("trip_id"):
+            anchor_filters["trip_id"] = filters["trip_id"]
+        if anchor_date := explicit_date(intent.anchor_query if options.decompose_query else ""):
+            anchor_filters.update(date_from=anchor_date, date_to=anchor_date)
+        if anchor_id:
+            anchor = self.get_event(owner_id, anchor_id)
+            anchors = [(anchor, 1.0, True, False, 0.0, 0.0, None)] if anchor and passes_filters(anchor, anchor_filters) else []
+        elif anchor_query:
+            anchors = self._rank_anchors(
+                owner_id, anchor_query, anchor_filters, vector_status, options.anchor_limit,
+                options.rerank_anchors,
+            )
+        else:
+            anchors = []
+
+        if trace is not None:
+            probe = anchors
+            if not anchor_id and anchor_query and anchor_probe_depth > options.anchor_limit:
+                probe = self._rank_anchors(
+                    owner_id, anchor_query, anchor_filters, vector_status, min(anchor_probe_depth, 20),
+                    options.rerank_anchors,
+                )
+            trace["diagnostic_anchor_ids"] = [row[0]["id"] for row in probe]
+
+        if options.rerank_anchors:
+            exact = [row for row in anchors if row[2]]
+            if exact:
+                anchors = [row for row in exact if row[3]] or exact
+        if trace is not None:
+            trace["anchor_ids"] = [row[0]["id"] for row in anchors]
+        if not anchors or not options.use_edges:
+            if target_query and not options.use_edges:
+                hybrid = self._directional_target_pool(owner_id, target_query, filters, vector_status, hybrid)
+            return result(hybrid, outcome="no_anchor" if not anchors else "edges_disabled")
+
+        target_filters = dict(filters)
+        target_date = explicit_date(target_query)
+        if target_date:
+            if not passes_filters({"date": target_date}, {
+                name: target_filters[name] for name in ("date_from", "date_to") if target_filters.get(name)
+            }):
+                return result(outcome="no_edge")
+            target_filters.update(date_from=target_date, date_to=target_date)
+        if target_query and not target_filters.get("category"):
+            target = normalize_hint(target_query)
+            category = next((
+                value for value in sorted(self.store.get_owned_categories(owner_id))
+                if normalize_hint(value) == target
+            ), None)
+            if category:
+                target_filters["category"] = category
+
+        neighbors = self.store.get_adjacent_events_batch(
+            owner_id, [row[0]["id"] for row in anchors], intent.direction,
+        )
+        choices = []
+        relations = {}
+        for rank, (anchor, strength, exact_match, city_match, _, lexical_score, dense_score) in enumerate(anchors, 1):
+            eligible_neighbors = []
+            for target in neighbors.get(anchor["id"], []):
+                eligible = target.get("trip_id") == anchor.get("trip_id") and passes_filters(target, target_filters)
+                if trace is not None:
+                    trace["adjacency"].append({
+                        "anchor_id": anchor["id"], "target_id": target["id"],
+                        "direction": intent.direction, "eligible": eligible,
+                    })
+                if eligible:
+                    eligible_neighbors.append(target)
+                    relations.setdefault(target["id"], (target, anchor, strength / rank))
+            if eligible_neighbors:
+                choices.append((anchor, exact_match, city_match, lexical_score, dense_score))
+        if not relations:
+            return result(outcome="no_edge")
+        if options.rerank_anchors and len(choices) > 1:
+            first, second = choices[:2]
+            lexical_close = first[3] > 0 and abs(first[3] - second[3]) <= 0.03 * max(first[3], second[3])
+            dense_close = first[4] is not None and second[4] is not None and abs(first[4] - second[4]) <= 0.01
+            if (first[1] and second[1]) or (first[2] == second[2] and lexical_close and dense_close):
+                return result(clarification=self._clarify_anchor([first[0], second[0]], intent.language),
+                              outcome="anchor_ambiguous")
+
+        if target_query:
+            hybrid = self._directional_target_pool(owner_id, target_query, target_filters, vector_status, hybrid)
+        pool = {event["id"]: (event, score, reasons) for event, score, reasons in hybrid if passes_filters(event, target_filters)}
+        hybrid_ceiling = max((value[1] for value in pool.values()), default=1.0)
+        for event_id, (event, _, _) in relations.items():
+            pool.setdefault(event_id, (event, 0.0, []))
+        rows = []
+        for event, score, reasons in pool.values():
+            relation = None
+            score = (1.0 - self.relation_weight) * score / hybrid_ceiling
+            if match := relations.get(event["id"]):
+                _, anchor, strength = match
+                score += self.relation_weight * strength
+                relation = {
+                    "anchor_id": anchor["id"], "direction": intent.direction,
+                    "anchor_date": anchor.get("date", ""), "target_date": event.get("date", ""),
+                }
+                label = "Verified adjacent visit" if intent.language == "en" else "已核對相鄰足跡"
+                reasons = [*reasons, f"{label} · {anchor.get('place_name', '')}"]
+            rows.append({"event": format_event(event), "score": round(score, 4), "reasons": reasons, "relation": relation})
+        rows.sort(key=lambda row: (-row["score"], row["relation"] is None, row["event"]["id"]))
+        if trace is not None:
+            trace["outcome"] = "ranked"
+        return {"items": rows[:limit], "clarification": None, "vector_status": vector_status}
+
+    def _directional_target_pool(self, owner_id, query, filters, vector_status, hybrid):
+        ranked, _, _, _ = self._query_hybrid_candidates(
+            owner_id, query, filters, vector_status, self.top_k
+        )
+        pool = {event["id"]: (event, score, reasons) for event, score, reasons in ranked}
+        for event, score, reasons in hybrid:
+            pool.setdefault(event["id"], (event, score * 0.5, reasons))
+        return sorted(pool.values(), key=lambda row: (-row[1], row[0]["id"]))
 
     def get_event(self, owner_id: str, event_id: str) -> dict[str, Any] | None:
         """Reads current event with owner verification and attaches trip_name if available."""

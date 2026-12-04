@@ -139,6 +139,36 @@ describe('ConversationView', () => {
     expect(wrapper.findAll('.source-link')).toHaveLength(1)
   })
 
+  it('queues recall feedback for the current candidate without clearing the draft', async () => {
+    vi.mocked(convApi.listMessages).mockResolvedValue({ items: [mockMessages[0], {
+      ...mockMessages[1],
+      status: 'needs_clarification',
+      recall_session: {
+        id: 'recall-1',
+        status: 'active',
+        clarification_turns: 1,
+        candidates: [{
+          event_id: 'e-arashiyama', trip_id: 't-kyoto', trip_name: '京都行程',
+          place_name: '嵐山天龍寺', date: '2026-11-21'
+        }],
+        reversible: []
+      }
+    }] })
+    const wrapper = mount(ConversationView)
+    await flushPromises()
+    await wrapper.get('.conversation-item').trigger('click')
+    await flushPromises()
+    const draft = wrapper.get<HTMLTextAreaElement>('#chat-message-input')
+    await draft.setValue('我記得附近還有一間廟。')
+    await wrapper.get('.recall-feedback-row button:last-child').trigger('click')
+    expect(convApi.enqueueMessage).toHaveBeenCalledWith('c-1', expect.any(String), {
+      content: '',
+      recall_feedback: { session_id: 'recall-1', action: 'exclude_event', subject_id: 'e-arashiyama' }
+    })
+    expect(draft.element.value).toBe('我記得附近還有一間廟。')
+    wrapper.unmount()
+  })
+
   it('clicking current citation emits view-citation', async () => {
     const wrapper = mount(ConversationView)
     await flushPromises()

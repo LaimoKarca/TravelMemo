@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
 import AppIcon from '@/components/ui/AppIcon.vue'
+import TemporalPath from '@/components/ui/TemporalPath.vue'
 import LocationLink from '@/features/footprints/LocationLink.vue'
 import { ref, reactive, toRef, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import type {
@@ -10,7 +11,8 @@ import type {
   Message,
   Citation,
   MessageStatus,
-  PhotoCitation
+  PhotoCitation,
+  RecallFeedback
 } from '@/types/conversation'
 import type { PhotoDTO } from '@/types/photo'
 import type { Trip, Event as TravelEvent } from '@/types/travel'
@@ -44,6 +46,7 @@ const chatWorkspace = props.workspace ?? reactive<ChatWorkspaceState>({ drafts: 
 const conversations = toRef(chatWorkspace, 'conversations')
 const activeConversationId = ref<string | null>(null)
 const messages = ref<Message[]>([])
+const latestAssistantId = computed(() => messages.value.findLast(message => message.role === 'assistant')?.id)
 
 const loadingConversations = ref(false)
 const loadingMessages = ref(false)
@@ -474,12 +477,12 @@ async function pollRequest(id: string, rid: string, generation: number) {
   }
   if (isCurrent()) requestTimer = setTimeout(() => void pollRequest(id, rid, generation), navigator.onLine ? 1500 : 5000)
 }
-async function handleSendMessage() {
+async function handleSendMessage(feedback?: RecallFeedback) {
   const draft = activeDraft.value
   const text = draft.text
-  const content = text.trim()
-  const photos = [...draft.photos]
-  if ((!content && !photos.length) || loadingMessages.value || sendingMessage.value || draft.submitting || draft.uploading || hasUnreadyStagedPhotos.value) return
+  const content = feedback ? '' : text.trim()
+  const photos = feedback ? [] : [...draft.photos]
+  if ((!feedback && !content && !photos.length) || loadingMessages.value || sendingMessage.value || draft.submitting || draft.uploading || hasUnreadyStagedPhotos.value) return
   stopRequestPolling()
   const generation = requestGeneration
   const session = getCsrfToken()
@@ -503,7 +506,8 @@ async function handleSendMessage() {
       if (drafts.get(null) === draft) drafts.set(null, emptyDraft())
     }
     const rid = crypto.randomUUID()
-    const payload = { content, ...(photos.length ? { photo_ids: photos.map(p => p.id) } : {}) }
+    const payload = { content, ...(photos.length ? { photo_ids: photos.map(p => p.id) } : {}),
+      ...(feedback ? { recall_feedback: feedback } : {}) }
     // Repeat only this exact idempotent request if its acknowledgement is lost.
     let accepted = false
     for (let attempt = 0; attempt < 2 && !accepted; attempt++) {
@@ -512,12 +516,12 @@ async function handleSendMessage() {
       catch (err) { if (err instanceof ApiError || attempt === 1) throw err }
     }
     if (!isCurrentSession()) return
-    if (draft.text === text) draft.text = ''
+    if (!feedback && draft.text === text) draft.text = ''
     const sentPhotoIds = new Set(photos.map(photo => photo.id))
     draft.photos = draft.photos.filter(photo => !sentPhotoIds.has(photo.id))
     draft.acceptedRequestId = rid
     if (isCurrentView()) {
-      messages.value.push({ id: 'pending-' + rid, role: 'user', content, status: 'answered', citations: [], photos, created_at: new Date().toISOString() })
+      if (!feedback) messages.value.push({ id: 'pending-' + rid, role: 'user', content, status: 'answered', citations: [], photos, created_at: new Date().toISOString() })
       void scrollToBottom()
     }
   } catch (err) {
@@ -759,9 +763,25 @@ function handleCitationClick(citation: Citation) {
                   <span v-else class="deleted-source">{{ cite.place_name }} <span class="cite-date">{{ cite.date }}</span></span>
                   <small v-if="cite.state !== 'current'" class="source-note">{{ cite.state === 'changed' ? '已更新' : '已刪除' }}</small>
                   <LocationLink v-if="cite.state === 'current' && cite.map_url" :location="cite" show-label />
+                  <TemporalPath v-if="cite.state === 'current' && cite.temporal_evidence" :evidence="cite.temporal_evidence" />
                 </div>
               </div>
             </div>
+
+            <section v-if="msg.id === latestAssistantId && msg.recall_session && msg.recall_session.status !== 'confirmed'" class="recall-feedback" aria-label="本次回憶候選">
+              <div v-for="candidate in msg.recall_session.candidates" :key="candidate.event_id" class="recall-feedback-row">
+                <span>{{ candidate.place_name }} <small>{{ candidate.date }} {{ candidate.time }} {{ candidate.trip_name }}</small></span>
+                <button v-if="msg.recall_session.confirmable !== false" type="button" class="source-link" :disabled="sendingMessage"
+                  @click="handleSendMessage({ session_id: msg.recall_session.id, action: 'confirm_event', subject_id: candidate.event_id })">是這筆</button>
+                <button type="button" class="source-link" :disabled="sendingMessage"
+                  @click="handleSendMessage({ session_id: msg.recall_session.id, action: 'exclude_event', subject_id: candidate.event_id })">略過</button>
+              </div>
+              <div v-for="candidate in msg.recall_session.reversible" :key="candidate.event_id" class="recall-feedback-row">
+                <span>{{ candidate.place_name }} <small>{{ candidate.trip_name }}</small></span>
+                <button type="button" class="source-link" :disabled="sendingMessage"
+                  @click="handleSendMessage({ session_id: msg.recall_session.id, action: candidate.exclusion_scope === 'trip' ? 'restore_trip' : 'restore_event', subject_id: candidate.exclusion_scope === 'trip' ? candidate.trip_id ?? undefined : candidate.event_id })">撤回略過</button>
+              </div>
+            </section>
 
             <div v-if="msg.trip_citations?.length" class="trip-citations">
               <button v-for="trip in msg.trip_citations" :key="trip.trip_id" type="button" class="trip-source-link" :disabled="trip.state === 'deleted'" @click="emit('open-trip', trip.trip_id)">{{ trip.name }} <small>{{ trip.start_date }} — {{ trip.end_date }}{{ trip.state === 'changed' ? '・已更新' : trip.state === 'deleted' ? '・已刪除' : '' }}</small></button>
@@ -840,7 +860,7 @@ function handleCitationClick(citation: Citation) {
 
         <!-- Single Composer on page -->
         <footer class="chat-input-bar">
-          <form class="chat-form" @submit.prevent="handleSendMessage">
+          <form class="chat-form" @submit.prevent="handleSendMessage()">
             <div class="composer-picker-row">
               <PhotoPicker
                 :key="activeConversationId ?? 'new'"
