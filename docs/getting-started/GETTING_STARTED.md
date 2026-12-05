@@ -8,15 +8,15 @@
 
 ## 1. Windows 本機啟動
 
-需求：Python 3.12、Node.js 22.12 以上、已啟動的 Docker Desktop（Linux containers）。
+準備 Python 3.12、Node.js 24，以及已啟動且使用 Linux 容器的 Docker Desktop。容器建置使用的完整版本見 [API Dockerfile](../../deploy/Dockerfile.api) 和 [Web Dockerfile](../../deploy/Dockerfile.web)。
 
 ```powershell
-git clone https://github.com/your-username/TravelMemo.git
+git clone '<從儲存庫頁面複製的 Git URL>' TravelMemo
 cd TravelMemo
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock.txt
 .\.venv\Scripts\python.exe -m pip install --no-deps -e .
-Copy-Item .env.example .env  # 僅首次，勿覆蓋既有 .env
+if (-not (Test-Path -LiteralPath .env)) { Copy-Item -LiteralPath .env.example -Destination .env }
 ```
 
 編輯 `.env`：將 `SESSION_SECRET` 與 `NEO4J_PASSWORD` 換成不同的隨機值，
@@ -62,6 +62,7 @@ API 文件：http://localhost:8000/api/docs 。
 .\.venv\Scripts\python.exe -m ruff check backend tests main.py
 cd frontend
 npm.cmd test
+npm.cmd run typecheck
 npm.cmd run build
 ```
 
@@ -77,6 +78,6 @@ $env:SMTP_AUTH = 'false'
 .\.venv\Scripts\python.exe -m pytest tests/integration/infrastructure -q
 ```
 
-`NEO4J_URI`、`NEO4J_USER`、`NEO4J_PASSWORD` 應指向該測試資料庫。一般 `pytest` 預設略過這四項整合測試。
+`NEO4J_URI`、`NEO4J_USER`、`NEO4J_PASSWORD` 應指向該測試資料庫。上例只啟用讀取 `TRAVELMEMO_INTEGRATION` 的案例。需要空資料庫的示範與獨立足跡測試有各自的 URI 開關，詳見[測試指南](../../tests/README.md)。
 
 更多設定與排錯見 [操作說明](../operations/OPERATIONS.md)；回到 [文件索引](../README.md)或[專案介紹](../../README.md)。

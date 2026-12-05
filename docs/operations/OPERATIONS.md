@@ -6,7 +6,7 @@
 
 ## 設定與帳號
 
-應用從根目錄 `.env` 載入設定，執行時的環境變數優先。請從專案根目錄啟動。
+本機 Python 應用從根目錄 `.env` 載入設定，執行時的環境變數優先。Docker 部署透過 Compose 傳入容器設定。更新正式環境時，應保留完整覆寫並重建對應容器。[部署及功能旗標](../deployment/DEPLOYMENT.md#configuration-b-功能旗標)
 `ALLOWED_EMAILS=a@example.com,b@example.com` 以逗號分隔，不分大小寫。
 調整後重啟 API。已移除信箱的既有工作階段會於後續請求失效；資料不會自動刪除。
 登入錯誤不顯示信箱是否在名單內。新碼使舊碼失效；驗證失敗次數會保存，不因回傳錯誤而回滾。
@@ -44,7 +44,7 @@ OpenAI 預設模型設定為 `gpt-6-luna`，API Key 保留在 `.env`。
 
 ## 啟停與資料
 
-API：`python main.py serve`，Ctrl+C 停止。前端：`npm.cmd run dev`。
+本機 API 從專案根目錄執行 `python main.py serve`，Ctrl+C 停止。前端從 `frontend/` 執行 `npm.cmd run dev`。
 開發容器：`docker compose --env-file .env -f deploy/compose.dev.yml stop` 暫停，
 `up -d` 恢復。`down` 移除容器但保留 Neo4j 卷；勿加 `-v`，那會刪除資料。
 不要刪除其他專案的容器或資料卷。

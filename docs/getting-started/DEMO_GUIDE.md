@@ -26,13 +26,7 @@
 .\.venv\Scripts\python.exe main.py seed-demo --email tester@example.com --apply
 ```
 
-使用專案 Docker Compose 部署時，可在 API 容器執行相同命令；省略 `--apply` 即為預覽：
-
-```powershell
-docker exec travelmemo-api-1 python main.py seed-demo --email tester@example.com --apply
-```
-
-正式 Compose 環境在 API 容器內執行相同入口，例如：
+使用專案 Docker Compose 時，可在 API 容器執行相同入口。先預覽，確認是指定的測試帳號再套用：
 
 ```powershell
 docker exec travelmemo-api-1 python main.py seed-demo --email tester@example.com
@@ -83,6 +77,7 @@ docker exec travelmemo-api-1 python main.py seed-demo --email tester@example.com
 ## 如何核對
 
 - 搜尋與 AI 題目可直接複製問題，必要時先在介面指定手記。AI 不必逐字回答成下表的句子，但事實、日期脈絡與引用來源須一致。
+- 查詢前確認站台開啟了哪些功能。預設搜尋、選用的時間回憶，以及 Configuration B 文字對話的適用功能見[回憶搜尋與 AI 對話](../features/RECALL.md)。
 - 同一地點多次到訪是不同足跡；沒有足夠條件時應澄清，不能只靠店名猜中某一次。
 - 「下一站」是下一筆已記錄足跡，跨日時須保留日期脈絡；「之後」若意思不明應先澄清。
 - 操作題在表內列出步驟；標成「會修改資料」的題目，先建立獨立練習手記，手動複製所需文字與圖片再做。不要直接刪改其他題目的原始依據，完成後可刪除練習手記。

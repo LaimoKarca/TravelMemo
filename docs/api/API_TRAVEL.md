@@ -2,7 +2,7 @@
 
 [文件索引](../README.md)
 
-所有路徑以 `/api/v1` 為前綴，錯誤格式為 `{detail:string}`。介面使用既有 Cookie 工作階段，寫入另須 `X-CSRF-Token`。
+所有路徑以 `/api/v1` 為前綴。介面使用既有 Cookie 工作階段，寫入另須 `X-CSRF-Token`。應用錯誤及請求格式驗證錯誤回傳 `{detail:string}`。
 擁有者由後端決定，不接受前端指定；其他帳號的資源 ID 回傳 404。格式驗證失敗回傳 422，版本衝突回傳 409。
 
 ## 資料格式
@@ -21,7 +21,7 @@ Trip 與 Event 的 `version` 從 1 開始。旅程本身或所含足跡變更時
 提供 `place_id` 時，以本人既有 Place 欄位為準；未提供時建立新 Place。
 編輯時未提供 `place_id` 也會建立新地點，不連動改寫其他事件共用的地點。Category 依擁有者及正規化名稱管理。
 
-地點可留空，或提供文字 `address`、Google Maps `map_url` 兩者之一。網址接受 HTTPS 分享短連結及受支援的 Google Maps 長連結，最多 2,048 字元。無效網址回傳 422。舊客戶端放在 `address` 的有效分享連結會轉為 `map_url`。舊紀錄在讀取時也提供相同格式。更新到訪時可用 `address: ""` 與 `map_url: null` 清除兩者。
+地點名稱用於辨認足跡。地址或地圖連結可留空，也可提供文字 `address` 或 Google Maps `map_url`。網址接受 HTTPS 分享短連結及受支援的 Google Maps 長連結，最多 2,048 字元。無效網址回傳 422。舊客戶端放在 `address` 的有效分享連結會轉為 `map_url`。舊紀錄在讀取時也提供相同格式。更新到訪時可用 `address: ""` 與 `map_url: null` 清除兩者。
 
 ## 旅程與足跡端點
 
@@ -35,6 +35,7 @@ Trip 與 Event 的 `version` 從 1 開始。旅程本身或所含足跡變更時
 | `GET /places` | 回傳 `{items:Place[]}`。 |
 | `POST /trips/{id}/events` | 提供 `place_id?:str\|null,place_name,city,address,map_url?,category,date,time,notes`，回傳 201 Event。 |
 | `GET /events` | 只列出本人的日常足跡。可傳入 `q,city,category,date_from,date_to,limit,offset`，回傳 `{items:Event[],next_offset:int\|null}`，預設每頁二十筆。 |
+| `GET /events/{id}` | 取得本人的單筆足跡，含可空的 `trip_name`。[來源讀取契約](API_RECALL.md#搜尋) |
 | `POST /events` | 建立日常足跡，回傳 201 Event。地點名稱必填，日期預設為所用時區的當日，時區預設 `Asia/Taipei`，分類預設「未分類」。其他事件欄位選填。 |
 | `PUT /events/{id}` | 提供事件欄位及 `version`，回傳 Event。可為日常足跡指定 `timezone`。 |
 | `POST /events/{id}/attach-trip` | 提供 `{trip_id,version,trip_version,before_event_id?}`，將日常足跡收進手記並回傳原 Event。選填的前置位置須為同日足跡 ID，省略時接在同日末尾。 |
@@ -68,8 +69,8 @@ NEXT 只連接同一使用者、同一旅程內相鄰的紀錄，保留方向、
 
 | 方法與路徑 | 請求 | 回應 |
 | --- | --- | --- |
-| `POST /` | `{record_date,text}` | 201 Draft |
-| `GET /` | — | `{items:[Draft]}`，包含最近一份有效草稿，或空陣列 |
+| `POST /trips/{trip_id}/footprint-drafts` | `{record_date,text}` | 201 Draft |
+| `GET /trips/{trip_id}/footprint-drafts` | — | `{items:[Draft]}`，包含最近一份有效草稿，或空陣列 |
 | `GET /{draft_id}` | — | Draft |
 | `PATCH /{draft_id}` | `{version,record_date?,text?,items?}` | 更新後 Draft |
 | `POST /{draft_id}/generate` | `{version,request_id}` | 202 Draft，輪詢草稿取得處理進度 |

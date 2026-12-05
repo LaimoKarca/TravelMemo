@@ -15,7 +15,13 @@ python -m pytest -q
 | `fixtures/` | 合成資料、登入、記憶體儲存與編碼器替身等共用測試工具。 |
 | `e2e/` | 在瀏覽器操作登入、旅程及編輯的 Playwright 函式。測試信件由本機 Mailpit 接收。 |
 
-一般測試使用替身。資料庫整合測試需先指定可丟棄的資料庫與捕捉信件的 SMTP；部分情境須使用空資料卷。請依各測試的 opt-in 設定選擇環境，例如 `TRAVELMEMO_INTEGRATION` 或對應案例的測試 URI。具體設定見[開發檢查](../docs/getting-started/GETTING_STARTED.md)。
+一般測試使用替身。資料庫整合測試須使用可丟棄的本機資料庫。可依下表個別開啟，並確認測試環境與正式資料隔離。
+
+| 開關 | 測試環境 |
+| --- | --- |
+| `TRAVELMEMO_INTEGRATION=1` | 依 `NEO4J_*` 指向專用的本機測試資料庫，登入寄碼測試使用 Mailpit。執行方式見[開發檢查](../docs/getting-started/GETTING_STARTED.md#2-開發檢查)。 |
+| `TRAVELMEMO_DEMO_TEST_URI` | 示範資料匯入測試使用獨立的空 Neo4j 資料庫，測試內拒絕非空環境。 |
+| `TRAVELMEMO_STANDALONE_TEST_URI` | 獨立足跡與照片綁定測試使用隔離的 Neo4j，測試驅動以 `auth=None` 連線。 |
 
 前端測試和元件放在同一個 feature 或 UI 目錄。在 `frontend/` 執行：
 

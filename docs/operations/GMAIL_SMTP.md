@@ -51,7 +51,7 @@ ALLOWED_EMAILS=owner@example.com,friend@example.com
 Gmail SMTP 伺服器是 `smtp.gmail.com`，587使用STARTTLS，465使用SSL。
 本應用支援將設定改為 `SMTP_PORT=465`、`SMTP_TLS=ssl`。
 參見 [Google SMTP 連線設定](https://knowledge.workspace.google.com/admin/gmail/send-email-from-a-printer-scanner-or-app)。
-隨附的 `check-smtp.py` 檢查腳本目前使用587/STARTTLS；465設定請以實際登入寄碼流程驗證。
+隨附的 `check-smtp.py` 會讀取設定的主機與連接埠，並以 STARTTLS 認證。使用 465／SSL 時，請直接以允許名單內的帳號驗證實際寄碼。
 
 `.env`、`.env.*` 已由 Git 排除，只有 `.env.example` 是公開範例。
 不要將實際密碼寫入公開文件或截圖。
@@ -74,12 +74,12 @@ Gmail SMTP 伺服器是 `smtp.gmail.com`，587使用STARTTLS，465使用SSL。
 ### 正式 Docker API
 
 在部署原始碼目錄執行，換成自己的正式設定檔位置。
-RELEASE_ID 要與你目前部署的映像版本相同。
+RELEASE_ID 要與你目前部署的映像版本相同。下例適用於只使用基礎 Compose 的部署。站台另有功能旗標、固定映像等覆寫時，必須沿用完整檔案組合再重建 API。[正式 Compose 覆寫](../deployment/DEPLOYMENT.md#configuration-b-功能旗標)
 
 ```powershell
 $configFile = 'C:\path\to\travelmemo\.env'
 $env:RELEASE_ID = '<目前部署的映像版本>'
-docker compose --env-file $configFile -f deploy/compose.prod.yml up -d --no-deps --force-recreate api
+docker compose --env-file $configFile -f deploy/compose.prod.yml up -d --no-build --pull never --no-deps --force-recreate --wait --wait-timeout 240 api
 ```
 
 變更 env file 後需重建 API 容器；只執行 `docker restart` 會保留建立容器時的環境變數。

@@ -23,9 +23,8 @@ Cloudflare 的公開主機名稱路由需要已加入帳戶的網域。
 
 ## 2. 建立 Tunnel，取得 token
 
-1. 登入 Cloudflare，開啟 Cloudflare One／Zero Trust 管理介面。
-2. 找到 **Networking → Tunnels**，建立 Tunnel，選擇 `cloudflared`。
-   舊版介面可能顯示在 **Networks → Tunnels**。
+1. 登入 Cloudflare 管理介面。
+2. 找到 **Networking → Tunnels**，選擇建立 Tunnel。
 3. 名稱可填 `travel-memo`。
 4. 在 **Setup Environment / Install and run** 選 Docker，取得安裝指令內的 token。
 5. 先保持頁面開啟，下一節啟動 connector 後再查看連線狀態。
@@ -143,7 +142,6 @@ $networks.'travelmemo-net'.IPAddress
 ## 6. 新增公開網址路由
 
 回到剛建立的 Tunnel，找到 **Routes → Add route → Published application**。
-舊介面可能顯示 **Public Hostnames → Add a public hostname**。
 
 | 欄位 | 範例內容 |
 | --- | --- |
@@ -181,7 +179,7 @@ python deploy/check-public.py https://travel.example.com
 請實際測試主機重啟後恢復，並依 [備份與還原](../operations/BACKUP_RESTORE.md)定期保護資料。
 **不要執行 `docker compose down -v`，這會移除包含旅程資料的資料卷。**
 
-更新、回退及部署方式參見 [部署說明](DEPLOYMENT.md)。
+既有站台更新須沿用實際生效的 Compose 覆寫。更新、回退及 Configuration B 設定參見 [部署說明](DEPLOYMENT.md)。
 
 ## 8. 常見問題
 

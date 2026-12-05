@@ -31,11 +31,12 @@ Python 入口固定單一 API process，模型共用並限制編碼並行；不�
 
 另可傳入 `photo_ids`，最多四張本人已完成解析的圖片。`query` 與 `photo_ids` 至少提供一項；
 純空白且沒有圖片的查詢不接受。其他欄位皆可省略；limit 為1至50。日期必須有效且起點不晚於終點。
+文字 `query` 上限 500 字元。
 省略 `record_scope` 或填 `all` 會同時搜尋日常足跡與手記。使用 `standalone` 只查日常足跡，使用 `trip` 只查手記內的足跡及相簿。提供 `trip_id` 可限制在一本手記，不能同時指定 `standalone`。範圍條件在排名前生效，日常足跡不參與 NEXT 遍歷。
 
 回應為 `{items, photo_items, clarification, vector_status}`：
 
-- items 每筆包含既有 Event 欄位、score、reasons，以及選填 relation。
+- `items` 每筆格式為 `{event,score,reasons,relation}`，`event` 是既有 Event 格式，沒有相鄰證據時 `relation` 為 `null`。
 - relation 為 `{anchor_id,direction,anchor_date,target_date}`，direction 是 next 或 prev。
 - clarification 非空時，需要釐清問題範圍或使用者所指的足跡。
 - vector_status 顯示向量可用性；無法使用模型時仍回傳 BM25 結果。
@@ -58,7 +59,7 @@ Python 入口固定單一 API process，模型共用並限制編碼並行；不�
 
 起訖足跡查詢的 `temporal_evidence` 可帶選填的 `end_steps`，從目前結果到結束足跡，含兩端。`steps` 仍由起點到目前結果。`source=NEXT` 表示兩段路徑的相鄰邊均已核對。`position` 表示依手記位置核對順序。
 
-啟用時間回憶後，AI 對話的 `POST /api/v1/conversations/{id}/messages` 與排隊的 `POST /api/v1/conversations/{id}/requests` 接受選填的 `recall_feedback`。填寫 `session_id`、`action`，以及識別事件或旅程時的 `subject_id`。操作包括 `confirm_event`、`exclude_event`、`exclude_trip`、`restore_event`、`restore_trip`、`unknown`、`stop` 和 `new`。`new` 需附新問題。回饋仍需登入和原本的 CSRF 驗證。
+啟用時間回憶或 Configuration B 後，AI 對話的 `POST /api/v1/conversations/{id}/messages` 與排隊的 `POST /api/v1/conversations/{id}/requests` 接受選填的 `recall_feedback`。填寫 `session_id`、`action`。事件確認、排除或撤回必須附對應的 `subject_id`。操作包括 `confirm_event`、`exclude_event`、`exclude_trip`、`restore_event`、`restore_trip`、`unknown`、`stop` 和 `new`。`new` 需附新問題，所有回饋均不可附圖。回饋仍需登入及 CSRF 驗證。
 
 助手訊息可能帶有 `recall_session`，包含任務 ID、狀態、澄清次數、可操作候選和可撤回項目。候選使用版本化的私人事件引用，有記錄時提供到訪時間 `time`。回饋限於目前對話任務，伺服器會重新核對候選歸屬與版本。尚待確認的候選與答案引用分開提供。
 
@@ -74,14 +75,15 @@ Python 入口固定單一 API process，模型共用並限制編碼並行；不�
 | GET /conversations | 無 | {items:[對話摘要]} |
 | DELETE /conversations/{id} | 無 | 204 |
 | GET /conversations/{id}/messages | 無 | {items:[訊息]} |
-| POST /conversations/{id}/messages | {content,photo_ids?}，文字或圖片至少一項 | 助理訊息 |
-| POST /conversations/{id}/requests | {request_id,content,photo_ids?,review_photo_id?} | 請求狀態，202 |
+| POST /conversations/{id}/messages | `{content?,photo_ids?,review_photo_id?,recall_feedback?}` | 助理訊息 |
+| POST /conversations/{id}/requests | 同訊息輸入，另須 `request_id` | 請求狀態，202 |
 | GET /conversations/{id}/requests | 無 | {items:[近期請求狀態]} |
 | GET /conversations/{id}/requests/{request_id} | 無 | 單筆請求狀態 |
+| GET /usage/me | 無 | 目前帳號 UTC 當日的 `{date,requests,input_tokens,output_tokens,daily_limit,model}` |
 
 前端使用 `/requests` 保存問題並輪詢回答；同步 `/messages` 保留相容介面。
 `request_id` 是用戶端產生的 UUID，同一對話重送相同識別碼與內容不建立重複工作；
-同一識別碼配不同問題或附件回傳409。`content` 與 `photo_ids` 至少一項，照片最多四張。
+同一識別碼配不同請求內容回傳 409。必須提供文字 `content`、`photo_ids` 或有效的 `recall_feedback`，照片最多四張。
 選填的 `review_photo_id` 只供明確指定重新查看圖片，不允許任意取得其他帳號的圖。
 
 請求狀態為 `{id,conversation_id,status,created_at,updated_at,message,error}`。
@@ -121,6 +123,8 @@ OpenAI 使用 Responses 結構化輸出、store=false；
 回覆完成驗證後才顯示，不串流未驗證內容。
 
 ## 索引及內部評估介面
+
+`GET /search/status` 回傳已登入帳號的事件向量索引計數 `{pending,ready,failed}`。
 
 SearchService 提供 initialize、run_worker、process_pending、index_status、rebuild。
 search 的 internal method 參數可指定 bm25/e5/rrf/next 供評估，預設 next；

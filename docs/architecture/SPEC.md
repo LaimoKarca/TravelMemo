@@ -29,8 +29,7 @@ Trip 含名稱、日期範圍、時區與描述。Event 含日期、選填時間
 日常足跡保存單次到訪，可只填地點，預設用臺北當日與「未分類」。獨立足跡有自己的時區，無手記位置與 NEXT 關係。
 可在日期及時區相符時收進手記。交易核對事件與手記的版本，保留 Event、照片及引用的識別碼，更新手記順序、NEXT 及照片歸屬。
 
-API `/api/v1`：auth/request-code、verify-code、logout、me；trips 與 events CRUD、
-events/{id}/attach-trip、trips/{id}/event-order 與 footprint-drafts；search；conversations、messages 與 requests；writing/polish；usage/me；health/live、ready。
+API 使用 `/api/v1` 前綴。各路由與欄位見[登入與健康](../api/API_AUTH.md)、[旅程與足跡](../api/API_TRAVEL.md)、[檢索與對話](../api/API_RECALL.md)及[圖片](../features/PHOTOS.md#api-概要)。
 前後端使用同網域。搜尋回傳事件、名次、理由及關係證據；對話回傳回答、引用與
 answered/insufficient_evidence/needs_clarification/unavailable 狀態。
 
@@ -38,13 +37,12 @@ answered/insufficient_evidence/needs_clarification/unavailable 狀態。
 
 BM25 與 multilingual-e5-small 向量模型，
 384 維正規化向量，query:/passage: 前綴。Neo4j 向量搜尋在 Top-K 前篩選擁有者與查詢範圍。搜尋與助理皆可查獨立足跡與手記，依使用者指定的範圍限制結果。
-各取前 50，以 k=60 等權 RRF 融合，同分以 Event ID 排序。
+BM25 與 E5 預設各取前 50 筆，以 k=60 等權 RRF 融合，同分以 Event ID 排序。
 事件編碼只用自身欄位；完整心得保留，截斷有紀錄。
-實際文字規則解析前置地點、方向及類別，錨點前五筆沿 NEXT 一跳，按期中提案以
-標準化混合 H 與關係 R 各 0.5 重排；無解析/無關係候選時用 H。
-「之後」無法確認是否相鄰時澄清。索引工作狀態持久化，重啟恢復，修改排除舊向量，寫回核對版本。
+預設搜尋在明確相鄰查詢上，可從最多五筆錨點沿 NEXT 一跳，再以預設 0.5 的關係權重重排。缺少有效關係線索時使用混合檢索，方向或範圍含糊時可要求澄清。
+選用的時間回憶功能另支援多跳、日期與完整範圍查詢。索引工作狀態持久化，修改排除舊向量，寫回核對版本。[回憶搜尋](../features/RECALL.md)
 
-OpenAI 官方 Python SDK Responses API，預設 gpt-6-luna（依使用者後續指定），僅 GPT-5 或更新世代，
+OpenAI Python SDK 使用 Responses API，預設模型為 `gpt-6-luna`，設定接受 GPT-5 或更新世代，
 不降級到舊模型。全域 Key 放 .env。store=false，本地存對話，必要歷史及證據才外送。
 結構化輸出驗證引用屬本人且來自本次證據後顯示。含糊追問先澄清，無證據不編造。
 歷史引用修改/刪除可辨識，追問重取資料；紀錄不是指令。API 失敗不影響紀錄管理與搜尋。
@@ -56,12 +54,13 @@ OpenAI 官方 Python SDK Responses API，預設 gpt-6-luna（依使用者後續�
 一般招呼自然回覆，個別到訪事實仍要求 Event 證據。
 安全流程採正規化、明確攻擊規則及結構化模型分類；失敗不放行，通過後才寫入訊息與查詢資料。
 上下文採近期原文、較舊內容分批滾動摘要與完整 JSON 提示大小上限；摘要只作話題記憶，不作旅程證據。
+選用 Configuration B 時，文字回憶先取得可核對範圍內的足跡，再由 Luna 生成並驗證回覆。產品管理候選排除、撤回與確認，並在可獨立證明指定站次或完整同日集合時回復答案。這項設定與搜尋頁的時間檢索旗標分開。
 實作與設定見 [後端處理流程](BACKEND.md)。
 
 ## 描述建立足跡
 
 手記詳情提供「AI 幫我記」獨立面板，帶入目前旅程。使用者先選旅程內的記錄日期，再輸入最多一萬字元的描述，
-模型以結構化輸出整理最多二十筆待確認足跡；不在原有回憶對話中寫入事件。第一版只接受文字，不讀取圖片作為新增依據。
+模型以結構化輸出整理最多二十筆待確認足跡。這個入口接受文字描述，事件須經使用者確認後才會新增。
 
 使用者可修改、勾選及調整同日草稿順序，補齊地點與日期後確認批次加入。未指定日期使用記錄日期，
 「今天／昨天」以該日期為基準；未知時間留空，分類不明使用「其他」，不造店名、地址或經歷。
@@ -83,5 +82,5 @@ Docker Compose 與 Tunnel 提供自行部署入口，資料保存在獨立持久
 搜尋列與聊天輸入區以圖片圖示開啟拍照／圖庫選單；足跡頁保留兩個直接入口。
 旅行描述與足跡心得可按需 AI 潤飾，先預覽、套用或復原原文，再由使用者儲存；不得補造經歷。
 前端提供手機主畫面圖示與 manifest，沒有離線私人資料快取；資料讀寫與 AI 使用仍需網路。
-地圖、分享共編、個人 Key、公開註冊及完整研究管理介面延後。
-參考資料位於 docs/reference；既有研究參考：https://github.com/LaimoKarca/fuzzy-travel-recall-benchmark 。
+系統可開啟足跡的地圖連結。地圖行程規劃、分享共編、個人 API Key、公開註冊及研究管理介面不在產品範圍。
+公開研究資料及評估入口見[檢索評估與重現](../research/EVALUATION.md)。

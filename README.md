@@ -19,7 +19,7 @@ hybrid search, and evidence-backed AI conversations.
 | --- | --- |
 | 私人旅程手記 | 建立與編輯旅程名稱、日期範圍、時區與描述，按關鍵字、年份與旅程狀態找手記 |
 | 到訪紀錄 | 保存日期、選填時間、地點、城市、類別、地址與心得 |
-| 旅程時間軸 | 依旅程時區判定旅行狀態，旅行中由新到舊、結束後由舊到新，支援足跡搜尋及城市／類別篩選 |
+| 旅程時間軸 | 依旅程時區判定旅行狀態，旅行中由新到舊，未出發與已結束由舊到新，支援足跡搜尋及城市／類別篩選 |
 | 重複到訪 | 同一地點可被多次造訪，每次都保留獨立紀錄 |
 | 行程順序關係 | 用 Neo4j 的 NEXT 關係保存「紀錄中的下一站」 |
 | 日常足跡 | 快速記下散步、看夕陽等單次到訪，可隨時補照片或收進手記 |
@@ -28,6 +28,7 @@ hybrid search, and evidence-backed AI conversations.
 | 混合回憶搜尋 | 以 BM25 與多語 E5 向量檢索找回不完整線索中的事件，支援旅程、日期、城市及類別篩選 |
 | 上一站／下一站查詢 | 依有向圖關係尋找相鄰紀錄，保留跨日日期脈絡；有歧義時先澄清 |
 | AI 多輪對話 | 參照對話中的事件來源追問，回答附可點擊引用，並顯示已變更或已刪除的來源 |
+| Configuration B 文字回憶 | 站台可選用範圍優先取證、候選確認與排除，以及有合法 NEXT 證據的站次與同日清單回復 |
 | 自然開啟對話 | 直接輸入問題，自動建立對話與摘要標題，歷史紀錄可收合 |
 | 可接續的 AI 回覆 | 問題由伺服器保存及處理，斷線或離開頁面後可回原對話取得結果 |
 | 手記查找工具 | 助理可唯讀查詢自己的旅程與事件；尚未新增足跡的旅程也能查閱 |
@@ -58,8 +59,8 @@ hybrid search, and evidence-backed AI conversations.
 - **後端：** Python 3.12、FastAPI。
 - **前端：** Vue 3、TypeScript、Vite。
 - **資料庫：** Neo4j Community，保存圖資料、對話與向量，使用內建 Vector Index。
-- **檢索：** multilingual-e5-small、BM25、RRF 融合與查詢導向 NEXT 遍歷。
-- **AI：** OpenAI Responses API、結構化輸出、伺服器引用驗證。
+- **檢索：** multilingual-e5-small、BM25、RRF 融合與查詢導向 NEXT。
+- **AI：** OpenAI Responses API、結構化輸出與伺服器引用驗證；可選用 Configuration B 的文字回憶流程。
 - **部署：** Docker Compose、Nginx、Cloudflare Tunnel。
 
 E5 在自己的主機編碼；啟用 AI 對話時，必要的對話歷史與檢索證據會送至 OpenAI。
@@ -91,12 +92,12 @@ E5 在自己的主機編碼；啟用 AI 對話時，必要的對話歷史與檢�
 研究如何從不完整線索找回個人到訪事件，並比較 BM25、E5 向量檢索與圖結構輔助排序。
 
 benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向延伸成可使用的旅遊回憶管理系統。
-本系統以固定公開資料、文字表示、模型設定與參數另行評估；既有 benchmark 分數不直接視為本系統的成績。
+公開檢索評估固定資料、文字表示、模型設定與參數。研究版 Configuration B 及採用多輪任務管理與確定性答案回復的產品版本各有自己的驗證範圍。
 檢索評估方法論與重現步驟見[檢索評估說明](docs/research/EVALUATION.md)。
 
 ## 授權與私人資料
 
 本專案以 [MIT License](LICENSE) 發佈，第三方依賴依各自授權使用。
-`.env`、秘密備份、`docs/reference/`、私人資料、原始研究資料、模型權重與本機測試產物不隨原始碼公開。
+`.env`、秘密備份、`docs/reference/`、私人資料、原始研究資料、模型權重、本機測試產物及根目錄的 `.vscode/` 不隨原始碼公開。
 可公開重用的原創繁中示範手記、題庫與示意圖卡另放在 [examples/demo](examples/demo/)，用途見[示範指南](docs/getting-started/DEMO_GUIDE.md)。
 自行部署時請使用自己的服務帳密；公開設定範例見 [.env.example](.env.example)。

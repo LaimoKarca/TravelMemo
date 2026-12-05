@@ -2,7 +2,7 @@
 
 [專案首頁](../README.md)
 
-這裡列出全部公開說明文件，依使用目的選擇即可。操作文件說明怎麼使用，工程文件說明介面與內部行為；示範資料與研究評估分開處理。
+這裡列出全部公開說明文件。操作與 API 文件描述現行產品，部署文件描述自架設定，研究文件標明各實驗適用的資料與配置。
 
 ## 開始使用
 
@@ -25,7 +25,7 @@
 | 文件 | 用途 |
 | --- | --- |
 | [Cloudflare Tunnel](deployment/CLOUDFLARE_TUNNEL.md) | 首次建立網域路由、connector 與 Docker 網路的逐步教學 |
-| [部署與更新](deployment/DEPLOYMENT.md) | 正式部署架構、Compose、版本更新與回退流程 |
+| [部署與更新](deployment/DEPLOYMENT.md) | 正式部署架構、Compose、版本更新及 Configuration B 的開關與回退 |
 | [操作與排錯](operations/OPERATIONS.md) | 允許名單、設定、啟停、登入與 SMTP 常見問題 |
 | [備份與還原](operations/BACKUP_RESTORE.md) | 資料備份、完整性核對、隔離演練與還原步驟 |
 

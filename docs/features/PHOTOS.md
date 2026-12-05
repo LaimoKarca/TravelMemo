@@ -89,12 +89,13 @@ python main.py localize-photo-summaries --email tester@example.com --batch-size 
 | `POST /photos` | 以 `image/*` 二進位內容上傳一張圖片 |
 | `GET /photos` | 按旅程、事件或對話列出本人圖片 |
 | `GET /photos/{id}` | 取得狀態、圖說及解析資料 |
-| `GET /photos/{id}/content`、`/thumbnail` | 取得私人保存圖片與縮圖 |
+| `GET /photos/{id}/content`、`GET /photos/{id}/thumbnail` | 取得私人保存圖片與縮圖 |
 | `PATCH /photos/{id}` | 帶版本修改圖說 |
 | `DELETE /photos/{id}` | 帶版本刪除圖片 |
 | `POST /photos/{id}/retry` | 手動重新解析 |
-| `/photos/{id}/bindings` | 加入或移除旅程、事件及對話關聯 |
-| `/trips/{id}/photos/order`、`/cover` | 排序及封面設定 |
+| `POST /photos/{id}/bindings`、`DELETE /photos/{id}/bindings` | 加入或移除旅程、事件、對話或訊息關聯。POST 使用 JSON，DELETE 使用查詢參數。 |
+| `PUT /trips/{trip_id}/photos/order` | 更新手記相簿順序 |
+| `GET /trips/{trip_id}/photos/cover`、`PUT /trips/{trip_id}/photos/cover` | 查詢與設定手記封面 |
 
 `POST /search` 接受選填的 `photo_ids`；文字與圖片至少一項。原有事件結果 `items` 保留，
 圖片結果另放在 `photo_items`，每筆可包含已連結的事件。聊天訊息也接受 `photo_ids`，
