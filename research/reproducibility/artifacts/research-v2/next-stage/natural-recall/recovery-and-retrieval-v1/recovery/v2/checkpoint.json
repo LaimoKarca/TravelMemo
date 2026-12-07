@@ -1,0 +1,33 @@
+{
+  "luna": {
+    "20": {
+      "decisions": 80,
+      "strict": 1,
+      "unresolved": 20,
+      "with_targets": 62
+    },
+    "60": {
+      "decisions": 80,
+      "strict": 1,
+      "unresolved": 20,
+      "with_targets": 59
+    }
+  },
+  "model_calls": 0,
+  "new_questions": 0,
+  "p6": {
+    "repaired": 15,
+    "unresolved": 7,
+    "verified": 7
+  },
+  "sol": {
+    "20": {
+      "unresolved": 28,
+      "verified": 14
+    },
+    "60": {
+      "unresolved": 26,
+      "verified": 16
+    }
+  }
+}

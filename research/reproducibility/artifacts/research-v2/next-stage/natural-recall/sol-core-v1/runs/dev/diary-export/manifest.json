@@ -1,0 +1,30 @@
+{
+  "cohort": "dev",
+  "formal_evaluation_enabled": false,
+  "model": "gpt-6.2-sol",
+  "products": {
+    "F20.json": "ddafb28d25ed1ac7a009a8cc16ec9182246f68392ac5046c3562a5364f08d790",
+    "F60.json": "78dbecbb7ecb04605e116303e572e0bd5823e9bb2e4c672863865d53fb669537"
+  },
+  "source_seals": {
+    "DEV001": "489c00e33445256f84d0fad14963cb36954259b853f2029c492e56cf82a2340e",
+    "DEV002": "b58c9cc60c04e8925a9c5c5efa57af45c32e42029889c28c072ef4503acb8277",
+    "DEV003": "bc598453ecab0d2f73810e2f9f2df7ca4f4c62960e8be180f048de08a25237c7",
+    "DEV004": "38b1186658afa6122d06c6a8980a7bfedda0f615f1e63c0666d1adca65784910",
+    "DEV005": "82452966c1815729a286c4ffcd327f9ddaab13123f760d047005f3a0e1f2b74c",
+    "DEV006": "8179c4e560be147536f913610143c7cc132a61efad1331168c697e74cc0bfc03",
+    "DEV007": "1a792c4c31ca531d89f16329f515142187dc91c66e6ac8e0ae7db5c42393bdc5",
+    "DEV008": "280cc150b3f6428fede7a5d849529e90be29b50bd1147fa1bad9affbc7c04387",
+    "DEV009": "e3655bd96a3352ed87cb99505919f45f65e71990ec222df35b5f2cfaaf86a5c9",
+    "DEV010": "58b18de990be4411e9aadf510667904af15fd208ae9e647a8006e2f5553abae7",
+    "DEV011": "f874c93edcc225b7e049d2f135df24d7e66ce985d409f2cf8178ce1463498f3f",
+    "DEV012": "40a4498dd38e049a095aefd68a2d3586e3ccd00d3a4eccf6cc5904f694923afe"
+  },
+  "verification": {
+    "F20_events": 240,
+    "F60_events": 720,
+    "diaries_verified": 12,
+    "duplicate_F60_notes": 0,
+    "trip_windows": 24
+  }
+}

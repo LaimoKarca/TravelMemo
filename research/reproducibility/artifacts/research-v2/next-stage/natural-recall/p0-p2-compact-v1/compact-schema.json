@@ -1,0 +1,333 @@
+{
+  "$defs": {
+    "AnswerPart": {
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "title": "Answer",
+          "type": "string"
+        },
+        "target_source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Source Ids",
+          "type": "array"
+        },
+        "context_source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Source Ids",
+          "type": "array"
+        },
+        "checks": {
+          "items": {
+            "$ref": "#/$defs/Check"
+          },
+          "title": "Checks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "answer",
+        "target_source_ids",
+        "context_source_ids",
+        "checks"
+      ],
+      "title": "AnswerPart",
+      "type": "object"
+    },
+    "Branch": {
+      "additionalProperties": false,
+      "properties": {
+        "assumption": {
+          "title": "Assumption",
+          "type": "string"
+        },
+        "response": {
+          "$ref": "#/$defs/Response"
+        },
+        "ordinals": {
+          "items": {
+            "$ref": "#/$defs/Ordinal"
+          },
+          "title": "Ordinals",
+          "type": "array"
+        }
+      },
+      "required": [
+        "assumption",
+        "response",
+        "ordinals"
+      ],
+      "title": "Branch",
+      "type": "object"
+    },
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "date",
+            "time_period",
+            "price",
+            "city",
+            "same_trip",
+            "same_day",
+            "after",
+            "before",
+            "next",
+            "previous",
+            "next_day"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "reference_id": {
+          "title": "Reference Id",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        },
+        "query_span": {
+          "title": "Query Span",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "event_id",
+        "reference_id",
+        "value",
+        "query_span"
+      ],
+      "title": "Check",
+      "type": "object"
+    },
+    "Gap": {
+      "additionalProperties": false,
+      "properties": {
+        "query_span": {
+          "title": "Query Span",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "query_span",
+        "source_ids"
+      ],
+      "title": "Gap",
+      "type": "object"
+    },
+    "Ordinal": {
+      "additionalProperties": false,
+      "properties": {
+        "query_span": {
+          "title": "Query Span",
+          "type": "string"
+        },
+        "reference_id": {
+          "title": "Reference Id",
+          "type": "string"
+        },
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "include_reference": {
+          "title": "Include Reference",
+          "type": "boolean"
+        },
+        "direction": {
+          "enum": [
+            "after",
+            "before"
+          ],
+          "title": "Direction",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query_span",
+        "reference_id",
+        "event_id",
+        "count",
+        "include_reference",
+        "direction"
+      ],
+      "title": "Ordinal",
+      "type": "object"
+    },
+    "Refutation": {
+      "additionalProperties": false,
+      "properties": {
+        "query_span": {
+          "title": "Query Span",
+          "type": "string"
+        },
+        "field": {
+          "enum": [
+            "city",
+            "place_name"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "asserted_value": {
+          "title": "Asserted Value",
+          "type": "string"
+        },
+        "actual_value": {
+          "title": "Actual Value",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "query_span",
+        "field",
+        "asserted_value",
+        "actual_value",
+        "source_ids"
+      ],
+      "title": "Refutation",
+      "type": "object"
+    },
+    "Response": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "supported_proposal",
+            "needs_clarification",
+            "insufficient_evidence",
+            "missing_fact"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "parts": {
+          "items": {
+            "$ref": "#/$defs/AnswerPart"
+          },
+          "title": "Parts",
+          "type": "array"
+        },
+        "collection_scope": {
+          "enum": [
+            "none",
+            "candidate_only",
+            "day",
+            "trip",
+            "owner"
+          ],
+          "title": "Collection Scope",
+          "type": "string"
+        },
+        "scope_value": {
+          "title": "Scope Value",
+          "type": "string"
+        },
+        "clarification": {
+          "title": "Clarification",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "parts",
+        "collection_scope",
+        "scope_value",
+        "clarification"
+      ],
+      "title": "Response",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "enum": [
+        "answer",
+        "correct_premise",
+        "conditional",
+        "clarify",
+        "missing_fact",
+        "insufficient"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "response": {
+      "$ref": "#/$defs/Response"
+    },
+    "ordinals": {
+      "items": {
+        "$ref": "#/$defs/Ordinal"
+      },
+      "title": "Ordinals",
+      "type": "array"
+    },
+    "alternatives": {
+      "items": {
+        "$ref": "#/$defs/Branch"
+      },
+      "title": "Alternatives",
+      "type": "array"
+    },
+    "refutation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Refutation"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gap": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Gap"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "action",
+    "response",
+    "ordinals",
+    "alternatives",
+    "refutation",
+    "gap"
+  ],
+  "title": "Compact",
+  "type": "object"
+}

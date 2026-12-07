@@ -1,0 +1,9 @@
+{
+  "corpus_sha256": "76d8cd49b6c096a95001aed9430231057792a73d40ca1db0833808ae7786ab7f",
+  "split": "test",
+  "model": "gpt-6-luna",
+  "timeout": 45.0,
+  "max_output_tokens": 2000,
+  "workers": 12,
+  "seed": 20261127
+}

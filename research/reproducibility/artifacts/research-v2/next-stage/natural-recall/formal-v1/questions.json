@@ -1,0 +1,902 @@
+[
+  {
+    "case_id": "Q001",
+    "query_text": "想問一下，1 月 2 日在安平古蹟和老屋周邊散步之後，當天還記下哪些不同的活動或感受啊？",
+    "owner_id": "FR13",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR13-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q002",
+    "query_text": "這趟出遊後來又停下來休息的地方，是哪裡呢？",
+    "owner_id": "FR06",
+    "stratum": "no_name_high",
+    "scenario_id": "FR06-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q003",
+    "query_text": "清晨取車、安置好行李後，沿海岸往南的這段行程，當天最早的足跡是什麼？",
+    "owner_id": "FR09",
+    "stratum": "no_name_high",
+    "scenario_id": "FR09-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q004",
+    "query_text": "另一趟露營行程裡，整理潮濕衣物、補水壺之後記下的戶外行程是什麼啊？",
+    "owner_id": "FR20",
+    "stratum": "no_name_low",
+    "scenario_id": "FR20-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q005",
+    "query_text": "我比賽前去看周邊，後來又進場看球，那我是在哪一天進場的？",
+    "owner_id": "FR14",
+    "stratum": "similar_visits",
+    "scenario_id": "FR14-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q006",
+    "query_text": "在溪谷橋上重訪後，想找的那個稍晚坐下休息、伴著熟悉旋律的停留，會是在哪裡呢？",
+    "owner_id": "FR19",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR19-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q007",
+    "query_text": "高雄有哪個市場，早上可以看攤位備料，傍晚又能回去看收攤的景象？",
+    "owner_id": "FR02",
+    "stratum": "no_name_high",
+    "scenario_id": "FR02-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q008",
+    "query_text": "2025年4月2日從住處出發後，第三個停留點是什麼？我想再確認一下那一站。",
+    "owner_id": "FR16",
+    "stratum": "exact",
+    "scenario_id": "FR16-3",
+    "paired": false,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q009",
+    "query_text": "同一天在橋上感覺到輕輕晃動後，接著讓緊張感退去、可以坐下喝水的停留處是哪裡呢？",
+    "owner_id": "FR19",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR19-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q010",
+    "query_text": "孩子看著不同顏色的光，幾次叫大人一起看；我想不起來他們後來是在哪裡坐下來喝東西的，你還記得嗎？",
+    "owner_id": "FR06",
+    "stratum": "no_name_low",
+    "scenario_id": "FR06-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q011",
+    "query_text": "我當時在港邊喝的咖啡是多大杯或多少容量啊？",
+    "owner_id": "FR01",
+    "stratum": "missing_evidence",
+    "scenario_id": "FR01-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q012",
+    "query_text": "抵達後先寄放行李、沿附近街道認路，之後在安靜的展場慢慢讀說明，這段行程裡展覽是在什麼地方啊？",
+    "owner_id": "FR10",
+    "stratum": "no_name_high",
+    "scenario_id": "FR10-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q013",
+    "query_text": "那趟旅程裡，我們走過一段葉面還掛著水珠的上坡小路，途中停下來聽鳥鳴，這是在做什麼呢？",
+    "owner_id": "FR16",
+    "stratum": "no_name_low",
+    "scenario_id": "FR16-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q014",
+    "query_text": "5月17日騎車途中，我停下來補水、擦汗或稍微歇息的休息點有哪些？",
+    "owner_id": "FR05",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR05-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q015",
+    "query_text": "這趟海岸旅行最一開始是從哪裡展開的呀？",
+    "owner_id": "FR09",
+    "stratum": "no_name_low",
+    "scenario_id": "FR09-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q016",
+    "query_text": "台北那趟旅行中，我在窗邊喝的那杯冰咖啡是什麼種類啊？",
+    "owner_id": "FR14",
+    "stratum": "missing_evidence",
+    "scenario_id": "FR14-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q017",
+    "query_text": "那個曾在門口吹風、聽旁人閒聊，讓午後疲倦散去的休息點會在哪裡呢？",
+    "owner_id": "FR08",
+    "stratum": "no_name_low",
+    "scenario_id": "FR08-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q018",
+    "query_text": "在安平感受完晨間香火與鐘聲後，接著走訪了哪裡呢？",
+    "owner_id": "FR03",
+    "stratum": "no_name_high",
+    "scenario_id": "FR03-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q019",
+    "query_text": "後來我體驗了什麼手作，又帶走了什麼紀念物呢？",
+    "owner_id": "FR04",
+    "stratum": "no_name_high",
+    "scenario_id": "FR04-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q020",
+    "query_text": "另一趟旅程的那天早上在熱鬧市場吃完帶湯的在地早餐後，接著走訪老宿舍與院落的那段行程是怎麼安排的呢？",
+    "owner_id": "FR15",
+    "stratum": "no_name_low",
+    "scenario_id": "FR15-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q021",
+    "query_text": "2024年6月3日看過舊鐵道和車廂後，孩子一路把車輪聯想到機械；那天之後所有有記錄的行程足跡還有哪些？",
+    "owner_id": "FR06",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR06-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q022",
+    "query_text": "安平行程裡有一處廟宇讓我感受到清晨的香火氣氛，還有哪個地方也有類似的廟宇氛圍呢？",
+    "owner_id": "FR03",
+    "stratum": "similar_visits",
+    "scenario_id": "FR03-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q023",
+    "query_text": "長途車程後先讓身體緩一緩，後來去安靜的室內看紙藝，那個看展停留的地方是在哪裡呢？",
+    "owner_id": "FR10",
+    "stratum": "no_name_low",
+    "scenario_id": "FR10-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q024",
+    "query_text": "我有點想不起來，高雄那趟旅程裡牛肉麵是在哪裡吃的？",
+    "owner_id": "FR14",
+    "stratum": "similar_visits",
+    "scenario_id": "FR14-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q025",
+    "query_text": "早上沿湖邊散步後，我們坐下來喝暖飲休息的地方會是哪裡呢？",
+    "owner_id": "FR07",
+    "stratum": "no_name_low",
+    "scenario_id": "FR07-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q026",
+    "query_text": "2024 年 9 月 2 日清晨取車、放好行李後，沿海岸慢慢往南的行程，當天最早的足跡大概是從哪裡開始的？",
+    "owner_id": "FR09",
+    "stratum": "exact",
+    "scenario_id": "FR09-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q027",
+    "query_text": "5月3日下午聽完讀劇後，我帶著幾句台詞離開了，那場演出是在什麼地方看的呢？",
+    "owner_id": "FR05",
+    "stratum": "no_name_low",
+    "scenario_id": "FR05-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q028",
+    "query_text": "2024年5月3日下午，我看完一場坐著念台詞的演出後去了哪裡？想知道那個演出場所是哪裡。",
+    "owner_id": "FR05",
+    "stratum": "exact",
+    "scenario_id": "FR05-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q029",
+    "query_text": "兩次泡湯後都覺得身體放鬆，哪一次是泡完後坐著吹風啊？",
+    "owner_id": "FR16",
+    "stratum": "similar_visits",
+    "scenario_id": "FR16-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q030",
+    "query_text": "同一處市場的兩次造訪，一次是傍晚挑水果、一次是買早餐食材，這段回憶是指哪一段呢？",
+    "owner_id": "FR20",
+    "stratum": "similar_visits",
+    "scenario_id": "FR20-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q031",
+    "query_text": "5月3日下午讀劇散場後，我慢慢走回河邊，當時是在哪裡看戲的？",
+    "owner_id": "FR05",
+    "stratum": "no_name_high",
+    "scenario_id": "FR05-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q032",
+    "query_text": "我是不是在3月3日去新竹的樹蔭步道旁歇腳，看到有人牽狗、聽到孩子嬉鬧？",
+    "owner_id": "FR15",
+    "stratum": "false_premise",
+    "scenario_id": "FR15-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q033",
+    "query_text": "4月2日泡過湯後，當天後來還記了哪些行程啊？想找一下後續足跡。",
+    "owner_id": "FR16",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR16-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q034",
+    "query_text": "沿著有老屋和騎樓的安靜街巷散步後，可以在窗邊喝熱飲、望著屋瓦的歇腳點是哪裡呢？",
+    "owner_id": "FR08",
+    "stratum": "no_name_high",
+    "scenario_id": "FR08-5",
+    "paired": false,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q035",
+    "query_text": "逛完舊倉庫改成的展覽空間、在橋上看船拍港灣後，中途坐下休息時我好像點了什麼呢？",
+    "owner_id": "FR01",
+    "stratum": "no_name_high",
+    "scenario_id": "FR01-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q036",
+    "query_text": "第二天早上在溪谷邊休息時，哪些片段會讓人覺得慢慢待著比急著看完更容易記住啊？",
+    "owner_id": "FR19",
+    "stratum": "no_name_low",
+    "scenario_id": "FR19-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q037",
+    "query_text": "那趟旅程裡，看過老街的門楣、窄巷和舊照片，吃了帶胡椒香的熱粥之後，兩段行程之間還記錄了哪些活動呢？",
+    "owner_id": "FR12",
+    "stratum": "no_name_high",
+    "scenario_id": "FR12-5",
+    "paired": false,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q038",
+    "query_text": "那趟旅程裡，早上沿著樹影慢慢熟悉街巷後，當晚又回去經過的所在是哪裡？",
+    "owner_id": "FR02",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR02-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q039",
+    "query_text": "逛完倉庫展覽、看過港灣船影，也在橋上吹過海風之後，後來那段能坐在窗邊整理照片的休息時光，是什麼時候啊？",
+    "owner_id": "FR01",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR01-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q040",
+    "query_text": "那趟旅行是在新竹吃市場早餐、感受熱鬧的生活氣息，早餐後再去看老宿舍嗎？",
+    "owner_id": "FR15",
+    "stratum": "false_premise",
+    "scenario_id": "FR15-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q041",
+    "query_text": "在老街巷散步、看過窗框和騎樓的光影之後，想找個地方歇歇腳、喝杯熱飲，去哪裡比較合適呢？",
+    "owner_id": "FR08",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR08-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q042",
+    "query_text": "木棧道散步後，在窗邊喝熱飲、看雲影慢慢移動的那個歇腳去處是在哪裡呢？",
+    "owner_id": "FR07",
+    "stratum": "no_name_high",
+    "scenario_id": "FR07-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q043",
+    "query_text": "我好像是在台南的水池邊買了明信片，可以幫我確認這個印象跟當天的活動有沒有對上嗎？",
+    "owner_id": "FR11",
+    "stratum": "false_premise",
+    "scenario_id": "FR11-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q044",
+    "query_text": "2025年3月2日早上在市場吃過熱湯和米食後，我接著先去看了哪一處老建築或展覽？",
+    "owner_id": "FR15",
+    "stratum": "exact",
+    "scenario_id": "FR15-5",
+    "paired": false,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q045",
+    "query_text": "2024 年 7 月 2 日湖邊散步後喝熱飲、稍作歇息，是在哪裡休息的啊？",
+    "owner_id": "FR07",
+    "stratum": "exact",
+    "scenario_id": "FR07-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q046",
+    "query_text": "2025-08-16 露營出發後第二站的記錄裡，早上吃的酥脆的餅和溫熱飲品是什麼啊？",
+    "owner_id": "FR20",
+    "stratum": "exact",
+    "scenario_id": "FR20-4",
+    "paired": false,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q047",
+    "query_text": "那趟在臺南古蹟附近喝完清爽的冰飲、後來又逛巷弄的散步，我還記下了什麼啊？",
+    "owner_id": "FR12",
+    "stratum": "no_name_low",
+    "scenario_id": "FR12-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q048",
+    "query_text": "那趟行程裡，我在老城區景點停留、吃完熱粥之後，還去了哪些地方呢？",
+    "owner_id": "FR12",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR12-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q049",
+    "query_text": "5月2日和16日都有去有老屋和工藝展間的地方散步，我想辨認的是哪一趟？接著坐下來喝手沖咖啡的地方是哪裡呢？",
+    "owner_id": "FR17",
+    "stratum": "similar_visits",
+    "scenario_id": "FR17-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q050",
+    "query_text": "六月十七日那趟行程裡，有沒有哪個片段讓人放慢步調、留意居民的日常？",
+    "owner_id": "FR18",
+    "stratum": "no_name_low",
+    "scenario_id": "FR18-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q051",
+    "query_text": "旅途中看展和補看各去了一次的那個文化展覽空間，是哪裡呢？",
+    "owner_id": "FR10",
+    "stratum": "similar_visits",
+    "scenario_id": "FR10-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q052",
+    "query_text": "5月16日從車站出發、把背包安置好後，當天記下的另一處文化行程是去哪裡啊？",
+    "owner_id": "FR17",
+    "stratum": "no_name_low",
+    "scenario_id": "FR17-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q053",
+    "query_text": "六月二日和隔天清晨兩次到漁港時，各自看見了哪些港邊景象呢？",
+    "owner_id": "FR18",
+    "stratum": "similar_visits",
+    "scenario_id": "FR18-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q054",
+    "query_text": "2024-02-16 那趟旅程中，早上逛過、傍晚又回去看了一回的市場是哪裡？",
+    "owner_id": "FR02",
+    "stratum": "exact",
+    "scenario_id": "FR02-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q055",
+    "query_text": "4月2日中午吃了暖身的麵食、在窗邊看得到山路，那天稍後在工房看師傅刻細緻葉片紋路的記錄是什麼？",
+    "owner_id": "FR04",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR04-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q056",
+    "query_text": "旅程從一座廟宇的晨間氣息開始，後來又去了哪個地方呢？",
+    "owner_id": "FR03",
+    "stratum": "no_name_low",
+    "scenario_id": "FR03-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q057",
+    "query_text": "2024年6月16日，孩子轉動彩色透鏡、觀察牆上的變化還把光線畫下來之後，他們後來去了哪裡休息喝東西呢？",
+    "owner_id": "FR06",
+    "stratum": "exact",
+    "scenario_id": "FR06-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q058",
+    "query_text": "我想回想 2025-08-02 在溪畔露營地之後，同一天記下的完整後續足跡，後面至少還有哪兩筆活動？",
+    "owner_id": "FR20",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR20-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q059",
+    "query_text": "我印象中台南那天早上是先在河邊慢慢走，再進老城院落，早上的行程是這樣嗎？",
+    "owner_id": "FR11",
+    "stratum": "false_premise",
+    "scenario_id": "FR11-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q060",
+    "query_text": "想找出 4 月 2 日走過潮濕山路、聽見林間鳥鳴之後，所有符合在山腳附近吃午餐的記錄嗎？",
+    "owner_id": "FR04",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR04-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q061",
+    "query_text": "2024年4月16日早上，我在碧潭晨光豆漿站吃了早餐，那天稍後記下的手作體驗和帶走的小物是什麼啊？",
+    "owner_id": "FR04",
+    "stratum": "exact",
+    "scenario_id": "FR04-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q062",
+    "query_text": "六月二日沿岸散步那天，從早上的海邊觀察開始，後來還記下了哪些行程呢？",
+    "owner_id": "FR18",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR18-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q063",
+    "query_text": "那天爬山看見河灣、在山路旁的亭子歇腳之後，我做了什麼手作體驗，又帶走了什麼呢？",
+    "owner_id": "FR04",
+    "stratum": "no_name_low",
+    "scenario_id": "FR04-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q064",
+    "query_text": "我記得六月十六日有一段坐下來喝茶的停留，那時喝的茶是什麼種類啊？",
+    "owner_id": "FR18",
+    "stratum": "missing_evidence",
+    "scenario_id": "FR18-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q065",
+    "query_text": "港邊散步那天，我在窗邊歇腳整理照片時喝的是什麼啊？",
+    "owner_id": "FR01",
+    "stratum": "no_name_low",
+    "scenario_id": "FR01-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q066",
+    "query_text": "早上的攤位逛完後，午餐吃了什麼？我想找吃完午餐後那段午後散步的回憶。",
+    "owner_id": "FR11",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR11-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q067",
+    "query_text": "想問一下，1 月 16 日搭船抵達後，先在那個有木雕和香爐的地方停留時，氛圍大概是怎樣的呢？",
+    "owner_id": "FR13",
+    "stratum": "no_name_high",
+    "scenario_id": "FR13-4",
+    "paired": false,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q068",
+    "query_text": "高雄那趟旅程裡，是哪次吃飯時和不認識的旅人並肩坐著的啊？我想找回那頓晚餐的回憶。",
+    "owner_id": "FR11",
+    "stratum": "no_name_low",
+    "scenario_id": "FR11-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q069",
+    "query_text": "1 月 2 日那天實際記下的是哪類活動啊？",
+    "owner_id": "FR13",
+    "stratum": "false_premise",
+    "scenario_id": "FR13-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q070",
+    "query_text": "臺南那趟旅程裡，有沒有一個地方是早上去過，隔天傍晚又繞回去的？",
+    "owner_id": "FR02",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR02-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q071",
+    "query_text": "在台北看球那趟，吃完午餐後，是哪個地方讓我先熟悉場館周邊動線的啊？",
+    "owner_id": "FR14",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR14-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q072",
+    "query_text": "泡完湯後坐在外頭長椅吹風，背部緊繃感好像減輕了，那次是怎麼安排的？",
+    "owner_id": "FR16",
+    "stratum": "no_name_high",
+    "scenario_id": "FR16-4",
+    "paired": false,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q073",
+    "query_text": "其中一趟逛完有檜木屋舍的地方後，後來是在哪裡看了城市與自然相關的展覽啊？",
+    "owner_id": "FR17",
+    "stratum": "similar_visits",
+    "scenario_id": "FR17-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q074",
+    "query_text": "彰化行程中，看完老火車和轉盤機關後，我是在哪裡喝紅茶、花了七十元？",
+    "owner_id": "FR03",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR03-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q075",
+    "query_text": "散步後那間讓疲累慢慢退去的青草茶舖，是在哪裡呢？",
+    "owner_id": "FR08",
+    "stratum": "no_name_high",
+    "scenario_id": "FR08-paired",
+    "paired": true,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q076",
+    "query_text": "我記得 2024 年 7 月 2 日抵達時是在南投縣，但不太確定具體是抵達哪裡？",
+    "owner_id": "FR07",
+    "stratum": "false_premise",
+    "scenario_id": "FR07-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q077",
+    "query_text": "海邊散步後去吃豆花的那段經歷，手記有沒有記下店內座位是什麼顏色啊？",
+    "owner_id": "FR20",
+    "stratum": "missing_evidence",
+    "scenario_id": "FR20-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q078",
+    "query_text": "2024年10月16日，從寄放行李、在附近走走開始熟悉山城後，接著去看展覽的地方是哪裡啊？",
+    "owner_id": "FR10",
+    "stratum": "exact",
+    "scenario_id": "FR10-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q079",
+    "query_text": "1 月 17 日去海邊那趟，買了小袋點心後，晚餐和返程還記了些什麼？",
+    "owner_id": "FR13",
+    "stratum": "no_name_low",
+    "scenario_id": "FR13-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q080",
+    "query_text": "我記得那趟行程清晨走過榕樹和老倉庫交錯的地方，但不太確定日期，想確認那天是哪一天？",
+    "owner_id": "FR12",
+    "stratum": "false_premise",
+    "scenario_id": "FR12-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q081",
+    "query_text": "那段登高看港邊的散步，是在哪個城市啊？",
+    "owner_id": "FR12",
+    "stratum": "false_premise",
+    "scenario_id": "FR12-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q082",
+    "query_text": "2024-08-17，看完牆畫和田地後，我是在哪裡坐著吹風、聽人閒聊休息的啊？",
+    "owner_id": "FR08",
+    "stratum": "exact",
+    "scenario_id": "FR08-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q083",
+    "query_text": "高雄那趟行程裡有安排去博物館看短片嗎？",
+    "owner_id": "FR11",
+    "stratum": "false_premise",
+    "scenario_id": "FR11-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q084",
+    "query_text": "逛過改作展間的舊倉庫、也看了手作陶器之後，還有沒有其他符合這類文化參觀的足跡？",
+    "owner_id": "FR09",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR09-5",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q085",
+    "query_text": "那趟行程裡，早晚都去過、景象會隨時間改變的熱鬧街區場域是哪裡啊？",
+    "owner_id": "FR02",
+    "stratum": "no_name_low",
+    "scenario_id": "FR02-paired",
+    "paired": true,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q086",
+    "query_text": "如果只是沿著海岸散步、看看岩石紋理，不必走完整段步道，之後該找哪些足跡來對應這種海岸觀察呢？",
+    "owner_id": "FR09",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR09-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q087",
+    "query_text": "2024-03-02 上午，我先在一處廟宇感受晨間香火與鐘聲，之後去了哪裡呢？",
+    "owner_id": "FR03",
+    "stratum": "exact",
+    "scenario_id": "FR03-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q088",
+    "query_text": "2024年1月2日早上在港區散步時，找了一段有海風吹、可以坐下整理照片的停留，當時選的飲品是什麼啊？",
+    "owner_id": "FR01",
+    "stratum": "exact",
+    "scenario_id": "FR01-paired",
+    "paired": true,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q089",
+    "query_text": "除了那天在老眷村院落間看門窗、舊家具，也想像住在那裡的人家日常之外，後來還有哪些行程記錄符合這種老建築或地方文化探索的線索啊？",
+    "owner_id": "FR15",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR15-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q090",
+    "query_text": "第二天回程後，當晚還有哪些後續停留，能讓一天以不匆忙的節奏收尾？",
+    "owner_id": "FR19",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR19-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q091",
+    "query_text": "手記上 1 月 3 日記的是高雄，但實際上是記在哪座城市啊？",
+    "owner_id": "FR13",
+    "stratum": "false_premise",
+    "scenario_id": "FR13-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q092",
+    "query_text": "5月2日在嘉義散步看老木屋和工藝之後，這趟旅程後來還記下了哪些文化參訪呢？",
+    "owner_id": "FR17",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR17-1",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q093",
+    "query_text": "孩子在科學展追著牆上的光點玩得很投入，想知道這趟旅程裡後來又去休息的是哪裡？",
+    "owner_id": "FR06",
+    "stratum": "no_name_high",
+    "scenario_id": "FR06-5",
+    "paired": false,
+    "exposure": "high"
+  },
+  {
+    "case_id": "Q094",
+    "query_text": "那次逛完市集、買了當季水果後，又回到曾經看過展覽的室內空間，回訪的地點是哪裡？",
+    "owner_id": "FR10",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR10-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q095",
+    "query_text": "2024年5月2日從河岸騎行、補水休息之後，我去吃午餐前的第二站是哪裡啊？",
+    "owner_id": "FR05",
+    "stratum": "exact",
+    "scenario_id": "FR05-5",
+    "paired": false,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q096",
+    "query_text": "5月17日晚間買小吃的那份紀錄，有提到點了哪種飲料嗎？",
+    "owner_id": "FR17",
+    "stratum": "missing_evidence",
+    "scenario_id": "FR17-4",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q097",
+    "query_text": "兩次走回同一座橋，當時各自留下了什麼感受或觀察呢？",
+    "owner_id": "FR19",
+    "stratum": "similar_visits",
+    "scenario_id": "FR19-3",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q098",
+    "query_text": "高雄看球那趟，比賽前我在哪裡坐下整理票券、喝水，還確認回程安排啊？",
+    "owner_id": "FR14",
+    "stratum": "no_name_low",
+    "scenario_id": "FR14-2",
+    "paired": false,
+    "exposure": "low"
+  },
+  {
+    "case_id": "Q099",
+    "query_text": "我想確認二〇二五年六月二日，抵達後排在第二站的行程是什麼？",
+    "owner_id": "FR18",
+    "stratum": "exact",
+    "scenario_id": "FR18-3",
+    "paired": false,
+    "exposure": "exact"
+  },
+  {
+    "case_id": "Q100",
+    "query_text": "2024年7月17日躲過短雨、看完湖區介紹後，當天還記下了哪些行程啊？",
+    "owner_id": "FR07",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "FR07-4",
+    "paired": false,
+    "exposure": "low"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "adaptive.py": "b5998fbd24eb40e4c53c71f658d38d0a7e76662e72892b313d61babc2e51d80a",
+    "calls.jsonl": "dcadb02978c32f0e0715811745d31eb406da88fe203a0c0bd53721f2ac981777",
+    "LITERATURE.md": "dbabc6aeffe615dfd548de09e180c1c2d5025c06e65bb8ca8adc45980e84fc06",
+    "packets.json": "d5214c5f930122381abe441517a5992c701f7c0adaf548ddf75ec50bb337551c",
+    "preflight.json": "7c0a111ef4034e0ebb36ee8ccac2f7192d9a82c8b9f4379dfbd8a53e0713814f",
+    "PROTOCOL.md": "0c0c37a034fad2b45b5cdfdce7468d0f5f4792579374a14d356c80c755c7c91b",
+    "REPORT.md": "02a4944bb6c1c91a978cb99e6c0ad3f2222b17d41ccc2ca6a66a6f5abb80fb7e",
+    "results.json": "f96ab88b0bf5c16a4792fd8656f65c3600857fc7c36a70c484f4d73ba8fbacf0",
+    "run_adaptive.py": "613c779f0ea6e0cfaa22e69b16038ae5be930ecf186cf8e195c5eb161cdaaf07",
+    "seal.py": "768d4ed85fe97f402adca635b22f0df38facb0e99ea86e5533db5a29eb6118c2",
+    "summary.json": "9060510d2e5b1b75f1f6c196487c288e5779bc76e99e2ae5fa59f5bd148eedfd",
+    "test_adaptive.py": "ac6a4ab8d6cf1353d379e1d3fde09c1ea0fc87c3e29575ef613cf0eb68fb2c51",
+    "tests.log": "126820fec8996acc1453a765bf33a77b8d6653a38087db40a9dc1720559ffb30",
+    "unscored.json": "3b95f48cd64efbf4a7fd5ad58b0014f03b3010807a5f79fcd901b3212852f772",
+    "usage-summary.json": "77ea4ab591218b6df4c027c27a4c686ef506730f77a7c961a1b06cb5a4d7016e",
+    "usage.jsonl": "0e7817bfb637610dc94abde0c934560f6f268436d4cce0493b7fa5e75981dc41"
+  },
+  "source": "db20e46376e3da79185e6d1eaef03b25b4cd5651e9f0b1b64fa6c97f4134f34e",
+  "status": "D1_no_go",
+  "api_calls": 12,
+  "reused": 4,
+  "d2": "not_run"
+}

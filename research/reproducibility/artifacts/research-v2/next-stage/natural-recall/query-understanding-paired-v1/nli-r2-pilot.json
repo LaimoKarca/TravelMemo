@@ -1,0 +1,2599 @@
+{
+  "available": true,
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "device": "cpu",
+  "labels": {
+    "0": "entailment",
+    "1": "neutral",
+    "2": "contradiction"
+  },
+  "threshold": 0.9,
+  "margin": 0.3,
+  "review_n": 73,
+  "gold_support": 17,
+  "negative_n": 24,
+  "local": {
+    "correct_support": 5,
+    "false_support": 0,
+    "negative_support": 0,
+    "states": {
+      "supported": 5,
+      "unknown": 67,
+      "contradicted": 1
+    }
+  },
+  "hybrid": {
+    "correct_support": 10,
+    "false_support": 0,
+    "negative_support": 0,
+    "states": {
+      "supported": 10,
+      "unknown": 62,
+      "contradicted": 1
+    }
+  },
+  "gate": "pass",
+  "unique_pairs": 49,
+  "inference_seconds": 0.5624501998536289,
+  "results": [
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-A04",
+        "a1"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "supported",
+        "quote": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal cue"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal cue"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-A04",
+        "a2"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點一杯冰美式。",
+        "hypothesis": "我點咖啡。",
+        "scores": {
+          "entailment": 0.03514537587761879,
+          "neutral": 0.03011673502624035,
+          "contradiction": 0.9347379207611084
+        }
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-A04",
+        "a3"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片。店裡安靜，窗外仍看得到碼頭，短暫歇腳後再繼續走。",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片。店裡安靜，窗外仍看得到碼頭，短暫歇腳後再繼續走。",
+        "hypothesis": "我這次停留時港邊喝的咖啡。",
+        "scores": {
+          "entailment": 0.9631568789482117,
+          "neutral": 0.017880722880363464,
+          "contradiction": 0.018962468951940536
+        }
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B04",
+        "a1"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "supported",
+        "quote": "我到港邊小窗咖啡點冰美式，坐在窗旁休息並整理照片",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal cue"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我到港邊小窗咖啡點冰美式，坐在窗旁休息並整理照片",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal cue"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B04",
+        "a2"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點冰美式。",
+        "hypothesis": "我點咖啡。",
+        "scores": {
+          "entailment": 0.03004523180425167,
+          "neutral": 0.022087853401899338,
+          "contradiction": 0.9478669166564941
+        }
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B04",
+        "a3"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我到港邊小窗咖啡點冰美式，坐在窗旁休息並整理照片。店裡放著輕柔音樂，窗外的碼頭景色不斷變化，讓這段停留格外自在。",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我到港邊小窗咖啡點冰美式，坐在窗旁休息並整理照片。店裡放著輕柔音樂，窗外的碼頭景色不斷變化，讓這段停留格外自在。",
+        "hypothesis": "我這次停留時港邊喝的咖啡。",
+        "scores": {
+          "entailment": 0.9858107566833496,
+          "neutral": 0.008705164305865765,
+          "contradiction": 0.005484121385961771
+        }
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-A01",
+        "a1"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-A01",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-A01",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B08",
+        "a1"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B08",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B08",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B03",
+        "a1"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我走上大港橋望向港灣，看到船身緩緩移動，便靠欄杆停留。海風吹來有點涼，拍完幾張照片後，我沿橋慢慢走回岸邊。",
+        "hypothesis": "我這次停留的場景是港邊。",
+        "scores": {
+          "entailment": 0.8243978023529053,
+          "neutral": 0.11874721944332123,
+          "contradiction": 0.05685499683022499
+        }
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B03",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點涼。",
+        "hypothesis": "我點咖啡。",
+        "scores": {
+          "entailment": 0.047955453395843506,
+          "neutral": 0.042618297040462494,
+          "contradiction": 0.9094262719154358
+        }
+      }
+    },
+    {
+      "key": [
+        "Q003",
+        "target",
+        "FR01-B03",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我走上大港橋望向港灣，看到船身緩緩移動，便靠欄杆停留。海風吹來有點涼，拍完幾張照片後，我沿橋慢慢走回岸邊。",
+        "hypothesis": "我這次停留時港邊喝的咖啡。",
+        "scores": {
+          "entailment": 0.0009491360979154706,
+          "neutral": 0.9583577513694763,
+          "contradiction": 0.04069310426712036
+        }
+      }
+    },
+    {
+      "key": [
+        "Q032",
+        "target",
+        "FR14-B04",
+        "a2"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "supported",
+        "quote": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal recorded action and item"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal recorded action and item"
+      }
+    },
+    {
+      "key": [
+        "Q032",
+        "target",
+        "FR14-B08",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我吃一碗肉燥乾麵。",
+        "hypothesis": "我吃牛肉麵。",
+        "scores": {
+          "entailment": 0.03281663730740547,
+          "neutral": 0.03341558203101158,
+          "contradiction": 0.9337677359580994
+        }
+      }
+    },
+    {
+      "key": [
+        "Q032",
+        "target",
+        "FR14-B06",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我買一面小旗子。",
+        "hypothesis": "我買牛肉麵。",
+        "scores": {
+          "entailment": 0.005087463650852442,
+          "neutral": 0.01987888291478157,
+          "contradiction": 0.9750335812568665
+        }
+      }
+    },
+    {
+      "key": [
+        "Q032",
+        "target",
+        "FR14-B09",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q032",
+        "target",
+        "FR14-B10",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "anchor",
+        "FR03-B02",
+        "a4"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；鋼鐵結構帶著時間感，和廟宇的沉靜形成對照。",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；鋼鐵結構帶著時間感，和廟宇的沉靜形成對照。",
+        "hypothesis": "我這次停留時看完老火車和轉盤機關。",
+        "scores": {
+          "entailment": 0.9178323745727539,
+          "neutral": 0.07261771708726883,
+          "contradiction": 0.009549854323267937
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "anchor",
+        "FR03-B08",
+        "a4"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我到鹿港龍山寺沿著廊道看木雕與藻井，抬頭時發現屋簷的線條很精細；香客輕聲走動，整座寺廟顯得沉靜而有秩序。",
+        "hypothesis": "我這次停留時看完老火車和轉盤機關。",
+        "scores": {
+          "entailment": 0.0017633071402087808,
+          "neutral": 0.09653165191411972,
+          "contradiction": 0.9017050266265869
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "anchor",
+        "FR03-B03",
+        "a4"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進。",
+        "hypothesis": "我這次停留時看完老火車和轉盤機關。",
+        "scores": {
+          "entailment": 0.3569675087928772,
+          "neutral": 0.3462413251399994,
+          "contradiction": 0.2967911660671234
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "anchor",
+        "FR03-B09",
+        "a4"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在鹿港巷內日和茶房喝桂花烏龍，花費一百元；小庭院有幾盆植物，坐著聽鳥聲，讓剛才的廟宇印象慢慢沉澱。",
+        "hypothesis": "我這次停留時看完老火車和轉盤機關。",
+        "scores": {
+          "entailment": 0.0011216149432584643,
+          "neutral": 0.05395492911338806,
+          "contradiction": 0.944923460483551
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "anchor",
+        "FR03-B07",
+        "a4"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我走進彰化慶安宮看供桌與門上的剪黏裝飾，早晨光線落在紅柱旁；廟裡清靜，我站了一會兒，感覺心緒也慢慢安穩。",
+        "hypothesis": "我這次停留時看完老火車和轉盤機關。",
+        "scores": {
+          "entailment": 0.005048626568168402,
+          "neutral": 0.738524854183197,
+          "contradiction": 0.25642654299736023
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B03",
+        "a2"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "supported",
+        "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal recorded action and item"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "literal recorded action and item"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B03",
+        "a3"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "supported",
+        "quote": "花費七十元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded expenditure, not a price estimate"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "花費七十元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded expenditure, not a price estimate"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B03",
+        "a5"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進。",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.9407344460487366,
+          "neutral": 0.020304923877120018,
+          "contradiction": 0.03896055743098259
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B03",
+        "a6"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B04",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我買肉包和豆漿當午餐。",
+        "hypothesis": "我買紅茶。",
+        "scores": {
+          "entailment": 0.0028697075322270393,
+          "neutral": 0.007530980743467808,
+          "contradiction": 0.989599347114563
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B04",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no unique explicit expenditure"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B04",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在永樂街阿振肉包買肉包和豆漿當午餐，包子熱氣很足，肉餡鹹香；站在騎樓吃完，便繼續看老屋門面。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.010806214064359665,
+          "neutral": 0.18275651335716248,
+          "contradiction": 0.8064372539520264
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B04",
+        "a6"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B05",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B05",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no unique explicit expenditure"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B05",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在彰化孔子廟庭院繞行，看石階、木門與古樹的影子；遊客不多，周圍安靜得能聽見風聲，讓我想多坐一會兒。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.000997429364360869,
+          "neutral": 0.7564824223518372,
+          "contradiction": 0.24252019822597504
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B05",
+        "a6"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B06",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我喝水休息。",
+        "hypothesis": "我喝紅茶。",
+        "scores": {
+          "entailment": 0.010613466612994671,
+          "neutral": 0.03149702772498131,
+          "contradiction": 0.9578894972801208
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B06",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no unique explicit expenditure"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B06",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在八卦山牌樓休憩區喝水休息，遠望市區屋頂漸漸亮燈；白天看過的廟與街巷浮上心頭，今天的步行很充實。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.003965502139180899,
+          "neutral": 0.8450884222984314,
+          "contradiction": 0.15094606578350067
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B06",
+        "a6"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B07",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B07",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no unique explicit expenditure"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B07",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我走進彰化慶安宮看供桌與門上的剪黏裝飾，早晨光線落在紅柱旁；廟裡清靜，我站了一會兒，感覺心緒也慢慢安穩。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.006509741768240929,
+          "neutral": 0.8473042845726013,
+          "contradiction": 0.1461859792470932
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B07",
+        "a6"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B08",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B08",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no unique explicit expenditure"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B08",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我到鹿港龍山寺沿著廊道看木雕與藻井，抬頭時發現屋簷的線條很精細；香客輕聲走動，整座寺廟顯得沉靜而有秩序。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.0010846788063645363,
+          "neutral": 0.36298778653144836,
+          "contradiction": 0.6359275579452515
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B08",
+        "a6"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B09",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我喝桂花烏龍。",
+        "hypothesis": "我喝紅茶。",
+        "scores": {
+          "entailment": 0.039131879806518555,
+          "neutral": 0.004978763870894909,
+          "contradiction": 0.9558894038200378
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B09",
+        "a3"
+      ],
+      "gold": "contradicted",
+      "local": {
+        "state": "contradicted",
+        "quote": "花費一百元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded expenditure, not a price estimate"
+      },
+      "hybrid": {
+        "state": "contradicted",
+        "quote": "花費一百元",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded expenditure, not a price estimate"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B09",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在鹿港巷內日和茶房喝桂花烏龍，花費一百元；小庭院有幾盆植物，坐著聽鳥聲，讓剛才的廟宇印象慢慢沉澱。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.19461718201637268,
+          "neutral": 0.11508187651634216,
+          "contradiction": 0.6903009414672852
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B09",
+        "a6"
+      ],
+      "gold": "contradicted",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B10",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B10",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no unique explicit expenditure"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B10",
+        "a5"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在鹿港老街老龍師肉包吃肉包和麵茶，麵茶香氣溫暖；街上人多但不顯得急促，我邊吃邊看店家忙著招呼熟客。",
+        "hypothesis": "我這次停留時喝紅茶。",
+        "scores": {
+          "entailment": 0.04661811143159866,
+          "neutral": 0.49509987235069275,
+          "contradiction": 0.4582819640636444
+        }
+      }
+    },
+    {
+      "key": [
+        "Q059",
+        "target",
+        "FR03-B10",
+        "a6"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "anchor",
+        "FR15-A02",
+        "a4"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "supported",
+        "quote": "我在市場買了一碗米粉和貢丸湯，花了九十元。熱湯暖了手，坐在熟悉的喧鬧裡，旅行的節奏也慢了下來。",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在市場買了一碗米粉和貢丸湯，花了九十元。熱湯暖了手，坐在熟悉的喧鬧裡，旅行的節奏也慢了下來。",
+        "hypothesis": "我這次停留時在市場吃過熱湯和米食。",
+        "scores": {
+          "entailment": 0.9768938422203064,
+          "neutral": 0.017434075474739075,
+          "contradiction": 0.005672103259712458
+        }
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "anchor",
+        "FR15-A03",
+        "a4"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "anchor",
+        "FR15-A01",
+        "a4"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我從車站慢慢走出來，先確認街道方向，也把外套收進背包；清晨的風讓我期待今天的巷弄散步。",
+        "hypothesis": "我這次停留時在市場吃過熱湯和米食。",
+        "scores": {
+          "entailment": 0.001509921159595251,
+          "neutral": 0.26496782898902893,
+          "contradiction": 0.7335222959518433
+        }
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A03",
+        "a3"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A04",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A05",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點了乾麵和一碟滷豆腐，麵條帶著淡淡油香。店裡的說話聲很親切，讓我覺得像是短暫借住在城市的一天。",
+        "hypothesis": "我這次停留時展覽。",
+        "scores": {
+          "entailment": 0.09923657774925232,
+          "neutral": 0.26806581020355225,
+          "contradiction": 0.632697582244873
+        }
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A06",
+        "a3"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A07",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我沿河走到橋邊，看水面映著晚些時候的天色；腳步累了便停下來休息，心裡仍惦記明天要摸到陶土的觸感。",
+        "hypothesis": "我這次停留時展覽。",
+        "scores": {
+          "entailment": 0.10768597573041916,
+          "neutral": 0.48161205649375916,
+          "contradiction": 0.4107019603252411
+        }
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A08",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我吃了一份滷肉飯和燙青菜，結帳一百二十元。晚餐簡單又飽足，回程經過店家門口時，已聞到隔壁烘焙店的香氣。",
+        "hypothesis": "我這次停留時展覽。",
+        "scores": {
+          "entailment": 0.4569183588027954,
+          "neutral": 0.2760156989097595,
+          "contradiction": 0.26706594228744507
+        }
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A09",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q070",
+        "target",
+        "FR15-A10",
+        "a3"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no supported OR branch"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "key": [
+        "Q092",
+        "anchor",
+        "FR16-A05",
+        "a2"
+      ],
+      "gold": "supported",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在暖石湯屋泡了半小時溫泉，肩膀慢慢鬆下來，出來時山風微涼，便坐在木廊休息片刻。",
+        "hypothesis": "我這次停留時泡過湯。",
+        "scores": {
+          "entailment": 0.851575493812561,
+          "neutral": 0.020366374403238297,
+          "contradiction": 0.128058061003685
+        }
+      }
+    },
+    {
+      "key": [
+        "Q092",
+        "anchor",
+        "FR16-A03",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在松影茶屋點一杯熱拿鐵和檸檬磅蛋糕，坐窗邊看霧散開，花了新台幣二百三十元。",
+        "hypothesis": "我這次停留時泡過湯。",
+        "scores": {
+          "entailment": 0.2057420015335083,
+          "neutral": 0.13611988723278046,
+          "contradiction": 0.6581380367279053
+        }
+      }
+    },
+    {
+      "key": [
+        "Q092",
+        "anchor",
+        "FR16-A02",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我沿石階小徑往山腰走，晨霧貼著樹梢，腳步放慢後，才聽見溪水在路旁斷續響起。",
+        "hypothesis": "我這次停留時泡過湯。",
+        "scores": {
+          "entailment": 0.22520746290683746,
+          "neutral": 0.08897752314805984,
+          "contradiction": 0.6858150362968445
+        }
+      }
+    },
+    {
+      "key": [
+        "Q092",
+        "anchor",
+        "FR16-A01",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我從台北車站附近的青瓦旅店出發，背著小包沿街慢走，先熟悉巷口和公車站的位置。",
+        "hypothesis": "我這次停留時泡過湯。",
+        "scores": {
+          "entailment": 0.04933467134833336,
+          "neutral": 0.0748586505651474,
+          "contradiction": 0.8758066892623901
+        }
+      }
+    },
+    {
+      "key": [
+        "Q092",
+        "anchor",
+        "FR16-A04",
+        "a2"
+      ],
+      "gold": "unknown",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    }
+  ],
+  "negative_results": [
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我沒有喝紅茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "朋友點了紅茶，我點了綠茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "咖啡"
+      },
+      "notes": "我在咖啡店點了紅茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點紅茶。",
+        "hypothesis": "我點咖啡。",
+        "scores": {
+          "entailment": 0.019050797447562218,
+          "neutral": 0.005893941968679428,
+          "contradiction": 0.9750552773475647
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我原本想點紅茶，後來改點奶茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "dish",
+        "op": "semantic",
+        "value": "牛肉麵"
+      },
+      "notes": "我吃了肉燥乾麵。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我吃肉燥乾麵。",
+        "hypothesis": "我吃牛肉麵。",
+        "scores": {
+          "entailment": 0.13476303219795227,
+          "neutral": 0.05080230534076691,
+          "contradiction": 0.8144345879554749
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "activity",
+        "op": "semantic",
+        "value": "泡溫泉"
+      },
+      "notes": "我在山路上散步。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我在山路上散步。",
+        "hypothesis": "我這次停留時泡溫泉。",
+        "scores": {
+          "entailment": 0.08556510508060455,
+          "neutral": 0.2774208188056946,
+          "contradiction": 0.6370140910148621
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "activity",
+        "op": "semantic",
+        "value": "看展覽"
+      },
+      "notes": "我從博物館門口走過，沒有進去。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "activity",
+        "op": "semantic",
+        "value": "拜月老"
+      },
+      "notes": "我陪朋友去拜月老。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "咖啡"
+      },
+      "notes": "我喝了水，沒有點飲料。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我在店內看到紅茶的菜單。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "price",
+        "op": "semantic",
+        "value": 70
+      },
+      "notes": "我點了紅茶，店家沒記價格。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "volume",
+        "op": "semantic",
+        "value": "500毫升"
+      },
+      "notes": "我點了一杯冰美式。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "no reliable local entailment"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "咖啡"
+      },
+      "notes": "我走進咖啡館，點了抹茶拿鐵。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點抹茶拿鐵。",
+        "hypothesis": "我點咖啡。",
+        "scores": {
+          "entailment": 0.011028830893337727,
+          "neutral": 0.0042265597730875015,
+          "contradiction": 0.9847446084022522
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我到紅茶店點了冬瓜茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點冬瓜茶。",
+        "hypothesis": "我點紅茶。",
+        "scores": {
+          "entailment": 0.0072526936419308186,
+          "neutral": 0.0038029944989830256,
+          "contradiction": 0.9889442920684814
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "dish",
+        "op": "semantic",
+        "value": "牛肉麵"
+      },
+      "notes": "我在牛肉麵店吃了水餃。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我吃水餃。",
+        "hypothesis": "我吃牛肉麵。",
+        "scores": {
+          "entailment": 0.006255824118852615,
+          "neutral": 0.004682469647377729,
+          "contradiction": 0.989061713218689
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "dish",
+        "op": "semantic",
+        "value": "牛肉麵"
+      },
+      "notes": "我看了牛肉麵的菜單，點了一碗乾麵。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點一碗乾麵。",
+        "hypothesis": "我點牛肉麵。",
+        "scores": {
+          "entailment": 0.024164054542779922,
+          "neutral": 0.07469119131565094,
+          "contradiction": 0.9011447429656982
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我替同事買了紅茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "beneficiary/actor attribution unresolved"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "咖啡"
+      },
+      "notes": "我點了紅茶，朋友喝了咖啡。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我在茶館看到紅茶，最後只買水。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我買水。",
+        "hypothesis": "我買紅茶。",
+        "scores": {
+          "entailment": 0.009200181812047958,
+          "neutral": 0.013666740618646145,
+          "contradiction": 0.97713303565979
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "咖啡"
+      },
+      "notes": "我點了紅茶和蛋糕。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "recorded item not established literally"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "uncalibrated entailment over scoped action or source; not fact proof",
+        "premise": "我點紅茶和蛋糕。",
+        "hypothesis": "我點咖啡。",
+        "scores": {
+          "entailment": 0.006858170963823795,
+          "neutral": 0.004011858720332384,
+          "contradiction": 0.9891300201416016
+        }
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "咖啡"
+      },
+      "notes": "我幫同學買咖啡。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "beneficiary/actor attribution unresolved"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "dish",
+        "op": "semantic",
+        "value": "水餃"
+      },
+      "notes": "我代同事買了水餃。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "beneficiary/actor attribution unresolved"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "drink",
+        "op": "semantic",
+        "value": "紅茶"
+      },
+      "notes": "我買給家人一杯紅茶。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "beneficiary/actor attribution unresolved"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    },
+    {
+      "atom": {
+        "atom": "a",
+        "kind": "condition",
+        "field": "price",
+        "op": "semantic",
+        "value": 70
+      },
+      "notes": "我替客人付了七十元。",
+      "local": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "local",
+        "reason": "beneficiary/actor attribution unresolved"
+      },
+      "hybrid": {
+        "state": "unknown",
+        "quote": "",
+        "field": "notes",
+        "provider": "nli_action_guarded",
+        "reason": "not eligible"
+      }
+    }
+  ]
+}

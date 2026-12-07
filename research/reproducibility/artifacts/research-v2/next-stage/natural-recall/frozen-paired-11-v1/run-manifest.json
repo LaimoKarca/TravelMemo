@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "calls.jsonl": "77a778e0e0e32942115687b7a154524f276a7ab25241d1429dc42c3ec575509b",
+    "LITERATURE.md": "d09a9b39a9ca0b3fb99913d5faaabd480a44c1b4c27e0e2d727a5e70ba9a2bde",
+    "packets.json": "0c836712170352ee4f1f438ea219c0500c1cb0404d87f1ae125a20284fce5fa7",
+    "payloads.json": "8ceb13383b9fec9d87dd86bb110eb1822918264fa9a09d3b9870dbd63c4a1a3f",
+    "preflight.json": "ca38bc4c0fb92eb83d8d3887fb0549aeecbc7aa719045d8ad45d7ff5de810cb7",
+    "PROTOCOL.md": "c1d3aa7afbf3149f6e56324fea2459a2fa4c68229d8181b35540a37e7ec629b9",
+    "REPORT.md": "79be1418a6d25ddba7006346bef9e632f02d19bbf78fe9f92ff63dac198a85f4",
+    "results.json": "3b5027a9840a6a9bb695f79b159532e4aee66395a1701497c9386be6444d3812",
+    "run.py": "bd120041d31873eb42275d262c9d4b4af6b81859802a093d782b749d7fac560b",
+    "seal.py": "6263cafabfbbd96df440a4e16c6ab79160e00d5a20fc70195fa6ef23aaa97ba0",
+    "summary.json": "12f8bb36c432a114b32bf6493fce92749c7825991caf05c221c1f26cacbda299",
+    "unscored.json": "a1934a480d21788377656595122aa49e8f9d2addf01216316c4c5f541a10630a",
+    "usage-summary.json": "1c76fe2a233fd7234296d23cae9592ef69d54714c1b30410ea791624574b503e",
+    "usage.jsonl": "b43c64821b97bbaa1a6e8e0cdb88a5fc55eee3226e74e090d3bdd4e1896d2d12"
+  },
+  "source": "de772f528f91ddf6a859cba14e2b3b8cc8ce87f416071ba230b1fbab5321b68c",
+  "scoring_labels_sha256": "ce8e0098022675e98f99a5c00bb60d8a731973e08336decadf52c97aed9b0990",
+  "status": "no_go_expand_diagnostic",
+  "api_calls": 22,
+  "next_21": "not_run"
+}

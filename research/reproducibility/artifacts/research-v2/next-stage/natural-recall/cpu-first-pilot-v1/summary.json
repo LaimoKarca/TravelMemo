@@ -1,0 +1,18 @@
+{
+  "n": 5,
+  "hits": 1,
+  "wrong": 0,
+  "errors": 0,
+  "index_events": 100,
+  "index_build_ms": 2.0955000072717667,
+  "rank_calls": 3,
+  "rank_ms": [
+    35.39750003255904,
+    28.732100035995245,
+    27.05140016041696
+  ],
+  "gate": "fail",
+  "d2": "not_run",
+  "d3": "not_run",
+  "new_api_calls": 0
+}

@@ -1,0 +1,3426 @@
+[
+  {
+    "query": "Q0001",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 24,
+    "clarified": false,
+    "latency_ms": 5.263800034299493
+  },
+  {
+    "query": "Q0001",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 32,
+    "clarified": false,
+    "latency_ms": 1147.4087000242434
+  },
+  {
+    "query": "Q0001",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 32,
+    "clarified": false,
+    "latency_ms": 20.00150003004819
+  },
+  {
+    "query": "Q0001",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 56.61079997662455
+  },
+  {
+    "query": "Q0002",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 27,
+    "clarified": false,
+    "latency_ms": 4.5693000429309905
+  },
+  {
+    "query": "Q0002",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 33,
+    "clarified": false,
+    "latency_ms": 21.40200004214421
+  },
+  {
+    "query": "Q0002",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 27,
+    "clarified": false,
+    "latency_ms": 24.791400006506592
+  },
+  {
+    "query": "Q0002",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 68.32869997015223
+  },
+  {
+    "query": "Q0003",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 1.909299986436963
+  },
+  {
+    "query": "Q0003",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 19.210099999327213
+  },
+  {
+    "query": "Q0003",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.13209997676313
+  },
+  {
+    "query": "Q0003",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.240499983076006
+  },
+  {
+    "query": "Q0004",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.834899991285056
+  },
+  {
+    "query": "Q0004",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.325099991168827
+  },
+  {
+    "query": "Q0004",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 25.324499991256744
+  },
+  {
+    "query": "Q0004",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 67.0980999711901
+  },
+  {
+    "query": "Q0005",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 2.0337000023573637
+  },
+  {
+    "query": "Q0005",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 16.365600051358342
+  },
+  {
+    "query": "Q0005",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 18.169499991927296
+  },
+  {
+    "query": "Q0005",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 57.5490000192076
+  },
+  {
+    "query": "Q0006",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 15,
+    "clarified": false,
+    "latency_ms": 5.628300015814602
+  },
+  {
+    "query": "Q0006",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 22.33959996374324
+  },
+  {
+    "query": "Q0006",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 28.770799981430173
+  },
+  {
+    "query": "Q0006",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 78.20829999400303
+  },
+  {
+    "query": "Q0007",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 4.697800031863153
+  },
+  {
+    "query": "Q0007",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 19.729499996174127
+  },
+  {
+    "query": "Q0007",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 25.17400000942871
+  },
+  {
+    "query": "Q0007",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 70.93319995328784
+  },
+  {
+    "query": "Q0008",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 18,
+    "clarified": false,
+    "latency_ms": 6.430400011595339
+  },
+  {
+    "query": "Q0008",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 22.15020003495738
+  },
+  {
+    "query": "Q0008",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 16,
+    "clarified": false,
+    "latency_ms": 30.42920003645122
+  },
+  {
+    "query": "Q0008",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 83.60600000014529
+  },
+  {
+    "query": "Q0009",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 3.457199956756085
+  },
+  {
+    "query": "Q0009",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 19.93660000152886
+  },
+  {
+    "query": "Q0009",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 22.19160000095144
+  },
+  {
+    "query": "Q0009",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.30250004166737
+  },
+  {
+    "query": "Q0010",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.750999992713332
+  },
+  {
+    "query": "Q0010",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 18.3674999861978
+  },
+  {
+    "query": "Q0010",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 27.17999997548759
+  },
+  {
+    "query": "Q0010",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 60.718499997165054
+  },
+  {
+    "query": "Q0011",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 1.8807000014930964
+  },
+  {
+    "query": "Q0011",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 25.285699986852705
+  },
+  {
+    "query": "Q0011",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 20.08320001186803
+  },
+  {
+    "query": "Q0011",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.61440003616735
+  },
+  {
+    "query": "Q0012",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 5.055700021330267
+  },
+  {
+    "query": "Q0012",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 22.829399968031794
+  },
+  {
+    "query": "Q0012",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 26.21250000083819
+  },
+  {
+    "query": "Q0012",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 76.87389996135607
+  },
+  {
+    "query": "Q0013",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 15,
+    "clarified": false,
+    "latency_ms": 2.7989999507553875
+  },
+  {
+    "query": "Q0013",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 24,
+    "clarified": false,
+    "latency_ms": 21.03890001308173
+  },
+  {
+    "query": "Q0013",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 19,
+    "clarified": false,
+    "latency_ms": 23.746299964841455
+  },
+  {
+    "query": "Q0013",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 66.80279999272898
+  },
+  {
+    "query": "Q0014",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 2.556899969931692
+  },
+  {
+    "query": "Q0014",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 18.411199969705194
+  },
+  {
+    "query": "Q0014",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 19.38670000527054
+  },
+  {
+    "query": "Q0014",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.68399997334927
+  },
+  {
+    "query": "Q0015",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 4.441700002644211
+  },
+  {
+    "query": "Q0015",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 19.60030000191182
+  },
+  {
+    "query": "Q0015",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 24.137699976563454
+  },
+  {
+    "query": "Q0015",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 66.36669998988509
+  },
+  {
+    "query": "Q0016",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.820099995005876
+  },
+  {
+    "query": "Q0016",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 17.880600003991276
+  },
+  {
+    "query": "Q0016",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 20.240699988789856
+  },
+  {
+    "query": "Q0016",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.80669998098165
+  },
+  {
+    "query": "Q0017",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 1.6803000471554697
+  },
+  {
+    "query": "Q0017",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 18.36440002080053
+  },
+  {
+    "query": "Q0017",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 18.654199957381934
+  },
+  {
+    "query": "Q0017",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.52040001889691
+  },
+  {
+    "query": "Q0018",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 30,
+    "clarified": false,
+    "latency_ms": 4.965200030710548
+  },
+  {
+    "query": "Q0018",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 23,
+    "clarified": false,
+    "latency_ms": 19.822100002784282
+  },
+  {
+    "query": "Q0018",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 29,
+    "clarified": false,
+    "latency_ms": 24.357300018891692
+  },
+  {
+    "query": "Q0018",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 32,
+    "clarified": false,
+    "latency_ms": 69.23500000266358
+  },
+  {
+    "query": "Q0019",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.9530999599955976
+  },
+  {
+    "query": "Q0019",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.244300016202033
+  },
+  {
+    "query": "Q0019",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 21.9617000548169
+  },
+  {
+    "query": "Q0019",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.69239998375997
+  },
+  {
+    "query": "Q0020",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.599800005555153
+  },
+  {
+    "query": "Q0020",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.16300003742799
+  },
+  {
+    "query": "Q0020",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 22.565300052519888
+  },
+  {
+    "query": "Q0020",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 60.44790003215894
+  },
+  {
+    "query": "Q0021",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 19,
+    "clarified": false,
+    "latency_ms": 2.9987000161781907
+  },
+  {
+    "query": "Q0021",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 18.135299964342266
+  },
+  {
+    "query": "Q0021",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 21.485799981746823
+  },
+  {
+    "query": "Q0021",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 56.49089999496937
+  },
+  {
+    "query": "Q0022",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.3597999825142324
+  },
+  {
+    "query": "Q0022",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 19.35550000052899
+  },
+  {
+    "query": "Q0022",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 20.696000021416694
+  },
+  {
+    "query": "Q0022",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 58.13560000387952
+  },
+  {
+    "query": "Q0023",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 3.373399958945811
+  },
+  {
+    "query": "Q0023",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 21.570199984125793
+  },
+  {
+    "query": "Q0023",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 25.13409999664873
+  },
+  {
+    "query": "Q0023",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 66.57480000285432
+  },
+  {
+    "query": "Q0024",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 2.5129999849013984
+  },
+  {
+    "query": "Q0024",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 22.12159999180585
+  },
+  {
+    "query": "Q0024",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 24.967199948150665
+  },
+  {
+    "query": "Q0024",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.69729997823015
+  },
+  {
+    "query": "Q0025",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 3.334500011987984
+  },
+  {
+    "query": "Q0025",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 22.471200034487993
+  },
+  {
+    "query": "Q0025",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 25.491900043562055
+  },
+  {
+    "query": "Q0025",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.28430003486574
+  },
+  {
+    "query": "Q0026",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 3.199300030246377
+  },
+  {
+    "query": "Q0026",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 18.096700019668788
+  },
+  {
+    "query": "Q0026",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 21.81229996494949
+  },
+  {
+    "query": "Q0026",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 58.54880000697449
+  },
+  {
+    "query": "Q0027",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 3.4478000015951693
+  },
+  {
+    "query": "Q0027",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 19,
+    "clarified": false,
+    "latency_ms": 18.030299979727715
+  },
+  {
+    "query": "Q0027",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 21.399299963377416
+  },
+  {
+    "query": "Q0027",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 60.48919999739155
+  },
+  {
+    "query": "Q0028",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.0003000390715897
+  },
+  {
+    "query": "Q0028",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 17.548800038639456
+  },
+  {
+    "query": "Q0028",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.103300048504025
+  },
+  {
+    "query": "Q0028",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.9557000156492
+  },
+  {
+    "query": "Q0029",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.061600040178746
+  },
+  {
+    "query": "Q0029",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 18.007100035902113
+  },
+  {
+    "query": "Q0029",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.36460000090301
+  },
+  {
+    "query": "Q0029",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.92779997782782
+  },
+  {
+    "query": "Q0030",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 2.7172999689355493
+  },
+  {
+    "query": "Q0030",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 18.807000014930964
+  },
+  {
+    "query": "Q0030",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 21.31859998917207
+  },
+  {
+    "query": "Q0030",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 58.84490004973486
+  },
+  {
+    "query": "Q0031",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.599800005555153
+  },
+  {
+    "query": "Q0031",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 17.298699996899813
+  },
+  {
+    "query": "Q0031",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 20.116600033361465
+  },
+  {
+    "query": "Q0031",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 57.41990002570674
+  },
+  {
+    "query": "Q0032",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 27,
+    "clarified": false,
+    "latency_ms": 7.059800031129271
+  },
+  {
+    "query": "Q0032",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 26.91009995760396
+  },
+  {
+    "query": "Q0032",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 21,
+    "clarified": false,
+    "latency_ms": 34.09749997081235
+  },
+  {
+    "query": "Q0032",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 94.61400000145659
+  },
+  {
+    "query": "Q0033",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 3.8920000079087913
+  },
+  {
+    "query": "Q0033",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 18.63269996829331
+  },
+  {
+    "query": "Q0033",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 22.33659999910742
+  },
+  {
+    "query": "Q0033",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 62.29129998246208
+  },
+  {
+    "query": "Q0034",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 2.276600047480315
+  },
+  {
+    "query": "Q0034",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 19.097000011242926
+  },
+  {
+    "query": "Q0034",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 20.14509995933622
+  },
+  {
+    "query": "Q0034",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.977299994789064
+  },
+  {
+    "query": "Q0035",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.3118999670259655
+  },
+  {
+    "query": "Q0035",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 25.860299996566027
+  },
+  {
+    "query": "Q0035",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.318300055805594
+  },
+  {
+    "query": "Q0035",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 52.49590001767501
+  },
+  {
+    "query": "Q0036",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.0071000326424837
+  },
+  {
+    "query": "Q0036",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 15.85460000205785
+  },
+  {
+    "query": "Q0036",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 17.983000027015805
+  },
+  {
+    "query": "Q0036",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 50.898400018922985
+  },
+  {
+    "query": "Q0037",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 4.932299954816699
+  },
+  {
+    "query": "Q0037",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 20.942999981343746
+  },
+  {
+    "query": "Q0037",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 26.881300029344857
+  },
+  {
+    "query": "Q0037",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 70.58239995967597
+  },
+  {
+    "query": "Q0038",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.2977999760769308
+  },
+  {
+    "query": "Q0038",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 18.21039995411411
+  },
+  {
+    "query": "Q0038",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.921199989970773
+  },
+  {
+    "query": "Q0038",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.10409997077659
+  },
+  {
+    "query": "Q0039",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.078799996525049
+  },
+  {
+    "query": "Q0039",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 18.193199997767806
+  },
+  {
+    "query": "Q0039",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.382800023071468
+  },
+  {
+    "query": "Q0039",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.36189997615293
+  },
+  {
+    "query": "Q0040",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.5840000016614795
+  },
+  {
+    "query": "Q0040",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 19.88600002368912
+  },
+  {
+    "query": "Q0040",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 22.851899964734912
+  },
+  {
+    "query": "Q0040",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 58.01520001841709
+  },
+  {
+    "query": "Q0041",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 3.1696000369265676
+  },
+  {
+    "query": "Q0041",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 17.375199997331947
+  },
+  {
+    "query": "Q0041",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.794000010937452
+  },
+  {
+    "query": "Q0041",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 58.90149995684624
+  },
+  {
+    "query": "Q0042",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 28,
+    "clarified": false,
+    "latency_ms": 5.200300016440451
+  },
+  {
+    "query": "Q0042",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 37,
+    "clarified": false,
+    "latency_ms": 23.622300010174513
+  },
+  {
+    "query": "Q0042",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 33,
+    "clarified": false,
+    "latency_ms": 27.37399999750778
+  },
+  {
+    "query": "Q0042",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 74.56510001793504
+  },
+  {
+    "query": "Q0043",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 4.301700042560697
+  },
+  {
+    "query": "Q0043",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 18.966800009366125
+  },
+  {
+    "query": "Q0043",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 24.31010000873357
+  },
+  {
+    "query": "Q0043",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 67.80139997135848
+  },
+  {
+    "query": "Q0044",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 3.820599988102913
+  },
+  {
+    "query": "Q0044",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 20.15110000502318
+  },
+  {
+    "query": "Q0044",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 24.05819995328784
+  },
+  {
+    "query": "Q0044",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.068200019188225
+  },
+  {
+    "query": "Q0045",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 2.7452000067569315
+  },
+  {
+    "query": "Q0045",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 17.760399961844087
+  },
+  {
+    "query": "Q0045",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 19.649400026537478
+  },
+  {
+    "query": "Q0045",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.02390002179891
+  },
+  {
+    "query": "Q0046",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 2.274000027682632
+  },
+  {
+    "query": "Q0046",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 17.233399965334684
+  },
+  {
+    "query": "Q0046",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 20.604000019375235
+  },
+  {
+    "query": "Q0046",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 53.934300027322024
+  },
+  {
+    "query": "Q0047",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.776100009214133
+  },
+  {
+    "query": "Q0047",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 18.23270000750199
+  },
+  {
+    "query": "Q0047",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 20.020299998577684
+  },
+  {
+    "query": "Q0047",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 56.9516999530606
+  },
+  {
+    "query": "Q0048",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 3.785800014156848
+  },
+  {
+    "query": "Q0048",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 20.12480003759265
+  },
+  {
+    "query": "Q0048",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 23.965700005646795
+  },
+  {
+    "query": "Q0048",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.619300024583936
+  },
+  {
+    "query": "Q0049",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 3.359899972565472
+  },
+  {
+    "query": "Q0049",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 20.128200005274266
+  },
+  {
+    "query": "Q0049",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 24.092899984680116
+  },
+  {
+    "query": "Q0049",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.54349997127429
+  },
+  {
+    "query": "Q0050",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 16,
+    "clarified": false,
+    "latency_ms": 15.952799993101507
+  },
+  {
+    "query": "Q0050",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 16,
+    "clarified": false,
+    "latency_ms": 30.487300013191998
+  },
+  {
+    "query": "Q0050",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 16,
+    "clarified": false,
+    "latency_ms": 47.603400016669184
+  },
+  {
+    "query": "Q0050",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 136.33850001497194
+  },
+  {
+    "query": "Q0051",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 2.4842999991960824
+  },
+  {
+    "query": "Q0051",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 16.473299998324364
+  },
+  {
+    "query": "Q0051",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 18.76470004208386
+  },
+  {
+    "query": "Q0051",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.605100023560226
+  },
+  {
+    "query": "Q0052",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 4.146500024944544
+  },
+  {
+    "query": "Q0052",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 18.745899957139045
+  },
+  {
+    "query": "Q0052",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 22.94689998961985
+  },
+  {
+    "query": "Q0052",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 64.1256999806501
+  },
+  {
+    "query": "Q0053",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.554799953941256
+  },
+  {
+    "query": "Q0053",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 19.1556999925524
+  },
+  {
+    "query": "Q0053",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 21.842500020284206
+  },
+  {
+    "query": "Q0053",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 59.73570002242923
+  },
+  {
+    "query": "Q0054",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 4.6722000115551054
+  },
+  {
+    "query": "Q0054",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 20.970300014596432
+  },
+  {
+    "query": "Q0054",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 24.78410000912845
+  },
+  {
+    "query": "Q0054",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 68.94889997784048
+  },
+  {
+    "query": "Q0055",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 2.0647000055760145
+  },
+  {
+    "query": "Q0055",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 17.806300020311028
+  },
+  {
+    "query": "Q0055",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 19.789199985098094
+  },
+  {
+    "query": "Q0055",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 52.52279998967424
+  },
+  {
+    "query": "Q0056",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 1.7859000363387167
+  },
+  {
+    "query": "Q0056",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 18.125300004612654
+  },
+  {
+    "query": "Q0056",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.00040002167225
+  },
+  {
+    "query": "Q0056",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 51.79800000041723
+  },
+  {
+    "query": "Q0057",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 3.8624999579042196
+  },
+  {
+    "query": "Q0057",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 19.091600028332323
+  },
+  {
+    "query": "Q0057",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 23.350700037553906
+  },
+  {
+    "query": "Q0057",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 64.75439999485388
+  },
+  {
+    "query": "Q0058",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 2.817499975208193
+  },
+  {
+    "query": "Q0058",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 19.845400005578995
+  },
+  {
+    "query": "Q0058",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.655199943576008
+  },
+  {
+    "query": "Q0058",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.26079999981448
+  },
+  {
+    "query": "Q0059",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 3.077999979723245
+  },
+  {
+    "query": "Q0059",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 19.63570003863424
+  },
+  {
+    "query": "Q0059",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 22.445500013418496
+  },
+  {
+    "query": "Q0059",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.307999982498586
+  },
+  {
+    "query": "Q0060",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.6526000001467764
+  },
+  {
+    "query": "Q0060",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 17.825499991886318
+  },
+  {
+    "query": "Q0060",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 20.965299976523966
+  },
+  {
+    "query": "Q0060",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.69160003121942
+  },
+  {
+    "query": "Q0061",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 2.5325000169686973
+  },
+  {
+    "query": "Q0061",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 17.418800038285553
+  },
+  {
+    "query": "Q0061",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 19.845400005578995
+  },
+  {
+    "query": "Q0061",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.61329996958375
+  },
+  {
+    "query": "Q0062",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.0475999917834997
+  },
+  {
+    "query": "Q0062",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 16.53919997625053
+  },
+  {
+    "query": "Q0062",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 18.004900019150227
+  },
+  {
+    "query": "Q0062",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 51.21440003858879
+  },
+  {
+    "query": "Q0063",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 18,
+    "clarified": false,
+    "latency_ms": 2.1385999862104654
+  },
+  {
+    "query": "Q0063",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 17.476700013503432
+  },
+  {
+    "query": "Q0063",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 16,
+    "clarified": false,
+    "latency_ms": 19.618900027126074
+  },
+  {
+    "query": "Q0063",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 54.18420000933111
+  },
+  {
+    "query": "Q0064",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 6.623599969316274
+  },
+  {
+    "query": "Q0064",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 23.304399976041168
+  },
+  {
+    "query": "Q0064",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 29.572299972642213
+  },
+  {
+    "query": "Q0064",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 83.7228000164032
+  },
+  {
+    "query": "Q0065",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 4.856900020968169
+  },
+  {
+    "query": "Q0065",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.300000032875687
+  },
+  {
+    "query": "Q0065",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 24.552600050810724
+  },
+  {
+    "query": "Q0065",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 72.17739999759942
+  },
+  {
+    "query": "Q0066",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 1.8691999721340835
+  },
+  {
+    "query": "Q0066",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 18.816999974660575
+  },
+  {
+    "query": "Q0066",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 19.8443999979645
+  },
+  {
+    "query": "Q0066",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 52.78500000713393
+  },
+  {
+    "query": "Q0067",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.4170000106096268
+  },
+  {
+    "query": "Q0067",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 19.442299962975085
+  },
+  {
+    "query": "Q0067",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 22.82880002167076
+  },
+  {
+    "query": "Q0067",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 60.917099996004254
+  },
+  {
+    "query": "Q0068",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 3.460099978838116
+  },
+  {
+    "query": "Q0068",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.771199953742325
+  },
+  {
+    "query": "Q0068",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 23.59460003208369
+  },
+  {
+    "query": "Q0068",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 64.88700001500547
+  },
+  {
+    "query": "Q0069",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 17,
+    "clarified": false,
+    "latency_ms": 2.8112000436522067
+  },
+  {
+    "query": "Q0069",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 17.374000046402216
+  },
+  {
+    "query": "Q0069",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 19.759599992539734
+  },
+  {
+    "query": "Q0069",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 56.110400008037686
+  },
+  {
+    "query": "Q0070",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 2.112400019541383
+  },
+  {
+    "query": "Q0070",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 20.594800007529557
+  },
+  {
+    "query": "Q0070",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 23.57829996617511
+  },
+  {
+    "query": "Q0070",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 64.22180001391098
+  },
+  {
+    "query": "Q0071",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 18,
+    "clarified": false,
+    "latency_ms": 4.328000009991229
+  },
+  {
+    "query": "Q0071",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 16,
+    "clarified": false,
+    "latency_ms": 25.624800007790327
+  },
+  {
+    "query": "Q0071",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 29.868800018448383
+  },
+  {
+    "query": "Q0071",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 74.70530003774911
+  },
+  {
+    "query": "Q0072",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 2.2205000277608633
+  },
+  {
+    "query": "Q0072",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 17.360600002575666
+  },
+  {
+    "query": "Q0072",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 19.027200003620237
+  },
+  {
+    "query": "Q0072",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 51.74069997156039
+  },
+  {
+    "query": "Q0073",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 4.0889999945648015
+  },
+  {
+    "query": "Q0073",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 20.97940002568066
+  },
+  {
+    "query": "Q0073",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 24.234899959992617
+  },
+  {
+    "query": "Q0073",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 66.87959999544546
+  },
+  {
+    "query": "Q0074",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.762499963864684
+  },
+  {
+    "query": "Q0074",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 20.70400002412498
+  },
+  {
+    "query": "Q0074",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 23.412800044752657
+  },
+  {
+    "query": "Q0074",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.72670001210645
+  },
+  {
+    "query": "Q0075",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 2.339600003324449
+  },
+  {
+    "query": "Q0075",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 18.780299986246973
+  },
+  {
+    "query": "Q0075",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 19.64329998008907
+  },
+  {
+    "query": "Q0075",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.23119995975867
+  },
+  {
+    "query": "Q0076",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.2423999616876245
+  },
+  {
+    "query": "Q0076",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 17.386200022883713
+  },
+  {
+    "query": "Q0076",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 18.27250001952052
+  },
+  {
+    "query": "Q0076",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 50.61469995416701
+  },
+  {
+    "query": "Q0077",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 4.0348999900743365
+  },
+  {
+    "query": "Q0077",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 19.78999999118969
+  },
+  {
+    "query": "Q0077",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 12,
+    "clarified": false,
+    "latency_ms": 22.684299969114363
+  },
+  {
+    "query": "Q0077",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 63.12219996470958
+  },
+  {
+    "query": "Q0078",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 2.040299994405359
+  },
+  {
+    "query": "Q0078",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 17.50230003381148
+  },
+  {
+    "query": "Q0078",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 18.76589999301359
+  },
+  {
+    "query": "Q0078",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.23679999168962
+  },
+  {
+    "query": "Q0079",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 4.761399992275983
+  },
+  {
+    "query": "Q0079",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 21.53629995882511
+  },
+  {
+    "query": "Q0079",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 26.891699992120266
+  },
+  {
+    "query": "Q0079",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 72.08640000317246
+  },
+  {
+    "query": "Q0080",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.000100037548691
+  },
+  {
+    "query": "Q0080",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 16.031900013331324
+  },
+  {
+    "query": "Q0080",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 18.071600003167987
+  },
+  {
+    "query": "Q0080",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.34650003351271
+  },
+  {
+    "query": "Q0081",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 3.1940999906510115
+  },
+  {
+    "query": "Q0081",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 20.128500007558614
+  },
+  {
+    "query": "Q0081",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 22.839199984446168
+  },
+  {
+    "query": "Q0081",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.639899991452694
+  },
+  {
+    "query": "Q0082",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.2323000011965632
+  },
+  {
+    "query": "Q0082",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 18.712199991568923
+  },
+  {
+    "query": "Q0082",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.78109997091815
+  },
+  {
+    "query": "Q0082",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 56.56070000259206
+  },
+  {
+    "query": "Q0083",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 19,
+    "clarified": false,
+    "latency_ms": 8.093700045719743
+  },
+  {
+    "query": "Q0083",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 23.879999993368983
+  },
+  {
+    "query": "Q0083",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 10,
+    "clarified": false,
+    "latency_ms": 32.56870002951473
+  },
+  {
+    "query": "Q0083",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 92.10290003102273
+  },
+  {
+    "query": "Q0084",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 3.9967999910004437
+  },
+  {
+    "query": "Q0084",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 20.82989999325946
+  },
+  {
+    "query": "Q0084",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 24.53809999860823
+  },
+  {
+    "query": "Q0084",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 65.52410003496334
+  },
+  {
+    "query": "Q0085",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 3.254300041589886
+  },
+  {
+    "query": "Q0085",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 22.80350000364706
+  },
+  {
+    "query": "Q0085",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 24.208899994846433
+  },
+  {
+    "query": "Q0085",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 67.7064000046812
+  },
+  {
+    "query": "Q0086",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.663100021891296
+  },
+  {
+    "query": "Q0086",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 18.94239999819547
+  },
+  {
+    "query": "Q0086",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 21.2654999922961
+  },
+  {
+    "query": "Q0086",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 56.83870002394542
+  },
+  {
+    "query": "Q0087",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 3.01349995424971
+  },
+  {
+    "query": "Q0087",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 19.33799998369068
+  },
+  {
+    "query": "Q0087",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 22.853299975395203
+  },
+  {
+    "query": "Q0087",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 62.01450002845377
+  },
+  {
+    "query": "Q0088",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 3.0476999818347394
+  },
+  {
+    "query": "Q0088",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 18.738800019491464
+  },
+  {
+    "query": "Q0088",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 22.476800018921494
+  },
+  {
+    "query": "Q0088",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 61.00380001589656
+  },
+  {
+    "query": "Q0089",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.2318000555969775
+  },
+  {
+    "query": "Q0089",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 18.251099972985685
+  },
+  {
+    "query": "Q0089",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 19.79879999998957
+  },
+  {
+    "query": "Q0089",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.06389996642247
+  },
+  {
+    "query": "Q0090",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.544800052419305
+  },
+  {
+    "query": "Q0090",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 18.500300007872283
+  },
+  {
+    "query": "Q0090",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 19.641199964098632
+  },
+  {
+    "query": "Q0090",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 53.2041999977082
+  },
+  {
+    "query": "Q0091",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 13,
+    "clarified": false,
+    "latency_ms": 1.8938000430352986
+  },
+  {
+    "query": "Q0091",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 9,
+    "clarified": false,
+    "latency_ms": 17.093000002205372
+  },
+  {
+    "query": "Q0091",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 18.879199982620776
+  },
+  {
+    "query": "Q0091",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 52.17280000215396
+  },
+  {
+    "query": "Q0092",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 9.40080004511401
+  },
+  {
+    "query": "Q0092",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 25.36810003221035
+  },
+  {
+    "query": "Q0092",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 34.1729000210762
+  },
+  {
+    "query": "Q0092",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 100.56900000199676
+  },
+  {
+    "query": "Q0093",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 6.378500023856759
+  },
+  {
+    "query": "Q0093",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 21.900299994740635
+  },
+  {
+    "query": "Q0093",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 28.801999986171722
+  },
+  {
+    "query": "Q0093",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 78.00839998526499
+  },
+  {
+    "query": "Q0094",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 3.2745999633334577
+  },
+  {
+    "query": "Q0094",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 17.622900020796806
+  },
+  {
+    "query": "Q0094",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.57360002072528
+  },
+  {
+    "query": "Q0094",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.78589999722317
+  },
+  {
+    "query": "Q0095",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 2.5778000126592815
+  },
+  {
+    "query": "Q0095",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 19.508800003677607
+  },
+  {
+    "query": "Q0095",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 21.29530004458502
+  },
+  {
+    "query": "Q0095",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 58.17119998391718
+  },
+  {
+    "query": "Q0096",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 2.3222999880090356
+  },
+  {
+    "query": "Q0096",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 21,
+    "clarified": false,
+    "latency_ms": 17.694299982395023
+  },
+  {
+    "query": "Q0096",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 15,
+    "clarified": false,
+    "latency_ms": 19.73220001673326
+  },
+  {
+    "query": "Q0096",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.671799986157566
+  },
+  {
+    "query": "Q0097",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.999599964823574
+  },
+  {
+    "query": "Q0097",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 17.549999989569187
+  },
+  {
+    "query": "Q0097",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.24889999302104
+  },
+  {
+    "query": "Q0097",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.84929999895394
+  },
+  {
+    "query": "Q0098",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 2.120100019965321
+  },
+  {
+    "query": "Q0098",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 16.85169996926561
+  },
+  {
+    "query": "Q0098",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 18.747199967037886
+  },
+  {
+    "query": "Q0098",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 50.37310003535822
+  },
+  {
+    "query": "Q0099",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 15,
+    "clarified": false,
+    "latency_ms": 4.526000004261732
+  },
+  {
+    "query": "Q0099",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 19.688699976541102
+  },
+  {
+    "query": "Q0099",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 15,
+    "clarified": false,
+    "latency_ms": 24.061599979177117
+  },
+  {
+    "query": "Q0099",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 69.858499977272
+  },
+  {
+    "query": "Q0100",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 2.534799976274371
+  },
+  {
+    "query": "Q0100",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 16.75670000258833
+  },
+  {
+    "query": "Q0100",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 19.371700007468462
+  },
+  {
+    "query": "Q0100",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.57339999359101
+  },
+  {
+    "query": "Q0101",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 11,
+    "clarified": false,
+    "latency_ms": 4.0274999919347465
+  },
+  {
+    "query": "Q0101",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 20.27120004640892
+  },
+  {
+    "query": "Q0101",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 8,
+    "clarified": false,
+    "latency_ms": 23.557099979370832
+  },
+  {
+    "query": "Q0101",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 61.81809998815879
+  },
+  {
+    "query": "Q0102",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 2.4330999585799873
+  },
+  {
+    "query": "Q0102",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 17.43539999006316
+  },
+  {
+    "query": "Q0102",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 20.522599981632084
+  },
+  {
+    "query": "Q0102",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.846699989866465
+  },
+  {
+    "query": "Q0103",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 2.0185000030323863
+  },
+  {
+    "query": "Q0103",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 6,
+    "clarified": false,
+    "latency_ms": 17.311800038442016
+  },
+  {
+    "query": "Q0103",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 7,
+    "clarified": false,
+    "latency_ms": 20.393699989654124
+  },
+  {
+    "query": "Q0103",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.337100009433925
+  },
+  {
+    "query": "Q0104",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 2.6014000177383423
+  },
+  {
+    "query": "Q0104",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 17.11559999966994
+  },
+  {
+    "query": "Q0104",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 3,
+    "clarified": false,
+    "latency_ms": 19.90390004357323
+  },
+  {
+    "query": "Q0104",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 54.7437000204809
+  },
+  {
+    "query": "Q0105",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 3.272300004027784
+  },
+  {
+    "query": "Q0105",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 18.132299999706447
+  },
+  {
+    "query": "Q0105",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 22.95760001288727
+  },
+  {
+    "query": "Q0105",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 60.49260002328083
+  },
+  {
+    "query": "Q0106",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 5,
+    "clarified": false,
+    "latency_ms": 2.328100032173097
+  },
+  {
+    "query": "Q0106",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 19.737399998120964
+  },
+  {
+    "query": "Q0106",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 4,
+    "clarified": false,
+    "latency_ms": 20.058299996890128
+  },
+  {
+    "query": "Q0106",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 55.74099998921156
+  },
+  {
+    "query": "Q0107",
+    "query_type": "relational_after",
+    "method": "bm25",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 3.3878000103868544
+  },
+  {
+    "query": "Q0107",
+    "query_type": "relational_after",
+    "method": "e5",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 18.016599991824478
+  },
+  {
+    "query": "Q0107",
+    "query_type": "relational_after",
+    "method": "rrf",
+    "rank": 2,
+    "clarified": false,
+    "latency_ms": 20.93479997711256
+  },
+  {
+    "query": "Q0107",
+    "query_type": "relational_after",
+    "method": "next",
+    "rank": 1,
+    "clarified": false,
+    "latency_ms": 59.835099964402616
+  }
+]

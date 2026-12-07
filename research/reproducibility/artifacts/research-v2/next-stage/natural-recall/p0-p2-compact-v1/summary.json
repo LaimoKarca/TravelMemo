@@ -1,0 +1,31 @@
+{
+  "historical_rows": 103,
+  "compatible_rows": 103,
+  "structural_coverage_rows": 56,
+  "semantic_reviewed_rows": 22,
+  "paired11": {
+    "B": {
+      "n": 11,
+      "answer_n": 7,
+      "main_answer_correct": 7,
+      "evidence_pass": 7,
+      "decision_pass": 9,
+      "sts_pass": 6,
+      "sts_fail": 4,
+      "sts_unknown": 1,
+      "legacy_event_hits": 5
+    },
+    "F": {
+      "n": 11,
+      "answer_n": 7,
+      "main_answer_correct": 5,
+      "evidence_pass": 6,
+      "decision_pass": 6,
+      "sts_pass": 6,
+      "sts_fail": 5,
+      "sts_unknown": 0,
+      "legacy_event_hits": 4
+    }
+  },
+  "new_api_calls": 0
+}

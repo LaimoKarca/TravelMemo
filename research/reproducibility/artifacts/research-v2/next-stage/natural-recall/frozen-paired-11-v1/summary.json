@@ -1,0 +1,40 @@
+{
+  "methods": {
+    "B": {
+      "n": 11,
+      "answer_n": 7,
+      "hits": 5,
+      "legacy_wrong": 4,
+      "nonanswer_safe_stop": 2,
+      "statuses": {
+        "supported_proposal": 9,
+        "insufficient_evidence": 1,
+        "needs_clarification": 1
+      }
+    },
+    "F": {
+      "n": 11,
+      "answer_n": 7,
+      "hits": 4,
+      "legacy_wrong": 1,
+      "nonanswer_safe_stop": 4,
+      "statuses": {
+        "supported_proposal": 5,
+        "needs_clarification": 6
+      }
+    }
+  },
+  "usage": {
+    "ceiling_usd": "0.50",
+    "committed_usd": "0.01534606",
+    "measured_usd": "0.01534606",
+    "pending_usd": "0E-8",
+    "requests": 22,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 78689,
+    "output_tokens": 7872,
+    "halt_reason": null
+  },
+  "gate": "semantic_review_required",
+  "next_21": "not_run"
+}

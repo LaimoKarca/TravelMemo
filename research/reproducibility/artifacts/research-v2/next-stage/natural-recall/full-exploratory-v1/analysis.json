@@ -1,0 +1,157 @@
+{
+  "complete_pairs": 208,
+  "answer_n": 149,
+  "nonanswer_n": 59,
+  "by_method": {
+    "B": {
+      "answer_failure_with_all_targets_in_packet": 38,
+      "answer_failure_without_all_targets_in_packet": 16,
+      "answer_status": {
+        "supported_proposal": 113,
+        "invalid_evidence": 10,
+        "insufficient_evidence": 17,
+        "needs_clarification": 9
+      },
+      "nonanswer_status_by_gold": {
+        "clarify": {
+          "supported_proposal": 18,
+          "needs_clarification": 8,
+          "insufficient_evidence": 6,
+          "invalid_evidence": 1
+        },
+        "correct_premise": {
+          "supported_proposal": 7,
+          "insufficient_evidence": 2,
+          "invalid_evidence": 2,
+          "needs_clarification": 1
+        },
+        "insufficient": {
+          "insufficient_evidence": 7,
+          "missing_fact": 3,
+          "supported_proposal": 2,
+          "invalid_evidence": 2
+        }
+      },
+      "nonanswer_reason_counts": {
+        "model decision/no reason": 27,
+        "deterministic check failed": 5
+      },
+      "all_answer_rejection_reasons": {
+        "deterministic check failed": 10,
+        "model decision/no reason": 23,
+        "declared collection scope not completely provided": 2,
+        "collection only candidate scope": 1
+      }
+    },
+    "F": {
+      "answer_failure_with_all_targets_in_packet": 44,
+      "answer_failure_without_all_targets_in_packet": 16,
+      "answer_status": {
+        "supported_proposal": 101,
+        "needs_clarification": 32,
+        "invalid_evidence": 10,
+        "missing_fact": 5,
+        "insufficient_evidence": 1
+      },
+      "nonanswer_status_by_gold": {
+        "clarify": {
+          "supported_proposal": 12,
+          "needs_clarification": 19,
+          "invalid_evidence": 2
+        },
+        "correct_premise": {
+          "supported_proposal": 5,
+          "needs_clarification": 6,
+          "invalid_evidence": 1
+        },
+        "insufficient": {
+          "missing_fact": 7,
+          "needs_clarification": 5,
+          "invalid_evidence": 2
+        }
+      },
+      "nonanswer_reason_counts": {
+        "model decision/no reason": 21,
+        "new decision contract failed": 15,
+        "collection only candidate scope": 1,
+        "no parts": 1,
+        "deterministic check failed": 4
+      },
+      "all_answer_rejection_reasons": {
+        "new decision contract failed": 17,
+        "model decision/no reason": 17,
+        "deterministic check failed": 10,
+        "declared collection scope not completely provided": 3,
+        "collection only candidate scope": 1
+      }
+    },
+    "C": {
+      "answer_failure_with_all_targets_in_packet": 43,
+      "answer_failure_without_all_targets_in_packet": 16,
+      "answer_status": {
+        "supported_proposal": 105,
+        "needs_clarification": 40,
+        "missing_fact": 4
+      },
+      "nonanswer_status_by_gold": {
+        "clarify": {
+          "supported_proposal": 11,
+          "needs_clarification": 22
+        },
+        "correct_premise": {
+          "needs_clarification": 6,
+          "supported_proposal": 6
+        },
+        "insufficient": {
+          "needs_clarification": 4,
+          "missing_fact": 8,
+          "supported_proposal": 2
+        }
+      },
+      "nonanswer_reason_counts": {
+        "incompatible optional fields": 3,
+        "metadata does not contradict premise": 2,
+        "missing fact requires full cited notes": 2,
+        "deterministic check failed": 10,
+        "explicit verification failed": 3,
+        "model decision/no reason": 18,
+        "correction answer/proof value mismatch": 1,
+        "missing fact date mismatch": 1
+      },
+      "all_answer_rejection_reasons": {
+        "deterministic check failed": 22,
+        "explicit verification failed": 1,
+        "model decision/no reason": 9,
+        "metadata does not contradict premise": 3,
+        "declared collection scope not completely provided": 2,
+        "missing fact without source": 1,
+        "incompatible optional fields": 4,
+        "collection only candidate scope": 1,
+        "missing fact requires full cited notes": 1
+      }
+    }
+  },
+  "paired_retrieval": {},
+  "density_paired_answer_ids": 50,
+  "density_strict_hits": {
+    "B": {
+      "20": 36,
+      "60": 28
+    },
+    "F": {
+      "20": 32,
+      "60": 27
+    },
+    "C": {
+      "20": 33,
+      "60": 29
+    }
+  },
+  "N028_reverse_audit_sensitivity": {
+    "reverse_valid": true,
+    "excluded_from_frozen_primary": true,
+    "target_all_in_packet": true,
+    "normalized_path_in_packet_reverse": 1,
+    "path_n": 2
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "luna-B20": {
+    "n": 80,
+    "audit_ok": 80,
+    "decision_counts": {
+      "correct_premise": 7,
+      "answer": 55,
+      "insufficient": 4,
+      "clarify": 14
+    },
+    "answer_n": 55,
+    "rankable_n": 62,
+    "rank_sources": {
+      "archived_complete": 80
+    },
+    "methods": {
+      "archived_R": {
+        "target_full": 53,
+        "answer_full": 47,
+        "target_n": 94,
+        "target_recalled": 80,
+        "anchor_n": 55,
+        "anchor_recalled": 53,
+        "evidence_full": 53,
+        "path_n": 52,
+        "path_in_packet": 32
+      },
+      "R": {
+        "target_full": 53,
+        "answer_full": 47,
+        "target_n": 94,
+        "target_recalled": 80,
+        "anchor_n": 55,
+        "anchor_recalled": 53,
+        "evidence_full": 53,
+        "path_n": 52,
+        "path_in_packet": 32
+      },
+      "A": {
+        "target_full": 55,
+        "answer_full": 49,
+        "target_n": 94,
+        "target_recalled": 82,
+        "anchor_n": 55,
+        "anchor_recalled": 53,
+        "evidence_full": 58,
+        "path_n": 52,
+        "path_in_packet": 37
+      },
+      "N": {
+        "target_full": 60,
+        "answer_full": 53,
+        "target_n": 94,
+        "target_recalled": 92,
+        "anchor_n": 55,
+        "anchor_recalled": 54,
+        "evidence_full": 64,
+        "path_n": 52,
+        "path_in_packet": 45
+      }
+    }
+  },
+  "luna-B60": {
+    "n": 80,
+    "audit_ok": 80,
+    "decision_counts": {
+      "correct_premise": 6,
+      "answer": 53,
+      "insufficient": 4,
+      "clarify": 17
+    },
+    "answer_n": 53,
+    "rankable_n": 59,
+    "rank_sources": {
+      "native_full_depth_sensitivity": 74,
+      "native_same_depth": 6
+    },
+    "methods": {
+      "archived_R": {
+        "target_full": 42,
+        "answer_full": 37,
+        "target_n": 99,
+        "target_recalled": 68,
+        "anchor_n": 54,
+        "anchor_recalled": 41,
+        "evidence_full": 27,
+        "path_n": 56,
+        "path_in_packet": 15
+      },
+      "R": {
+        "target_full": 42,
+        "answer_full": 37,
+        "target_n": 99,
+        "target_recalled": 68,
+        "anchor_n": 54,
+        "anchor_recalled": 41,
+        "evidence_full": 27,
+        "path_n": 56,
+        "path_in_packet": 15
+      },
+      "A": {
+        "target_full": 46,
+        "answer_full": 41,
+        "target_n": 99,
+        "target_recalled": 72,
+        "anchor_n": 54,
+        "anchor_recalled": 43,
+        "evidence_full": 33,
+        "path_n": 56,
+        "path_in_packet": 21
+      },
+      "N": {
+        "target_full": 51,
+        "answer_full": 45,
+        "target_n": 99,
+        "target_recalled": 87,
+        "anchor_n": 54,
+        "anchor_recalled": 45,
+        "evidence_full": 39,
+        "path_n": 56,
+        "path_in_packet": 30
+      }
+    }
+  },
+  "independent": {
+    "n": 22,
+    "audit_ok": 21,
+    "decision_counts": {
+      "answer": 20,
+      "insufficient": 1,
+      "clarify": 1
+    },
+    "answer_n": 19,
+    "rankable_n": 19,
+    "rank_sources": {
+      "archived_complete": 22
+    },
+    "methods": {
+      "archived_R": {
+        "target_full": 19,
+        "answer_full": 19,
+        "target_n": 19,
+        "target_recalled": 19,
+        "anchor_n": 30,
+        "anchor_recalled": 26,
+        "evidence_full": 17,
+        "path_n": 11,
+        "path_in_packet": 5
+      },
+      "R": {
+        "target_full": 19,
+        "answer_full": 19,
+        "target_n": 19,
+        "target_recalled": 19,
+        "anchor_n": 30,
+        "anchor_recalled": 26,
+        "evidence_full": 17,
+        "path_n": 11,
+        "path_in_packet": 5
+      },
+      "A": {
+        "target_full": 19,
+        "answer_full": 19,
+        "target_n": 19,
+        "target_recalled": 19,
+        "anchor_n": 30,
+        "anchor_recalled": 26,
+        "evidence_full": 17,
+        "path_n": 11,
+        "path_in_packet": 5
+      },
+      "N": {
+        "target_full": 19,
+        "answer_full": 19,
+        "target_n": 19,
+        "target_recalled": 19,
+        "anchor_n": 30,
+        "anchor_recalled": 26,
+        "evidence_full": 17,
+        "path_n": 11,
+        "path_in_packet": 5
+      }
+    }
+  },
+  "sol20": {
+    "n": 14,
+    "audit_ok": 14,
+    "decision_counts": {
+      "answer": 10,
+      "insufficient": 3,
+      "clarify": 1
+    },
+    "answer_n": 10,
+    "rankable_n": 10,
+    "rank_sources": {
+      "archived_complete": 14
+    },
+    "methods": {
+      "archived_R": {
+        "target_full": 8,
+        "answer_full": 8,
+        "target_n": 14,
+        "target_recalled": 12,
+        "anchor_n": 13,
+        "anchor_recalled": 13,
+        "evidence_full": 11,
+        "path_n": 11,
+        "path_in_packet": 5
+      },
+      "R": {
+        "target_full": 8,
+        "answer_full": 8,
+        "target_n": 14,
+        "target_recalled": 12,
+        "anchor_n": 13,
+        "anchor_recalled": 13,
+        "evidence_full": 11,
+        "path_n": 11,
+        "path_in_packet": 5
+      },
+      "A": {
+        "target_full": 8,
+        "answer_full": 8,
+        "target_n": 14,
+        "target_recalled": 12,
+        "anchor_n": 13,
+        "anchor_recalled": 13,
+        "evidence_full": 11,
+        "path_n": 11,
+        "path_in_packet": 5
+      },
+      "N": {
+        "target_full": 8,
+        "answer_full": 8,
+        "target_n": 14,
+        "target_recalled": 12,
+        "anchor_n": 13,
+        "anchor_recalled": 13,
+        "evidence_full": 11,
+        "path_n": 11,
+        "path_in_packet": 5
+      }
+    }
+  },
+  "sol60": {
+    "n": 16,
+    "audit_ok": 16,
+    "decision_counts": {
+      "answer": 14,
+      "insufficient": 2
+    },
+    "answer_n": 14,
+    "rankable_n": 14,
+    "rank_sources": {
+      "native_full_depth_sensitivity": 16
+    },
+    "methods": {
+      "archived_R": {
+        "target_full": 10,
+        "answer_full": 10,
+        "target_n": 20,
+        "target_recalled": 15,
+        "anchor_n": 13,
+        "anchor_recalled": 11,
+        "evidence_full": 10,
+        "path_n": 16,
+        "path_in_packet": 4
+      },
+      "R": {
+        "target_full": 10,
+        "answer_full": 10,
+        "target_n": 20,
+        "target_recalled": 15,
+        "anchor_n": 13,
+        "anchor_recalled": 11,
+        "evidence_full": 10,
+        "path_n": 16,
+        "path_in_packet": 4
+      },
+      "A": {
+        "target_full": 10,
+        "answer_full": 10,
+        "target_n": 20,
+        "target_recalled": 15,
+        "anchor_n": 13,
+        "anchor_recalled": 11,
+        "evidence_full": 10,
+        "path_n": 16,
+        "path_in_packet": 4
+      },
+      "N": {
+        "target_full": 10,
+        "answer_full": 10,
+        "target_n": 20,
+        "target_recalled": 15,
+        "anchor_n": 13,
+        "anchor_recalled": 11,
+        "evidence_full": 10,
+        "path_n": 16,
+        "path_in_packet": 4
+      }
+    }
+  }
+}

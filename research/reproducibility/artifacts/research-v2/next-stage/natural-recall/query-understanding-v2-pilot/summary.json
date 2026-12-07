@@ -1,0 +1,124 @@
+{
+  "20": {
+    "Q0": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 7,
+        "needs_clarification": 9,
+        "insufficient_evidence": 5
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 7,
+      "unsupported_answer_proxy": 0
+    },
+    "Q1": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 8,
+        "needs_clarification": 5,
+        "insufficient_evidence": 8
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 6,
+      "unsupported_answer_proxy": 0
+    },
+    "Q2": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 17,
+        "insufficient_evidence": 1,
+        "needs_clarification": 3
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 2,
+      "unsupported_answer_proxy": 0
+    },
+    "Q3": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 16,
+        "needs_clarification": 3,
+        "insufficient_evidence": 2
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 4,
+      "unsupported_answer_proxy": 0
+    },
+    "Q4": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 18,
+        "needs_clarification": 3
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 0,
+      "unsupported_answer_proxy": 0
+    }
+  },
+  "60": {
+    "Q0": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 7,
+        "needs_clarification": 9,
+        "insufficient_evidence": 5
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 5,
+      "unsupported_answer_proxy": 0
+    },
+    "Q1": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 8,
+        "needs_clarification": 5,
+        "insufficient_evidence": 8
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 4,
+      "unsupported_answer_proxy": 0
+    },
+    "Q2": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 17,
+        "insufficient_evidence": 1,
+        "needs_clarification": 3
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 1,
+      "unsupported_answer_proxy": 0
+    },
+    "Q3": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 16,
+        "needs_clarification": 3,
+        "insufficient_evidence": 2
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 2,
+      "unsupported_answer_proxy": 0
+    },
+    "Q4": {
+      "n": 21,
+      "targets": 11,
+      "statuses": {
+        "unsupported": 18,
+        "needs_clarification": 3
+      },
+      "target_set_hit": 0,
+      "candidate_hit": 0,
+      "unsupported_answer_proxy": 0
+    }
+  }
+}

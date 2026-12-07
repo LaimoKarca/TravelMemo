@@ -1,0 +1,13 @@
+{
+  "input": "e8b9714c853388d0e3d0f319e07ab96126961152b43f6fa1c53b2cc2e7f4e5a1",
+  "implementation": "a22f3b4f3eb50dccb97a10624d2702e0f2ada5ad8bdf0e3b0255fbae58035688",
+  "model_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "settings": {
+    "model": "intfloat/multilingual-e5-small",
+    "top_k": 50,
+    "rrf_k": 60,
+    "relation_weight": 0.5,
+    "ranking_cutoff": 50,
+    "anchor_top_k": 5
+  }
+}

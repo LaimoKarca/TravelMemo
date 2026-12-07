@@ -1,0 +1,278 @@
+{
+  "R000": {
+    "key": "sol60/DEV006-C4",
+    "method": "BC"
+  },
+  "R001": {
+    "key": "sol60/DEV006-C4",
+    "method": "B"
+  },
+  "R002": {
+    "key": "sol60/DEV006-C4",
+    "method": "BCF"
+  },
+  "R010": {
+    "key": "luna-B60/Q033",
+    "method": "BC"
+  },
+  "R011": {
+    "key": "luna-B60/Q033",
+    "method": "BCF"
+  },
+  "R012": {
+    "key": "luna-B60/Q033",
+    "method": "B"
+  },
+  "R020": {
+    "key": "sol60/DEV006-C1",
+    "method": "BC"
+  },
+  "R021": {
+    "key": "sol60/DEV006-C1",
+    "method": "B"
+  },
+  "R022": {
+    "key": "sol60/DEV006-C1",
+    "method": "BCF"
+  },
+  "R030": {
+    "key": "luna-B20/Q008",
+    "method": "BCF"
+  },
+  "R031": {
+    "key": "luna-B20/Q008",
+    "method": "B"
+  },
+  "R032": {
+    "key": "luna-B20/Q008",
+    "method": "BC"
+  },
+  "R040": {
+    "key": "luna-B20/Q082",
+    "method": "BCF"
+  },
+  "R041": {
+    "key": "luna-B20/Q082",
+    "method": "B"
+  },
+  "R042": {
+    "key": "luna-B20/Q082",
+    "method": "BC"
+  },
+  "R050": {
+    "key": "luna-B60/Q091",
+    "method": "B"
+  },
+  "R051": {
+    "key": "luna-B60/Q091",
+    "method": "BC"
+  },
+  "R052": {
+    "key": "luna-B60/Q091",
+    "method": "BCF"
+  },
+  "R060": {
+    "key": "luna-B60/Q085",
+    "method": "BCF"
+  },
+  "R061": {
+    "key": "luna-B60/Q085",
+    "method": "BC"
+  },
+  "R062": {
+    "key": "luna-B60/Q085",
+    "method": "B"
+  },
+  "R070": {
+    "key": "luna-B60/Q098",
+    "method": "B"
+  },
+  "R071": {
+    "key": "luna-B60/Q098",
+    "method": "BC"
+  },
+  "R072": {
+    "key": "luna-B60/Q098",
+    "method": "BCF"
+  },
+  "R080": {
+    "key": "luna-B20/Q033",
+    "method": "B"
+  },
+  "R081": {
+    "key": "luna-B20/Q033",
+    "method": "BC"
+  },
+  "R082": {
+    "key": "luna-B20/Q033",
+    "method": "BCF"
+  },
+  "R090": {
+    "key": "luna-B60/Q021",
+    "method": "BCF"
+  },
+  "R091": {
+    "key": "luna-B60/Q021",
+    "method": "B"
+  },
+  "R092": {
+    "key": "luna-B60/Q021",
+    "method": "BC"
+  },
+  "R100": {
+    "key": "luna-B20/Q095",
+    "method": "BC"
+  },
+  "R101": {
+    "key": "luna-B20/Q095",
+    "method": "B"
+  },
+  "R102": {
+    "key": "luna-B20/Q095",
+    "method": "BCF"
+  },
+  "R110": {
+    "key": "luna-B20/Q031",
+    "method": "B"
+  },
+  "R111": {
+    "key": "luna-B20/Q031",
+    "method": "BCF"
+  },
+  "R112": {
+    "key": "luna-B20/Q031",
+    "method": "BC"
+  },
+  "R120": {
+    "key": "luna-B60/Q064",
+    "method": "B"
+  },
+  "R121": {
+    "key": "luna-B60/Q064",
+    "method": "BCF"
+  },
+  "R122": {
+    "key": "luna-B60/Q064",
+    "method": "BC"
+  },
+  "R130": {
+    "key": "luna-B20/Q011",
+    "method": "B"
+  },
+  "R131": {
+    "key": "luna-B20/Q011",
+    "method": "BC"
+  },
+  "R132": {
+    "key": "luna-B20/Q011",
+    "method": "BCF"
+  },
+  "R140": {
+    "key": "luna-B20/Q048",
+    "method": "BC"
+  },
+  "R141": {
+    "key": "luna-B20/Q048",
+    "method": "BCF"
+  },
+  "R142": {
+    "key": "luna-B20/Q048",
+    "method": "B"
+  },
+  "R150": {
+    "key": "luna-B60/Q048",
+    "method": "BC"
+  },
+  "R151": {
+    "key": "luna-B60/Q048",
+    "method": "BCF"
+  },
+  "R152": {
+    "key": "luna-B60/Q048",
+    "method": "B"
+  },
+  "R160": {
+    "key": "luna-B20/Q014",
+    "method": "B"
+  },
+  "R161": {
+    "key": "luna-B20/Q014",
+    "method": "BCF"
+  },
+  "R162": {
+    "key": "luna-B20/Q014",
+    "method": "BC"
+  },
+  "R170": {
+    "key": "independent/N025",
+    "method": "BC"
+  },
+  "R171": {
+    "key": "independent/N025",
+    "method": "B"
+  },
+  "R172": {
+    "key": "independent/N025",
+    "method": "BCF"
+  },
+  "R180": {
+    "key": "luna-B60/Q044",
+    "method": "B"
+  },
+  "R181": {
+    "key": "luna-B60/Q044",
+    "method": "BC"
+  },
+  "R182": {
+    "key": "luna-B60/Q044",
+    "method": "BCF"
+  },
+  "R190": {
+    "key": "sol60/DEV003-C1",
+    "method": "B"
+  },
+  "R191": {
+    "key": "sol60/DEV003-C1",
+    "method": "BC"
+  },
+  "R192": {
+    "key": "sol60/DEV003-C1",
+    "method": "BCF"
+  },
+  "R200": {
+    "key": "sol60/DEV004-C1",
+    "method": "BC"
+  },
+  "R201": {
+    "key": "sol60/DEV004-C1",
+    "method": "B"
+  },
+  "R202": {
+    "key": "sol60/DEV004-C1",
+    "method": "BCF"
+  },
+  "R210": {
+    "key": "luna-B60/Q047",
+    "method": "BC"
+  },
+  "R211": {
+    "key": "luna-B60/Q047",
+    "method": "B"
+  },
+  "R212": {
+    "key": "luna-B60/Q047",
+    "method": "BCF"
+  },
+  "R220": {
+    "key": "luna-B20/Q093",
+    "method": "BCF"
+  },
+  "R221": {
+    "key": "luna-B20/Q093",
+    "method": "B"
+  },
+  "R222": {
+    "key": "luna-B20/Q093",
+    "method": "BC"
+  }
+}

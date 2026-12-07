@@ -1,0 +1,13 @@
+{
+  "source": "c0554009f4ae35f620b18758cdba89bfe709dc237840200d46a868796afc97bf",
+  "jobs": "bc144b83f431b40de4a15bfadde100e804642f66f8396d503cf83a4fa5e7971b",
+  "mapping": "986f60c946496c3b3ef7eef6885758dfed91b00f3bbba0d453738c27dd629bbf",
+  "runner": "f98d67274b503370df7123d07b41ffeb9ea415ff96d1da14354698334df468c3",
+  "budget": "5",
+  "model": "gpt-6-luna",
+  "prompts": [
+    "33fda1376b0bf937dde4a41cf7c60840fcf90e361ab522a2fc26cc7904aac35e",
+    "34f64aede49b7fd3f683892830cde6b4409824b184bc047fe31a072015dd43d9"
+  ],
+  "max_requests": 624
+}

@@ -1,0 +1,4323 @@
+{
+  "density": 20,
+  "edges": [
+    {
+      "from_id": "PX01-A01",
+      "to_id": "PX01-A02"
+    },
+    {
+      "from_id": "PX01-A02",
+      "to_id": "PX01-A03"
+    },
+    {
+      "from_id": "PX01-A03",
+      "to_id": "PX01-A04"
+    },
+    {
+      "from_id": "PX01-A04",
+      "to_id": "PX01-A05"
+    },
+    {
+      "from_id": "PX01-A05",
+      "to_id": "PX01-A06"
+    },
+    {
+      "from_id": "PX01-A06",
+      "to_id": "PX01-A07"
+    },
+    {
+      "from_id": "PX01-A07",
+      "to_id": "PX01-A08"
+    },
+    {
+      "from_id": "PX01-A08",
+      "to_id": "PX01-A09"
+    },
+    {
+      "from_id": "PX01-A09",
+      "to_id": "PX01-A10"
+    },
+    {
+      "from_id": "PX01-B01",
+      "to_id": "PX01-B02"
+    },
+    {
+      "from_id": "PX01-B02",
+      "to_id": "PX01-B03"
+    },
+    {
+      "from_id": "PX01-B03",
+      "to_id": "PX01-B04"
+    },
+    {
+      "from_id": "PX01-B04",
+      "to_id": "PX01-B05"
+    },
+    {
+      "from_id": "PX01-B05",
+      "to_id": "PX01-B06"
+    },
+    {
+      "from_id": "PX01-B06",
+      "to_id": "PX01-B07"
+    },
+    {
+      "from_id": "PX01-B07",
+      "to_id": "PX01-B08"
+    },
+    {
+      "from_id": "PX01-B08",
+      "to_id": "PX01-B09"
+    },
+    {
+      "from_id": "PX01-B09",
+      "to_id": "PX01-B10"
+    },
+    {
+      "from_id": "PX02-A01",
+      "to_id": "PX02-A02"
+    },
+    {
+      "from_id": "PX02-A02",
+      "to_id": "PX02-A03"
+    },
+    {
+      "from_id": "PX02-A03",
+      "to_id": "PX02-A04"
+    },
+    {
+      "from_id": "PX02-A04",
+      "to_id": "PX02-A05"
+    },
+    {
+      "from_id": "PX02-A05",
+      "to_id": "PX02-A06"
+    },
+    {
+      "from_id": "PX02-A06",
+      "to_id": "PX02-A07"
+    },
+    {
+      "from_id": "PX02-A07",
+      "to_id": "PX02-A08"
+    },
+    {
+      "from_id": "PX02-A08",
+      "to_id": "PX02-A09"
+    },
+    {
+      "from_id": "PX02-A09",
+      "to_id": "PX02-A10"
+    },
+    {
+      "from_id": "PX02-B01",
+      "to_id": "PX02-B02"
+    },
+    {
+      "from_id": "PX02-B02",
+      "to_id": "PX02-B03"
+    },
+    {
+      "from_id": "PX02-B03",
+      "to_id": "PX02-B04"
+    },
+    {
+      "from_id": "PX02-B04",
+      "to_id": "PX02-B05"
+    },
+    {
+      "from_id": "PX02-B05",
+      "to_id": "PX02-B06"
+    },
+    {
+      "from_id": "PX02-B06",
+      "to_id": "PX02-B07"
+    },
+    {
+      "from_id": "PX02-B07",
+      "to_id": "PX02-B08"
+    },
+    {
+      "from_id": "PX02-B08",
+      "to_id": "PX02-B09"
+    },
+    {
+      "from_id": "PX02-B09",
+      "to_id": "PX02-B10"
+    },
+    {
+      "from_id": "PX03-A01",
+      "to_id": "PX03-A02"
+    },
+    {
+      "from_id": "PX03-A02",
+      "to_id": "PX03-A03"
+    },
+    {
+      "from_id": "PX03-A03",
+      "to_id": "PX03-A04"
+    },
+    {
+      "from_id": "PX03-A04",
+      "to_id": "PX03-A05"
+    },
+    {
+      "from_id": "PX03-A05",
+      "to_id": "PX03-A06"
+    },
+    {
+      "from_id": "PX03-A06",
+      "to_id": "PX03-A07"
+    },
+    {
+      "from_id": "PX03-A07",
+      "to_id": "PX03-A08"
+    },
+    {
+      "from_id": "PX03-A08",
+      "to_id": "PX03-A09"
+    },
+    {
+      "from_id": "PX03-A09",
+      "to_id": "PX03-A10"
+    },
+    {
+      "from_id": "PX03-B01",
+      "to_id": "PX03-B02"
+    },
+    {
+      "from_id": "PX03-B02",
+      "to_id": "PX03-B03"
+    },
+    {
+      "from_id": "PX03-B03",
+      "to_id": "PX03-B04"
+    },
+    {
+      "from_id": "PX03-B04",
+      "to_id": "PX03-B05"
+    },
+    {
+      "from_id": "PX03-B05",
+      "to_id": "PX03-B06"
+    },
+    {
+      "from_id": "PX03-B06",
+      "to_id": "PX03-B07"
+    },
+    {
+      "from_id": "PX03-B07",
+      "to_id": "PX03-B08"
+    },
+    {
+      "from_id": "PX03-B08",
+      "to_id": "PX03-B09"
+    },
+    {
+      "from_id": "PX03-B09",
+      "to_id": "PX03-B10"
+    },
+    {
+      "from_id": "PX04-A01",
+      "to_id": "PX04-A02"
+    },
+    {
+      "from_id": "PX04-A02",
+      "to_id": "PX04-A03"
+    },
+    {
+      "from_id": "PX04-A03",
+      "to_id": "PX04-A04"
+    },
+    {
+      "from_id": "PX04-A04",
+      "to_id": "PX04-A05"
+    },
+    {
+      "from_id": "PX04-A05",
+      "to_id": "PX04-A06"
+    },
+    {
+      "from_id": "PX04-A06",
+      "to_id": "PX04-A07"
+    },
+    {
+      "from_id": "PX04-A07",
+      "to_id": "PX04-A08"
+    },
+    {
+      "from_id": "PX04-A08",
+      "to_id": "PX04-A09"
+    },
+    {
+      "from_id": "PX04-A09",
+      "to_id": "PX04-A10"
+    },
+    {
+      "from_id": "PX04-B01",
+      "to_id": "PX04-B02"
+    },
+    {
+      "from_id": "PX04-B02",
+      "to_id": "PX04-B03"
+    },
+    {
+      "from_id": "PX04-B03",
+      "to_id": "PX04-B04"
+    },
+    {
+      "from_id": "PX04-B04",
+      "to_id": "PX04-B05"
+    },
+    {
+      "from_id": "PX04-B05",
+      "to_id": "PX04-B06"
+    },
+    {
+      "from_id": "PX04-B06",
+      "to_id": "PX04-B07"
+    },
+    {
+      "from_id": "PX04-B07",
+      "to_id": "PX04-B08"
+    },
+    {
+      "from_id": "PX04-B08",
+      "to_id": "PX04-B09"
+    },
+    {
+      "from_id": "PX04-B09",
+      "to_id": "PX04-B10"
+    },
+    {
+      "from_id": "PX05-A01",
+      "to_id": "PX05-A02"
+    },
+    {
+      "from_id": "PX05-A02",
+      "to_id": "PX05-A03"
+    },
+    {
+      "from_id": "PX05-A03",
+      "to_id": "PX05-A04"
+    },
+    {
+      "from_id": "PX05-A04",
+      "to_id": "PX05-A05"
+    },
+    {
+      "from_id": "PX05-A05",
+      "to_id": "PX05-A06"
+    },
+    {
+      "from_id": "PX05-A06",
+      "to_id": "PX05-A07"
+    },
+    {
+      "from_id": "PX05-A07",
+      "to_id": "PX05-A08"
+    },
+    {
+      "from_id": "PX05-A08",
+      "to_id": "PX05-A09"
+    },
+    {
+      "from_id": "PX05-A09",
+      "to_id": "PX05-A10"
+    },
+    {
+      "from_id": "PX05-B01",
+      "to_id": "PX05-B02"
+    },
+    {
+      "from_id": "PX05-B02",
+      "to_id": "PX05-B03"
+    },
+    {
+      "from_id": "PX05-B03",
+      "to_id": "PX05-B04"
+    },
+    {
+      "from_id": "PX05-B04",
+      "to_id": "PX05-B05"
+    },
+    {
+      "from_id": "PX05-B05",
+      "to_id": "PX05-B06"
+    },
+    {
+      "from_id": "PX05-B06",
+      "to_id": "PX05-B07"
+    },
+    {
+      "from_id": "PX05-B07",
+      "to_id": "PX05-B08"
+    },
+    {
+      "from_id": "PX05-B08",
+      "to_id": "PX05-B09"
+    },
+    {
+      "from_id": "PX05-B09",
+      "to_id": "PX05-B10"
+    },
+    {
+      "from_id": "PX06-A01",
+      "to_id": "PX06-A02"
+    },
+    {
+      "from_id": "PX06-A02",
+      "to_id": "PX06-A03"
+    },
+    {
+      "from_id": "PX06-A03",
+      "to_id": "PX06-A04"
+    },
+    {
+      "from_id": "PX06-A04",
+      "to_id": "PX06-A05"
+    },
+    {
+      "from_id": "PX06-A05",
+      "to_id": "PX06-A06"
+    },
+    {
+      "from_id": "PX06-A06",
+      "to_id": "PX06-A07"
+    },
+    {
+      "from_id": "PX06-A07",
+      "to_id": "PX06-A08"
+    },
+    {
+      "from_id": "PX06-A08",
+      "to_id": "PX06-A09"
+    },
+    {
+      "from_id": "PX06-A09",
+      "to_id": "PX06-A10"
+    },
+    {
+      "from_id": "PX06-B01",
+      "to_id": "PX06-B02"
+    },
+    {
+      "from_id": "PX06-B02",
+      "to_id": "PX06-B03"
+    },
+    {
+      "from_id": "PX06-B03",
+      "to_id": "PX06-B04"
+    },
+    {
+      "from_id": "PX06-B04",
+      "to_id": "PX06-B05"
+    },
+    {
+      "from_id": "PX06-B05",
+      "to_id": "PX06-B06"
+    },
+    {
+      "from_id": "PX06-B06",
+      "to_id": "PX06-B07"
+    },
+    {
+      "from_id": "PX06-B07",
+      "to_id": "PX06-B08"
+    },
+    {
+      "from_id": "PX06-B08",
+      "to_id": "PX06-B09"
+    },
+    {
+      "from_id": "PX06-B09",
+      "to_id": "PX06-B10"
+    },
+    {
+      "from_id": "PX07-A01",
+      "to_id": "PX07-A02"
+    },
+    {
+      "from_id": "PX07-A02",
+      "to_id": "PX07-A03"
+    },
+    {
+      "from_id": "PX07-A03",
+      "to_id": "PX07-A04"
+    },
+    {
+      "from_id": "PX07-A04",
+      "to_id": "PX07-A05"
+    },
+    {
+      "from_id": "PX07-A05",
+      "to_id": "PX07-A06"
+    },
+    {
+      "from_id": "PX07-A06",
+      "to_id": "PX07-A07"
+    },
+    {
+      "from_id": "PX07-A07",
+      "to_id": "PX07-A08"
+    },
+    {
+      "from_id": "PX07-A08",
+      "to_id": "PX07-A09"
+    },
+    {
+      "from_id": "PX07-A09",
+      "to_id": "PX07-A10"
+    },
+    {
+      "from_id": "PX07-B01",
+      "to_id": "PX07-B02"
+    },
+    {
+      "from_id": "PX07-B02",
+      "to_id": "PX07-B03"
+    },
+    {
+      "from_id": "PX07-B03",
+      "to_id": "PX07-B04"
+    },
+    {
+      "from_id": "PX07-B04",
+      "to_id": "PX07-B05"
+    },
+    {
+      "from_id": "PX07-B05",
+      "to_id": "PX07-B06"
+    },
+    {
+      "from_id": "PX07-B06",
+      "to_id": "PX07-B07"
+    },
+    {
+      "from_id": "PX07-B07",
+      "to_id": "PX07-B08"
+    },
+    {
+      "from_id": "PX07-B08",
+      "to_id": "PX07-B09"
+    },
+    {
+      "from_id": "PX07-B09",
+      "to_id": "PX07-B10"
+    },
+    {
+      "from_id": "PX08-A01",
+      "to_id": "PX08-A02"
+    },
+    {
+      "from_id": "PX08-A02",
+      "to_id": "PX08-A03"
+    },
+    {
+      "from_id": "PX08-A03",
+      "to_id": "PX08-A04"
+    },
+    {
+      "from_id": "PX08-A04",
+      "to_id": "PX08-A05"
+    },
+    {
+      "from_id": "PX08-A05",
+      "to_id": "PX08-A06"
+    },
+    {
+      "from_id": "PX08-A06",
+      "to_id": "PX08-A07"
+    },
+    {
+      "from_id": "PX08-A07",
+      "to_id": "PX08-A08"
+    },
+    {
+      "from_id": "PX08-A08",
+      "to_id": "PX08-A09"
+    },
+    {
+      "from_id": "PX08-A09",
+      "to_id": "PX08-A10"
+    },
+    {
+      "from_id": "PX08-B01",
+      "to_id": "PX08-B02"
+    },
+    {
+      "from_id": "PX08-B02",
+      "to_id": "PX08-B03"
+    },
+    {
+      "from_id": "PX08-B03",
+      "to_id": "PX08-B04"
+    },
+    {
+      "from_id": "PX08-B04",
+      "to_id": "PX08-B05"
+    },
+    {
+      "from_id": "PX08-B05",
+      "to_id": "PX08-B06"
+    },
+    {
+      "from_id": "PX08-B06",
+      "to_id": "PX08-B07"
+    },
+    {
+      "from_id": "PX08-B07",
+      "to_id": "PX08-B08"
+    },
+    {
+      "from_id": "PX08-B08",
+      "to_id": "PX08-B09"
+    },
+    {
+      "from_id": "PX08-B09",
+      "to_id": "PX08-B10"
+    },
+    {
+      "from_id": "PX09-A01",
+      "to_id": "PX09-A02"
+    },
+    {
+      "from_id": "PX09-A02",
+      "to_id": "PX09-A03"
+    },
+    {
+      "from_id": "PX09-A03",
+      "to_id": "PX09-A04"
+    },
+    {
+      "from_id": "PX09-A04",
+      "to_id": "PX09-A05"
+    },
+    {
+      "from_id": "PX09-A05",
+      "to_id": "PX09-A06"
+    },
+    {
+      "from_id": "PX09-A06",
+      "to_id": "PX09-A07"
+    },
+    {
+      "from_id": "PX09-A07",
+      "to_id": "PX09-A08"
+    },
+    {
+      "from_id": "PX09-A08",
+      "to_id": "PX09-A09"
+    },
+    {
+      "from_id": "PX09-A09",
+      "to_id": "PX09-A10"
+    },
+    {
+      "from_id": "PX09-B01",
+      "to_id": "PX09-B02"
+    },
+    {
+      "from_id": "PX09-B02",
+      "to_id": "PX09-B03"
+    },
+    {
+      "from_id": "PX09-B03",
+      "to_id": "PX09-B04"
+    },
+    {
+      "from_id": "PX09-B04",
+      "to_id": "PX09-B05"
+    },
+    {
+      "from_id": "PX09-B05",
+      "to_id": "PX09-B06"
+    },
+    {
+      "from_id": "PX09-B06",
+      "to_id": "PX09-B07"
+    },
+    {
+      "from_id": "PX09-B07",
+      "to_id": "PX09-B08"
+    },
+    {
+      "from_id": "PX09-B08",
+      "to_id": "PX09-B09"
+    },
+    {
+      "from_id": "PX09-B09",
+      "to_id": "PX09-B10"
+    },
+    {
+      "from_id": "PX10-A01",
+      "to_id": "PX10-A02"
+    },
+    {
+      "from_id": "PX10-A02",
+      "to_id": "PX10-A03"
+    },
+    {
+      "from_id": "PX10-A03",
+      "to_id": "PX10-A04"
+    },
+    {
+      "from_id": "PX10-A04",
+      "to_id": "PX10-A05"
+    },
+    {
+      "from_id": "PX10-A05",
+      "to_id": "PX10-A06"
+    },
+    {
+      "from_id": "PX10-A06",
+      "to_id": "PX10-A07"
+    },
+    {
+      "from_id": "PX10-A07",
+      "to_id": "PX10-A08"
+    },
+    {
+      "from_id": "PX10-A08",
+      "to_id": "PX10-A09"
+    },
+    {
+      "from_id": "PX10-A09",
+      "to_id": "PX10-A10"
+    },
+    {
+      "from_id": "PX10-B01",
+      "to_id": "PX10-B02"
+    },
+    {
+      "from_id": "PX10-B02",
+      "to_id": "PX10-B03"
+    },
+    {
+      "from_id": "PX10-B03",
+      "to_id": "PX10-B04"
+    },
+    {
+      "from_id": "PX10-B04",
+      "to_id": "PX10-B05"
+    },
+    {
+      "from_id": "PX10-B05",
+      "to_id": "PX10-B06"
+    },
+    {
+      "from_id": "PX10-B06",
+      "to_id": "PX10-B07"
+    },
+    {
+      "from_id": "PX10-B07",
+      "to_id": "PX10-B08"
+    },
+    {
+      "from_id": "PX10-B08",
+      "to_id": "PX10-B09"
+    },
+    {
+      "from_id": "PX10-B09",
+      "to_id": "PX10-B10"
+    }
+  ],
+  "events": [
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "基隆市",
+      "date": "2025-04-19",
+      "id": "PX01-A01",
+      "notes": "從北站出來，站在屋簷下把雨衣塞到背包最上層。車上喝剩的豆漿還溫著，我在站前喝完才走。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A01",
+      "place_name": "基隆車站",
+      "position": 0,
+      "time": "08:42",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "港邊廣場",
+      "city": "基隆市",
+      "date": "2025-04-19",
+      "id": "PX01-A02",
+      "notes": "靠欄杆看一艘拖船慢慢掉頭，船都轉過去了，水上的白紋還在。風從港口吹過來，我把外套拉鍊拉到下巴。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A02",
+      "place_name": "基隆海洋廣場",
+      "position": 1,
+      "time": "08:56",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "旅客服務設施",
+      "city": "基隆市",
+      "date": "2025-04-19",
+      "id": "PX01-A03",
+      "notes": "沿東岸走到旅客中心外面。有兩個人拖著行李箱在找入口，我往旁邊讓了一步，才注意到隔著玻璃也能看見港對面的山。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A03",
+      "place_name": "基隆港東岸旅客中心",
+      "position": 2,
+      "time": "09:21",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "寺廟",
+      "city": "基隆市",
+      "date": "2025-04-19",
+      "id": "PX01-A04",
+      "notes": "進去拜了一下。廟門口有人在擦供桌，我靠邊站，等他提著水桶過去，才走近看門楣上的雕刻。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A04",
+      "place_name": "奠濟宮",
+      "position": 3,
+      "time": "10:04",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆廟口"
+      ],
+      "category": "小吃街",
+      "city": "基隆市",
+      "date": "2025-04-19",
+      "id": "PX01-A05",
+      "notes": "挑了有空位的攤子吃鼎邊趖。原本想加辣，先喝了一口湯就作罷。吃到碗底才撈到一小塊泡軟的魷魚。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A05",
+      "place_name": "基隆廟口夜市",
+      "position": 4,
+      "time": "11:12",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新北市汐止區",
+      "date": "2025-04-19",
+      "id": "PX01-A06",
+      "notes": "午飯後走回基隆車站搭區間車。在汐止出站時有點飄雨，先留在屋簷下把地圖上的中正路和眼前的路口對上。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A06",
+      "place_name": "汐止車站",
+      "position": 5,
+      "time": "12:46",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "汐止中正老街"
+      ],
+      "category": "老街",
+      "city": "新北市汐止區",
+      "date": "2025-04-19",
+      "id": "PX01-A07",
+      "notes": "在中正路買了一個十二元的紅豆餅。紙袋底一下就透出熱氣，我一路換手，走到下一個路口才咬第一口。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A07",
+      "place_name": "汐止老街",
+      "position": 6,
+      "time": "13:03",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "寺廟",
+      "city": "新北市汐止區",
+      "date": "2025-04-19",
+      "id": "PX01-A08",
+      "notes": "雨突然變密，在廟口站了幾分鐘。香客把傘收好靠在柱邊，我也照著做，進門看了一會兒神龕兩側的燈。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A08",
+      "place_name": "汐止濟德宮",
+      "position": 7,
+      "time": "13:27",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "汐止星光橋"
+      ],
+      "category": "人行橋",
+      "city": "新北市汐止區",
+      "date": "2025-04-19",
+      "id": "PX01-A09",
+      "notes": "雨停後走上橋，在橋中央看一排腳踏車沿著河堤騎過。下橋後又在河邊坐了一會兒，等褲腳被風吹乾才起身。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A09",
+      "place_name": "星光橋",
+      "position": 8,
+      "time": "14:22",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新北市汐止區",
+      "date": "2025-04-19",
+      "id": "PX01-A10",
+      "notes": "從河邊走到汐科搭車。刷卡前把皺掉的紅豆餅紙袋丟了，口袋裡還有一張早上在基隆買豆漿的收據。",
+      "owner_id": "PX01",
+      "place_id": "PX01-A10",
+      "place_name": "汐科車站",
+      "position": 9,
+      "time": "15:06",
+      "trip_id": "PX01-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新北市汐止區",
+      "date": "2025-11-23",
+      "id": "PX01-B01",
+      "notes": "一出站就聞到附近煎蘿蔔糕的味道。上回站在屋簷下看了半天地圖，今天循著記得的轉角直接走到中正路。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B01",
+      "place_name": "汐止車站",
+      "position": 0,
+      "time": "09:11",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "汐止中正老街"
+      ],
+      "category": "老街",
+      "city": "新北市汐止區",
+      "date": "2025-11-23",
+      "id": "PX01-B02",
+      "notes": "吃煎蘿蔔糕配熱米漿，一共七十元。蘿蔔糕一面煎得比另一面脆，我邊吃邊看老闆把下一批切成一樣大的方塊。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B02",
+      "place_name": "汐止老街",
+      "position": 1,
+      "time": "09:29",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "寺廟",
+      "city": "新北市汐止區",
+      "date": "2025-11-23",
+      "id": "PX01-B03",
+      "notes": "搭計程車上山，從殿前沿石階慢慢往上走。階角堆著一點紅葉，有人蹲下來拍，我繞開那一階。下去前在平台喝了半瓶水。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B03",
+      "place_name": "汐止拱北殿",
+      "position": 2,
+      "time": "10:35",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新北市汐止區",
+      "date": "2025-11-23",
+      "id": "PX01-B04",
+      "notes": "下山後到汐科搭往基隆的區間車。候車時把拱北殿那張拍歪的階梯照片轉正，畫面邊上還留著一片紅葉。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B04",
+      "place_name": "汐科車站",
+      "position": 3,
+      "time": "11:58",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化場館",
+      "city": "基隆市",
+      "date": "2025-11-23",
+      "id": "PX01-B05",
+      "notes": "到基隆後轉公車，在會館前下來。先在門口看了一下周邊的方向，走到靠港的一側，才發現彩色屋隔著一小段水就看得到。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B05",
+      "place_name": "基隆市原住民文化會館",
+      "position": 4,
+      "time": "13:16",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "正濱彩色屋"
+      ],
+      "category": "漁港景點",
+      "city": "基隆市",
+      "date": "2025-11-23",
+      "id": "PX01-B06",
+      "notes": "在岸邊等靠碼頭的小船停穩再拍。水面沒有完全靜下來，照片裡幾棟房子的倒影還是歪歪的。走之前買了一杯五十五元的熱紅茶。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B06",
+      "place_name": "正濱漁港彩色屋",
+      "position": 5,
+      "time": "13:49",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "阿根納造船廠"
+      ],
+      "category": "產業遺址",
+      "city": "基隆市",
+      "date": "2025-11-23",
+      "id": "PX01-B07",
+      "notes": "隔著圍欄看混凝土柱和缺掉的屋頂。下午的光剛好斜進去，一格亮、一格暗。站了一陣才發現手裡的紅茶已經冷了。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B07",
+      "place_name": "阿根納造船廠遺構",
+      "position": 6,
+      "time": "14:32",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "港邊廣場",
+      "city": "基隆市",
+      "date": "2025-11-23",
+      "id": "PX01-B08",
+      "notes": "搭車回市區，走到四月看拖船的那段欄杆。這次坐到對岸的燈陸續亮起，才把手機收好，往廟口方向走。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B08",
+      "place_name": "基隆海洋廣場",
+      "position": 7,
+      "time": "16:10",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆城隍廟"
+      ],
+      "category": "寺廟",
+      "city": "基隆市",
+      "date": "2025-11-23",
+      "id": "PX01-B09",
+      "notes": "經過忠一路時進去拜拜。門外都是車聲，跨過門檻後還聽得見，只是偶爾會被擲筊落地的聲音蓋過去。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B09",
+      "place_name": "基隆護國城隍廟",
+      "position": 8,
+      "time": "16:54",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆廟口"
+      ],
+      "category": "小吃街",
+      "city": "基隆市",
+      "date": "2025-11-23",
+      "id": "PX01-B10",
+      "notes": "晚餐吃天婦羅和一碗油飯。天婦羅邊緣還燙，沾醬時滴了一點在桌上。吃完沿愛四路慢慢走出去，這時整排燈籠都亮了。",
+      "owner_id": "PX01",
+      "place_id": "PX01-B10",
+      "place_name": "基隆廟口夜市",
+      "position": 9,
+      "time": "17:35",
+      "trip_id": "PX01-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新竹市",
+      "date": "2025-06-14",
+      "id": "PX02-A01",
+      "notes": "出站先拍站房。第一張切到屋頂，退到站前廣場邊緣才拍進整面。走往公園前買了一瓶二十五元的水。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A01",
+      "place_name": "新竹車站",
+      "position": 0,
+      "time": "08:50",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園",
+      "city": "新竹市",
+      "date": "2025-06-14",
+      "id": "PX02-A02",
+      "notes": "在麗池邊坐了約十分鐘。靠水的長椅已經曬得發燙，換到樹底下，才把動物園的開放時間翻出來看。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A02",
+      "place_name": "新竹公園",
+      "position": 1,
+      "time": "09:08",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新竹動物園"
+      ],
+      "category": "動物園",
+      "city": "新竹市",
+      "date": "2025-06-14",
+      "id": "PX02-A03",
+      "notes": "在河馬區站得最久。起初只看見水面上露著眼睛，過一會兒，牠連耳朵也沉下去了。票根夾在本子的第一頁。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A03",
+      "place_name": "新竹市立動物園",
+      "position": 2,
+      "time": "09:35",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新竹城隍廟"
+      ],
+      "category": "寺廟",
+      "city": "新竹市",
+      "date": "2025-06-14",
+      "id": "PX02-A04",
+      "notes": "先進廟拜拜，再回廟埕看入口的牌匾。這時外面的攤位已開始排隊，端湯的人會從隊伍旁邊過，我就靠柱子站。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A04",
+      "place_name": "新竹都城隍廟",
+      "position": 3,
+      "time": "11:00",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "傳統市場",
+      "city": "新竹市",
+      "date": "2025-06-14",
+      "id": "PX02-A05",
+      "notes": "在市場裡吃一碗乾米粉和一碗貢丸湯。米粉拌了油蔥，底下還有幾根豆芽。兩碗一起九十元，吃完才發現午餐比原先估的快了半小時。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A05",
+      "place_name": "新竹中央市場",
+      "position": 4,
+      "time": "11:34",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新竹縣竹北市",
+      "date": "2025-06-14",
+      "id": "PX02-A06",
+      "notes": "從新竹車站搭區間車過來。出站後在站前重新查了一次往文化局的公車，等車時把市場買的米粉金額補進本子。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A06",
+      "place_name": "竹北車站",
+      "position": 5,
+      "time": "12:52",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "圖書館",
+      "city": "新竹縣竹北市",
+      "date": "2025-06-14",
+      "id": "PX02-A07",
+      "notes": "進去避開正午的熱氣，翻了本介紹新竹縣聚落的書。水圳旁的老屋照片看了兩遍，順手抄下「六張犁」，留待下次找。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A07",
+      "place_name": "新竹縣政府文化局圖書館",
+      "position": 6,
+      "time": "13:23",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新瓦屋"
+      ],
+      "category": "文化園區",
+      "city": "新竹縣竹北市",
+      "date": "2025-06-14",
+      "id": "PX02-A08",
+      "notes": "沿著紅磚屋走了一圈，從院子看兩側房舍的屋脊。買了一杯冰茶，坐在樹下喝完。杯子外的水珠滴到膝蓋上，才發現自己坐了快二十分鐘。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A08",
+      "place_name": "新瓦屋客家文化保存區",
+      "position": 7,
+      "time": "14:35",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "竹北水圳森林公園"
+      ],
+      "category": "公園",
+      "city": "新竹縣竹北市",
+      "date": "2025-06-14",
+      "id": "PX02-A09",
+      "notes": "沿水圳走到第二處可以跨水的地方才折返。一路最涼的是樹冠交疊的那一小段，在那裡站著補完最後一口水。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A09",
+      "place_name": "水圳森林公園",
+      "position": 8,
+      "time": "15:47",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新竹高鐵站"
+      ],
+      "category": "高鐵車站",
+      "city": "新竹縣竹北市",
+      "date": "2025-06-14",
+      "id": "PX02-A10",
+      "notes": "到站後離車次還有二十多分鐘，買了一個四十五元的飯糰帶上車。候車時翻本子，今天寫得最長的兩筆都在室外。",
+      "owner_id": "PX02",
+      "place_id": "PX02-A10",
+      "place_name": "高鐵新竹站",
+      "position": 9,
+      "time": "16:38",
+      "trip_id": "PX02-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新竹縣竹北市",
+      "date": "2026-02-07",
+      "id": "PX02-B01",
+      "notes": "從六家車站出來，先把圍巾繞緊。原先在地圖上畫的是大路，現場看有巷子可走，就沿著住宅區慢慢往六張犁去。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B01",
+      "place_name": "六家車站",
+      "position": 0,
+      "time": "09:04",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "六張犁林家古厝",
+        "六家古厝群"
+      ],
+      "category": "歷史聚落",
+      "city": "新竹縣竹北市",
+      "date": "2026-02-07",
+      "id": "PX02-B02",
+      "notes": "在古厝外沿巷子看幾處門樓。同一條巷子裡，有的門框露著紅磚，有的抹過灰，我分開拍了兩張，回去比較時才不會記混。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B02",
+      "place_name": "竹北六張犁林家古厝群",
+      "position": 1,
+      "time": "09:22",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新瓦屋"
+      ],
+      "category": "文化園區",
+      "city": "新竹縣竹北市",
+      "date": "2026-02-07",
+      "id": "PX02-B03",
+      "notes": "六月那次一路找樹蔭，這回特地挑有太陽的院角站。沿著紅磚牆再走一次，終於把上次照片裡只拍到一半的轉角補進畫面。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B03",
+      "place_name": "新瓦屋客家文化保存區",
+      "position": 2,
+      "time": "10:06",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "竹北水圳森林公園"
+      ],
+      "category": "公園",
+      "city": "新竹縣竹北市",
+      "date": "2026-02-07",
+      "id": "PX02-B04",
+      "notes": "走過上次折返的位置，多走了約五分鐘。這段風大，我只停了一下，把相機靠在欄杆上，拍了一張水渠往前延伸的照片。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B04",
+      "place_name": "水圳森林公園",
+      "position": 3,
+      "time": "11:18",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "竹北大遠百"
+      ],
+      "category": "百貨公司",
+      "city": "新竹縣竹北市",
+      "date": "2026-02-07",
+      "id": "PX02-B05",
+      "notes": "在美食街吃一百五十元的雞肉便當，配菜是高麗菜和滷豆腐。吃完坐了一下，等手暖回來才把下午要走的路畫進本子。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B05",
+      "place_name": "遠東百貨竹北店",
+      "position": 4,
+      "time": "12:13",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "新竹市",
+      "date": "2026-02-07",
+      "id": "PX02-B06",
+      "notes": "回竹北車站搭區間車到市區。出站時又看了一眼上次拍的站房，今天前面多了幾排等車的人，索性把相機留在包裡。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B06",
+      "place_name": "新竹車站",
+      "position": 5,
+      "time": "13:47",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新竹護城河"
+      ],
+      "category": "親水公園",
+      "city": "新竹市",
+      "date": "2026-02-07",
+      "id": "PX02-B07",
+      "notes": "沿河走到東門城附近，在有日照的一側坐了幾分鐘。欄杆背光的地方摸起來很冷，有人把外帶咖啡擱在上頭，騰出手拍水面。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B07",
+      "place_name": "新竹市護城河親水公園",
+      "position": 6,
+      "time": "14:05",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "古蹟",
+      "city": "新竹市",
+      "date": "2026-02-07",
+      "id": "PX02-B08",
+      "notes": "在市府門前看了州廳的正立面。先從正面看拱窗，再沿人行道移到側邊，這才看清入口往裡退了多深。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B08",
+      "place_name": "新竹州廳",
+      "position": 7,
+      "time": "14:34",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新竹城隍廟"
+      ],
+      "category": "寺廟",
+      "city": "新竹市",
+      "date": "2026-02-07",
+      "id": "PX02-B09",
+      "notes": "回廟裡拜過後，在廟埕買一個三十五元的肉圓。用竹籤戳開時，內餡的熱氣連著醬香一起冒出來，吃到最後才發現紙碗底還躺著一小塊筍。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B09",
+      "place_name": "新竹都城隍廟",
+      "position": 8,
+      "time": "15:03",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新竹東門市場"
+      ],
+      "category": "市場",
+      "city": "新竹市",
+      "date": "2026-02-07",
+      "id": "PX02-B10",
+      "notes": "到市場時有些店才剛拉開鐵門。繞了一圈，在已開門的小店吃番茄雞肉咖哩，一百八十元。坐的位置正對通道，吃完擦嘴時，來吃飯的人已比進門時多了。",
+      "owner_id": "PX02",
+      "place_id": "PX02-B10",
+      "place_name": "東門市場",
+      "position": 9,
+      "time": "16:18",
+      "trip_id": "PX02-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "苗栗縣苗栗市",
+      "date": "2025-03-16",
+      "id": "PX03-A01",
+      "notes": "出站還有點冷，順手把空的便當袋折進包裡。本來想留著裝午餐，後來倒是拿來墊木鴨的紙盒。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A01",
+      "place_name": "苗栗車站",
+      "position": 0,
+      "time": "08:31",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "傳統市場",
+      "city": "苗栗縣苗栗市",
+      "date": "2025-03-16",
+      "id": "PX03-A02",
+      "notes": "坐在攤邊吃五十元的湯粄條。芹菜末切得細，湯喝到底還聞得到香味。隔壁阿姨提著一把蔥，坐下來就跟老闆要了平常那一碗。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A02",
+      "place_name": "南苗市場",
+      "position": 1,
+      "time": "08:57",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園",
+      "city": "苗栗縣苗栗市",
+      "date": "2025-03-16",
+      "id": "PX03-A03",
+      "notes": "飯後往山上走，坡比我想的長。路旁一段石椅沾著露水，用手摸了才知道，索性站著把水喝完，順便歇歇腿。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A03",
+      "place_name": "貓裏山公園",
+      "position": 2,
+      "time": "09:46",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "鐵道古蹟",
+      "city": "苗栗縣苗栗市",
+      "date": "2025-03-16",
+      "id": "PX03-A04",
+      "notes": "走進舊鐵道隧道，鞋踩在路面上的聲音忽然變清楚了。快出洞口才聽到外面的鳥叫，回頭看時，剛才走過的地方還亮著一段一段的燈。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A04",
+      "place_name": "功維敘隧道",
+      "position": 3,
+      "time": "10:14",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "苗栗縣三義鄉",
+      "date": "2025-03-16",
+      "id": "PX03-A05",
+      "notes": "回苗栗車站搭區間車，到三義下車時陽光正好。站前停了一下，把早上穿的厚外套折好，塞到背包最底下。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A05",
+      "place_name": "三義車站",
+      "position": 4,
+      "time": "11:52",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐館",
+      "city": "苗栗縣三義鄉",
+      "date": "2025-03-16",
+      "id": "PX03-A06",
+      "notes": "午飯吃乾粄條，另外叫了一盤豬頭肉。豬頭肉放涼還是香，配薑絲正好。吃到最後，我把剩下的薑絲也拌進粄條。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A06",
+      "place_name": "金榜麵館",
+      "position": 5,
+      "time": "12:31",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "三義木雕街"
+      ],
+      "category": "工藝街區",
+      "city": "苗栗縣三義鄉",
+      "date": "2025-03-16",
+      "id": "PX03-A07",
+      "notes": "有家店把一排小木鴨擱在窗邊，幾隻鴨嘴的角度各差一點。跟店家打過招呼才拍照，玻璃裡剛好也映到對面的招牌。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A07",
+      "place_name": "水美木雕街",
+      "position": 6,
+      "time": "13:06",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "三義木雕博物館"
+      ],
+      "category": "博物館",
+      "city": "苗栗縣三義鄉",
+      "date": "2025-03-16",
+      "id": "PX03-A08",
+      "notes": "走到一件留著節疤的雕刻前，多站了一會兒。從側面看才發現刀痕繞著節疤走。我在筆記裡畫了幾條線，想記住木紋轉彎的地方。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A08",
+      "place_name": "苗栗縣三義木雕博物館",
+      "position": 7,
+      "time": "13:47",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "三義彩繪階梯"
+      ],
+      "category": "公共藝術",
+      "city": "苗栗縣三義鄉",
+      "date": "2025-03-16",
+      "id": "PX03-A09",
+      "notes": "在階梯底下拍了一張完整的彩繪。沿階梯邊往上走，回頭只看得見一段一段的顏色。上面有風，我站了片刻才下去。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A09",
+      "place_name": "三義建中國小3D彩繪階梯",
+      "position": 8,
+      "time": "15:22",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "丫箱寶"
+      ],
+      "category": "工藝體驗",
+      "city": "苗栗縣三義鄉",
+      "date": "2025-03-16",
+      "id": "PX03-A10",
+      "notes": "挑了一隻小木鴨來上色，塗成白身子、橘腳掌。本來沾太多橘漆，擦過後腳邊還留了一點淡色。等表面乾了才裝盒，回程一路把盒子平放。",
+      "owner_id": "PX03",
+      "place_id": "PX03-A10",
+      "place_name": "三義丫箱寶",
+      "position": 9,
+      "time": "16:05",
+      "trip_id": "PX03-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B01",
+      "notes": "一早下車，在站前等約好的計程車。司機到了問我是不是要去勝興，我把手上那張寫著去程和回程時間的紙折好，才發現一路攥得起了皺。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B01",
+      "place_name": "三義車站",
+      "position": 0,
+      "time": "09:02",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "勝興火車站"
+      ],
+      "category": "鐵道古蹟",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B02",
+      "notes": "沿著月台走到能看見鐵軌彎過山腳的位置。從站房旁經過，聞到日曬過的木頭味，一下子想到家裡那張放在窗邊的老板凳。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B02",
+      "place_name": "勝興車站",
+      "position": 1,
+      "time": "09:29",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "老街",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B03",
+      "notes": "買一小包鹹米糕，坐在攤旁用竹籤分著吃。米粒裡有油蔥，葉子一掀開就聞得到。買完還有時間，在老街來回走了一趟才去會合。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B03",
+      "place_name": "勝興老街",
+      "position": 2,
+      "time": "10:02",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "魚藤坪斷橋"
+      ],
+      "category": "鐵道古蹟",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B04",
+      "notes": "從步道看一座座留下來的磚橋墩。走近時眼睛只顧著看紅磚缺口，等退到能拍進兩座橋墩的位置，才看出橋原先跨過多寬的一段谷地。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B04",
+      "place_name": "龍騰斷橋",
+      "position": 3,
+      "time": "11:10",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐館",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B05",
+      "notes": "回到鎮上還是去金榜。這回點湯粄條和燙青菜，吃了幾口才想起，春天坐這裡時把一整碟薑絲都拌進了乾粄條。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B05",
+      "place_name": "金榜麵館",
+      "position": 4,
+      "time": "12:28",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "三義木雕博物館"
+      ],
+      "category": "博物館",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B06",
+      "notes": "這次在幾件動物雕刻前看得比較久。春天畫木鴨時最難拿捏的是頭和脖子交接的地方，今天看到一件鳥形木雕，也特地繞到側邊看那道弧線。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B06",
+      "place_name": "苗栗縣三義木雕博物館",
+      "position": 5,
+      "time": "13:23",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "三義木雕街"
+      ],
+      "category": "工藝街區",
+      "city": "苗栗縣三義鄉",
+      "date": "2026-10-17",
+      "id": "PX03-B07",
+      "notes": "逛到一家店，買了一枚一百二十元的木書籤。店家用薄紙包了兩層，我怕它折到，就夾在隨身那本厚筆記本的中間。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B07",
+      "place_name": "水美木雕街",
+      "position": 6,
+      "time": "14:47",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "車站",
+      "city": "苗栗縣苗栗市",
+      "date": "2026-10-17",
+      "id": "PX03-B08",
+      "notes": "從三義搭區間車回苗栗。下車時想起書籤還夾在本子裡，摸到紙包平平的才把包拉上，出站搭車去玉清宮。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B08",
+      "place_name": "苗栗車站",
+      "position": 7,
+      "time": "16:06",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "玉清宮"
+      ],
+      "category": "寺廟",
+      "city": "苗栗縣苗栗市",
+      "date": "2026-10-17",
+      "id": "PX03-B09",
+      "notes": "傍晚進去拜拜，出來站在廟埕看屋頂的剪黏。光剩下一點，龍身上的藍色還看得很清楚。旁邊有人牽著小孩，一階一階數著走下去。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B09",
+      "place_name": "苗栗市玉清宮",
+      "position": 8,
+      "time": "16:37",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "傳統市場",
+      "city": "苗栗縣苗栗市",
+      "date": "2026-10-17",
+      "id": "PX03-B10",
+      "notes": "回到南苗時，早上賣菜的區域已靜下來，市場口還有熟食攤在忙。買了四十元的炸地瓜，邊走邊吃，到路口時紙袋裡只剩幾點鹽。",
+      "owner_id": "PX03",
+      "place_id": "PX03-B10",
+      "place_name": "南苗市場",
+      "position": 9,
+      "time": "17:26",
+      "trip_id": "PX03-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A01",
+      "notes": "從前站出來，媽媽在站前把背包裡的兩瓶水重新分過，一人一瓶。她一路記著車庫的開放時間，說吃完肉圓再走過去剛好。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A01",
+      "place_name": "臺鐵彰化車站",
+      "position": 0,
+      "time": "08:36",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A02",
+      "notes": "我們合吃一顆肉圓，再點一碗龍骨髓湯。媽媽先夾走沾了最多蒜泥的那角，我用湯匙把留在碟底的醬和肉末一起舀乾淨。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A02",
+      "place_name": "阿璋肉圓",
+      "position": 1,
+      "time": "09:42",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "彰化機務段扇形車庫"
+      ],
+      "category": "鐵道景點",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A03",
+      "notes": "沿著參觀動線上觀景台，看軌道從轉車盤往庫房一格格散開。媽媽等前面一家人拍完才靠到欄杆邊，指著其中一格問我，車頭進去以後是不是還得倒著出來。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A03",
+      "place_name": "彰化扇形車庫",
+      "position": 2,
+      "time": "10:27",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "彰化孔廟"
+      ],
+      "category": "古蹟",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A04",
+      "notes": "從大成殿前的日頭走進側廊，背上的汗一下就涼了。媽媽隔著院子看屋脊，我蹲下來拍石柱底座，回家翻照片才發現她拍的是同一根柱子的上半截。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A04",
+      "place_name": "彰化孔子廟",
+      "position": 3,
+      "time": "11:35",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "展館",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A05",
+      "notes": "進館看了一會兒畫。媽媽最喜歡一張畫著陽台盆栽的小幅作品，說那幾個塑膠花盆連被太陽曬褪色的樣子都像家裡的。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A05",
+      "place_name": "彰化縣立美術館",
+      "position": 4,
+      "time": "12:07",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "街區",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A06",
+      "notes": "在騎樓下找了間麵攤，一人一碗乾麵，另外分一盤燙青菜。結帳後媽媽又買了兩顆芭樂，請老闆先切一顆，打算走上山再吃。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A06",
+      "place_name": "彰化市永樂街商圈",
+      "position": 5,
+      "time": "13:02",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "八卦山大佛"
+      ],
+      "category": "景點",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A07",
+      "notes": "上坡走得比預想慢，到了大佛前先找樹蔭坐。芭樂袋底積了一點梅粉，媽媽把剩下兩片翻過來沾給我，自己喝完最後一口水。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A07",
+      "place_name": "八卦山大佛風景區",
+      "position": 6,
+      "time": "14:18",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "步道",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A08",
+      "notes": "走到能從樹冠縫隙看見市區的地方就折返。媽媽習慣拍遠景，我倒回去拍了一段扶手上的葉影。風吹過來時，兩個人都把帽子壓低了一點。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A08",
+      "place_name": "八卦山天空步道",
+      "position": 7,
+      "time": "15:06",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "圖書館",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A09",
+      "notes": "下山後進館坐了二十來分鐘。媽媽翻報紙，我找了一本彰化地方史，才把上午走過的廟和下午爬的山在書裡的地圖上對起來。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A09",
+      "place_name": "彰化縣立圖書館",
+      "position": 8,
+      "time": "16:22",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "彰化縣彰化市",
+      "date": "2025-05-17",
+      "id": "PX04-A10",
+      "notes": "回到車站，離車來還有十幾分鐘。媽媽從背包裡拿出那顆完整的芭樂，說明早自己切。我坐在月台椅上，把上山前鬆開的鞋帶重新綁好。",
+      "owner_id": "PX04",
+      "place_id": "PX04-A10",
+      "place_name": "臺鐵彰化車站",
+      "position": 9,
+      "time": "17:24",
+      "trip_id": "PX04-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "彰化縣彰化市",
+      "date": "2026-01-24",
+      "id": "PX04-B01",
+      "notes": "上回兩人分一顆，今天媽媽進門就說要各點一顆。她照樣多舀了蒜泥，我另外要一碗清湯。坐在靠門的位置，吃到一半還得伸手把外套拉鍊拉高。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B01",
+      "place_name": "阿璋肉圓",
+      "position": 0,
+      "time": "09:37",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "彰化縣彰化市",
+      "date": "2026-01-24",
+      "id": "PX04-B02",
+      "notes": "到站確認往鹿港的車有停龍山寺附近，才去排隊。媽媽坐窗邊，過了市區以後一直看著田邊曬衣服的人家，直到我提醒她快下車了。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B02",
+      "place_name": "彰化客運彰化站",
+      "position": 1,
+      "time": "10:16",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "古蹟",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B03",
+      "notes": "進門後在戲臺下站了一陣，仰頭找藻井一圈圈收進去的木構。媽媽隔了好幾步才叫我回頭，從她站的位置看，整座藻井剛好收進門框裡。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B03",
+      "place_name": "鹿港龍山寺",
+      "position": 2,
+      "time": "11:22",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "市場",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B04",
+      "notes": "在市場裡吃麵線糊，一人一碗，媽媽的那碗另外加了醋。走出來又買了四塊炸芋丸，留下兩塊，等下午腳痠時找地方坐著吃。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B04",
+      "place_name": "鹿港第一公有零售市場",
+      "position": 3,
+      "time": "12:03",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "歷史建築",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B05",
+      "notes": "隔著巷子抬頭看樓上的圓窗。巷口陸續有人牽腳踏車進來，我們貼著牆讓路，等車過了，又退回原來的位置多看了一眼。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B05",
+      "place_name": "鹿港意樓",
+      "position": 4,
+      "time": "13:02",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "街區",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B06",
+      "notes": "沿著瑤林街走，媽媽在一間木器店挑了一支細木匙，要拿來挖家裡那罐口很窄的果醬。老闆找了小紙袋裝好，她把木匙插在背包側袋，比回程的車票還好找。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B06",
+      "place_name": "鹿港老街",
+      "position": 5,
+      "time": "13:29",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "鹿港辜家大宅"
+      ],
+      "category": "博物館",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B07",
+      "notes": "買票進去看老家具和日用器具。媽媽在一張梳妝臺前停得最久，回想外婆以前把梳子藏在鏡子後面，她小時候總要搬凳子才拿得到。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B07",
+      "place_name": "鹿港民俗文物館",
+      "position": 6,
+      "time": "14:16",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "藝文聚落",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B08",
+      "notes": "逛了兩間開著的工作室，在其中一間買了一張門窗圖案的印刷明信片。出了工作室才想起背包裡那兩塊芋丸，我們在戶外長椅上一人吃一塊。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B08",
+      "place_name": "鹿港桂花巷藝術村",
+      "position": 7,
+      "time": "15:24",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "鹿港媽祖宮"
+      ],
+      "category": "廟宇",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B09",
+      "notes": "廟埕擠滿剛到的香客，媽媽跟著人流進殿拜拜，我在外面看石雕。等她出來時，廟口吹來的風把我們手上的糕餅店紙條掀得一直響。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B09",
+      "place_name": "鹿港天后宮",
+      "position": 8,
+      "time": "16:07",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "糕餅店",
+      "city": "彰化縣鹿港鎮",
+      "date": "2026-01-24",
+      "id": "PX04-B10",
+      "notes": "最後買了一盒鳳眼糕和一包牛舌餅。媽媽把鳳眼糕留給舅舅，牛舌餅一出店門就拆了。我倆在等回程車前各吃一片，紙袋底下剩好多碎屑。",
+      "owner_id": "PX04",
+      "place_id": "PX04-B10",
+      "place_name": "玉珍齋鹿港本舖",
+      "position": 9,
+      "time": "16:48",
+      "trip_id": "PX04-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A01",
+      "notes": "下車後在轉運站買一瓶水。朋友開車來接，我把背包放到後座，身上只留錢包和一頂帽子。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A01",
+      "place_name": "埔里轉運站",
+      "position": 0,
+      "time": "08:28",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A02",
+      "notes": "早餐記帳是一碗切仔麵、一碗米粉和一份分著吃的滷豆腐。我的切仔麵點湯的，喝到底有幾粒油蔥酥。朋友的米粉拌得快，先吃完就去門口等我。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A02",
+      "place_name": "胡國雄古早麵",
+      "position": 1,
+      "time": "08:56",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "地標",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A03",
+      "notes": "走到碑前讀完石刻，繞了一小圈才回到停車處。階梯曬得很熱，原本想再往上走一段，兩人站著喝了水，就決定早點去湖邊。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A03",
+      "place_name": "臺灣地理中心碑",
+      "position": 2,
+      "time": "09:48",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "埔里小西湖"
+      ],
+      "category": "湖泊",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A04",
+      "notes": "沿湖走了約四十分鐘，在有樹蔭的岸邊停下來看一隻白鷺鷥。牠站了好久才低頭啄水。回到車邊時，出發前裝滿的水已經喝掉大半。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A04",
+      "place_name": "埔里鯉魚潭",
+      "position": 3,
+      "time": "10:37",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A05",
+      "notes": "點了一道紹興醉雞和一盤炒茭白筍，各配一碗白飯。醉雞上桌時盤子還是涼的。茭白筍切得厚，朋友後來把盤裡剩的幾塊都撥進飯碗。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A05",
+      "place_name": "金都餐廳",
+      "position": 4,
+      "time": "12:09",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "產業景點",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A06",
+      "notes": "先看釀製紹興酒的說明，再到販售區。買了一支紹興酒香冰棒，走到出口前就吃完，嘴裡還留著一點甜味。木棒收在原來的包裝袋裡，直到找到垃圾桶。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A06",
+      "place_name": "埔里酒廠",
+      "position": 5,
+      "time": "13:23",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "手作工坊",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A07",
+      "notes": "各付一份手抄紙體驗費。我第一次提簾框太急，紙漿全往右下角堆。重抄時把兩隻手放平，成品還是留下了一道看得見的厚邊。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A07",
+      "place_name": "廣興紙寮",
+      "position": 6,
+      "time": "14:22",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "社區散步",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A08",
+      "notes": "在聚落的解說牌前看了半天，試著從照片分辨兩種蛙。後來沿村道那一小段只看到蜻蜓。石牆旁開著一簇小花，我拍了花，忘了拍解說牌。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A08",
+      "place_name": "桃米生態村",
+      "position": 7,
+      "time": "15:43",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "桃米紙教堂"
+      ],
+      "category": "建築景點",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A09",
+      "notes": "入園後先從池對面看整棟，再走近看紙管柱腳。下午的光落在柱列後方，我繞到側面才看清入口的深度，順手把門票夾進手抄紙的袋子裡。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A09",
+      "place_name": "紙教堂",
+      "position": 8,
+      "time": "16:24",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "埔里城假日觀光夜市"
+      ],
+      "category": "夜市",
+      "city": "南投縣埔里鎮",
+      "date": "2025-09-13",
+      "id": "PX05-A10",
+      "notes": "晚餐買一份烤玉米和一份鹽酥菇，蹲在攤子後面的矮牆邊吃。朋友把玉米留給我拿，自己提著下午做的紙，怕我剛沾過醬的手碰上去。",
+      "owner_id": "PX05",
+      "place_id": "PX05-A10",
+      "place_name": "埔里城觀光夜市",
+      "position": 9,
+      "time": "18:08",
+      "trip_id": "PX05-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "南投媽祖廟"
+      ],
+      "category": "廟宇",
+      "city": "南投縣南投市",
+      "date": "2026-03-28",
+      "id": "PX05-B01",
+      "notes": "朋友把車停好後到廟前會合。早上廟埕還很空，我們從正門走到側邊看石雕，出來時才發現對面早餐攤已擺出第二籠包子。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B01",
+      "place_name": "南投配天宮",
+      "position": 0,
+      "time": "08:32",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化園區",
+      "city": "南投縣南投市",
+      "date": "2026-03-28",
+      "id": "PX05-B02",
+      "notes": "在園區裡走了一圈，停在武德殿前畫屋頂的轉角。筆記本裡那張厚邊手抄紙剛好墊在底下，鉛筆畫到一半，紙面上壓出一條淺痕。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B02",
+      "place_name": "南投縣文化園區",
+      "position": 1,
+      "time": "09:14",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "市場",
+      "city": "南投縣南投市",
+      "date": "2026-03-28",
+      "id": "PX05-B03",
+      "notes": "買了一個飯糰和兩杯無糖豆漿。飯糰分開時油條還脆，掉了一些碎屑在包裝上。我們把吃飯糰的時間也算進去，在市場待了二十五分鐘。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B03",
+      "place_name": "中興新村第一市場",
+      "position": 2,
+      "time": "10:12",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "歷史建築",
+      "city": "南投縣南投市",
+      "date": "2026-03-28",
+      "id": "PX05-B04",
+      "notes": "拿著豆漿沿樹蔭走到會堂，在外面看入口和前面的空地。正面照拍完後，我橫過空地再拍一張，才把照片裡被裁掉的兩側補齊。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B04",
+      "place_name": "中興會堂",
+      "position": 3,
+      "time": "11:02",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣埔里鎮",
+      "date": "2026-03-28",
+      "id": "PX05-B05",
+      "notes": "回到上次早餐那家店，這回我跟朋友都點乾切仔麵，另分一盤滷大腸。乾麵的油蔥味更明顯，吃到最後我點了一碗湯，兩個人輪著喝。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B05",
+      "place_name": "胡國雄古早麵",
+      "position": 4,
+      "time": "12:21",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "手作工坊",
+      "city": "南投縣埔里鎮",
+      "date": "2026-03-28",
+      "id": "PX05-B06",
+      "notes": "看完不同厚度的紙材，做了一個小紙盒。折到最後一角時壓歪了，我拆開重新沿同一條線壓過，再把下午的收據收進去試尺寸。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B06",
+      "place_name": "造紙龍手創館",
+      "position": 5,
+      "time": "13:18",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "埔里地母廟"
+      ],
+      "category": "廟宇",
+      "city": "南投縣埔里鎮",
+      "date": "2026-03-28",
+      "id": "PX05-B07",
+      "notes": "從下方往上走，中途在平臺歇一次。遠處已經有一片灰色的雨幕，屋瓦還照得到亮光。我把相機收進車裡，拿了傘才繼續往桃米走。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B07",
+      "place_name": "寶湖宮天地堂地母廟",
+      "position": 6,
+      "time": "14:32",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "桃米紙教堂"
+      ],
+      "category": "建築景點",
+      "city": "南投縣埔里鎮",
+      "date": "2026-03-28",
+      "id": "PX05-B08",
+      "notes": "這次到入口時開始下細雨，先到有遮蔽的地方收傘。上回從池對面拍到完整倒影，今天水面一直起漣漪，我就留在簷下，畫了三根柱子和外面的樹。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B08",
+      "place_name": "紙教堂",
+      "position": 7,
+      "time": "15:43",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園",
+      "city": "南投縣埔里鎮",
+      "date": "2026-03-28",
+      "id": "PX05-B09",
+      "notes": "雨小一點才到公園。沿岸走到能看見水流經石頭的地方就折返，鞋底沾了一層濕葉。回車上前先在入口踩掉葉子，免得一路帶回市區。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B09",
+      "place_name": "桃米親水公園",
+      "position": 8,
+      "time": "16:36",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣埔里鎮",
+      "date": "2026-03-28",
+      "id": "PX05-B10",
+      "notes": "朋友送我到轉運站，我在候車椅把下午的收據從紙盒拿出來，夾好才發現盒角又翹起來了。後來就捧著空盒上車，回家拿橡皮筋固定。",
+      "owner_id": "PX05",
+      "place_id": "PX05-B10",
+      "place_name": "埔里轉運站",
+      "position": 9,
+      "time": "17:34",
+      "trip_id": "PX05-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A01",
+      "notes": "過剪票口才想到相機日期還停在十月，在前站的長椅上調好。第一張拍到剛出站的人往同一側讓路，畫面角落有個人提著一整袋青蔥。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A01",
+      "place_name": "臺鐵斗六車站",
+      "position": 0,
+      "time": "08:18",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "市場",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A02",
+      "notes": "買了一份碗粿坐著吃，甜醬滲到粿底還有一點蒜味。隔壁攤販拆菜籃上的塑膠繩，我等他把籃子推開才走。出市場後外套袖口還有油蔥香。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A02",
+      "place_name": "斗六西市場",
+      "position": 1,
+      "time": "08:46",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "太平老街"
+      ],
+      "category": "街區",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A03",
+      "notes": "原先打算拍一整排立面，走到街中段改拍每家店門口的字。最喜歡一面褪色的直招牌。為了等陰影離開最後一個字，我在對街多站了幾分鐘。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A03",
+      "place_name": "斗六太平老街",
+      "position": 2,
+      "time": "09:25",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "廟宇",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A04",
+      "notes": "先把相機收起來，跟著前面兩位香客從側邊進門。出來後在廟埕看了一會兒石獅，旁邊有人擦供桌，抹布擰出來的水在地上留了一圈。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A04",
+      "place_name": "斗六新興宮",
+      "position": 3,
+      "time": "10:01",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "藝文聚落",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A05",
+      "notes": "在老宿舍外的簷下拍木窗，低頭才看見門檻早被踩得比兩邊淺。逛完一間開門的小店，買了一張印著窗格的明信片，想寄給姊姊。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A05",
+      "place_name": "雲中街生活聚落",
+      "position": 4,
+      "time": "10:48",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "阿國獅魷魚羹"
+      ],
+      "category": "餐飲",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A06",
+      "notes": "點一碗魷魚羹麵。先喝了兩口原味的羹，後來加半匙烏醋。等麵稍微涼下來時看完上午的照片，最清楚的一張居然是手晃以前拍到的市場地磚。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A06",
+      "place_name": "阿國獅魷魚羹大同總店",
+      "position": 5,
+      "time": "12:04",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "行啟紀念館"
+      ],
+      "category": "歷史建築",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A07",
+      "notes": "在館前讀建築沿革，才把『行啟』兩字和當初的用途連起來。從側面拍正門時，照片裡還帶進一小塊隔壁屋頂，回去挑照片時就留下那張。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A07",
+      "place_name": "斗六行啟紀念館",
+      "position": 6,
+      "time": "13:06",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "膨鼠森林公園"
+      ],
+      "category": "公園",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A08",
+      "notes": "午後遊戲區擠滿人，我沿外側散步，撿了一片落葉來比對長椅上幾塊深淺不同的影子。想再往下拍時，一吹風，葉子就跑到椅子底下。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A08",
+      "place_name": "斗六膨鼠森林公園",
+      "position": 7,
+      "time": "14:22",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "雲科大"
+      ],
+      "category": "校園",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A09",
+      "notes": "順路進校園，在龍潭湖邊坐到太陽往下掉。有人繞著湖跑了兩圈，我一直在等水邊那棵樹的倒影連成一片。回過神才發現相機已經自己休眠。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A09",
+      "place_name": "國立雲林科技大學",
+      "position": 8,
+      "time": "15:36",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "甜品店",
+      "city": "雲林縣斗六市",
+      "date": "2025-11-08",
+      "id": "PX06-A10",
+      "notes": "晚上回市區吃一碗圓仔冰，加了花生。吃到冰底才摸出那張明信片，在背面畫了一小格木窗，寫給姊姊看。照片裡的陰影畫不出來，就乾脆把那格留白。",
+      "owner_id": "PX06",
+      "place_id": "PX06-A10",
+      "place_name": "長興圓仔冰",
+      "position": 9,
+      "time": "17:28",
+      "trip_id": "PX06-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "雲林縣斗六市",
+      "date": "2026-06-14",
+      "id": "PX06-B01",
+      "notes": "出前站時，姊姊傳來一張她在後站拍的停車格照片。我繞過去找她。她把保冰袋塞在我腳邊，裡頭兩瓶水都凍成了整塊。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B01",
+      "place_name": "臺鐵斗六車站",
+      "position": 0,
+      "time": "08:26",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "市集",
+      "city": "雲林縣古坑鄉",
+      "date": "2026-06-14",
+      "id": "PX06-B02",
+      "notes": "攤位才陸續把東西擺上桌。我們買一袋小番茄，請攤主秤半斤，先挑了兩顆用水沖過，在樹下站著吃。剩的放進保鮮盒，回程再拿出來。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B02",
+      "place_name": "古坑綠色隧道",
+      "position": 1,
+      "time": "09:14",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "展館",
+      "city": "雲林縣古坑鄉",
+      "date": "2026-06-14",
+      "id": "PX06-B03",
+      "notes": "在展板前看工蜂怎麼照料幼蟲，姊姊沿著插圖把順序說了一遍給我聽。後來在販售區試了一小匙龍眼蜜，買一小瓶，回車上用備用外套裹住玻璃瓶。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B03",
+      "place_name": "蜜蜂故事館",
+      "position": 2,
+      "time": "09:52",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園",
+      "city": "雲林縣古坑鄉",
+      "date": "2026-06-14",
+      "id": "PX06-B04",
+      "notes": "沿公園的樹蔭走了一段。坡面前一晚淋過雨，磚縫一踩就濺出泥點。姊姊把帶來的報紙撕成兩半，回車上前一人墊一張。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B04",
+      "place_name": "荷苞山桐花公園",
+      "position": 3,
+      "time": "10:43",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "街區",
+      "city": "雲林縣古坑鄉",
+      "date": "2026-06-14",
+      "id": "PX06-B05",
+      "notes": "在街邊一間咖啡館吃午飯。姊姊點菇菇焗烤，我吃雞腿飯，另點一壺古坑咖啡分著喝。窗邊的位置看得到坡地，吃完還坐著等杯裡最後一點咖啡放涼。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B05",
+      "place_name": "古坑華山咖啡大街",
+      "position": 4,
+      "time": "11:51",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "華山小天梯"
+      ],
+      "category": "步道",
+      "city": "雲林縣古坑鄉",
+      "date": "2026-06-14",
+      "id": "PX06-B06",
+      "notes": "姊姊走在前面，我過橋前先把相機揹帶縮短，到對岸才拿起來。往回拍時聽得到橋下的水聲，她已站在另一頭比手勢，催我找個有陰影的地方再拍。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B06",
+      "place_name": "古坑華山小天梯",
+      "position": 5,
+      "time": "13:16",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "甜品店",
+      "city": "雲林縣斗六市",
+      "date": "2026-06-14",
+      "id": "PX06-B07",
+      "notes": "上次自己來吃花生圓仔冰，這次跟姊姊分一碗，另外加芋頭。她喜歡等冰融一點再吃，我先撈圓仔。兩支湯匙總在找同一塊芋頭，後來乾脆一人挖半塊。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B07",
+      "place_name": "長興圓仔冰",
+      "position": 6,
+      "time": "14:53",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "斗六繪本館"
+      ],
+      "category": "圖書館",
+      "city": "雲林縣斗六市",
+      "date": "2026-06-14",
+      "id": "PX06-B08",
+      "notes": "姊姊想找一本送給外甥的書，我們各翻了幾本。她記下一本畫火車進站的繪本書名，我最喜歡末頁那隻窩在月台椅底下的貓。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B08",
+      "place_name": "斗六市立繪本圖書館",
+      "position": 7,
+      "time": "15:34",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "雲林縣斗六市",
+      "date": "2026-06-14",
+      "id": "PX06-B09",
+      "notes": "姊姊在站外放我下車。我買了往斗六的短程車票，等車時從月台拍了一張鐵軌旁的草。兩個保鮮盒只帶走一個，空的那個留給她裝下午剩的小番茄。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B09",
+      "place_name": "臺鐵石榴車站",
+      "position": 8,
+      "time": "16:43",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "雲林縣斗六市",
+      "date": "2026-06-14",
+      "id": "PX06-B10",
+      "notes": "從石榴搭區間車回來，留在站內等南下的車。翻到下午那張月台照，右上角有一道很亮的斜線。放大才看見，是我在小天梯上縮短的揹帶露進了鏡頭。",
+      "owner_id": "PX06",
+      "place_id": "PX06-B10",
+      "place_name": "臺鐵斗六車站",
+      "position": 9,
+      "time": "17:19",
+      "trip_id": "PX06-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義火車站"
+      ],
+      "category": "交通",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A01",
+      "notes": "從前站出來先把薄外套塞進包底。上次在這裡只來得及轉車，今天站在門口喝完自己帶的茶，才慢慢往市場走。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A01",
+      "place_name": "臺鐵嘉義車站",
+      "position": 0,
+      "time": "08:17",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義東市場"
+      ],
+      "category": "市場與早餐",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A02",
+      "notes": "坐在攤前吃一碗牛雜湯和半碗白飯，共 145 元。最喜歡湯底的薑味。隔壁客人把一整匙辣椒倒進去，我跟著試了半匙，結果喝得比他還慢。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A02",
+      "place_name": "嘉義市東公有零售市場",
+      "position": 1,
+      "time": "08:43",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義市美術館"
+      ],
+      "category": "美術館",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A03",
+      "notes": "繞回車站附近看展。有一幅畫遠看像一整塊灰，走近才看出裡面有幾筆很淡的藍。我來回走了三次，最後還是比較喜歡站遠一點看。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A03",
+      "place_name": "嘉義市立美術館",
+      "position": 2,
+      "time": "09:51",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義文創園區"
+      ],
+      "category": "文創園區",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A04",
+      "notes": "沿舊廠房走了一圈，在室外長椅上等鞋裡的熱氣散掉。拍了一扇鐵窗和牆上斑駁的漆，回看照片才發現窗裡也映著我。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A04",
+      "place_name": "嘉義文化創意產業園區",
+      "position": 3,
+      "time": "11:02",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "午餐",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A05",
+      "notes": "排到巷口，等了約二十分鐘。點砂鍋魚頭加白飯，魚肉挑了幾次刺，最先吃完的是泡得鬆軟的豆皮。臨走才發現白飯還剩兩口，就坐回去拌湯吃完。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A05",
+      "place_name": "林聰明砂鍋魚頭中正總店",
+      "position": 4,
+      "time": "11:58",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "阿里山林業村"
+      ],
+      "category": "歷史街區",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A06",
+      "notes": "挑人少的小徑走，木屋側面的水溝裡有落葉在打轉。原本相中一個木盤，摸了半天，想到家裡兩個盤子都在接鑰匙，就把它放回架上。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A06",
+      "place_name": "檜意森活村",
+      "position": 5,
+      "time": "13:14",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園散步",
+      "city": "嘉義市",
+      "date": "2025-04-12",
+      "id": "PX07-A07",
+      "notes": "走上坡時水只剩瓶底一點，到了樹蔭下索性坐到不再流汗。朋友傳訊說還要忙一陣，我便多走了半圈，再回市區搭往朴子的公車。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A07",
+      "place_name": "嘉義公園",
+      "position": 6,
+      "time": "14:23",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "朴子媽祖廟"
+      ],
+      "category": "廟宇",
+      "city": "嘉義縣朴子市",
+      "date": "2025-04-12",
+      "id": "PX07-A08",
+      "notes": "抵達朴子後先來拜媽祖。正殿裡人進人出，我在廊下等了一下才看清屋頂成對的龍。朋友叫我就在廟前等，說他騎車過來一眼就找得到。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A08",
+      "place_name": "朴子配天宮",
+      "position": 7,
+      "time": "16:21",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "朴子第一市場"
+      ],
+      "category": "市場周邊散步",
+      "city": "嘉義縣朴子市",
+      "date": "2025-04-12",
+      "id": "PX07-A09",
+      "notes": "趁朋友還在路上，晃到市場口。攤架大半收空，一間店門口的橘貓睡得四腳朝天。我在轉角買了一瓶 25 元的無糖豆漿，拿回廟前喝。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A09",
+      "place_name": "朴子第一公有零售市場",
+      "position": 8,
+      "time": "16:49",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "夜市與晚餐",
+      "city": "嘉義縣朴子市",
+      "date": "2025-04-12",
+      "id": "PX07-A10",
+      "notes": "朋友來會合後一起走夜市。兩人分一份蚵仔煎，又買了 50 元的地瓜球邊走邊吃。最後幾顆已經涼了，朋友還是一口一顆，省得把沾油的紙袋帶上車。",
+      "owner_id": "PX07",
+      "place_id": "PX07-A10",
+      "place_name": "朴子夜市",
+      "position": 9,
+      "time": "18:22",
+      "trip_id": "PX07-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義火車站"
+      ],
+      "category": "交通",
+      "city": "嘉義市",
+      "date": "2026-05-16",
+      "id": "PX07-B01",
+      "notes": "比上回早半個多鐘頭到。同一側的出口剛好曬得到太陽，我站在外頭查好去朴子的車，才放心走去吃早餐。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B01",
+      "place_name": "臺鐵嘉義車站",
+      "position": 0,
+      "time": "07:44",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義東市場"
+      ],
+      "category": "市場與早餐",
+      "city": "嘉義市",
+      "date": "2026-05-16",
+      "id": "PX07-B02",
+      "notes": "這次吃粿仔湯，另外切 35 元的油豆腐。我本來在找上次那個牛雜攤，聞到油蔥就改主意了。桌上一壺辣椒原封未動，喝完湯起身去搭車。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B02",
+      "place_name": "嘉義市東公有零售市場",
+      "position": 1,
+      "time": "08:10",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "朴子第一市場"
+      ],
+      "category": "市場採買",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B03",
+      "notes": "上次堆著空攤架的走道，今天窄得要側身讓人過。買 60 元的米糕帶回家，攤主另外包了醬，交代我回去蒸熱再淋。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B03",
+      "place_name": "朴子第一公有零售市場",
+      "position": 2,
+      "time": "09:49",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "朴子媽祖廟"
+      ],
+      "category": "廟宇",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B04",
+      "notes": "上午廊下有風，站在去年等朋友的位置，抬頭就看見那對龍。這回又沿著柱子看了一遍，才注意到其中一條龍的腳邊還雕著一隻小獸。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B04",
+      "place_name": "朴子配天宮",
+      "position": 3,
+      "time": "10:27",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "水道頭文創聚落"
+      ],
+      "category": "歷史聚落",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B05",
+      "notes": "在日式宿舍之間慢慢走，挑了一張印著老窗格的明信片，40 元。坐在簷下寫了地址，第一個字被汗沾散，只好把整行往下挪。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B05",
+      "place_name": "朴子水道頭文創聚落",
+      "position": 4,
+      "time": "11:12",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "朴子第二市場"
+      ],
+      "category": "市場與午餐",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B06",
+      "notes": "找有風扇的位子坐下，吃乾麵、餛飩湯和一小碟滷海帶，共 100 元。聽到隔壁桌加點一碗湯，我也差點跟著喊，摸到袋裡還有要帶回家的米糕才作罷。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B06",
+      "place_name": "朴子第二公有零售市場",
+      "position": 5,
+      "time": "12:09",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園休息",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B07",
+      "notes": "找一張背陰的長椅把水喝完。前面有兩個小孩輪流用腳把落葉掃出一條路，風一來又填滿，他們乾脆改玩踩葉子的聲音。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B07",
+      "place_name": "朴子藝術公園",
+      "position": 6,
+      "time": "13:06",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "美術館",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B08",
+      "notes": "進展間後看得最久的是一幅有屋瓦的畫。前景的瓦片一筆一筆排得很密，遠處幾道斜線就帶過去了。我在出口翻了小冊子，把畫名記進手機。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B08",
+      "place_name": "梅嶺美術館",
+      "position": 7,
+      "time": "13:47",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "嘉義縣朴子市",
+      "date": "2026-05-16",
+      "id": "PX07-B09",
+      "notes": "提早走到轉運站，在候車椅上把市場買的米糕從背包底翻出來。回程一路用手提著，醬包總算沒被壓破。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B09",
+      "place_name": "朴子轉運站",
+      "position": 8,
+      "time": "15:26",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義文化路夜市"
+      ],
+      "category": "夜市與晚餐",
+      "city": "嘉義市",
+      "date": "2026-05-16",
+      "id": "PX07-B10",
+      "notes": "回到嘉義，吃一碗雞肉飯配燙青菜。走去搭火車前買了 45 元的豆花，坐在店外把碎冰慢慢嚼完，才終於覺得今天的暑氣退了。",
+      "owner_id": "PX07",
+      "place_id": "PX07-B10",
+      "place_name": "文化路夜市",
+      "position": 9,
+      "time": "17:39",
+      "trip_id": "PX07-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏東火車站"
+      ],
+      "category": "交通",
+      "city": "屏東縣屏東市",
+      "date": "2025-06-21",
+      "id": "PX08-A01",
+      "notes": "出站先去加水，把回程火車的截圖存好。廣場一早就曬，沿騎樓走到市場，途中只停了一次等紅燈。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A01",
+      "place_name": "臺鐵屏東車站",
+      "position": 0,
+      "time": "08:02",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏東中央市場"
+      ],
+      "category": "市場與早餐",
+      "city": "屏東縣屏東市",
+      "date": "2025-06-21",
+      "id": "PX08-A02",
+      "notes": "飯糰 45 元，冰豆漿 25 元。飯糰點小顆，老闆包得比拳頭還大。站在攤邊先吃幾口，免得油條碎屑掉得一路都是。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A02",
+      "place_name": "屏東市中央市場",
+      "position": 1,
+      "time": "08:26",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "阿猴公園"
+      ],
+      "category": "公園散步",
+      "city": "屏東縣屏東市",
+      "date": "2025-06-21",
+      "id": "PX08-A03",
+      "notes": "繞池子半圈，坐下吃完飯糰。三隻鴿子先後走到鞋邊，我把紙袋摺起來收走，牠們立刻轉向下一張椅子。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A03",
+      "place_name": "屏東公園",
+      "position": 2,
+      "time": "09:07",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏圖總館"
+      ],
+      "category": "圖書館",
+      "city": "屏東縣屏東市",
+      "date": "2025-06-21",
+      "id": "PX08-A04",
+      "notes": "上樓找靠窗的位子，翻了十幾頁地方誌。桌面看出去全是樹冠，坐到快忘了自己原本只打算進來吹十分鐘冷氣。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A04",
+      "place_name": "屏東縣立圖書館總館",
+      "position": 3,
+      "time": "10:08",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "勝利星村",
+        "V.I.P Zone"
+      ],
+      "category": "歷史街區與午餐",
+      "city": "屏東縣屏東市",
+      "date": "2025-06-21",
+      "id": "PX08-A05",
+      "notes": "先看老宿舍的門牌，再找店吃咖哩飯，220 元。窗開著，隔壁桌的狗趴在地磚上，我把椅子往內縮一點，給牠留個過道。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A05",
+      "place_name": "勝利星村創意生活園區",
+      "position": 4,
+      "time": "11:31",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏菸"
+      ],
+      "category": "展覽",
+      "city": "屏東縣屏東市",
+      "date": "2025-06-21",
+      "id": "PX08-A06",
+      "notes": "看完老菸廠的展，回頭補拍原本差點略過的工作照片。我在圖說前停最久的一張，是工人站在比人還高的機具旁邊。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A06",
+      "place_name": "屏菸1936文化基地",
+      "position": 5,
+      "time": "13:04",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "潮州火車站"
+      ],
+      "category": "交通",
+      "city": "屏東縣潮州鎮",
+      "date": "2025-06-21",
+      "id": "PX08-A07",
+      "notes": "從屏東搭區間車過來。一出站就在包裡找硬幣，最後是從雨衣的袋子裡倒出兩個十元。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A07",
+      "place_name": "臺鐵潮州車站",
+      "position": 6,
+      "time": "14:52",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "冰品",
+      "city": "屏東縣潮州鎮",
+      "date": "2025-06-21",
+      "id": "PX08-A08",
+      "notes": "綜合冷熱冰 65 元。第一口挖得太淺，只有碎冰，第二口舀到底才吃到熱湯圓。後來每口都用湯匙先壓到碗底，吃到最後還有一點溫度。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A08",
+      "place_name": "正老牌潮州冷熱冰",
+      "position": 7,
+      "time": "15:12",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "歷史建築",
+      "city": "屏東縣潮州鎮",
+      "date": "2025-06-21",
+      "id": "PX08-A09",
+      "notes": "走進日式宿舍的院子，蹲下看雨水在石槽裡留的痕。樹下蚊子多，我手上添了兩個包，拍完屋簷就移到有風的外側。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A09",
+      "place_name": "潮州日式歷史建築文化園區",
+      "position": 8,
+      "time": "15:56",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "廟宇",
+      "city": "屏東縣潮州鎮",
+      "date": "2025-06-21",
+      "id": "PX08-A10",
+      "notes": "走到廟埕剛好能躲掉午後最後一段日曬。看人把供桌上的水果收進紅塑膠袋，等他們讓出走道，才到門邊拍那一對石獅。",
+      "owner_id": "PX08",
+      "place_id": "PX08-A10",
+      "place_name": "潮州三山國王廟",
+      "position": 9,
+      "time": "17:05",
+      "trip_id": "PX08-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "潮州火車站"
+      ],
+      "category": "交通",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B01",
+      "notes": "出站先在騎樓把防蚊液噴好。去市場的路認得一半，剩下半段靠路口一籃籃往店裡送的空菜筐找方向。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B01",
+      "place_name": "臺鐵潮州車站",
+      "position": 0,
+      "time": "08:11",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "潮州第一市場"
+      ],
+      "category": "市場與早餐",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B02",
+      "notes": "肉粽 45 元，味噌湯 20 元。老闆把粽繩剪掉才端給我，粽葉一掀就聞到香菇香。吃完又花 30 元買一小袋芭樂，留到下午。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B02",
+      "place_name": "潮州第一公有零售市場",
+      "position": 1,
+      "time": "08:36",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "戲曲展覽",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B03",
+      "notes": "看戲服和照片，最喜歡戲服袖口繡的小花。以前坐在台下只注意表情，在展櫃前才發現袖口有那麼多細節。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B03",
+      "place_name": "潮州戲曲故事館",
+      "position": 2,
+      "time": "09:24",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "鐵道園區",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B04",
+      "notes": "搭計程車來。先看停放的列車，再沿參觀動線找能看見軌道分岔的位置。拍了幾張，最清楚的一張是蹲在欄杆後面拍的，兩條軌道都收進去了。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B04",
+      "place_name": "潮州鐵道園區",
+      "position": 3,
+      "time": "10:34",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "午餐",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B05",
+      "notes": "回鎮中心吃牛肉湯和白飯。湯端來先喝原味，最後幾口才加薑絲。鄰桌點的是炒牛肉，聞起來很香，我把菜名記下來留給下次。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B05",
+      "place_name": "潮州牛肉福",
+      "position": 4,
+      "time": "12:28",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "冰品",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B06",
+      "notes": "照舊點綜合，這次一端上來就先攪。冰消下去很快，紅豆味倒是每口都有。吃完還是想念上次咬到熱湯圓時那一下，下回會記得留一角慢慢挖。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B06",
+      "place_name": "正老牌潮州冷熱冰",
+      "position": 5,
+      "time": "13:19",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "林後四林"
+      ],
+      "category": "森林散步",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B07",
+      "notes": "搭車來走林間步道，挑有樹影的那條。坐下吃早上買的芭樂，正好還剩半包梅粉。一陣風過去，頭頂的葉聲比路上遇見的人說話還大。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B07",
+      "place_name": "林後四林平地森林園區",
+      "position": 6,
+      "time": "14:26",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園休息",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B08",
+      "notes": "回鎮上繞運動公園一小圈。有人在練投籃，我坐著看他把同一個位置投了十幾次，最後進球時差點替他拍手。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B08",
+      "place_name": "潮州運動公園",
+      "position": 7,
+      "time": "16:23",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "潮州圓環"
+      ],
+      "category": "街景",
+      "city": "屏東縣潮州鎮",
+      "date": "2026-10-17",
+      "id": "PX08-B09",
+      "notes": "等過馬路時看到下午吃冰的店外又排起隊。順手在圓環邊買 30 元的冬瓜茶，請攤主少放一點冰，留著搭火車喝。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B09",
+      "place_name": "潮州圓環",
+      "position": 8,
+      "time": "17:02",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏東民族路夜市"
+      ],
+      "category": "夜市與晚餐",
+      "city": "屏東縣屏東市",
+      "date": "2026-10-17",
+      "id": "PX08-B10",
+      "notes": "搭區間車回屏東，走到民族路吃一份土魠魚羹。冬瓜茶還剩幾口，配著熱羹一起喝光。鞋裡有下午走步道帶進來的細砂，回到車站才想到倒掉。",
+      "owner_id": "PX08",
+      "place_id": "PX08-B10",
+      "place_name": "屏東觀光夜市",
+      "position": 9,
+      "time": "18:18",
+      "trip_id": "PX08-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "宜蘭火車站"
+      ],
+      "category": "交通",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2025-03-22",
+      "id": "PX09-A01",
+      "notes": "月台上聽得到雨點敲棚頂，出了剪票口反而只剩車聲。站前有人在賣傘，我把自己的撐開檢查，才想起有一根傘骨是去年就歪的。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A01",
+      "place_name": "臺鐵宜蘭車站",
+      "position": 0,
+      "time": "08:07",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "幾米主題廣場"
+      ],
+      "category": "公共藝術",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2025-03-22",
+      "id": "PX09-A02",
+      "notes": "繞到行李箱裝置背面，地上積了一窪水，正好照出箱角和一點紅色。我蹲著拍了兩張，起身才知道褲腳已經泡進水裡。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A02",
+      "place_name": "幾米廣場",
+      "position": 1,
+      "time": "08:29",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文學與歷史建築",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2025-03-22",
+      "id": "PX09-A03",
+      "notes": "在木廊下收傘，聽它一路滴到快沒聲了才進屋。看完屋裡的文字，又回頭看窗外那株掛滿水珠的樹，待得比想像中久。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A03",
+      "place_name": "宜蘭文學館",
+      "position": 2,
+      "time": "09:16",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "歷史建築",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2025-03-22",
+      "id": "PX09-A04",
+      "notes": "進隔壁院子時雨忽然大起來。我在簷下看庭院，細石上的水先聚成一條，再分成兩股往低處流，鞋尖就在其中一股的尾巴上。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A04",
+      "place_name": "宜蘭設治紀念館",
+      "position": 3,
+      "time": "09:58",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "飲品",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2025-03-22",
+      "id": "PX09-A05",
+      "notes": "買一杯綠豆沙牛乳。手原本就冷，換了兩次手拿，最後躲回騎樓用兩手捧著喝。杯底留了一層豆泥，我沿著杯壁慢慢吸乾淨。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A05",
+      "place_name": "北門綠豆沙牛乳大王",
+      "position": 4,
+      "time": "10:49",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "產業文化",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2025-03-22",
+      "id": "PX09-A06",
+      "notes": "去看酒廠裡的舊器具，順便挑了一包酒粕餅乾。捏了一塊在路上吃，淡淡的甜味一直留到回車站上車。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A06",
+      "place_name": "宜蘭酒廠",
+      "position": 5,
+      "time": "11:25",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "羅東林場肉羹"
+      ],
+      "category": "午餐",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2025-03-22",
+      "id": "PX09-A07",
+      "notes": "搭火車到羅東後直奔肉羹。雨把眼鏡糊了一半，先擦乾才從湯裡撈出第一塊肉。吃到碗底滴一點烏醋，連最後一口蔥都喝掉了。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A07",
+      "place_name": "林場肉羹",
+      "position": 6,
+      "time": "12:42",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "羅東林場"
+      ],
+      "category": "林業園區",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2025-03-22",
+      "id": "PX09-A08",
+      "notes": "在貯木池邊走到傘面漸漸沒了聲音。水色很深，枝條拖出一條細細的影子。我拍了池邊一段鐵道，照片裡兩條軌都是濕亮的。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A08",
+      "place_name": "羅東林業文化園區",
+      "position": 7,
+      "time": "13:22",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化場館",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2025-03-22",
+      "id": "PX09-A09",
+      "notes": "到工場時總算可以把傘攤開晾一晾。從大屋頂下往外看，一個小孩把球踢出乾地又跑出去撿，每回來一次，地上就多兩串濕腳印。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A09",
+      "place_name": "羅東文化工場",
+      "position": 8,
+      "time": "15:28",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "夜市與晚餐",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2025-03-22",
+      "id": "PX09-A10",
+      "notes": "先吃一碗當歸羊肉湯，再買一支蔥肉串。湯熱到得先放一放，蔥肉串卻沒等到我走出那排攤子就吃完了。回車站前終於把傘綁好塞回袋裡。",
+      "owner_id": "PX09",
+      "place_id": "PX09-A10",
+      "place_name": "羅東夜市",
+      "position": 9,
+      "time": "17:41",
+      "trip_id": "PX09-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "羅東火車站"
+      ],
+      "category": "交通",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2026-09-12",
+      "id": "PX09-B01",
+      "notes": "前站一出去就迎著太陽，走到第一個路口已經把帽子戴上。上次只顧著撐傘，這回才聽見站外有人拖菜籃走過，輪子一路喀啦作響。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B01",
+      "place_name": "臺鐵羅東車站",
+      "position": 0,
+      "time": "08:18",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "羅東民生市場"
+      ],
+      "category": "市場與早餐",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2026-09-12",
+      "id": "PX09-B02",
+      "notes": "買 40 元的飯糰，請老闆加半匙酸菜。找了一小截騎樓坐著吃，旁邊攤販正把青蔥立起來捆，掉下來的碎蔥在地上曬得捲邊。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B02",
+      "place_name": "羅東鎮民生市場",
+      "position": 1,
+      "time": "08:42",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "羅東林場"
+      ],
+      "category": "林業園區",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2026-09-12",
+      "id": "PX09-B03",
+      "notes": "按上次照片的位置找回那段鐵道，蹲在差不多的高度再拍一次。這天軌面白得有些晃眼。貯木池裡浮著一片葉子，我看著它慢慢靠到岸邊。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B03",
+      "place_name": "羅東林業文化園區",
+      "position": 2,
+      "time": "09:26",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園散步",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2026-09-12",
+      "id": "PX09-B04",
+      "notes": "沿池邊走到一段木棧道，一踩上去就聽見腳步聲變空。繞一圈後在樹下喝水，看岸邊有人蹲著畫鴨子，紙上最清楚的是那幾道水紋。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B04",
+      "place_name": "羅東運動公園",
+      "position": 3,
+      "time": "11:08",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "糕餅採買",
+      "city": "宜蘭縣羅東鎮",
+      "date": "2026-09-12",
+      "id": "PX09-B05",
+      "notes": "原本想買奶凍捲，摸到背包都被太陽曬熱了，改帶一盒桂圓蛋糕。在門口先掰一顆吃，果肉黏在指尖，紙巾擦了兩次仍聞得到桂圓味。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B05",
+      "place_name": "奕順軒羅東店",
+      "position": 4,
+      "time": "12:54",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "宜蘭火車站"
+      ],
+      "category": "交通",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2026-09-12",
+      "id": "PX09-B06",
+      "notes": "火車到宜蘭時在車窗裡看見遠處有一條很薄的雲。下車先把蛋糕挪到包的最上面，前一顆已經被水瓶壓出一角。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B06",
+      "place_name": "臺鐵宜蘭車站",
+      "position": 5,
+      "time": "14:01",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "丟丟噹森林"
+      ],
+      "category": "公共藝術",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2026-09-12",
+      "id": "PX09-B07",
+      "notes": "過馬路到廣場，抬頭看懸在鋼架下的火車裝置。陽光從棚架斜斜穿下來，我在陰影裡換了三個位置，才把車頭和底下一列影子一起拍進去。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B07",
+      "place_name": "丟丟噹森林廣場",
+      "position": 6,
+      "time": "14:17",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "美術館",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2026-09-12",
+      "id": "PX09-B08",
+      "notes": "進館前摸了一下門邊曬熱的牆。樓上有一件作品用了好幾層半透明的紙，從側面看，每一層的影子剛好隔了一點距離，站正了就疊在一起。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B08",
+      "place_name": "宜蘭美術館",
+      "position": 7,
+      "time": "15:05",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文學與歷史建築",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2026-09-12",
+      "id": "PX09-B09",
+      "notes": "回到上次收傘的木廊。今天聽見院子裡有人掃葉子，掃一下停一下。坐了一會，才認出窗外那株樹，葉子乾透了，風一過還是會抖。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B09",
+      "place_name": "宜蘭文學館",
+      "position": 8,
+      "time": "16:13",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "宜蘭東門夜市"
+      ],
+      "category": "夜市與晚餐",
+      "city": "宜蘭縣宜蘭市",
+      "date": "2026-09-12",
+      "id": "PX09-B10",
+      "notes": "在橋下買了蔥油餅加蛋和一碗魚丸湯。攤邊講話要稍微大聲一點，索性低頭把餅吃完。回程火車上拆蛋糕盒，果然有一顆只剩半邊是方的。",
+      "owner_id": "PX09",
+      "place_id": "PX09-B10",
+      "place_name": "東門觀光夜市",
+      "position": 9,
+      "time": "17:38",
+      "trip_id": "PX09-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "桃園火車站"
+      ],
+      "category": "交通",
+      "city": "桃園市桃園區",
+      "date": "2025-11-15",
+      "id": "PX10-A01",
+      "notes": "在站外和媽媽會合。她看到我的帆布鞋就問，今天是不是又要走很多路。我把大溪那段安排說了一遍，她先決定下午那程搭車。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A01",
+      "place_name": "臺鐵桃園車站",
+      "position": 0,
+      "time": "08:19",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "桃園大廟"
+      ],
+      "category": "廟宇",
+      "city": "桃園市桃園區",
+      "date": "2025-11-15",
+      "id": "PX10-A02",
+      "notes": "廟前買豆漿和燒餅，吃完才進去。媽媽指給我看屋簷下特別小的人物，說我畫房子老是只畫屋頂。我在本子上補了半排，還是漏掉一個。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A02",
+      "place_name": "桃園景福宮",
+      "position": 1,
+      "time": "08:45",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "桃市圖總館"
+      ],
+      "category": "圖書館",
+      "city": "桃園市桃園區",
+      "date": "2025-11-15",
+      "id": "PX10-A03",
+      "notes": "搭公車過來，進館各找各的書。媽媽最後翻的是食譜，我拿的是一本住宅改造的畫冊。出去前約好下次各挑一本，真的借回家。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A03",
+      "place_name": "桃園市立圖書館總館",
+      "position": 2,
+      "time": "09:52",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "廣場與建築",
+      "city": "桃園市桃園區",
+      "date": "2025-11-15",
+      "id": "PX10-A04",
+      "notes": "到隔壁廣場坐一會，試著從斜側畫展演中心外牆。媽媽把本子拿遠看，說我留給天空的地方太少，我就把剩下半頁改成畫雲。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A04",
+      "place_name": "桃園展演中心",
+      "position": 3,
+      "time": "10:51",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "77藝文町"
+      ],
+      "category": "歷史街區與午餐",
+      "city": "桃園市桃園區",
+      "date": "2025-11-15",
+      "id": "PX10-A05",
+      "notes": "回舊市區逛日式宿舍，挑了面對院子的位子吃午餐。兩份咖哩和一壺茶共 580 元。茶添到第二次，媽媽才把一直拿在手裡的手機放下來。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A05",
+      "place_name": "桃園77藝文町",
+      "position": 4,
+      "time": "11:54",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "民俗展覽",
+      "city": "桃園市桃園區",
+      "date": "2025-11-15",
+      "id": "PX10-A06",
+      "notes": "看土地公的供品和地方信仰展。媽媽看了展櫃裡的照片，講起以前家附近有人在拜拜前先把供桌擦兩遍，她小時候專門負責遞抹布。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A06",
+      "place_name": "桃園市土地公文化館",
+      "position": 5,
+      "time": "13:12",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "橋梁散步",
+      "city": "桃園市大溪區",
+      "date": "2025-11-15",
+      "id": "PX10-A07",
+      "notes": "坐車到大溪後先過橋。河面風大，我們各抓住本子一邊才畫得下去。草稿只畫完三盞路燈，媽媽的帽子就被吹歪了，兩人乾脆往老街走。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A07",
+      "place_name": "大溪橋",
+      "position": 6,
+      "time": "14:39",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "和平老街"
+      ],
+      "category": "老街與採買",
+      "city": "桃園市大溪區",
+      "date": "2025-11-15",
+      "id": "PX10-A08",
+      "notes": "沿和平路看牌樓，買 120 元的滷豆干。店家用袋子裝好，媽媽轉手倒進她一路拿著的空盒，說不然回程背包都是滷汁味。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A08",
+      "place_name": "大溪和平老街",
+      "position": 7,
+      "time": "15:11",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "木博館壹號館"
+      ],
+      "category": "博物館",
+      "city": "桃園市大溪區",
+      "date": "2025-11-15",
+      "id": "PX10-A09",
+      "notes": "進館看木作和老屋，停最久的是一塊磨得發亮的木頭。媽媽說娘家的老桌子也有一處這樣，她每次講電話都把手擱在那裡。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A09",
+      "place_name": "大溪木藝生態博物館壹號館",
+      "position": 8,
+      "time": "15:57",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "廟宇",
+      "city": "桃園市大溪區",
+      "date": "2025-11-15",
+      "id": "PX10-A10",
+      "notes": "離開前到普濟堂拜一拜。下階梯時媽媽叫我看對街的老房子，夕陽照上二樓的花紋。我把本子翻開時光剛好移走，只記了位置，想著下次早點來。",
+      "owner_id": "PX10",
+      "place_id": "PX10-A10",
+      "place_name": "大溪普濟堂",
+      "position": 9,
+      "time": "16:46",
+      "trip_id": "PX10-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "大溪中央市場"
+      ],
+      "category": "市場與早餐",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B01",
+      "notes": "先吃米粉湯和一盤嘴邊肉，共 110 元。隔壁桌知道剛下鍋的肉要等，吃完湯也沒催。我坐著看店家切肉，才發現自己一到市場就習慣吃得比平常快。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B01",
+      "place_name": "大溪公有零售市場",
+      "position": 0,
+      "time": "08:28",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "公園散步",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B02",
+      "notes": "走到公園靠河的一側，從欄杆邊往下找去年站的橋面。剛好有人牽腳踏車經過，車輪跟欄杆一樣是一格一格的影子，來不及畫，先記在頁角。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B02",
+      "place_name": "大溪中正公園",
+      "position": 1,
+      "time": "09:04",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "木博館四連棟"
+      ],
+      "category": "木藝展覽",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B03",
+      "notes": "看木器和接合的示意，照著展品在本子上畫了兩個榫。自己一畫才發現少看了一個轉角，回頭蹲低看，才把缺的那條線接起來。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B03",
+      "place_name": "大溪木藝生態博物館四連棟",
+      "position": 2,
+      "time": "09:40",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "歷史建築",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B04",
+      "notes": "在階前待了一陣，這回先畫門和牆，再加屋頂。畫完傳給媽媽，她只回我一句「有記得留天空」。我再低頭一看，這張其實比上次留得還少。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B04",
+      "place_name": "大溪武德殿",
+      "position": 3,
+      "time": "10:38",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "小吃",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B05",
+      "notes": "買一份滷豆干和海帶，就在附近吃完。豆干切面吸飽滷汁，夾到最後紙盒還有點燙。另包 100 元豆干帶回去，這次我自己帶了盒子。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B05",
+      "place_name": "老阿伯現滷豆干",
+      "position": 4,
+      "time": "11:46",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "李金興古厝"
+      ],
+      "category": "古蹟",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B06",
+      "notes": "在院子裡看紅磚的顏色，靠地面那幾排比上面深。把這一小段畫下來，一格只塗一半，試著把磚面上吃得到光的地方留白。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B06",
+      "place_name": "李騰芳古宅",
+      "position": 5,
+      "time": "12:59",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "月眉人工濕地"
+      ],
+      "category": "濕地散步",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B07",
+      "notes": "沿步道走到水邊，看到一隻白鷺站著不動，以為能從容畫完。第一筆才下去，牠就往水草裡跨了兩步，紙上只剩一條太長的腿。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B07",
+      "place_name": "大溪月眉人工濕地",
+      "position": 6,
+      "time": "14:11",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "橋梁散步",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B08",
+      "notes": "又走上大溪橋，風還是大，自己用手肘壓住紙。把去年的三盞燈畫到新一頁，再接上兩段欄杆。收本子之前，兩張並排拍給媽媽看。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B08",
+      "place_name": "大溪橋",
+      "position": 7,
+      "time": "15:27",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "和平老街"
+      ],
+      "category": "老街與點心",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B09",
+      "notes": "買了 45 元的花生糖，邊走邊找上次看到的二樓花紋。站回普濟堂對街附近就認出來了，這回趁光還在先拍照，再把花紋最外面那一圈畫完。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B09",
+      "place_name": "大溪和平老街",
+      "position": 8,
+      "time": "16:06",
+      "trip_id": "PX10-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "桃客大溪總站"
+      ],
+      "category": "交通",
+      "city": "桃園市大溪區",
+      "date": "2026-11-14",
+      "id": "PX10-B10",
+      "notes": "候車時把豆干盒挪到腿上，翻一遍今天畫的頁面。媽媽傳來訊息問盒蓋有沒有扣緊，我順手再按四個角，還真的有一角沒合上。",
+      "owner_id": "PX10",
+      "place_id": "PX10-B10",
+      "place_name": "桃園客運大溪總站",
+      "position": 9,
+      "time": "17:09",
+      "trip_id": "PX10-B",
+      "version": 1
+    }
+  ],
+  "synthetic": true,
+  "trips": [
+    {
+      "description": "早上在基隆沿港邊走，吃完午飯搭區間車去汐止。出門時只想找個地方看水，結果在港邊和基隆河邊各坐了一回。",
+      "end_date": "2025-04-19",
+      "id": "PX01-A",
+      "name": "從基隆港走到星光橋",
+      "owner_id": "PX01",
+      "start_date": "2025-04-19",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "這次先到汐止吃早餐，再上拱北殿。下午留給正濱漁港，拖到入夜才去廟口吃飯，總算看到海洋廣場亮燈的樣子。",
+      "end_date": "2025-11-23",
+      "id": "PX01-B",
+      "name": "汐止吃早餐，基隆吃晚飯",
+      "owner_id": "PX01",
+      "start_date": "2025-11-23",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "上午在新竹市走公園、動物園和市場，午後轉去竹北。隨身的小本子記了票根、午餐，也記了幾處適合坐下來吹風的地方。",
+      "end_date": "2025-06-14",
+      "id": "PX02-A",
+      "name": "市場午飯與竹北的樹蔭",
+      "owner_id": "PX02",
+      "start_date": "2025-06-14",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "照著去年在圖書館抄下的地名，早上先去看六張犁的老屋，再走一次新瓦屋和水圳。下午進新竹市，沿護城河走到東門市場吃早一點的晚餐。",
+      "end_date": "2026-02-07",
+      "id": "PX02-B",
+      "name": "六張犁的老屋與東門市場",
+      "owner_id": "PX02",
+      "start_date": "2026-02-07",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "在南苗吃早餐，再走上貓裏山。三義留給午後，從水美街的木雕一路看到自己上色的小木鴨。回程提著紙袋，小心沒讓它在車上倒下。",
+      "end_date": "2025-03-16",
+      "id": "PX03-A",
+      "name": "春天的隧道與小木鴨",
+      "owner_id": "PX03",
+      "start_date": "2025-03-16",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "秋天從三義出發，早上看勝興的月台和龍騰的磚橋墩，午飯後再回到木雕館。傍晚搭車去苗栗市，正好趕上市場口有人開始炸地瓜。",
+      "end_date": "2026-10-17",
+      "id": "PX03-B",
+      "name": "勝興的月台和南苗的傍晚",
+      "owner_id": "PX03",
+      "start_date": "2026-10-17",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "和媽媽搭火車到彰化。她想看看扇形車庫，我惦記上次經過卻沒吃到的肉圓。午後走上八卦山，下山時兩個人都已經在找椅子。",
+      "end_date": "2025-05-17",
+      "id": "PX04-A",
+      "name": "從彰化車站走到八卦山",
+      "owner_id": "PX04",
+      "start_date": "2025-05-17",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "冬天再到彰化，和媽媽吃過肉圓便搭客運去鹿港。她記得小時候家裡收過鹿港的糕餅，這回想自己挑一盒，也想進龍山寺慢慢看。",
+      "end_date": "2026-01-24",
+      "id": "PX04-B",
+      "name": "沿著鹿港的巷子走",
+      "owner_id": "PX04",
+      "start_date": "2026-01-24",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "朋友開車，我負責記停留時間和兩個人分著吃的東西。這天從埔里市區往東到鯉魚潭，午後再往西去做紙，等天暗了才折回市區。",
+      "end_date": "2025-09-13",
+      "id": "PX05-A",
+      "name": "埔里的湖、紙和晚餐",
+      "owner_id": "PX05",
+      "start_date": "2025-09-13",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "早上先走南投市和中興新村，中午才開進埔里。我把上次做的厚邊紙夾在筆記本裡，這次帶回來記廟埕的路線和紙教堂雨中的樣子。",
+      "end_date": "2026-03-28",
+      "id": "PX05-B",
+      "name": "從南投市走到春雨裡的桃米",
+      "owner_id": "PX05",
+      "start_date": "2026-03-28",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "一個人去斗六時帶了小相機。早上沿著老街拍門面，下午走去公園和雲科大。整理照片時，最喜歡的是我原本打算略過的幾張。",
+      "end_date": "2025-11-08",
+      "id": "PX06-A",
+      "name": "斗六的招牌和午後樹影",
+      "owner_id": "PX06",
+      "start_date": "2025-11-08",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "姊姊看過上次寄的明信片，說想挑一天來雲林走走。她從斗六開車載我去古坑，我帶相機和兩個空保鮮盒。下午回斗六吃冰，臨走前又去了石榴。",
+      "end_date": "2026-06-14",
+      "id": "PX06-B",
+      "name": "古坑半日，回斗六吃冰",
+      "owner_id": "PX06",
+      "start_date": "2026-06-14",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "2025 年春天，想把每次搭車經過卻沒下去走的地方補起來。早上留給嘉義市區，下午到朴子等朋友收工，一起吃晚飯。",
+      "end_date": "2025-04-12",
+      "id": "PX07-A",
+      "name": "從嘉義東市場走到朴子廟口",
+      "owner_id": "PX07",
+      "start_date": "2025-04-12",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "隔年再去朴子。上次只看到收攤後的市場，這回特地上午到，留時間走水道頭和美術館，晚上再回嘉義市區吃飯。",
+      "end_date": "2026-05-16",
+      "id": "PX07-B",
+      "name": "趕在朴子市場收攤以前",
+      "owner_id": "PX07",
+      "start_date": "2026-05-16",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "半天逛屏東市區，傍晚留給潮州。口袋備了零錢，買了什麼就順手記在手機裡，省得回家只記得那碗冰。",
+      "end_date": "2025-06-21",
+      "id": "PX08-A",
+      "name": "屏東市區走路，潮州吃冰",
+      "owner_id": "PX08",
+      "start_date": "2025-06-21",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "這次把白天留給潮州。帶了防蚊液，想看鐵道園區，也想試試去年那碗冰如果先攪開會怎樣。",
+      "end_date": "2026-10-17",
+      "id": "PX08-B",
+      "name": "潮州的鐵道、樹蔭和第二碗冰",
+      "owner_id": "PX08",
+      "start_date": "2026-10-17",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "春天挑了一個有雨的星期六去宜蘭。上午在市區的老屋之間走，下午到羅東，包裡的傘一路乾了又濕。",
+      "end_date": "2025-03-22",
+      "id": "PX09-A",
+      "name": "宜蘭的雨落到羅東才停",
+      "owner_id": "PX09",
+      "start_date": "2025-03-22",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "九月從羅東開始走，午后再搭車去宜蘭。早上收行李時特地看了一眼天氣，把那把歪傘留在家，只帶帽子和水。",
+      "end_date": "2026-09-12",
+      "id": "PX09-B",
+      "name": "晴天從林場走回宜蘭",
+      "owner_id": "PX09",
+      "start_date": "2026-09-12",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "帶媽媽走桃園市區，下午去大溪。她帶一個空便當盒收豆干，我帶一本小素描簿，兩個人都以為對方會走得比較快。",
+      "end_date": "2025-11-15",
+      "id": "PX10-A",
+      "name": "從桃園市區走到大溪橋",
+      "owner_id": "PX10",
+      "start_date": "2025-11-15",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "隔年自己到大溪，帶的還是那本素描簿。這次有整天可以慢慢走，想看木家具怎麼接合，也想把去年沒畫完的橋補上。",
+      "end_date": "2026-11-14",
+      "id": "PX10-B",
+      "name": "大溪的木頭、紅磚和橋燈",
+      "owner_id": "PX10",
+      "start_date": "2026-11-14",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    }
+  ],
+  "version": "p6-independent-v1"
+}

@@ -1,0 +1,27 @@
+{
+  "sha256": {
+    "compact-prompt.txt": "34a58f28731282901950e44340b891823bf0dfa1b9dbaef385a15e79557df4d9",
+    "compact-schema.json": "2def876f303393ec0c814b8c6c532a86e0f8766ccc2301c39fee16b78945bd38",
+    "compact.py": "fdd4201901c2bfaa3521ed69507c5f93ca9acfd298c6facfd7e4fb8894fb3b11",
+    "diagnostic.json": "f277b3a5237563b977ed185897ba132c3e3d71b2e7d9024be0b7a1d380586c31",
+    "diagnostic.py": "394dbb960bfc6c3cbd8db998d9e62bf50d5b70c3f743b62ba8e7daaffe8a992b",
+    "evaluate.py": "3d40ad3dcf9323adcfce8fc71f867b473896c4d2f155530767d08cd5faba3694",
+    "historical-rescore.json": "b6dc7bb9ec169a730a03d0c283160779ff935d732c942a5a74ddc686804b454e",
+    "inventory.json": "7d770e904b2d2b62ac80e12ff7b9e53098c829d84f3211c5979263da326a6b90",
+    "LITERATURE.md": "339e9045adb8394ab1e163bdd4b4fb2d4628c065486534b038ca8824a77dc42a",
+    "PROTOCOL.md": "dc93424ac02567f36fd92d0d157404d91820f2a87e07a77295346db2a9eb6b07",
+    "references.json": "8f13dc013bda943e043b8b1ba0099844f2790a89b24b9a3e6867c9013c341137",
+    "references.py": "77ed1f3ed28a3b535747cf2be3931d32bcfa95092a2ea85b74801fa4360cc77a",
+    "REPORT.md": "7b0b4c5aa4c4e80589045d022dae415a8a18c9480da3f3c4619cd1c27d60e3b3",
+    "seal.py": "b46c12ac0e454ceab7d32753bb3f4fa140e6ea989b550a26885b34fc256f5795",
+    "source-hashes.json": "ae534ba8303edbefac07ccc4c7c8a7f0642e381f8b9874e23502ad8d960ee2c1",
+    "summary.json": "7d9d27b8de1d323f0246802e0dee36a639ef568e0b458fe074db2b5edc71c116",
+    "tests.log": "af06ddf4885ac97712a0242e1818bdec5f23d2534a35eeaa67e3ab06d30cdf74",
+    "test_compact.py": "81508ea51d6a962fb49c51227ce3474cea65fcd974da8125102fe16a217f4a09"
+  },
+  "status": "P0_framework_partial_semantic_review_C_offline_prototype",
+  "new_api_calls": 0,
+  "tests": 67,
+  "C_live_tested": false,
+  "full_evaluation": "not_run"
+}

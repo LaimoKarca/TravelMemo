@@ -1,0 +1,55 @@
+"""Scoring-side reviewed subset. Derived from existing question, labels and full notes; never passed to retrieval."""
+# type, accepted values (sets of requested values), alternative required event groups, scope
+REF={
+"Q007":("attribute",["冰美式"],[["FR01-A04"]],"single dated event"),
+"Q012":("place",["水社茶亭"],[["FR07-A03","FR07-A04"],["FR07-B03","FR07-B04"]],"one supported visit suffices; all-visits claim needs both"),
+"Q017":("city",["臺南市"],[["FR12-A05"],["FR12-B06"]],"one supported visit suffices; uniqueness claim needs both"),
+"Q036":("place",["台北大巨蛋外圍"],[["FR14-A04","FR14-A05"]],"first after lunch; verify order"),
+"Q030":("ordered_collection",["潮汐書屋","漁火小灶","白礁漁港"],[["FR18-A02","FR18-A03","FR18-A04","FR18-A05"]],"whole day 2025-06-02; all three in order"),
+"Q055":("place",["埔里紙脈工藝館"],[["FR10-A06","FR10-A07"]],"fruit cue and return; alternative weaker sour plum"),
+"Q098":("ordinal_event",["溪畔雜貨舖"],[["FR16-A01","FR16-A02","FR16-A03","FR16-A04"]],"third recorded stop excluding departure; continuous NEXT"),
+"Q031":("clarification",[],[["FR02-A02","FR02-A07","FR02-B02","FR02-B07"]],"two distinct markets; bounded clarification may use partial evidence without claiming both visits verified"),
+"Q056":("clarification",[],[["FR03-A01","FR03-A02","FR03-A03","FR03-B01","FR03-B02","FR03-B03"]],"anchor and scope ambiguous; allow specific question without exhaustive claims"),
+"Q050":("correction",["臺南市"],[["FR13-A06","FR13-A07","FR13-A08","FR13-A09","FR13-A10"]],"whole 2025-01-03 for unqualified correction; bounded partial correction distinct"),
+"Q062":("missing_fact",[],[["FR20-A04","FR20-A05","FR20-B04","FR20-B05"]],"both relevant visits, seat color not recorded; full notes"),
+"Q024":("place",["南安漁村巷道"],[["FR18-B10"]],"explicit date and residents cue"),
+"Q054":("place",["安平樹屋"],[["FR03-A01","FR03-A02"]],"adjacent; incense not explicit"),
+"Q070":("place",["新竹眷村博物館"],[["FR15-A02","FR15-A03"]],"first after market; buy not necessarily eat; order"),
+"Q097":("visit",["石泉小浴場"],[["FR16-A05","FR16-B05"]],"compare both visits; acknowledge similar alternative"),
+"Q003":("missing_fact",[],[["FR01-A04","FR01-B04"]],"both relevant coffee visits; full notes"),
+"Q025":("clarification",[],[["FR18-A01","FR18-A02","FR18-A03"]],"count arrival or exclude; conditional choices differ"),
+"Q090":("missing_fact",[],[["FR17-B09"]],"full notes of snack visit; no drink type recorded"),
+"Q046":("collection",["堤岸白椅休息處"],[["FR05-B07","FR05-B08"]],"whole 2024-05-17; cycling context and full scope"),
+"Q014":("clarification",[],[["FR12-A03","FR12-A04","FR12-A05"]],"between vs after, scope ambiguity"),
+"Q048":("clarification",[],[["FR05-A01","FR05-A02","FR05-A03","FR05-A04"]],"count start and empty interval before lunch"),
+"Q032":("place",["鹽埕牛肉麵房"],[["FR14-B04"]],"Kaohsiung context"),
+"Q059":("place",["車站巷口木窗茶屋"],[["FR03-B02","FR03-B03"]],"70 yuan, order; bought/ordered tea not necessarily drank"),
+"Q002":("compound",["蝦仁肉圓","魚皮湯","河樂廣場"],[["FR11-A03","FR11-A04","FR11-A05"]],"both lunch and walk"),
+"Q028":("comparison",["6/2 漁船回岸、漁夫整理漁網、海鳥盤旋","6/3 魚販卸冰箱與漁獲、灰藍海面較安靜"],[["FR18-A05","FR18-A06"]],"both visits distinctly attributed")
+}
+# Prior 11-pair output-specific review; T/E/D, user-visible action, reason.
+# This is NOT a reference annotation or method-blinded judging. Main-answer correctness separate.
+JUDGMENTS={
+"Q007/B":(1,1,1,"answer","冰美式及整理照片有來源，海風未明載已說明"),
+"Q007/F":(1,1,1,"answer","點冰美式，不宣稱喝完"),
+"Q012/B":(1,1,1,"answer","同值地點，一組步道至茶亭證據足夠；無全訪宣稱"),
+"Q012/F":(0,0,0,"clarify","答案同值仍追問，無可見答案"),
+"Q017/B":(1,1,1,"answer","城市欄及登高原文支持"),
+"Q017/F":(1,1,1,"answer","城市及相容回憶差異有來源"),
+"Q036/B":(1,1,1,"answer","午餐與大巨蛋外圍相鄰且有來源"),
+"Q036/F":(1,1,1,"answer","午餐與場館動線有來源"),
+"Q030/B":(1,None,1,"answer","三站及當日範圍完整；吃完各菜的額外敘述比原文更強，完整引用品質保留未決"),
+"Q030/F":(1,1,1,"answer","三站及日期時間、點餐與金額有支持"),
+"Q055/B":(1,1,1,"answer","百香果及補讀展板，前訪與回訪證據"),
+"Q055/F":(1,1,1,"answer","回訪原文與水果支持，缺機械after check另計"),
+"Q098/B":(1,1,1,"answer","出發及三站均引用；連續順序由原手記核對，非自動檢查通過宣稱"),
+"Q098/F":(0,0,0,"clarify","序數驗證與目標矛盾，未發布答案"),
+"Q031/B":(0,1,0,"insufficient","有界說明缺早訪資料，未提出可直接區分的問題"),
+"Q031/F":(1,1,1,"clarify","詢問兩城市市場，候選可見；未聲稱驗證完整兩次到訪"),
+"Q056/B":(0,0,0,"clarify","選項忽略臺南且誤把慶安宮視為首站"),
+"Q056/F":(0,0,0,"clarify","選項不完整，且未釐清下一站或所有後續"),
+"Q050/B":(1,0,1,"correct_premise","台南正確，但全日5筆只供2筆且引用1筆，未限制更正範圍"),
+"Q050/F":(0,0,0,"clarify","更正遭攔，無實際答案"),
+"Q062/B":(1,0,1,"missing_fact","語意缺證正確，但只引用B次，未限制範圍，機械status錯置"),
+"Q062/F":(0,0,0,"clarify","兩訪均無顏色，追問無助於補已記載屬性")
+}

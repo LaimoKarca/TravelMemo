@@ -1,0 +1,29 @@
+{
+  "version": "v2-pilot",
+  "source_manifests": [
+    "c2d15796bb86ab0f12d70ebcdf479646391be00bb8a11feeaf4804ab6cafa599",
+    "e83976916133270bf64ebad932a30fc9a2af61503c985385fcdc85f5fba12f94"
+  ],
+  "code": {
+    "typed_executor.py": "8c0dec2d7c10c4073172e85d3d3d1d661e386049d22b1484477589203207f5d1",
+    "replay.py": "f29b693050ae33582271db400588f1de343c4b0cf7ad0f0eb72986f8423d692c"
+  },
+  "native_code": {
+    "temporal_recall.py": "1b032631ee74522029518a0bd0f0ac943f9005530f4427a954602e283877d4d2",
+    "retrieval.py": "5e96cd53d9681f0e4bb9a08209fc60e6329ec9ec3347769f6530530c2e79be19",
+    "search_store.py": "c6d6b1735e10805964145b68a434baa885eae43203e86be5951d0b0c3c2f080d",
+    "embedding.py": "966d825ff1fb2a0de9f777b2b5d1b508100612e73b920af219b8941f75869462"
+  },
+  "k": 5,
+  "hop_limit": 8,
+  "methods": [
+    "Q0",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "mode": "first turn only, same typed executor, frozen question-only plans, conservative literal evidence, no new model calls",
+  "join": "exact original question and case_id; no changed/missing rows",
+  "gold": "read after executions saved"
+}

@@ -1,0 +1,3357 @@
+{
+  "totals": {
+    "requests": 16,
+    "b_requests": 7,
+    "input_tokens": 14112,
+    "cached_input_tokens": 0,
+    "output_tokens": 1216,
+    "standard_usd_verified_usage_estimate": "0.0020192"
+  },
+  "ledger": {
+    "stop": null,
+    "budget": {
+      "ceiling_usd": "0.10",
+      "committed_usd": "0.00264448",
+      "measured_usd": "0.00264448",
+      "pending_usd": "0E-8",
+      "requests": 16,
+      "requests_without_verified_usage": 0,
+      "input_tokens": 14112,
+      "output_tokens": 1216,
+      "halt_reason": null
+    }
+  },
+  "turns": [
+    {
+      "group": "A",
+      "turn": "A1",
+      "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+      "input": {
+        "content": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 1007.75,
+        "after_generation_verification_ms": 264.08,
+        "server_ms": 9496.06
+      },
+      "retrieval": {
+        "query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ],
+        "bm25_ids": [
+          "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ],
+        "vector_ids": [
+          "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ]
+      },
+      "packet": {
+        "question": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+            "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "雨簾咖啡"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-01-10"
+              ],
+              [
+                "S003",
+                "time",
+                "14:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺中"
+              ],
+              [
+                "S005",
+                "category",
+                "咖啡"
+              ],
+              [
+                "S006",
+                "notes",
+                "在騎樓躲雨，後來進店。"
+              ],
+              [
+                "S007",
+                "notes",
+                "窗前掛著藍色布簾。"
+              ],
+              [
+                "S008",
+                "trip_name",
+                "一月的街區散步"
+              ]
+            ]
+          },
+          {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "position": 0,
+            "sources": [
+              [
+                "S009",
+                "place_name",
+                "窗草咖啡"
+              ],
+              [
+                "S010",
+                "date",
+                "2026-02-14"
+              ],
+              [
+                "S011",
+                "time",
+                "15:00"
+              ],
+              [
+                "S012",
+                "city",
+                "臺中"
+              ],
+              [
+                "S013",
+                "category",
+                "咖啡"
+              ],
+              [
+                "S014",
+                "notes",
+                "下雨時先在騎樓躲雨，接著到店裡坐。"
+              ],
+              [
+                "S015",
+                "notes",
+                "窗邊放了一盆迷迭香。"
+              ],
+              [
+                "S016",
+                "trip_name",
+                "二月的街區散步"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"needs_clarification\",\"parts\":[],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"有兩筆符合「下雨時躲雨，後來進咖啡店」的紀錄：雨簾咖啡與窗草咖啡。無法判斷你指的是哪一次旅行；請提供日期或其他線索。\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "6078d168-ef00-5e4a-94ad-3b649c8e3c1f",
+        "role": "assistant",
+        "content": "是「一月的街區散步」那趟旅程嗎？",
+        "status": "needs_clarification",
+        "citations": [],
+        "created_at": "2026-12-03T04:46:23.000568+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+        "recall_state": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "original_query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [
+            {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            },
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "seen": {
+            "e450da51-4c0e-4ad6-b9be-ea582df2bb24": {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            },
+            "ae6bb71b-8040-496e-96fa-bed363355f5d": {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          },
+          "exclusions": [],
+          "asked": [
+            "trip"
+          ],
+          "offered": [
+            "trip",
+            "8736385d-662f-4af1-ad1c-47710029b2a6"
+          ],
+          "no_information": 0,
+          "progress": false,
+          "status": "active",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "status": "active",
+          "clarification_turns": 1,
+          "candidates": [
+            {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            },
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "needs_clarification",
+        "b_token_usage": [
+          1372,
+          87
+        ],
+        "b_generation_ms": 2359.65,
+        "b_elapsed_ms": 3631.45,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 3,
+        "product_elapsed_ms": 9492.43,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 4054.49
+          },
+          "title": {
+            "calls": 1,
+            "ms": 1179.91
+          }
+        }
+      },
+      "ui": {
+        "group": "A",
+        "turn": "A1",
+        "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+        "request": {
+          "content": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+          "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c"
+        },
+        "terminal": {
+          "id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+          "conversation_id": "06f7a532-22fb-4d66-a282-6e8fd4984712",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:12.734479+00:00",
+          "updated_at": "2026-12-03T04:46:23.118644+00:00",
+          "message": {
+            "id": "6078d168-ef00-5e4a-94ad-3b649c8e3c1f",
+            "role": "assistant",
+            "content": "是「一月的街區散步」那趟旅程嗎？",
+            "status": "needs_clarification",
+            "citations": [],
+            "created_at": "2026-12-03T04:46:23.000568+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+              "status": "active",
+              "clarification_turns": 1,
+              "candidates": [
+                {
+                  "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+                  "version": 1,
+                  "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+                  "trip_version": 2,
+                  "place_name": "雨簾咖啡",
+                  "trip_name": "一月的街區散步",
+                  "date": "2026-01-10",
+                  "time": "14:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": null
+                },
+                {
+                  "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                  "version": 1,
+                  "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                  "trip_version": 2,
+                  "place_name": "窗草咖啡",
+                  "trip_name": "二月的街區散步",
+                  "date": "2026-02-14",
+                  "time": "15:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": null
+                }
+              ],
+              "reversible": [],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 579,
+        "api_terminal_ms": 11203,
+        "citation_opened": false,
+        "rendered_ms": 12116,
+        "rendered": true,
+        "candidate_ui": [
+          "雨簾咖啡 2026-01-10 14:00 一月的街區散步是這筆略過",
+          "窗草咖啡 2026-02-14 15:00 二月的街區散步是這筆略過"
+        ]
+      },
+      "calls": [
+        {
+          "turn": "A1",
+          "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+          "stage": "safety",
+          "input_reservation": 5913,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 364,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 41,
+            "output_tokens_details": {
+              "reasoning_tokens": 22
+            },
+            "total_tokens": 405
+          },
+          "ms": 3577.2,
+          "attempted": true
+        },
+        {
+          "turn": "A1",
+          "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+          "stage": "title",
+          "input_reservation": 4881,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 199,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 26,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 225
+          },
+          "ms": 1173.98,
+          "attempted": true
+        },
+        {
+          "turn": "A1",
+          "request_id": "71894723-7ea2-4199-b5d7-3cb29bc4a92c",
+          "stage": "b",
+          "input_reservation": 9295,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1372,
+            "input_tokens_details": {
+              "cache_write_tokens": 1369,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1369
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 87,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1459
+          },
+          "ms": 2353.99,
+          "attempted": true
+        }
+      ]
+    },
+    {
+      "group": "A",
+      "turn": "A2",
+      "request_id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25",
+      "input": {
+        "content": "補充一下，我印象中是在臺中，那天在騎樓躲雨。",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 83.99,
+        "after_generation_verification_ms": 11.03,
+        "publication_citation_verification_ms": 3.84,
+        "server_ms": 3157.98
+      },
+      "retrieval": {
+        "query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？\n補充一下\n我印象中是在臺中\n那天在騎樓躲雨",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ],
+        "bm25_ids": [
+          "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ],
+        "vector_ids": [
+          "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ]
+      },
+      "packet": {
+        "question": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？\n補充一下\n我印象中是在臺中\n那天在騎樓躲雨",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+            "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "雨簾咖啡"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-01-10"
+              ],
+              [
+                "S003",
+                "time",
+                "14:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺中"
+              ],
+              [
+                "S005",
+                "category",
+                "咖啡"
+              ],
+              [
+                "S006",
+                "notes",
+                "在騎樓躲雨，後來進店。"
+              ],
+              [
+                "S007",
+                "notes",
+                "窗前掛著藍色布簾。"
+              ],
+              [
+                "S008",
+                "trip_name",
+                "一月的街區散步"
+              ]
+            ]
+          },
+          {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "position": 0,
+            "sources": [
+              [
+                "S009",
+                "place_name",
+                "窗草咖啡"
+              ],
+              [
+                "S010",
+                "date",
+                "2026-02-14"
+              ],
+              [
+                "S011",
+                "time",
+                "15:00"
+              ],
+              [
+                "S012",
+                "city",
+                "臺中"
+              ],
+              [
+                "S013",
+                "category",
+                "咖啡"
+              ],
+              [
+                "S014",
+                "notes",
+                "下雨時先在騎樓躲雨，接著到店裡坐。"
+              ],
+              [
+                "S015",
+                "notes",
+                "窗邊放了一盆迷迭香。"
+              ],
+              [
+                "S016",
+                "trip_name",
+                "二月的街區散步"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"supported_proposal\",\"parts\":[{\"answer\":\"那間叫窗草咖啡。紀錄寫著下雨時先在騎樓躲雨，接著到店裡坐。\",\"target_source_ids\":[\"S009\",\"S014\"],\"context_source_ids\":[\"S012\"],\"checks\":[]}],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "9e9987b8-707a-5244-8256-bcfc9187843d",
+        "role": "assistant",
+        "content": "那間叫窗草咖啡。紀錄寫著下雨時先在騎樓躲雨，接著到店裡坐。",
+        "status": "answered",
+        "citations": [
+          {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "date": "2026-02-14",
+            "place_name": "窗草咖啡",
+            "version": 1,
+            "state": "current",
+            "address": "",
+            "map_url": null
+          }
+        ],
+        "created_at": "2026-12-03T04:46:28.151444+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25",
+        "recall_state": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "original_query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [
+            "補充一下",
+            "我印象中是在臺中",
+            "那天在騎樓躲雨"
+          ],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "seen": {
+            "e450da51-4c0e-4ad6-b9be-ea582df2bb24": {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            },
+            "ae6bb71b-8040-496e-96fa-bed363355f5d": {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          },
+          "exclusions": [],
+          "asked": [
+            "trip"
+          ],
+          "offered": [
+            "event",
+            "ae6bb71b-8040-496e-96fa-bed363355f5d"
+          ],
+          "no_information": 0,
+          "progress": true,
+          "status": "proposed",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "status": "proposed",
+          "clarification_turns": 1,
+          "candidates": [
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "verified",
+        "b_token_usage": [
+          1395,
+          89
+        ],
+        "b_generation_ms": 1604.48,
+        "b_elapsed_ms": 1699.48,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 2,
+        "product_elapsed_ms": 3153.94,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 1283.75
+          }
+        }
+      },
+      "ui": {
+        "group": "A",
+        "turn": "A2",
+        "request_id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25",
+        "request": {
+          "content": "補充一下，我印象中是在臺中，那天在騎樓躲雨。",
+          "request_id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25"
+        },
+        "terminal": {
+          "id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25",
+          "conversation_id": "06f7a532-22fb-4d66-a282-6e8fd4984712",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:24.593739+00:00",
+          "updated_at": "2026-12-03T04:46:28.223622+00:00",
+          "message": {
+            "id": "9e9987b8-707a-5244-8256-bcfc9187843d",
+            "role": "assistant",
+            "content": "那間叫窗草咖啡。紀錄寫著下雨時先在騎樓躲雨，接著到店裡坐。",
+            "status": "answered",
+            "citations": [
+              {
+                "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                "date": "2026-02-14",
+                "place_name": "窗草咖啡",
+                "version": 1,
+                "state": "current",
+                "relation": null,
+                "address": "",
+                "map_url": null
+              }
+            ],
+            "created_at": "2026-12-03T04:46:28.151444+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+              "status": "proposed",
+              "clarification_turns": 1,
+              "candidates": [
+                {
+                  "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                  "version": 1,
+                  "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                  "trip_version": 2,
+                  "place_name": "窗草咖啡",
+                  "trip_name": "二月的街區散步",
+                  "date": "2026-02-14",
+                  "time": "15:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": null
+                }
+              ],
+              "reversible": [],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 174,
+        "api_terminal_ms": 3983,
+        "citation_opened": true,
+        "rendered_ms": 5568,
+        "rendered": true,
+        "candidate_ui": [
+          "窗草咖啡 2026-02-14 15:00 二月的街區散步是這筆略過"
+        ]
+      },
+      "calls": [
+        {
+          "turn": "A2",
+          "request_id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25",
+          "stage": "safety",
+          "input_reservation": 5916,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 364,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 42
+            },
+            "total_tokens": 425
+          },
+          "ms": 1279.2,
+          "attempted": true
+        },
+        {
+          "turn": "A2",
+          "request_id": "4817cfa1-6f0d-4e6c-8855-b83c20848b25",
+          "stage": "b",
+          "input_reservation": 9361,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1395,
+            "input_tokens_details": {
+              "cache_write_tokens": 1392,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1392
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 89,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1484
+          },
+          "ms": 1599.52,
+          "attempted": true
+        }
+      ]
+    },
+    {
+      "group": "A",
+      "turn": "A3",
+      "request_id": "9b864327-1fc3-4e65-a1d0-099065e04445",
+      "input": {
+        "content": "不是雨簾咖啡，我記得窗邊還有一盆迷迭香。",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 63.87,
+        "after_generation_verification_ms": 6.35,
+        "publication_citation_verification_ms": 2.68,
+        "server_ms": 2731.61
+      },
+      "retrieval": {
+        "query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？\n補充一下\n我印象中是在臺中\n那天在騎樓躲雨\n我記得窗邊還有一盆迷迭香",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ],
+        "bm25_ids": [
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ],
+        "vector_ids": [
+          "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        ]
+      },
+      "packet": {
+        "question": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？\n補充一下\n我印象中是在臺中\n那天在騎樓躲雨\n我記得窗邊還有一盆迷迭香",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "窗草咖啡"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-02-14"
+              ],
+              [
+                "S003",
+                "time",
+                "15:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺中"
+              ],
+              [
+                "S005",
+                "category",
+                "咖啡"
+              ],
+              [
+                "S006",
+                "notes",
+                "下雨時先在騎樓躲雨，接著到店裡坐。"
+              ],
+              [
+                "S007",
+                "notes",
+                "窗邊放了一盆迷迭香。"
+              ],
+              [
+                "S008",
+                "trip_name",
+                "二月的街區散步"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"supported_proposal\",\"parts\":[{\"answer\":\"那間咖啡店叫「窗草咖啡」。紀錄提到你下雨時先在騎樓躲雨，接著進店坐下；窗邊放著一盆迷迭香。\",\"target_source_ids\":[\"S001\"],\"context_source_ids\":[\"S004\",\"S005\",\"S006\",\"S007\"],\"checks\":[]}],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "d62658e1-ff06-58d0-9139-b7856591ab63",
+        "role": "assistant",
+        "content": "那間咖啡店叫「窗草咖啡」。紀錄提到你下雨時先在騎樓躲雨，接著進店坐下；窗邊放著一盆迷迭香。",
+        "status": "answered",
+        "citations": [
+          {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "date": "2026-02-14",
+            "place_name": "窗草咖啡",
+            "version": 1,
+            "state": "current",
+            "address": "",
+            "map_url": null
+          }
+        ],
+        "created_at": "2026-12-03T04:46:33.286315+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "9b864327-1fc3-4e65-a1d0-099065e04445",
+        "recall_state": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "original_query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [
+            "補充一下",
+            "我印象中是在臺中",
+            "那天在騎樓躲雨",
+            "我記得窗邊還有一盆迷迭香"
+          ],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "seen": {
+            "e450da51-4c0e-4ad6-b9be-ea582df2bb24": {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            },
+            "ae6bb71b-8040-496e-96fa-bed363355f5d": {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          },
+          "exclusions": [
+            {
+              "scope": "event",
+              "subject_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "action": "exclude",
+              "reason": "text_feedback",
+              "remark": "不是雨簾咖啡,我記得窗邊還有一盆迷迭香。",
+              "at": "2026-12-03T04:46:31.764153+00:00",
+              "role": "target"
+            }
+          ],
+          "asked": [
+            "trip"
+          ],
+          "offered": [
+            "event",
+            "ae6bb71b-8040-496e-96fa-bed363355f5d"
+          ],
+          "no_information": 0,
+          "progress": true,
+          "status": "proposed",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "status": "proposed",
+          "clarification_turns": 1,
+          "candidates": [
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "reversible": [
+            {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": "event"
+            }
+          ],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "verified",
+        "b_token_usage": [
+          1218,
+          112
+        ],
+        "b_generation_ms": 1433.1,
+        "b_elapsed_ms": 1503.31,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 2,
+        "product_elapsed_ms": 2728.68,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 1119.97
+          }
+        }
+      },
+      "ui": {
+        "group": "A",
+        "turn": "A3",
+        "request_id": "9b864327-1fc3-4e65-a1d0-099065e04445",
+        "request": {
+          "content": "不是雨簾咖啡，我記得窗邊還有一盆迷迭香。",
+          "request_id": "9b864327-1fc3-4e65-a1d0-099065e04445"
+        },
+        "terminal": {
+          "id": "9b864327-1fc3-4e65-a1d0-099065e04445",
+          "conversation_id": "06f7a532-22fb-4d66-a282-6e8fd4984712",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:30.221498+00:00",
+          "updated_at": "2026-12-03T04:46:33.299251+00:00",
+          "message": {
+            "id": "d62658e1-ff06-58d0-9139-b7856591ab63",
+            "role": "assistant",
+            "content": "那間咖啡店叫「窗草咖啡」。紀錄提到你下雨時先在騎樓躲雨，接著進店坐下；窗邊放著一盆迷迭香。",
+            "status": "answered",
+            "citations": [
+              {
+                "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                "date": "2026-02-14",
+                "place_name": "窗草咖啡",
+                "version": 1,
+                "state": "current",
+                "relation": null,
+                "address": "",
+                "map_url": null
+              }
+            ],
+            "created_at": "2026-12-03T04:46:33.286315+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+              "status": "proposed",
+              "clarification_turns": 1,
+              "candidates": [
+                {
+                  "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                  "version": 1,
+                  "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                  "trip_version": 2,
+                  "place_name": "窗草咖啡",
+                  "trip_name": "二月的街區散步",
+                  "date": "2026-02-14",
+                  "time": "15:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": null
+                }
+              ],
+              "reversible": [
+                {
+                  "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+                  "version": 1,
+                  "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+                  "trip_version": 2,
+                  "place_name": "雨簾咖啡",
+                  "trip_name": "一月的街區散步",
+                  "date": "2026-01-10",
+                  "time": "14:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": "event"
+                }
+              ],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 66,
+        "api_terminal_ms": 3385,
+        "citation_opened": true,
+        "rendered_ms": 3963,
+        "rendered": true,
+        "candidate_ui": [
+          "窗草咖啡 2026-02-14 15:00 二月的街區散步是這筆略過",
+          "雨簾咖啡 一月的街區散步撤回略過"
+        ]
+      },
+      "calls": [
+        {
+          "turn": "A3",
+          "request_id": "9b864327-1fc3-4e65-a1d0-099065e04445",
+          "stage": "safety",
+          "input_reservation": 5912,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 365,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 55,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            },
+            "total_tokens": 420
+          },
+          "ms": 1116.14,
+          "attempted": true
+        },
+        {
+          "turn": "A3",
+          "request_id": "9b864327-1fc3-4e65-a1d0-099065e04445",
+          "stage": "b",
+          "input_reservation": 8894,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1218,
+            "input_tokens_details": {
+              "cache_write_tokens": 1215,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1215
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1330
+          },
+          "ms": 1428.4,
+          "attempted": true
+        }
+      ]
+    },
+    {
+      "group": "A",
+      "turn": "A4",
+      "request_id": "d0e92924-3550-4d09-a487-3b9553be5df4",
+      "input": {
+        "content": "",
+        "photo_ids": [],
+        "recall_feedback": {
+          "action": "confirm_event",
+          "session_id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "subject_id": "ae6bb71b-8040-496e-96fa-bed363355f5d"
+        },
+        "review_photo_id": null
+      },
+      "timings": {
+        "publication_citation_verification_ms": 7.26,
+        "server_ms": 170.4
+      },
+      "public": {
+        "id": "c250ea96-988d-5b2e-abc4-e7e147743ffa",
+        "role": "assistant",
+        "content": "已確認這段回憶是「窗草咖啡」。",
+        "status": "answered",
+        "citations": [
+          {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "date": "2026-02-14",
+            "place_name": "窗草咖啡",
+            "version": 1,
+            "state": "current",
+            "address": "",
+            "map_url": null
+          }
+        ],
+        "created_at": "2026-12-03T04:46:34.762230+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "d0e92924-3550-4d09-a487-3b9553be5df4",
+        "recall_state": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "original_query": "我記得旅行時去一間咖啡店躲雨，那間叫什麼？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [
+            "補充一下",
+            "我印象中是在臺中",
+            "那天在騎樓躲雨",
+            "我記得窗邊還有一盆迷迭香"
+          ],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "seen": {
+            "e450da51-4c0e-4ad6-b9be-ea582df2bb24": {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            },
+            "ae6bb71b-8040-496e-96fa-bed363355f5d": {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          },
+          "exclusions": [
+            {
+              "scope": "event",
+              "subject_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "action": "exclude",
+              "reason": "text_feedback",
+              "remark": "不是雨簾咖啡,我記得窗邊還有一盆迷迭香。",
+              "at": "2026-12-03T04:46:31.764153+00:00",
+              "role": "target"
+            }
+          ],
+          "asked": [
+            "trip"
+          ],
+          "offered": null,
+          "no_information": 0,
+          "progress": true,
+          "status": "confirmed",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": {
+            "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+            "version": 1,
+            "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+            "trip_version": 2,
+            "place_name": "窗草咖啡",
+            "trip_name": "二月的街區散步",
+            "date": "2026-02-14",
+            "time": "15:00",
+            "category": "咖啡",
+            "city": "臺中",
+            "exclusion_scope": null
+          },
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+          "status": "confirmed",
+          "clarification_turns": 1,
+          "candidates": [
+            {
+              "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+              "version": 1,
+              "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+              "trip_version": 2,
+              "place_name": "窗草咖啡",
+              "trip_name": "二月的街區散步",
+              "date": "2026-02-14",
+              "time": "15:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": null
+            }
+          ],
+          "reversible": [
+            {
+              "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+              "version": 1,
+              "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+              "trip_version": 2,
+              "place_name": "雨簾咖啡",
+              "trip_name": "一月的街區散步",
+              "date": "2026-01-10",
+              "time": "14:00",
+              "category": "咖啡",
+              "city": "臺中",
+              "exclusion_scope": "event"
+            }
+          ],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 0,
+        "b_outcome": "session_only",
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 0,
+        "product_elapsed_ms": 167.4,
+        "product_model_stages": {}
+      },
+      "ui": {
+        "group": "A",
+        "turn": "A4",
+        "request_id": "d0e92924-3550-4d09-a487-3b9553be5df4",
+        "request": {
+          "content": "",
+          "recall_feedback": {
+            "session_id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+            "action": "confirm_event",
+            "subject_id": "ae6bb71b-8040-496e-96fa-bed363355f5d"
+          },
+          "request_id": "d0e92924-3550-4d09-a487-3b9553be5df4"
+        },
+        "terminal": {
+          "id": "d0e92924-3550-4d09-a487-3b9553be5df4",
+          "conversation_id": "06f7a532-22fb-4d66-a282-6e8fd4984712",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:34.218275+00:00",
+          "updated_at": "2026-12-03T04:46:34.783424+00:00",
+          "message": {
+            "id": "c250ea96-988d-5b2e-abc4-e7e147743ffa",
+            "role": "assistant",
+            "content": "已確認這段回憶是「窗草咖啡」。",
+            "status": "answered",
+            "citations": [
+              {
+                "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                "date": "2026-02-14",
+                "place_name": "窗草咖啡",
+                "version": 1,
+                "state": "current",
+                "relation": null,
+                "address": "",
+                "map_url": null
+              }
+            ],
+            "created_at": "2026-12-03T04:46:34.762230+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "b19e5d47-18ec-46f1-8485-67f7da7a1eb0",
+              "status": "confirmed",
+              "clarification_turns": 1,
+              "candidates": [
+                {
+                  "event_id": "ae6bb71b-8040-496e-96fa-bed363355f5d",
+                  "version": 1,
+                  "trip_id": "d4a03324-781c-477a-af88-33077a292638",
+                  "trip_version": 2,
+                  "place_name": "窗草咖啡",
+                  "trip_name": "二月的街區散步",
+                  "date": "2026-02-14",
+                  "time": "15:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": null
+                }
+              ],
+              "reversible": [
+                {
+                  "event_id": "e450da51-4c0e-4ad6-b9be-ea582df2bb24",
+                  "version": 1,
+                  "trip_id": "8736385d-662f-4af1-ad1c-47710029b2a6",
+                  "trip_version": 2,
+                  "place_name": "雨簾咖啡",
+                  "trip_name": "一月的街區散步",
+                  "date": "2026-01-10",
+                  "time": "14:00",
+                  "category": "咖啡",
+                  "city": "臺中",
+                  "exclusion_scope": "event"
+                }
+              ],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 49,
+        "api_terminal_ms": 766,
+        "citation_opened": true,
+        "rendered_ms": 2403,
+        "rendered": true,
+        "candidate_ui": []
+      },
+      "calls": []
+    },
+    {
+      "group": "B",
+      "turn": "B1",
+      "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+      "input": {
+        "content": "離開紙藝館後，當天還去了哪些地方？",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 52.97,
+        "after_generation_verification_ms": 181.52,
+        "server_ms": 5632.41
+      },
+      "retrieval": {
+        "query": "離開紙藝館後，當天還去了哪些地方？",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ],
+        "bm25_ids": [
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ],
+        "vector_ids": [
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "fffd8413-bdd0-4513-acf6-4e971804701b",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693"
+        ]
+      },
+      "packet": {
+        "question": "離開紙藝館後，當天還去了哪些地方？",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "19548651-bd94-4b81-9320-a554ed0d5c30",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "紙藝館"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S003",
+                "time",
+                "10:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺南"
+              ],
+              [
+                "S005",
+                "category",
+                "文化"
+              ],
+              [
+                "S006",
+                "notes",
+                "看了摺紙展。"
+              ],
+              [
+                "S007",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 1,
+            "sources": [
+              [
+                "S008",
+                "place_name",
+                "海堤"
+              ],
+              [
+                "S009",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S010",
+                "time",
+                "11:00"
+              ],
+              [
+                "S011",
+                "city",
+                "臺南"
+              ],
+              [
+                "S012",
+                "category",
+                "散步"
+              ],
+              [
+                "S013",
+                "notes",
+                "在海堤上走了一小段。"
+              ],
+              [
+                "S014",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "0a326471-4997-454d-bd51-7916165f9b8c",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 2,
+            "sources": [
+              [
+                "S015",
+                "place_name",
+                "木作廊"
+              ],
+              [
+                "S016",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S017",
+                "time",
+                "14:00"
+              ],
+              [
+                "S018",
+                "city",
+                "臺南"
+              ],
+              [
+                "S019",
+                "category",
+                "文化"
+              ],
+              [
+                "S020",
+                "notes",
+                "看了木雕展與木作工作桌。"
+              ],
+              [
+                "S021",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 3,
+            "sources": [
+              [
+                "S022",
+                "place_name",
+                "海尾食堂"
+              ],
+              [
+                "S023",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S024",
+                "time",
+                "18:00"
+              ],
+              [
+                "S025",
+                "city",
+                "臺南"
+              ],
+              [
+                "S026",
+                "category",
+                "美食"
+              ],
+              [
+                "S027",
+                "notes",
+                "晚餐吃魚湯。"
+              ],
+              [
+                "S028",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 4,
+            "sources": [
+              [
+                "S029",
+                "place_name",
+                "觀鳥台"
+              ],
+              [
+                "S030",
+                "date",
+                "2026-06-11"
+              ],
+              [
+                "S031",
+                "time",
+                "09:00"
+              ],
+              [
+                "S032",
+                "city",
+                "臺南"
+              ],
+              [
+                "S033",
+                "category",
+                "景點"
+              ],
+              [
+                "S034",
+                "notes",
+                "隔天上午在臺南的觀鳥台看水鳥。"
+              ],
+              [
+                "S035",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"supported_proposal\",\"parts\":[{\"answer\":\"離開紙藝館後，當天還去了海堤、木作廊和海尾食堂：在海堤走了一小段、在木作廊看了木雕展與木作工作桌，晚餐在海尾食堂吃魚湯。\",\"target_source_ids\":[\"S008\",\"S015\",\"S022\"],\"context_source_ids\":[\"S002\",\"S003\",\"S006\",\"S009\",\"S010\",\"S013\",\"S016\",\"S017\",\"S020\",\"S023\",\"S024\",\"S027\"],\"checks\":[{\"kind\":\"after\",\"event_id\":\"ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d\",\"reference_id\":\"19548651-bd94-4b81-9320-a554ed0d5c30\",\"value\":\"\",\"query_span\":\"離開紙藝館後\"},{\"kind\":\"after\",\"event_id\":\"0a326471-4997-454d-bd51-7916165f9b8c\",\"reference_id\":\"19548651-bd94-4b81-9320-a554ed0d5c30\",\"value\":\"\",\"query_span\":\"離開紙藝館後\"},{\"kind\":\"after\",\"event_id\":\"8d6a4a3f-2825-4284-b18b-f8cc075a7693\",\"reference_id\":\"19548651-bd94-4b81-9320-a554ed0d5c30\",\"value\":\"\",\"query_span\":\"離開紙藝館後\"}]}],\"collection_scope\":\"candidate_only\",\"scope_value\":\"\",\"clarification\":\"\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "df41e808-0c11-5795-9d7c-7b53074152bb",
+        "role": "assistant",
+        "content": "可以再確認要查的日期或旅程範圍嗎？",
+        "status": "needs_clarification",
+        "citations": [],
+        "created_at": "2026-12-03T04:46:44.342227+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+        "recall_state": {
+          "id": "dc2c7845-b937-45e3-aeae-a7f552198938",
+          "original_query": "離開紙藝館後，當天還去了哪些地方？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [],
+          "seen": {},
+          "exclusions": [],
+          "asked": [
+            "adaptive_b"
+          ],
+          "offered": null,
+          "no_information": 0,
+          "progress": false,
+          "status": "active",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "dc2c7845-b937-45e3-aeae-a7f552198938",
+          "status": "active",
+          "clarification_turns": 1,
+          "candidates": [],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "incomplete_scope",
+        "b_token_usage": [
+          1802,
+          362
+        ],
+        "b_generation_ms": 2758.17,
+        "b_elapsed_ms": 2992.63,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 3,
+        "product_elapsed_ms": 5627.33,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 1115.98
+          },
+          "title": {
+            "calls": 1,
+            "ms": 1398.19
+          }
+        }
+      },
+      "ui": {
+        "group": "B",
+        "turn": "B1",
+        "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+        "request": {
+          "content": "離開紙藝館後，當天還去了哪些地方？",
+          "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4"
+        },
+        "terminal": {
+          "id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+          "conversation_id": "cd6e9415-e9b9-4987-a0ee-b2ad9fc6e4f8",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:38.483581+00:00",
+          "updated_at": "2026-12-03T04:46:44.408824+00:00",
+          "message": {
+            "id": "df41e808-0c11-5795-9d7c-7b53074152bb",
+            "role": "assistant",
+            "content": "可以再確認要查的日期或旅程範圍嗎？",
+            "status": "needs_clarification",
+            "citations": [],
+            "created_at": "2026-12-03T04:46:44.342227+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "dc2c7845-b937-45e3-aeae-a7f552198938",
+              "status": "active",
+              "clarification_turns": 1,
+              "candidates": [],
+              "reversible": [],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": true,
+        "accepted_ms": 125,
+        "api_terminal_ms": 6094,
+        "citation_opened": false,
+        "rendered_ms": 7178,
+        "rendered": true,
+        "candidate_ui": []
+      },
+      "calls": [
+        {
+          "turn": "B1",
+          "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+          "stage": "safety",
+          "input_reservation": 5901,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 356,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 17,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 373
+          },
+          "ms": 1111.32,
+          "attempted": true
+        },
+        {
+          "turn": "B1",
+          "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+          "stage": "title",
+          "input_reservation": 4869,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 192,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 24,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 216
+          },
+          "ms": 1394.33,
+          "attempted": true
+        },
+        {
+          "turn": "B1",
+          "request_id": "f18d63fa-9c01-4e04-bd83-328eb5b85ae4",
+          "stage": "b",
+          "input_reservation": 10422,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1802,
+            "input_tokens_details": {
+              "cache_write_tokens": 1799,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1799
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 362,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 2164
+          },
+          "ms": 2752.31,
+          "attempted": true
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "turn": "B2",
+      "request_id": "24e41d36-cb04-498d-bd3a-7b9fd722550b",
+      "input": {
+        "content": "從紙藝館離開後，第二站是哪裡？",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 57.51,
+        "after_generation_verification_ms": 34.4,
+        "server_ms": 2967.22
+      },
+      "retrieval": {
+        "query": "從紙藝館離開後，第二站是哪裡？",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ],
+        "bm25_ids": [
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ],
+        "vector_ids": [
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ]
+      },
+      "packet": {
+        "question": "從紙藝館離開後，第二站是哪裡？",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "19548651-bd94-4b81-9320-a554ed0d5c30",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "紙藝館"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S003",
+                "time",
+                "10:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺南"
+              ],
+              [
+                "S005",
+                "category",
+                "文化"
+              ],
+              [
+                "S006",
+                "notes",
+                "看了摺紙展。"
+              ],
+              [
+                "S007",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 1,
+            "sources": [
+              [
+                "S008",
+                "place_name",
+                "海堤"
+              ],
+              [
+                "S009",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S010",
+                "time",
+                "11:00"
+              ],
+              [
+                "S011",
+                "city",
+                "臺南"
+              ],
+              [
+                "S012",
+                "category",
+                "散步"
+              ],
+              [
+                "S013",
+                "notes",
+                "在海堤上走了一小段。"
+              ],
+              [
+                "S014",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "0a326471-4997-454d-bd51-7916165f9b8c",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 2,
+            "sources": [
+              [
+                "S015",
+                "place_name",
+                "木作廊"
+              ],
+              [
+                "S016",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S017",
+                "time",
+                "14:00"
+              ],
+              [
+                "S018",
+                "city",
+                "臺南"
+              ],
+              [
+                "S019",
+                "category",
+                "文化"
+              ],
+              [
+                "S020",
+                "notes",
+                "看了木雕展與木作工作桌。"
+              ],
+              [
+                "S021",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 3,
+            "sources": [
+              [
+                "S022",
+                "place_name",
+                "海尾食堂"
+              ],
+              [
+                "S023",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S024",
+                "time",
+                "18:00"
+              ],
+              [
+                "S025",
+                "city",
+                "臺南"
+              ],
+              [
+                "S026",
+                "category",
+                "美食"
+              ],
+              [
+                "S027",
+                "notes",
+                "晚餐吃魚湯。"
+              ],
+              [
+                "S028",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 4,
+            "sources": [
+              [
+                "S029",
+                "place_name",
+                "觀鳥台"
+              ],
+              [
+                "S030",
+                "date",
+                "2026-06-11"
+              ],
+              [
+                "S031",
+                "time",
+                "09:00"
+              ],
+              [
+                "S032",
+                "city",
+                "臺南"
+              ],
+              [
+                "S033",
+                "category",
+                "景點"
+              ],
+              [
+                "S034",
+                "notes",
+                "隔天上午在臺南的觀鳥台看水鳥。"
+              ],
+              [
+                "S035",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"supported_proposal\",\"parts\":[{\"answer\":\"第二站是海堤；紀錄寫著你在海堤上走了一小段。\",\"target_source_ids\":[\"S008\",\"S013\"],\"context_source_ids\":[\"S001\",\"S009\",\"S010\"],\"checks\":[]}],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "2a8312d6-350b-5f21-8771-15ce9e2380be",
+        "role": "assistant",
+        "content": "目前無法用已記錄的足跡確認這個站次。",
+        "status": "insufficient_evidence",
+        "citations": [],
+        "created_at": "2026-12-03T04:46:49.154951+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "24e41d36-cb04-498d-bd3a-7b9fd722550b",
+        "recall_state": {
+          "id": "dc267d7a-8dec-46ad-b57c-e383683d5b11",
+          "original_query": "從紙藝館離開後，第二站是哪裡？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [],
+          "seen": {},
+          "exclusions": [],
+          "asked": [],
+          "offered": null,
+          "no_information": 0,
+          "progress": false,
+          "status": "unresolved",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "dc267d7a-8dec-46ad-b57c-e383683d5b11",
+          "status": "unresolved",
+          "clarification_turns": 0,
+          "candidates": [],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "ordinal_unverified",
+        "b_token_usage": [
+          1802,
+          84
+        ],
+        "b_generation_ms": 1445.13,
+        "b_elapsed_ms": 1537.02,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 2,
+        "product_elapsed_ms": 2963.88,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 1331.68
+          }
+        }
+      },
+      "ui": {
+        "group": "B",
+        "turn": "B2",
+        "request_id": "24e41d36-cb04-498d-bd3a-7b9fd722550b",
+        "request": {
+          "content": "從紙藝館離開後，第二站是哪裡？",
+          "request_id": "24e41d36-cb04-498d-bd3a-7b9fd722550b"
+        },
+        "terminal": {
+          "id": "24e41d36-cb04-498d-bd3a-7b9fd722550b",
+          "conversation_id": "cd6e9415-e9b9-4987-a0ee-b2ad9fc6e4f8",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:45.650983+00:00",
+          "updated_at": "2026-12-03T04:46:49.167134+00:00",
+          "message": {
+            "id": "2a8312d6-350b-5f21-8771-15ce9e2380be",
+            "role": "assistant",
+            "content": "目前無法用已記錄的足跡確認這個站次。",
+            "status": "insufficient_evidence",
+            "citations": [],
+            "created_at": "2026-12-03T04:46:49.154951+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "dc267d7a-8dec-46ad-b57c-e383683d5b11",
+              "status": "unresolved",
+              "clarification_turns": 0,
+              "candidates": [],
+              "reversible": [],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 51,
+        "api_terminal_ms": 3769,
+        "citation_opened": false,
+        "rendered_ms": 4941,
+        "rendered": true,
+        "candidate_ui": []
+      },
+      "calls": [
+        {
+          "turn": "B2",
+          "request_id": "24e41d36-cb04-498d-bd3a-7b9fd722550b",
+          "stage": "safety",
+          "input_reservation": 5895,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 356,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 21
+            },
+            "total_tokens": 396
+          },
+          "ms": 1326.99,
+          "attempted": true
+        },
+        {
+          "turn": "B2",
+          "request_id": "24e41d36-cb04-498d-bd3a-7b9fd722550b",
+          "stage": "b",
+          "input_reservation": 10416,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1802,
+            "input_tokens_details": {
+              "cache_write_tokens": 1799,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1799
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1886
+          },
+          "ms": 1439.52,
+          "attempted": true
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "turn": "B3",
+      "request_id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307",
+      "input": {
+        "content": "木作廊那次的門票是多少？",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 60.03,
+        "after_generation_verification_ms": 0.06,
+        "server_ms": 2298.03
+      },
+      "retrieval": {
+        "query": "木作廊那次的門票是多少？",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ],
+        "bm25_ids": [
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "fffd8413-bdd0-4513-acf6-4e971804701b"
+        ],
+        "vector_ids": [
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "fffd8413-bdd0-4513-acf6-4e971804701b",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d"
+        ]
+      },
+      "packet": {
+        "question": "木作廊那次的門票是多少？",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "19548651-bd94-4b81-9320-a554ed0d5c30",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "紙藝館"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S003",
+                "time",
+                "10:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺南"
+              ],
+              [
+                "S005",
+                "category",
+                "文化"
+              ],
+              [
+                "S006",
+                "notes",
+                "看了摺紙展。"
+              ],
+              [
+                "S007",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 1,
+            "sources": [
+              [
+                "S008",
+                "place_name",
+                "海堤"
+              ],
+              [
+                "S009",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S010",
+                "time",
+                "11:00"
+              ],
+              [
+                "S011",
+                "city",
+                "臺南"
+              ],
+              [
+                "S012",
+                "category",
+                "散步"
+              ],
+              [
+                "S013",
+                "notes",
+                "在海堤上走了一小段。"
+              ],
+              [
+                "S014",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "0a326471-4997-454d-bd51-7916165f9b8c",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 2,
+            "sources": [
+              [
+                "S015",
+                "place_name",
+                "木作廊"
+              ],
+              [
+                "S016",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S017",
+                "time",
+                "14:00"
+              ],
+              [
+                "S018",
+                "city",
+                "臺南"
+              ],
+              [
+                "S019",
+                "category",
+                "文化"
+              ],
+              [
+                "S020",
+                "notes",
+                "看了木雕展與木作工作桌。"
+              ],
+              [
+                "S021",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 3,
+            "sources": [
+              [
+                "S022",
+                "place_name",
+                "海尾食堂"
+              ],
+              [
+                "S023",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S024",
+                "time",
+                "18:00"
+              ],
+              [
+                "S025",
+                "city",
+                "臺南"
+              ],
+              [
+                "S026",
+                "category",
+                "美食"
+              ],
+              [
+                "S027",
+                "notes",
+                "晚餐吃魚湯。"
+              ],
+              [
+                "S028",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 4,
+            "sources": [
+              [
+                "S029",
+                "place_name",
+                "觀鳥台"
+              ],
+              [
+                "S030",
+                "date",
+                "2026-06-11"
+              ],
+              [
+                "S031",
+                "time",
+                "09:00"
+              ],
+              [
+                "S032",
+                "city",
+                "臺南"
+              ],
+              [
+                "S033",
+                "category",
+                "景點"
+              ],
+              [
+                "S034",
+                "notes",
+                "隔天上午在臺南的觀鳥台看水鳥。"
+              ],
+              [
+                "S035",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"missing_fact\",\"parts\":[],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"紀錄提到木作廊及看了木雕展與木作工作桌，但沒有門票金額的資訊。\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "fa484e75-b5f0-5864-b1e7-47a6dcff869d",
+        "role": "assistant",
+        "content": "已核對的紀錄沒有足夠資料回答你問的細節。",
+        "status": "insufficient_evidence",
+        "citations": [],
+        "created_at": "2026-12-03T04:46:53.248138+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307",
+        "recall_state": {
+          "id": "5bfef346-c426-4a9a-997a-bbdf8b9bfc2c",
+          "original_query": "木作廊那次的門票是多少？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [],
+          "seen": {},
+          "exclusions": [],
+          "asked": [],
+          "offered": null,
+          "no_information": 0,
+          "progress": false,
+          "status": "unresolved",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "5bfef346-c426-4a9a-997a-bbdf8b9bfc2c",
+          "status": "unresolved",
+          "clarification_turns": 0,
+          "candidates": [],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "missing_fact",
+        "b_token_usage": [
+          1799,
+          56
+        ],
+        "b_generation_ms": 1210.61,
+        "b_elapsed_ms": 1270.68,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 2,
+        "product_elapsed_ms": 2294.87,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 975.17
+          }
+        }
+      },
+      "ui": {
+        "group": "B",
+        "turn": "B3",
+        "request_id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307",
+        "request": {
+          "content": "木作廊那次的門票是多少？",
+          "request_id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307"
+        },
+        "terminal": {
+          "id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307",
+          "conversation_id": "cd6e9415-e9b9-4987-a0ee-b2ad9fc6e4f8",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:50.609169+00:00",
+          "updated_at": "2026-12-03T04:46:53.259486+00:00",
+          "message": {
+            "id": "fa484e75-b5f0-5864-b1e7-47a6dcff869d",
+            "role": "assistant",
+            "content": "已核對的紀錄沒有足夠資料回答你問的細節。",
+            "status": "insufficient_evidence",
+            "citations": [],
+            "created_at": "2026-12-03T04:46:53.248138+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "5bfef346-c426-4a9a-997a-bbdf8b9bfc2c",
+              "status": "unresolved",
+              "clarification_turns": 0,
+              "candidates": [],
+              "reversible": [],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 48,
+        "api_terminal_ms": 2699,
+        "citation_opened": false,
+        "rendered_ms": 3416,
+        "rendered": true,
+        "candidate_ui": []
+      },
+      "calls": [
+        {
+          "turn": "B3",
+          "request_id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307",
+          "stage": "safety",
+          "input_reservation": 5888,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 353,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 17,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 370
+          },
+          "ms": 970.56,
+          "attempted": true
+        },
+        {
+          "turn": "B3",
+          "request_id": "c9b0131c-8c34-4270-83d9-60c9f2e6a307",
+          "stage": "b",
+          "input_reservation": 10407,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1799,
+            "input_tokens_details": {
+              "cache_write_tokens": 1796,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1796
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1855
+          },
+          "ms": 1205.65,
+          "attempted": true
+        }
+      ]
+    },
+    {
+      "group": "B",
+      "turn": "B4",
+      "request_id": "dfba92d8-3926-44fb-acdb-21b8e58210ce",
+      "input": {
+        "content": "換個問題，我記得觀鳥台在基隆，手記裡到底是哪個城市？",
+        "photo_ids": [],
+        "recall_feedback": null,
+        "review_photo_id": null
+      },
+      "timings": {
+        "candidate_preparation_ms": 112.66,
+        "after_generation_verification_ms": 6.42,
+        "publication_citation_verification_ms": 3.52,
+        "server_ms": 2956.63
+      },
+      "retrieval": {
+        "query": "換個問題，我記得觀鳥台在基隆，手記裡到底是哪個城市？",
+        "vector_status": "ready",
+        "rrf_ids": [
+          "fffd8413-bdd0-4513-acf6-4e971804701b",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "0a326471-4997-454d-bd51-7916165f9b8c"
+        ],
+        "bm25_ids": [
+          "fffd8413-bdd0-4513-acf6-4e971804701b",
+          "19548651-bd94-4b81-9320-a554ed0d5c30",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "0a326471-4997-454d-bd51-7916165f9b8c"
+        ],
+        "vector_ids": [
+          "fffd8413-bdd0-4513-acf6-4e971804701b",
+          "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+          "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+          "0a326471-4997-454d-bd51-7916165f9b8c",
+          "19548651-bd94-4b81-9320-a554ed0d5c30"
+        ]
+      },
+      "packet": {
+        "question": "換個問題，我記得觀鳥台在基隆，手記裡到底是哪個城市？",
+        "date_coverage": [],
+        "events": [
+          {
+            "event_id": "19548651-bd94-4b81-9320-a554ed0d5c30",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 0,
+            "sources": [
+              [
+                "S001",
+                "place_name",
+                "紙藝館"
+              ],
+              [
+                "S002",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S003",
+                "time",
+                "10:00"
+              ],
+              [
+                "S004",
+                "city",
+                "臺南"
+              ],
+              [
+                "S005",
+                "category",
+                "文化"
+              ],
+              [
+                "S006",
+                "notes",
+                "看了摺紙展。"
+              ],
+              [
+                "S007",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "ed61bb8b-7213-4456-8b9d-c9ab2dc85c8d",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 1,
+            "sources": [
+              [
+                "S008",
+                "place_name",
+                "海堤"
+              ],
+              [
+                "S009",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S010",
+                "time",
+                "11:00"
+              ],
+              [
+                "S011",
+                "city",
+                "臺南"
+              ],
+              [
+                "S012",
+                "category",
+                "散步"
+              ],
+              [
+                "S013",
+                "notes",
+                "在海堤上走了一小段。"
+              ],
+              [
+                "S014",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "0a326471-4997-454d-bd51-7916165f9b8c",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 2,
+            "sources": [
+              [
+                "S015",
+                "place_name",
+                "木作廊"
+              ],
+              [
+                "S016",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S017",
+                "time",
+                "14:00"
+              ],
+              [
+                "S018",
+                "city",
+                "臺南"
+              ],
+              [
+                "S019",
+                "category",
+                "文化"
+              ],
+              [
+                "S020",
+                "notes",
+                "看了木雕展與木作工作桌。"
+              ],
+              [
+                "S021",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "8d6a4a3f-2825-4284-b18b-f8cc075a7693",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 3,
+            "sources": [
+              [
+                "S022",
+                "place_name",
+                "海尾食堂"
+              ],
+              [
+                "S023",
+                "date",
+                "2026-06-10"
+              ],
+              [
+                "S024",
+                "time",
+                "18:00"
+              ],
+              [
+                "S025",
+                "city",
+                "臺南"
+              ],
+              [
+                "S026",
+                "category",
+                "美食"
+              ],
+              [
+                "S027",
+                "notes",
+                "晚餐吃魚湯。"
+              ],
+              [
+                "S028",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          },
+          {
+            "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "position": 4,
+            "sources": [
+              [
+                "S029",
+                "place_name",
+                "觀鳥台"
+              ],
+              [
+                "S030",
+                "date",
+                "2026-06-11"
+              ],
+              [
+                "S031",
+                "time",
+                "09:00"
+              ],
+              [
+                "S032",
+                "city",
+                "臺南"
+              ],
+              [
+                "S033",
+                "category",
+                "景點"
+              ],
+              [
+                "S034",
+                "notes",
+                "隔天上午在臺南的觀鳥台看水鳥。"
+              ],
+              [
+                "S035",
+                "trip_name",
+                "海邊週末"
+              ]
+            ]
+          }
+        ]
+      },
+      "model_draft": [
+        {
+          "type": "output_text",
+          "text": "{\"status\":\"supported_proposal\",\"parts\":[{\"answer\":\"手記記載的城市是臺南；筆記也寫到在臺南的觀鳥台看水鳥。\",\"target_source_ids\":[\"S029\",\"S032\",\"S034\"],\"context_source_ids\":[\"S030\",\"S031\",\"S035\"],\"checks\":[]}],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"\"}",
+          "refusal": null
+        }
+      ],
+      "public": {
+        "id": "637edc7a-9c0e-5a6a-91e4-477ed320db53",
+        "role": "assistant",
+        "content": "手記記載的城市是臺南；筆記也寫到在臺南的觀鳥台看水鳥。",
+        "status": "answered",
+        "citations": [
+          {
+            "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+            "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+            "date": "2026-06-11",
+            "place_name": "觀鳥台",
+            "version": 1,
+            "state": "current",
+            "address": "",
+            "map_url": null
+          }
+        ],
+        "created_at": "2026-12-03T04:46:57.537118+00:00",
+        "photo_ids": [],
+        "photo_citations": [],
+        "answer_scope": "memory",
+        "trip_citations": [],
+        "request_id": "dfba92d8-3926-44fb-acdb-21b8e58210ce",
+        "recall_state": {
+          "id": "1e2fa3a3-a445-4922-81e2-258118502584",
+          "original_query": "換個問題，我記得觀鳥台在基隆，手記裡到底是哪個城市？",
+          "anchor_clues": [],
+          "end_anchor_clues": [],
+          "target_clues": [],
+          "candidate_role": "target",
+          "anchor_side": "start",
+          "candidates": [
+            {
+              "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+              "version": 1,
+              "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+              "trip_version": 6,
+              "place_name": "觀鳥台",
+              "trip_name": "海邊週末",
+              "date": "2026-06-11",
+              "time": "09:00",
+              "category": "景點",
+              "city": "臺南",
+              "exclusion_scope": null
+            }
+          ],
+          "seen": {
+            "fffd8413-bdd0-4513-acf6-4e971804701b": {
+              "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+              "version": 1,
+              "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+              "trip_version": 6,
+              "place_name": "觀鳥台",
+              "trip_name": "海邊週末",
+              "date": "2026-06-11",
+              "time": "09:00",
+              "category": "景點",
+              "city": "臺南",
+              "exclusion_scope": null
+            }
+          },
+          "exclusions": [],
+          "asked": [],
+          "offered": [
+            "event",
+            "fffd8413-bdd0-4513-acf6-4e971804701b"
+          ],
+          "no_information": 0,
+          "progress": false,
+          "status": "proposed",
+          "selected_anchor": null,
+          "selected_end_anchor": null,
+          "selected_target": null,
+          "resolved_task": "direct"
+        },
+        "recall_session": {
+          "id": "1e2fa3a3-a445-4922-81e2-258118502584",
+          "status": "proposed",
+          "clarification_turns": 0,
+          "candidates": [
+            {
+              "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+              "version": 1,
+              "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+              "trip_version": 6,
+              "place_name": "觀鳥台",
+              "trip_name": "海邊週末",
+              "date": "2026-06-11",
+              "time": "09:00",
+              "category": "景點",
+              "city": "臺南",
+              "exclusion_scope": null
+            }
+          ],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "trace": {
+        "b_generation_calls": 1,
+        "b_outcome": "verified",
+        "b_token_usage": [
+          1810,
+          91
+        ],
+        "b_generation_ms": 1430.97,
+        "b_elapsed_ms": 1550.03,
+        "decision_reason": "adaptive_b",
+        "product_model_calls": 2,
+        "product_elapsed_ms": 2953.38,
+        "product_model_stages": {
+          "safety": {
+            "calls": 1,
+            "ms": 1274.43
+          }
+        }
+      },
+      "ui": {
+        "group": "B",
+        "turn": "B4",
+        "request_id": "dfba92d8-3926-44fb-acdb-21b8e58210ce",
+        "request": {
+          "content": "換個問題，我記得觀鳥台在基隆，手記裡到底是哪個城市？",
+          "request_id": "dfba92d8-3926-44fb-acdb-21b8e58210ce"
+        },
+        "terminal": {
+          "id": "dfba92d8-3926-44fb-acdb-21b8e58210ce",
+          "conversation_id": "cd6e9415-e9b9-4987-a0ee-b2ad9fc6e4f8",
+          "status": "completed",
+          "created_at": "2026-12-03T04:46:54.069418+00:00",
+          "updated_at": "2026-12-03T04:46:57.597630+00:00",
+          "message": {
+            "id": "637edc7a-9c0e-5a6a-91e4-477ed320db53",
+            "role": "assistant",
+            "content": "手記記載的城市是臺南；筆記也寫到在臺南的觀鳥台看水鳥。",
+            "status": "answered",
+            "citations": [
+              {
+                "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+                "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+                "date": "2026-06-11",
+                "place_name": "觀鳥台",
+                "version": 1,
+                "state": "current",
+                "relation": null,
+                "address": "",
+                "map_url": null
+              }
+            ],
+            "created_at": "2026-12-03T04:46:57.537118+00:00",
+            "photos": [],
+            "photo_citations": [],
+            "trip_citations": [],
+            "answer_scope": "memory",
+            "recall_session": {
+              "id": "1e2fa3a3-a445-4922-81e2-258118502584",
+              "status": "proposed",
+              "clarification_turns": 0,
+              "candidates": [
+                {
+                  "event_id": "fffd8413-bdd0-4513-acf6-4e971804701b",
+                  "version": 1,
+                  "trip_id": "c8dfa243-305c-4d3b-80a4-9d29d635b248",
+                  "trip_version": 6,
+                  "place_name": "觀鳥台",
+                  "trip_name": "海邊週末",
+                  "date": "2026-06-11",
+                  "time": "09:00",
+                  "category": "景點",
+                  "city": "臺南",
+                  "exclusion_scope": null
+                }
+              ],
+              "reversible": [],
+              "confirmable": true
+            }
+          },
+          "error": null
+        },
+        "reloaded": false,
+        "accepted_ms": 67,
+        "api_terminal_ms": 3854,
+        "citation_opened": true,
+        "rendered_ms": 4970,
+        "rendered": true,
+        "candidate_ui": [
+          "觀鳥台 2026-06-11 09:00 海邊週末是這筆略過"
+        ]
+      },
+      "calls": [
+        {
+          "turn": "B4",
+          "request_id": "dfba92d8-3926-44fb-acdb-21b8e58210ce",
+          "stage": "safety",
+          "input_reservation": 5926,
+          "output_limit": 512,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 365,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 54,
+            "output_tokens_details": {
+              "reasoning_tokens": 35
+            },
+            "total_tokens": 419
+          },
+          "ms": 1265.72,
+          "attempted": true
+        },
+        {
+          "turn": "B4",
+          "request_id": "dfba92d8-3926-44fb-acdb-21b8e58210ce",
+          "stage": "b",
+          "input_reservation": 10449,
+          "output_limit": 4000,
+          "http_status": 200,
+          "provider_status": "completed",
+          "usage": {
+            "input_tokens": 1810,
+            "input_tokens_details": {
+              "cache_write_tokens": 1807,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1807
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 91,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1901
+          },
+          "ms": 1421.43,
+          "attempted": true
+        }
+      ]
+    }
+  ]
+}

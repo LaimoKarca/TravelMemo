@@ -1,0 +1,3887 @@
+{
+  "count": 300,
+  "label_agreement": 269,
+  "natural": 297,
+  "cases": [
+    {
+      "query_id": "fictional-12-clarify-03-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-02-stop-02"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，站牌小燈之後相鄰的紀錄是川角書屋。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-20-clarify-03-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-07-stop-02"
+      ],
+      "natural": true,
+      "reason": "接駁車座位那筆紀錄之後相鄰的是折岬展室。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-22-clarify-01-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-01-stop-08"
+      ],
+      "natural": true,
+      "reason": "紙雕長影之後相鄰的紀錄是沿荷宮。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-32-clarify-04-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-04-stop-09"
+      ],
+      "natural": true,
+      "reason": "供桌橘子兩層之後相鄰的紀錄是斜井鍋坊。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-14-clarify-05-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-08-stop-02"
+      ],
+      "natural": true,
+      "reason": "橘紅色電車座位那筆紀錄之後相鄰的是烏正書屋。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-16-clarify-03-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-04-stop-11"
+      ],
+      "natural": true,
+      "reason": "地圖紀錄之後的同一本手記相鄰紀錄是宜蘭拂石菓子舖。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-18-clarify-03-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-08-stop-11"
+      ],
+      "natural": true,
+      "reason": "檸檬塔紀錄之後的相鄰紀錄是宜蘭沿荷市集。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-38-clarify-04-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-02-stop-09"
+      ],
+      "natural": true,
+      "reason": "摺書籤紀錄之後的相鄰紀錄是金門折岬鍋坊。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-30-clarify-01-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-04-stop-08"
+      ],
+      "natural": true,
+      "reason": "版畫底版紀錄之後的相鄰紀錄是南投川角書屋。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-27-clarify-07-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-01-stop-09"
+      ],
+      "natural": true,
+      "reason": "藍色小魚紀錄之後的相鄰紀錄是澎湖溪帽鍋坊。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-33-clarify-07-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "入口紅花布小錢袋對應第 2 站，下一站是新竹野沚食堂。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-25-clarify-02-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-07-stop-08"
+      ],
+      "natural": true,
+      "reason": "藍色小魚對應屏東映浦宮，手記相鄰的下一站是屏東拂石書屋。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-25-clarify-03-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-04-stop-11"
+      ],
+      "natural": true,
+      "reason": "李子酸香與曬漁網對應咖啡室，下一站是新北棠瀾菓子舖。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-24-clarify-04-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-05-stop-10"
+      ],
+      "natural": true,
+      "reason": "薄豆皮線索對應金門烏正鍋坊，下一站是金門折岬咖啡室。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-40-clarify-07-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-01-stop-05"
+      ],
+      "natural": true,
+      "reason": "求姻緣並拿紅線對應新竹澄巷宮，下一站是新竹沿荷書屋。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-38-clarify-06-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-06-stop-11"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，錨點後相鄰的紀錄是苗栗映浦菓子舖。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-22-clarify-02-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，錨點後相鄰的紀錄是基隆折岬鍋坊。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-13-clarify-07-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-07-stop-11"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，錨點後相鄰的紀錄是花蓮帆集菓子舖。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-30-clarify-06-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-01-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，錨點後相鄰的紀錄是屏東白鶴鍋坊。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-37-clarify-04-boundary",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-07-stop-04"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，錨點後相鄰的紀錄是臺東欖影咖啡室。",
+      "expected": "clarify",
+      "variant": "boundary",
+      "query_type": "clarify",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-11-missing-05-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有澎湖夜間水肺潛水的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-missing-03-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有新竹高空彈跳的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-missing-06-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有南投攀冰的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-missing-02-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有臺南開帆船出海的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-missing-03-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有彰化跆拳道的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-missing-04-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有嘉義夜間水肺潛水的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-missing-01-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有澎湖滑翔翼的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-missing-04-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有澎湖室內射箭的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-missing-06-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有屏東搭私人直升機的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-missing-01-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有新北騎駱駝的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-missing-06-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有新竹高空彈跳的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-missing-04-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有屏東搭熱氣球的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-missing-04-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有基隆攀冰的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-missing-04-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有花蓮搭私人直升機的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-missing-05-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有金門騎駱駝的相關事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-missing-03-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有屏東夜間水肺潛水的事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-missing-03-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有南投攀冰的事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-missing-03-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有新竹跳傘的事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-missing-05-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有在新北搭私人直升機的事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-missing-07-boundary",
+      "verdict": "no_evidence",
+      "event_ids": [],
+      "natural": true,
+      "reason": "紀錄中沒有澎湖滑翔翼的事件。",
+      "expected": "no_evidence",
+      "variant": "boundary",
+      "query_type": "missing",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-15-trip-01-stop-08",
+        "fictional-15-trip-02-stop-05"
+      ],
+      "natural": true,
+      "reason": "紀錄中有兩次高雄書店足跡，皆為松磚書屋。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-11-multi-03-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-11-trip-01-stop-11",
+        "fictional-11-trip-02-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄中有兩次澎湖甜點足跡，皆為瀨岸菓子舖。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-multi-02-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-30-trip-01-stop-11",
+        "fictional-30-trip-02-stop-05"
+      ],
+      "natural": true,
+      "reason": "紀錄中有兩次屏東甜點足跡，皆為霽禾菓子舖。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-22-trip-07-stop-06",
+        "fictional-22-trip-08-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄中有兩次澎湖住宿足跡，皆為晴槐旅宿。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-28-multi-01-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-28-trip-07-stop-09",
+        "fictional-28-trip-08-stop-09"
+      ],
+      "natural": true,
+      "reason": "紀錄中有兩次臺中火鍋足跡，皆為帆集鍋坊。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-31-multi-05-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-31-trip-01-stop-07",
+        "fictional-31-trip-02-stop-04"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次高雄宗教文化足跡，題目要求每次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-multi-04-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-40-trip-07-stop-09",
+        "fictional-40-trip-08-stop-09"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次基隆火鍋足跡，題目要求每次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-19-trip-01-stop-06",
+        "fictional-19-trip-02-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次彰化住宿足跡，題目要求每次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-multi-04-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-26-trip-07-stop-02",
+        "fictional-26-trip-08-stop-07"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次高雄展覽足跡，題目要求每次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-12-trip-03-stop-09",
+        "fictional-12-trip-04-stop-09"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次彰化火鍋足跡，題目要求每次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-16-trip-05-stop-09",
+        "fictional-16-trip-06-stop-03"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次屏東火鍋足跡，題目明確要求逐次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-multi-02-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-38-trip-07-stop-06",
+        "fictional-38-trip-08-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次澎湖住宿足跡，題目明確要求逐次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-multi-01-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-33-trip-01-stop-05",
+        "fictional-33-trip-02-stop-08"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次臺中步道足跡，題目明確要求逐次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-multi-05-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-39-trip-03-stop-04",
+        "fictional-39-trip-04-stop-05"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次屏東咖啡足跡，題目明確要求逐次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-multi-03-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-25-trip-01-stop-06",
+        "fictional-25-trip-02-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄有兩次嘉義住宿足跡，題目明確要求逐次列出。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-17-trip-07-stop-06",
+        "fictional-17-trip-08-stop-06"
+      ],
+      "natural": false,
+      "reason": "紀錄有兩次住宿；「住宿足跡」略顯生硬，但意思清楚。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-multi-02-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-34-trip-05-stop-08",
+        "fictional-34-trip-06-stop-07"
+      ],
+      "natural": false,
+      "reason": "宗教文化景點有兩次紀錄；「宗教文化足跡」用語略生硬。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-multi-07-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-23-trip-05-stop-02",
+        "fictional-23-trip-06-stop-07"
+      ],
+      "natural": true,
+      "reason": "有兩次步道紀錄，題意清楚且自然。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-multi-07-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-36-trip-01-stop-09",
+        "fictional-36-trip-02-stop-03"
+      ],
+      "natural": true,
+      "reason": "有兩次火鍋店紀錄，題意清楚且自然。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-11-multi-06-boundary",
+      "verdict": "multi",
+      "event_ids": [
+        "fictional-11-trip-05-stop-09",
+        "fictional-11-trip-06-stop-03"
+      ],
+      "natural": false,
+      "reason": "有兩次火鍋店紀錄；「火鍋足跡」略顯生硬，但意思清楚。",
+      "expected": "multi",
+      "variant": "boundary",
+      "query_type": "multi",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-relational-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-05-stop-08"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，梧畔鍋坊前一站是岫青步徑。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-relational-02-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-04-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，白鶴咖啡室前一站是沿荷食堂。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-relational-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-03-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，沿荷步徑前一站是松磚宮。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-relational-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-02-stop-01"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，迴風步徑前一站是岫青站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-27-relational-02-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-02-stop-06"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，烏正步徑前一站是瀨岸旅宿。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-relational-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-07-stop-06"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，書屋之後緊接著是臺東栗沙旅宿。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-relational-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-07-stop-02"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，欖影食堂前一站是基隆蘊痕廣場。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-relational-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-07-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，棲弦旅宿之後是花蓮晚楝廣場。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-relational-07-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-06-stop-04"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，棲弦鍋坊之後是臺中瀨岸宮。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-relational-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-04-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，松磚宮前一站是宜蘭欖影廣場。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-relational-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，步徑下一站是宜蘭折岬食堂。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-35-relational-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-35-trip-03-stop-02"
+      ],
+      "natural": true,
+      "reason": "同一天初燈鍋坊的上一站是臺東鷺磴書屋。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-relational-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-07-stop-07"
+      ],
+      "natural": true,
+      "reason": "旅宿之後相鄰一站是臺東鳶瓦廣場。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-27-relational-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-04-stop-05"
+      ],
+      "natural": true,
+      "reason": "同一天旅宿的上一站是花蓮霽禾市集。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-relational-02-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-08-stop-11"
+      ],
+      "natural": true,
+      "reason": "展室之後相鄰一站是嘉義初燈菓子舖。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-relational-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-08-stop-08"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，廣場之後相鄰的下一站是嘉義松磚宮。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-relational-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，展室之前相鄰的一站是新北歸舟食堂。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-relational-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-07-stop-01"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，展室之前相鄰的一站是宜蘭映浦站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-relational-04-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-07-stop-11"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，咖啡室之後相鄰的下一站是澎湖初燈菓子舖。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-relational-04-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-03-stop-06"
+      ],
+      "natural": true,
+      "reason": "同一本手記中，展室之前相鄰的一站是屏東歸舟旅宿。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-relational-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-08-stop-04"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，市集前一站是臺南松磚咖啡室。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-relational-06-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，步徑下一站是宜蘭折岬食堂。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-relational-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-06-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，宮前一站是臺南棠瀾廣場。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-relational-07-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，咖啡室前一站是基隆欖影食堂。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-27-relational-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-03-stop-03"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，書屋下一站是花蓮沿荷鍋坊。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-relational-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-03-stop-04"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，棠瀾食堂的下一站是澎湖琉堤咖啡室。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-relational-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-04-stop-04"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，晚楝步徑的上一站是南投雨硯咖啡室。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-relational-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-02-stop-02"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，烏正鍋坊的上一站是苗栗晚楝書屋。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-relational-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-08-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，晚楝步徑的上一站是彰化野沚市集。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-relational-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-04-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟行程中，松磚宮的上一站是宜蘭欖影廣場。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-31-relational-07-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-31-trip-05-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，旅宿之後相鄰一站是休憩類的基隆和礫廣場。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-relational-06-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-05-stop-02"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，鍋坊前一站是宗教文化類的澎湖斜井宮。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-relational-01-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-01-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，旅宿之後相鄰一站是宗教文化類的宜蘭雲箔宮。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-relational-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-06-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，咖啡室前一站是餐廳類的金門棲弦食堂。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-relational-01-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-08-stop-09"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，步徑之後相鄰一站是餐廳類的金門蘆垣食堂。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-relational-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-07-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，旅宿下一筆是花蓮晚楝廣場，類別為休憩。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-relational-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-07-stop-05"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，咖啡室下一筆是臺東鳶瓦書屋。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-relational-07-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，展室下一筆是屏東鳶瓦食堂，類別為餐廳。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-relational-06-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-01-stop-12"
+      ],
+      "natural": true,
+      "reason": "2026-01-15那趟手記中，白鶴廣場下一筆是花蓮栗沙站，類別為交通。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-relational-06-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-06-stop-07"
+      ],
+      "natural": true,
+      "reason": "同一趟手記中，旅宿下一筆是金門拂石市集，類別為市場。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-relational-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-04-stop-09"
+      ],
+      "natural": true,
+      "reason": "展室線索對應第9站，手記相鄰的前一站是宜蘭松磚鍋坊。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-relational-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-08-stop-09"
+      ],
+      "natural": true,
+      "reason": "竹林青苔矮牆線索對應第8站，下一站是屏東烏正食堂。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-relational-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-05-stop-10"
+      ],
+      "natural": true,
+      "reason": "番茄鍋與口琴線索對應第9站，下一站是南投斜井展室。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-relational-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-05-stop-03"
+      ],
+      "natural": true,
+      "reason": "芭樂香與借藍筆線索對應第1站，下一站是金門棲弦食堂。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-relational-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-02-stop-08"
+      ],
+      "natural": true,
+      "reason": "桂花香與遺失手套線索對應第6站，下一站是花蓮水桐宮。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-11-relational-01-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-11-trip-03-stop-05"
+      ],
+      "natural": true,
+      "reason": "線索對應同一本手記第3站；相鄰下一站是第4站花蓮棲弦菓子舖。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-relational-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "線索對應第8站；同一本手記相鄰下一站是宜蘭折岬食堂。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-relational-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-08-stop-11"
+      ],
+      "natural": true,
+      "reason": "線索對應第10站；同一本手記相鄰下一站是嘉義初燈菓子舖。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-relational-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-06-stop-07"
+      ],
+      "natural": true,
+      "reason": "白花與借筆線索對應第8站；同一本手記上一站是臺南棠瀾廣場。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-relational-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-01-stop-09"
+      ],
+      "natural": true,
+      "reason": "線索對應第8站；同一本手記相鄰下一站是南投沿荷食堂。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-relational-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "書屋紀錄符合線索；同一本手記的下一站是欖影鍋坊。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-relational-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-02-stop-03"
+      ],
+      "natural": true,
+      "reason": "白鶴宮紀錄符合檀香與借藍筆線索；下一站是松磚鍋坊。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-relational-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-01-stop-04"
+      ],
+      "natural": true,
+      "reason": "橋棉步徑紀錄符合石階、樟香與太陽雨線索；上一站是蘆垣咖啡室。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-relational-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-07-stop-02"
+      ],
+      "natural": true,
+      "reason": "食堂紀錄符合燉飯與口琴線索；上一站是雨硯步徑。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-relational-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-05-stop-04"
+      ],
+      "natural": true,
+      "reason": "帆集食堂紀錄符合紫米團與借筆線索；下一站是白鶴書屋。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-relational-01-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-01-stop-02"
+      ],
+      "natural": true,
+      "reason": "線索指向第 2 站；同一本手記的前一站是苗栗溪帽站。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-36-relational-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-02-stop-03"
+      ],
+      "natural": true,
+      "reason": "線索指向第 3 站；同一本手記的前一站是苗栗晚楝書屋。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-16-relational-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-06-stop-11"
+      ],
+      "natural": true,
+      "reason": "線索指向第 11 站；同一本手記的下一站是屏東欖影站。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-18-relational-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-01-stop-05"
+      ],
+      "natural": true,
+      "reason": "線索指向第 5 站；同一本手記的下一站是花蓮折溪旅宿。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-13-relational-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-04-stop-07"
+      ],
+      "natural": true,
+      "reason": "海堤強風與綁鞋帶的線索指向第 7 站；下一站是苗栗折岬步徑。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-31-relational-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-31-trip-06-stop-10"
+      ],
+      "natural": true,
+      "reason": "線索指向第10站甜點店；同一本手記前一站是棠瀾咖啡室。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-relational-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-08-stop-10"
+      ],
+      "natural": true,
+      "reason": "線索指向沿荷市集；同一本手記前一站是拂石菓子舖。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-relational-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-08-stop-11"
+      ],
+      "natural": true,
+      "reason": "線索指向北蘊展室；同一本手記後一站是初燈菓子舖。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-relational-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-06-stop-01"
+      ],
+      "natural": true,
+      "reason": "線索指向晴槐市集；同一本手記前一站是琉堤站。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-relational-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-01-stop-02"
+      ],
+      "natural": true,
+      "reason": "線索指向歸舟鍋坊；同一本手記前一站是雲箔書屋。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-relational-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-06-stop-09"
+      ],
+      "natural": true,
+      "reason": "線索對應鍋坊紀錄；同一本手記前一站是彰化新棰步徑。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-23-relational-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-06-stop-09"
+      ],
+      "natural": true,
+      "reason": "辣油與吹奏聲對應鍋坊紀錄；前一站是南投折岬書屋。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-27-relational-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-01-stop-05"
+      ],
+      "natural": true,
+      "reason": "布包封面與漁港老照片對應書屋紀錄；下一站是澎湖瀨岸旅宿。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-13-relational-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-03-stop-10"
+      ],
+      "natural": true,
+      "reason": "燕麥奶咖啡與太陽雨對應咖啡室紀錄；下一站是苗栗拂石展室。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-16-relational-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-06-stop-11"
+      ],
+      "natural": true,
+      "reason": "祈願牌與語音賀卡對應宮廟紀錄；下一站是屏東欖影站。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-30-relational-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "油墨味與手套線索指向第7站，下一站是第8站欖影鍋坊。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-31-relational-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-31-trip-08-stop-07"
+      ],
+      "natural": true,
+      "reason": "平安龜與口琴線索指向第7站沿荷宮，前一站是第6站瀨岸展室。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-relational-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-03-stop-03"
+      ],
+      "natural": true,
+      "reason": "暗光柔色與手套線索指向松磚展室，前一站是斜井食堂。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-relational-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-05-stop-03"
+      ],
+      "natural": true,
+      "reason": "芭樂香與借筆線索指向拂石市集，下一站是棲弦食堂。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-relational-01-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-05-stop-08"
+      ],
+      "natural": true,
+      "reason": "柚皮冷麵與手套線索指向白鶴食堂，前一站是帆集步徑。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-relational-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-04-stop-08"
+      ],
+      "natural": true,
+      "reason": "線索指向第7站，緊接的第8站是苗栗折岬步徑。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-relational-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-07-stop-11"
+      ],
+      "natural": true,
+      "reason": "線索指向第10站，緊接的第11站是澎湖初燈菓子舖。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-relational-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-06-stop-09"
+      ],
+      "natural": true,
+      "reason": "木梯與鞋帶線索指向第10站；前一站是高雄岫青鍋坊。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-relational-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-05-stop-04"
+      ],
+      "natural": true,
+      "reason": "火鍋與烏梅汁線索指向第3站，下一站是高雄帆集展室。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-27-relational-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-03-stop-03"
+      ],
+      "natural": true,
+      "reason": "紅色索引卡與鞋帶線索指向第2站，下一站是花蓮沿荷鍋坊。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "relational",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-31-semantic-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-31-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "苗栗棲弦食堂的紀錄提到清湯比濃湯划算。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-semantic-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "臺南白鶴咖啡室的紀錄同時提到李子酸香與窗外有人曬漁網。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-semantic-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "臺東琉堤書屋的紀錄提到新書與紙張的油墨味。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-semantic-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-04-stop-01"
+      ],
+      "natural": true,
+      "reason": "新竹折岬站的紀錄提到刷卡機沒反應，工作人員改用手持機。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-semantic-02-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-02-stop-07"
+      ],
+      "natural": true,
+      "reason": "花蓮白鶴廣場的紀錄提到坐在長椅上聞到桂花香。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-semantic-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-03-stop-03"
+      ],
+      "natural": true,
+      "reason": "餐廳紀錄提到米飯有鍋巴，且聞得到香菇。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-semantic-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-03-stop-08"
+      ],
+      "natural": true,
+      "reason": "步道紀錄提到木棧道轉彎處有倒下的藍門。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-semantic-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-08-stop-08"
+      ],
+      "natural": true,
+      "reason": "步道紀錄提到林蔭下有雨後泥土氣味。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-semantic-04-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "展覽紀錄提到牆上按年代排列藍墨水老地圖。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-semantic-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-01-stop-05"
+      ],
+      "natural": true,
+      "reason": "步道紀錄提到先聞到樟木，才看見石階。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-semantic-04-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-03-stop-04"
+      ],
+      "natural": true,
+      "reason": "展覽紀錄提到燈光偏暗、顏色顯得柔和，地點是臺中松磚展室。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-semantic-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-03-stop-02"
+      ],
+      "natural": true,
+      "reason": "休憩紀錄提到在井邊洗泥、旁邊路燈剛亮，地點是澎湖橋棉廣場。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-35-semantic-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-35-trip-01-stop-07"
+      ],
+      "natural": true,
+      "reason": "休憩紀錄提到靠牆的靠背椅椅面有點冰，地點是彰化霽禾廣場。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-27-semantic-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-01-stop-05"
+      ],
+      "natural": true,
+      "reason": "書店紀錄提到布面封面和漁港老照片，地點是澎湖欖影書屋。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-semantic-04-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-07-stop-08"
+      ],
+      "natural": true,
+      "reason": "步道紀錄提到隔著霧白欄杆看見三艘漁船，地點是臺中迴風步徑。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-semantic-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-08-stop-07"
+      ],
+      "natural": true,
+      "reason": "紀錄中的市集筆記提到用老闆的秤挑三顆大小一樣的橘子。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-semantic-04-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-06-stop-01"
+      ],
+      "natural": true,
+      "reason": "這筆臺中交通紀錄提到買到印有鯨魚的小票。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-semantic-07-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-03-stop-03"
+      ],
+      "natural": true,
+      "reason": "這筆餐廳紀錄提到米飯有鍋巴，並聞得到香菇。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-semantic-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-08-stop-08"
+      ],
+      "natural": true,
+      "reason": "步道紀錄提到穿過竹林後有幾階長青苔的矮牆。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-semantic-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-07-stop-11"
+      ],
+      "natural": true,
+      "reason": "甜點店紀錄提到司康有鹹味，搭配微酸金柑醬。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-semantic-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "臺東書店的紀錄明確提到新書封面與紙張的淡淡油墨味。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-semantic-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-06-stop-01"
+      ],
+      "natural": true,
+      "reason": "臺中交通地點的紀錄明確提到買到印有鯨魚的小票。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-semantic-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-03-stop-10"
+      ],
+      "natural": true,
+      "reason": "苗栗咖啡地點的紀錄明確提到燕麥奶咖啡尾韻帶淡淡堅果味。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-semantic-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-08-stop-08"
+      ],
+      "natural": true,
+      "reason": "彰化步道的紀錄明確提到林蔭下雨後泥土的氣味。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-semantic-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-02-stop-07"
+      ],
+      "natural": true,
+      "reason": "花蓮休憩地點的紀錄明確提到坐在公園長椅上聞到桂花甜香。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-semantic-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-04-stop-08"
+      ],
+      "natural": true,
+      "reason": "步道紀錄明確寫著隔著霧白欄杆看見三輛漁船。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-semantic-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-01-stop-11"
+      ],
+      "natural": true,
+      "reason": "甜點紀錄符合司康鹹味與微酸金柑醬的描述。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-semantic-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-03-stop-04"
+      ],
+      "natural": true,
+      "reason": "展覽紀錄明確提到燈光偏暗、顏色顯得柔和。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-semantic-01-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-07-stop-03"
+      ],
+      "natural": true,
+      "reason": "餐廳紀錄與煎魚、金桔及魚皮酥脆的描述一致。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-semantic-07-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-06-stop-02"
+      ],
+      "natural": true,
+      "reason": "市場紀錄明確提到熟食區帶胡椒香的滷豆干。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-semantic-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-01-stop-10"
+      ],
+      "natural": true,
+      "reason": "冷萃葡萄香與更換寬口杯的紀錄相符。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-semantic-07-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-04-stop-02"
+      ],
+      "natural": true,
+      "reason": "該步道紀錄提到先聞到樟木，才看見石階。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-semantic-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-06-stop-08"
+      ],
+      "natural": true,
+      "reason": "該書店紀錄提到用紅色索引卡標記二手譯本。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-semantic-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-04-stop-01"
+      ],
+      "natural": true,
+      "reason": "該交通地點紀錄提到接駁車座位比一般公車窄。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-semantic-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-07-stop-07"
+      ],
+      "natural": true,
+      "reason": "該宗教文化地點紀錄提到屋簷下有亮藍色小魚剪黏。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-semantic-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-07-stop-08"
+      ],
+      "natural": true,
+      "reason": "紀錄中的地點類別與剪黏小魚描述相符。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-semantic-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-05-stop-12"
+      ],
+      "natural": true,
+      "reason": "紀錄明確提到刷卡機故障及工作人員拿手持機。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-semantic-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-03-stop-06"
+      ],
+      "natural": true,
+      "reason": "住宿紀錄與木地板比地毯冷的描述一致。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-semantic-01-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-04-stop-05"
+      ],
+      "natural": true,
+      "reason": "甜點紀錄明確提到千層蛋糕奶油偏厚、吃起來很飽。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-semantic-07-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-08-stop-04"
+      ],
+      "natural": true,
+      "reason": "展覽紀錄與手電筒照透明模型看見住宅管線的描述相符。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-semantic-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-06-stop-10"
+      ],
+      "natural": true,
+      "reason": "白色布丁淋桂花蜜與矮牆綁鞋帶的線索相符。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-semantic-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-03-stop-05"
+      ],
+      "natural": true,
+      "reason": "紀錄提到氣泡咖啡酸味蓋過焦香，也記有同行者在入口弄丟手套。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-semantic-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-07-stop-05"
+      ],
+      "natural": true,
+      "reason": "布面封面、漁港老照片與太陽雨線索相符。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-semantic-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-04-stop-09"
+      ],
+      "natural": true,
+      "reason": "燉飯價格不低、米心很硬，並記有借藍色原子筆的情況。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-semantic-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-06-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄提到牆邊紅色祈願牌與收到語音賀卡。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-semantic-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "小圓鐵盤滷鴨和白蘿蔔、矮牆綁鞋帶都對應此紀錄。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-semantic-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-07-stop-08"
+      ],
+      "natural": true,
+      "reason": "霧白欄杆旁看見三艘漁船，且同行者弄丟手套，與此紀錄吻合。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-semantic-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-07-stop-07"
+      ],
+      "natural": true,
+      "reason": "紙雕投下細長影子，並有人借藍色原子筆，與此紀錄吻合。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-semantic-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-04-stop-02"
+      ],
+      "natural": true,
+      "reason": "紀錄提到先聞樟木、再看見石階，並有人借藍色原子筆。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-semantic-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-02-stop-10"
+      ],
+      "natural": true,
+      "reason": "檸檬塔酸得明亮、塔皮酥脆，且有人借藍色原子筆，與此紀錄吻合。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-semantic-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-06-stop-10"
+      ],
+      "natural": true,
+      "reason": "斜井書屋的紀錄同時提到木梯摩擦聲與在矮牆旁綁鞋帶。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-semantic-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-06-stop-08"
+      ],
+      "natural": true,
+      "reason": "水桐書屋的紀錄提到紅色索引卡標記二手譯本，也提到有人借藍色原子筆。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-semantic-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-03-stop-01"
+      ],
+      "natural": true,
+      "reason": "霽禾站的紀錄提到印有鯨魚的小票，附近有人試吹口琴。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-28-semantic-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-28-trip-05-stop-06"
+      ],
+      "natural": true,
+      "reason": "斜井旅宿的紀錄提到厚灰藍窗簾，以及同行的人弄丟手套。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-semantic-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-01-stop-11"
+      ],
+      "natural": true,
+      "reason": "白鶴廣場的紀錄提到涼亭可看錦鯉，也提到同行的人弄丟手套。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-semantic-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "咖啡帶李子酸香，窗邊可見人曬漁網，附近有人試吹口琴。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-semantic-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-08-stop-11"
+      ],
+      "natural": true,
+      "reason": "甜點有檸檬與香蒔蘿葉，且記有門前下太陽雨。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-semantic-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-04-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄提到布丁較便宜、焦糖味重，並收到語音賀卡。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-semantic-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-02-stop-06"
+      ],
+      "natural": true,
+      "reason": "住宿紀錄寫清晨看見稻田，並有人借藍色原子筆。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-semantic-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-01-stop-05"
+      ],
+      "natural": true,
+      "reason": "咖啡帶李子酸香、窗邊可見人曬漁網，並收到語音賀卡。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-semantic-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-04-stop-02"
+      ],
+      "natural": true,
+      "reason": "紀錄提到先聞到樟木，才看見石階。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-semantic-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-07-stop-05"
+      ],
+      "natural": true,
+      "reason": "紀錄明確提到千層蛋糕奶油偏厚。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-semantic-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-06-stop-08"
+      ],
+      "natural": true,
+      "reason": "紀錄提到入口旁有一盆白花。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-semantic-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "紀錄提到滷鴨配白蘿蔔片，盛在小圓鐵盤上。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-26-semantic-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-26-trip-01-stop-03"
+      ],
+      "natural": true,
+      "reason": "紀錄提到魚皮酥脆，並擠了金桔。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-semantic-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-08-stop-04"
+      ],
+      "natural": true,
+      "reason": "手記記載用手電筒照透明模型可看見住宅管線。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-semantic-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "手記記載聞到新書封面混著紙張的淡淡油墨味。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-semantic-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-04-stop-02"
+      ],
+      "natural": true,
+      "reason": "手記記載屋簷下有亮藍色小魚剪黏。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-semantic-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-02-stop-04"
+      ],
+      "natural": true,
+      "reason": "手記記載手沖比旁邊甜點還貴。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-semantic-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-04-stop-04"
+      ],
+      "natural": true,
+      "reason": "手記記載走樓梯後在頂樓聽見鐘聲。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-semantic-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-07-stop-10"
+      ],
+      "natural": true,
+      "reason": "展室畫作旁的小抽屜裡放著版畫試印版，符合描述。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-semantic-01-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-07-stop-03"
+      ],
+      "natural": true,
+      "reason": "紀錄提到煎魚魚皮較脆，並擠了金桔。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-33-semantic-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-33-trip-03-stop-01"
+      ],
+      "natural": true,
+      "reason": "車站紀錄提到買到印有鯨魚的小票。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-semantic-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-04-stop-08"
+      ],
+      "natural": true,
+      "reason": "步徑紀錄提到隔著霧白欄杆看見三艘漁船。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-semantic-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-02-stop-11"
+      ],
+      "natural": true,
+      "reason": "展室玻璃罩內有舊時鐘齒輪，符合描述。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-semantic-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-06-stop-01"
+      ],
+      "natural": true,
+      "reason": "紀錄提到買到印有鯨魚的小票，地點是臺中拂石站。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-semantic-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-05-stop-02"
+      ],
+      "natural": true,
+      "reason": "紀錄提到在市場聞到剛切開的芭樂清香，地點是金門拂石市集。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-semantic-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-01-stop-08"
+      ],
+      "natural": true,
+      "reason": "紀錄提到走樓梯後在頂樓聽見鐘聲，地點是屏東映浦宮。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-semantic-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-06-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄提到門外有銅風鈴，整夜沒有風，地點是金門欖影旅宿。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-semantic-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-06-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄提到房門口走兩步就是公共晾衣架，地點是苗栗迴風旅宿。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "semantic",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-time_place-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-06-stop-02"
+      ],
+      "natural": true,
+      "reason": "日期、時間、城市與書店類別皆相符。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-time_place-07-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-02-stop-03"
+      ],
+      "natural": true,
+      "reason": "日期、時間、城市與餐廳類別皆相符。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-time_place-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-03-stop-02"
+      ],
+      "natural": true,
+      "reason": "日期、時間、城市與展覽類別皆相符。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-time_place-07-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-05-stop-12"
+      ],
+      "natural": true,
+      "reason": "日期、時間、城市與交通類別皆相符。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-time_place-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-06-stop-09"
+      ],
+      "natural": true,
+      "reason": "日期、時間、城市與火鍋類別皆相符。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-time_place-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-05-stop-02"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、時間、地點與步道類別的只有這一站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-time_place-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-04-stop-03"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、時間、地點與餐廳類別的只有這一站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-time_place-02-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-07-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、時間、地點與甜點類別的只有這一站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-time_place-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-05-stop-10"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、時間、地點與咖啡類別的只有這一站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-time_place-07-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-07-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、時間、地點與住宿類別的只有這一站。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-time_place-05-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "日期、時間、地點與類別均對應到這筆火鍋紀錄。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-11-time_place-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-11-trip-08-stop-10"
+      ],
+      "natural": true,
+      "reason": "符合7月25日14:05的新北甜點紀錄。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-time_place-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-07-stop-12"
+      ],
+      "natural": true,
+      "reason": "符合7月12日18:15的南投交通紀錄。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-time_place-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-07-stop-10"
+      ],
+      "natural": true,
+      "reason": "符合7月6日14:05的嘉義甜點紀錄。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-time_place-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-04-stop-06"
+      ],
+      "natural": true,
+      "reason": "符合5月18日20:25的金門住宿紀錄。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-time_place-03-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-07-stop-01"
+      ],
+      "natural": true,
+      "reason": "7月7日09:05的交通站點紀錄唯一符合。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-time_place-06-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-01-stop-03"
+      ],
+      "natural": true,
+      "reason": "3月15日11:50的餐廳紀錄唯一符合。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-time_place-07-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-02-stop-08"
+      ],
+      "natural": true,
+      "reason": "2月7日10:20的書店紀錄唯一符合。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-time_place-01-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-02-stop-12"
+      ],
+      "natural": true,
+      "reason": "4月1日18:15的交通站點紀錄唯一符合。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-time_place-02-colloquial",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-08-stop-01"
+      ],
+      "natural": true,
+      "reason": "8月30日09:05的交通站點紀錄唯一符合。",
+      "expected": "unique",
+      "variant": "colloquial",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-time_place-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-03-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、城市、時間與住宿類別的地點只有一處。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-27-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-27-trip-07-stop-10"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、城市、時間與甜點類別的地點只有一處。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-31-time_place-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-31-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、城市、時間與餐廳類別的地點只有一處。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-time_place-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-02-stop-04"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、城市、時間與展覽類別的地點只有一處。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-time_place-06-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-02-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、城市、時間與住宿類別的地點只有一處。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-08-stop-05"
+      ],
+      "natural": true,
+      "reason": "紀錄中符合日期、時間、城市與類別的地點只有花蓮溪帽宮。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-32-time_place-05-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-32-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "符合日期、時間、城市與火鍋類別的紀錄只有宜蘭斜井鍋坊。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-08-stop-08"
+      ],
+      "natural": true,
+      "reason": "符合日期、時間、城市與步道類別的地點只有屏東斜井步徑。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-time_place-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-03-stop-06"
+      ],
+      "natural": true,
+      "reason": "符合日期、時間、城市與住宿類別的地點只有南投鷺磴旅宿。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-time_place-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-06-stop-03"
+      ],
+      "natural": true,
+      "reason": "符合日期、時間、城市與火鍋類別的地點只有臺中棲弦鍋坊。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-13-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-13-trip-07-stop-10"
+      ],
+      "natural": true,
+      "reason": "紀錄中只有一筆符合日期、地點、時間與展覽類別。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-time_place-03-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-07-stop-01"
+      ],
+      "natural": true,
+      "reason": "紀錄中只有一筆符合日期、地點、時間與交通類別。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-05-stop-01"
+      ],
+      "natural": true,
+      "reason": "紀錄中只有一筆符合日期、地點、時間與交通類別。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-14-time_place-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-14-trip-04-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄中只有一筆符合日期、地點、時間與市場類別。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-16-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-16-trip-01-stop-04"
+      ],
+      "natural": true,
+      "reason": "紀錄中只有一筆符合日期、地點、時間與宗教文化類別。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-38-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-38-trip-01-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄中唯一符合日期、時間與甜點類別的地點是金門晚楝菓子舖。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-28-time_place-02-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-28-trip-03-stop-02"
+      ],
+      "natural": true,
+      "reason": "紀錄中唯一符合日期、時間與休憩類別的地點是彰化北蘊廣場。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-time_place-04-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-07-stop-09"
+      ],
+      "natural": true,
+      "reason": "紀錄中唯一符合日期、時間與火鍋類別的地點是嘉義斜井鍋坊。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-time_place-06-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-04-stop-06"
+      ],
+      "natural": true,
+      "reason": "紀錄中唯一符合日期、時間與住宿類別的地點是金門蘆垣旅宿。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-time_place-01-exact",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-02-stop-01"
+      ],
+      "natural": true,
+      "reason": "紀錄中唯一符合日期、時間與交通類別的地點是南投帆集站。",
+      "expected": "unique",
+      "variant": "exact",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-time_place-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-05-stop-04"
+      ],
+      "natural": true,
+      "reason": "5月19日的冰美式柑橘酸香對應沿荷咖啡室。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-time_place-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-07-stop-06"
+      ],
+      "natural": true,
+      "reason": "床邊聽見冷氣嗡聲的紀錄對應晚楝旅宿。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-25-time_place-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-25-trip-04-stop-08"
+      ],
+      "natural": true,
+      "reason": "書頁邊緣有淡紫色註記的紀錄對應晴槐書屋。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-time_place-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-02-stop-12"
+      ],
+      "natural": true,
+      "reason": "渡船甲板有鹹風的紀錄對應鳶瓦站。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-time_place-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-08-stop-05"
+      ],
+      "natural": true,
+      "reason": "折疊書籤打開後像屋簷的紀錄對應沿荷書屋。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-time_place-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-08-stop-05"
+      ],
+      "natural": true,
+      "reason": "7月30日溪帽宮的紀錄提到廟口戲臺正在排練布袋戲。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-time_place-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-01-stop-03"
+      ],
+      "natural": true,
+      "reason": "3月9日迴風鍋坊的紀錄提到可到架上自選當季蔬菜。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-12-time_place-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-12-trip-06-stop-11"
+      ],
+      "natural": true,
+      "reason": "7月11日迴風市集的紀錄提到入口有紅色花布縫的小錢袋。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-time_place-05-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-05-stop-08"
+      ],
+      "natural": true,
+      "reason": "4月26日川角書屋的紀錄提到折疊書籤打開後像一條屋簷。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-34-time_place-03-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-34-trip-04-stop-02"
+      ],
+      "natural": true,
+      "reason": "窄小接駁車座位的紀錄之後，當日相鄰下一站是蘆垣書屋。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": false
+    },
+    {
+      "query_id": "fictional-17-time_place-01-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-02-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄中的吊扇嗡聲與日期、城市相符，地點是臺中梧畔廣場。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-time_place-07-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-01-stop-09"
+      ],
+      "natural": true,
+      "reason": "紀錄提到加點的手工丸划算，地點是屏東白鶴鍋坊。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-time_place-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-01-stop-03"
+      ],
+      "natural": true,
+      "reason": "紀錄直接提到燉飯價格不低、米心很硬，地點是宜蘭岫青食堂。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-time_place-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-08-stop-01"
+      ],
+      "natural": true,
+      "reason": "透明雨傘的線索對應臺南迴風站的紀錄。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-23-time_place-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-23-trip-05-stop-07"
+      ],
+      "natural": true,
+      "reason": "紀錄提到休息區的熱茶比瓶裝水貴，地點是南投霽禾廣場。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-35-time_place-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-35-trip-02-stop-11"
+      ],
+      "natural": true,
+      "reason": "3月17日的紀錄提到磅蛋糕有蒔蘿葉和檸檬香，地點是彰化烏正菓子舖。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-28-time_place-02-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-28-trip-03-stop-02"
+      ],
+      "natural": true,
+      "reason": "3月6日的紀錄提到在井邊洗掉鞋上的泥，地點是彰化北蘊廣場。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-time_place-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-01-stop-01"
+      ],
+      "natural": true,
+      "reason": "1月10日的紀錄提到渡船甲板上的鹹風，該事件地點是金門溪帽站。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-19-time_place-06-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-19-trip-05-stop-09"
+      ],
+      "natural": true,
+      "reason": "4月18日的紀錄提到用一整顆番茄入鍋，地點是臺中棲弦鍋坊。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-time_place-04-no_name",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-06-stop-10"
+      ],
+      "natural": true,
+      "reason": "5月21日的紀錄提到白色布丁用桂花蜜，地點是彰化梧畔菓子舖。",
+      "expected": "unique",
+      "variant": "no_name",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-time_place-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-01-stop-09"
+      ],
+      "natural": true,
+      "reason": "3月13日的手記提到加點手工丸很划算，地點是屏東白鶴鍋坊。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-time_place-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-02-stop-04"
+      ],
+      "natural": true,
+      "reason": "2月3日的市場紀錄提到豆腐攤老闆用木板敲出清脆聲響。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-40-time_place-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-40-trip-07-stop-06"
+      ],
+      "natural": true,
+      "reason": "6月12日住宿紀錄提到床邊聽見冷氣送風的輕微嗡聲。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-time_place-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-06-stop-12"
+      ],
+      "natural": true,
+      "reason": "7月12日等接駁車時借到透明雨傘，地點是金門水桐站。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-31-time_place-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-31-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "3月7日的紀錄提到炸魚外皮薄脆、帶檸檬香，地點是金門蘆垣食堂。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-29-time_place-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-29-trip-08-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄提到磅蛋糕帶有檸檬香和香蒔蘿葉，符合描述。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-30-time_place-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-30-trip-07-stop-04"
+      ],
+      "natural": true,
+      "reason": "展室紀錄明確提到作品旁耳機傳出細碎水聲。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-21-time_place-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-21-trip-01-stop-03"
+      ],
+      "natural": true,
+      "reason": "火鍋店紀錄提到可自行挑選當季蔬菜。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-15-time_place-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-15-trip-04-stop-06"
+      ],
+      "natural": true,
+      "reason": "旅宿紀錄提到大廳角落有橘色蘑菇燈。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-22-time_place-01-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-22-trip-08-stop-12"
+      ],
+      "natural": true,
+      "reason": "車站紀錄提到刷卡機失靈，工作人員拿手持機協助。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-39-time_place-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-39-trip-06-stop-04"
+      ],
+      "natural": true,
+      "reason": "7月南投展室的紀錄提到入口附近陶器標價較高。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-11-time_place-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-11-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "4月花蓮食堂的紀錄提到炸魚外皮薄脆並帶檸檬香。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-time_place-05-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-03-stop-09"
+      ],
+      "natural": true,
+      "reason": "5月澎湖鍋坊的紀錄提到麻辣湯上浮著亮紅辣油。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-36-time_place-07-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-36-trip-07-stop-11"
+      ],
+      "natural": true,
+      "reason": "嘉義廣場的紀錄提到有人練扯鈴，符合圓物在兩根棒間飛動的描述。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-28-time_place-06-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-28-trip-04-stop-06"
+      ],
+      "natural": true,
+      "reason": "3月彰化旅宿的紀錄提到舊樟木箱當茶几，房內很乾。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-24-time_place-03-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-24-trip-03-stop-06"
+      ],
+      "natural": true,
+      "reason": "房間木地板踩起來比地毯冷，對應這筆住宿紀錄。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-37-time_place-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-37-trip-06-stop-10"
+      ],
+      "natural": true,
+      "reason": "白色布丁使用桂花蜜而不是焦糖，符合描述。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-17-time_place-02-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-17-trip-04-stop-10"
+      ],
+      "natural": true,
+      "reason": "紀錄提到坐窗邊喝帶李子酸香的黑咖啡，並看見人曬漁網。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-20-time_place-01-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-20-trip-07-stop-01"
+      ],
+      "natural": true,
+      "reason": "這筆交通紀錄提到接駁車座位比一般公車窄。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    },
+    {
+      "query_id": "fictional-18-time_place-04-weak",
+      "verdict": "unique",
+      "event_ids": [
+        "fictional-18-trip-04-stop-11"
+      ],
+      "natural": true,
+      "reason": "紀錄提到屋簷下有亮藍色小魚剪黏。",
+      "expected": "unique",
+      "variant": "weak",
+      "query_type": "time_place",
+      "label_agreement": true
+    }
+  ]
+}

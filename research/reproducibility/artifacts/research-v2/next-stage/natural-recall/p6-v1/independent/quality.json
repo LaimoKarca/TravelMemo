@@ -1,0 +1,1898 @@
+{
+  "adjudicated": 7,
+  "cases": [
+    {
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "temporal_requirement_unconfirmed",
+        "identifying_fragment"
+      ],
+      "id": "N001",
+      "kind": "direct",
+      "label": {
+        "alternatives": [],
+        "anchors": [
+          "PX03-A04"
+        ],
+        "answers": [
+          "PX03-A04"
+        ],
+        "clarification": "",
+        "corrected_fact": "",
+        "decision": "answer",
+        "direction": "none",
+        "evidence": [
+          "PX03-A04"
+        ],
+        "evidence_sufficient": "yes",
+        "hops": [],
+        "id": "N001",
+        "identifiable_entity_ids": [
+          "PX03-A04"
+        ],
+        "lexical_leak": true,
+        "natural": true,
+        "paths": [],
+        "quotes": [
+          {
+            "event_id": "PX03-A04",
+            "quote": "走進舊鐵道隧道，鞋踩在路面上的聲音忽然變清楚了。快出洞口才聽到外面的鳥叫，回頭看時，剛才走過的地方還亮著一段一段的燈。"
+          }
+        ],
+        "rationale": "功維敘隧道這筆同時記下腳步聲、洞口的鳥叫與隧道裡分段亮著的燈。「舊鐵道隧道」也直接對應同筆用詞。",
+        "reference_operator": "direct",
+        "requested_fact": "有清楚腳步聲、洞口鳥叫與分段燈光的舊鐵道隧道名稱",
+        "sufficient": true,
+        "supported_facts": [
+          "走進舊鐵道隧道，鞋踩在路面上的聲音忽然變清楚了。快出洞口才聽到外面的鳥叫，回頭看時，剛才走過的地方還亮著一段一段的燈。"
+        ],
+        "task": "direct",
+        "temporal_required": false,
+        "unique_scope": true
+      },
+      "lexical": {
+        "competing_max": 0.05660377358490566,
+        "low_overlap": false,
+        "names": [],
+        "p5_anchor_first_max": 0.11764705882352941,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "亮著",
+          "叫回",
+          "然變",
+          "的燈",
+          "舊鐵",
+          "道隧",
+          "鐵道",
+          "隧道",
+          "鳥叫"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.11764705882352941,
+        "specified_hop": false
+      },
+      "owner": "PX03",
+      "query": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？",
+      "reasons": [
+        "direct_target_stratum_not_met"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "N002",
+      "kind": "direct",
+      "owner": "PX05",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N003",
+      "kind": "core",
+      "owner": "PX10",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N004",
+      "kind": "core",
+      "owner": "PX07",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "core_exclusions": [
+        "nonanswer_decision",
+        "nonadjacent_path_missing",
+        "source_support_unconfirmed"
+      ],
+      "id": "N005",
+      "kind": "insufficient",
+      "label": {
+        "alternatives": [],
+        "anchors": [
+          "PX08-A01",
+          "PX08-A06",
+          "PX08-A08",
+          "PX08-A10"
+        ],
+        "answers": [],
+        "clarification": "",
+        "corrected_fact": "",
+        "decision": "insufficient",
+        "direction": "next",
+        "evidence": [
+          "PX08-A01",
+          "PX08-A06",
+          "PX08-A07",
+          "PX08-A08",
+          "PX08-A10"
+        ],
+        "evidence_sufficient": "no",
+        "hops": [],
+        "id": "N005",
+        "identifiable_entity_ids": [
+          "PX08-A01",
+          "PX08-A06",
+          "PX08-A07",
+          "PX08-A08",
+          "PX08-A10"
+        ],
+        "lexical_leak": false,
+        "natural": true,
+        "paths": [],
+        "quotes": [
+          {
+            "event_id": "PX08-A01",
+            "quote": "出站先去加水，把回程火車的截圖存好。"
+          },
+          {
+            "event_id": "PX08-A06",
+            "quote": "看完老菸廠的展，回頭補拍原本差點略過的工作照片。"
+          },
+          {
+            "event_id": "PX08-A07",
+            "quote": "從屏東搭區間車過來。"
+          },
+          {
+            "event_id": "PX08-A08",
+            "quote": "綜合冷熱冰 65 元。"
+          },
+          {
+            "event_id": "PX08-A10",
+            "quote": "等他們讓出走道，才到門邊拍那一對石獅。"
+          }
+        ],
+        "rationale": "能確定是從屏東市搭區間車到潮州的那趟。手記止於潮州三山國王廟拍石獅，沒有寫下之後從哪站搭車。早上的紀錄只提到存了截圖，因此無法判定是直接從潮州回去，還是先回屏東市轉車。",
+        "reference_operator": "temporal_match",
+        "requested_fact": "拍完石獅後的實際回程路線，也就是直接從潮州搭火車，或先回屏東市轉車。",
+        "sufficient": false,
+        "supported_facts": [],
+        "task": "temporal_match",
+        "temporal_required": true,
+        "unique_scope": true
+      },
+      "lexical": {
+        "competing_max": 0.024793388429752067,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.06363636363636363,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "回程",
+          "完老",
+          "廠的",
+          "截圖",
+          "的展",
+          "的截",
+          "看完",
+          "石獅",
+          "程火",
+          "老菸",
+          "菸廠",
+          "車的"
+        ],
+        "shared_six_character_spans": [
+          "回程火車的截",
+          "完老菸廠的展",
+          "看完老菸廠的",
+          "程火車的截圖"
+        ],
+        "source_max": 0.06363636363636363,
+        "specified_hop": false
+      },
+      "owner": "PX08",
+      "query": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？",
+      "reasons": [],
+      "status": "valid"
+    },
+    {
+      "id": "N006",
+      "kind": "core",
+      "owner": "PX04",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N007",
+      "kind": "direct",
+      "owner": "PX04",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N008",
+      "kind": "core",
+      "owner": "PX01",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N009",
+      "kind": "correct_premise",
+      "owner": "PX10",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N010",
+      "kind": "core",
+      "owner": "PX10",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N011",
+      "kind": "core",
+      "owner": "PX02",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N012",
+      "kind": "core",
+      "owner": "PX03",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "core_exclusions": [
+        "nonanswer_decision",
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "source_support_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "id": "N013",
+      "kind": "clarify",
+      "label": {
+        "alternatives": [
+          "PX09-A08",
+          "PX09-B03"
+        ],
+        "anchors": [
+          "PX09-A08",
+          "PX09-B03"
+        ],
+        "answers": [],
+        "clarification": "你要找的是雨天拍到兩條鐵軌濕亮的那張，還是晴天回同一段鐵道拍到軌面白得晃眼的那張？",
+        "corrected_fact": "",
+        "decision": "clarify",
+        "direction": "ambiguous",
+        "evidence": [
+          "PX09-A08",
+          "PX09-B03"
+        ],
+        "evidence_sufficient": "no",
+        "hops": [],
+        "id": "N013",
+        "identifiable_entity_ids": [
+          "PX09-A08",
+          "PX09-B03"
+        ],
+        "lexical_leak": false,
+        "natural": true,
+        "paths": [],
+        "quotes": [
+          {
+            "event_id": "PX09-A08",
+            "quote": "我拍了池邊一段鐵道，照片裡兩條軌都是濕亮的。"
+          },
+          {
+            "event_id": "PX09-B03",
+            "quote": "按上次照片的位置找回那段鐵道，蹲在差不多的高度再拍一次。這天軌面白得有些晃眼。"
+          }
+        ],
+        "rationale": "兩筆都能辨認，先拍與補拍的順序也有記載。兩次手記都提到鐵軌亮，「會反光」不足以判定你想找哪一張。",
+        "reference_operator": "clarify",
+        "requested_fact": "兩次在貯木池旁拍的鐵道照片中，哪一張是你想找的？",
+        "sufficient": false,
+        "supported_facts": [],
+        "task": "clarify",
+        "temporal_required": false,
+        "unique_scope": false
+      },
+      "lexical": {
+        "competing_max": 0.018018018018018018,
+        "low_overlap": false,
+        "names": [],
+        "p5_anchor_first_max": 0.08928571428571429,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "不多",
+          "了池",
+          "多的",
+          "差不",
+          "得有",
+          "的位",
+          "軌面"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.08928571428571429,
+        "specified_hop": false
+      },
+      "owner": "PX09",
+      "query": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？",
+      "reasons": [],
+      "status": "valid"
+    },
+    {
+      "core_exclusions": [
+        "identifying_fragment"
+      ],
+      "id": "N014",
+      "kind": "core",
+      "label": {
+        "alternatives": [],
+        "anchors": [
+          "PX03-B07",
+          "PX03-B08",
+          "PX03-B09"
+        ],
+        "answers": [
+          "PX03-B10"
+        ],
+        "clarification": "",
+        "corrected_fact": "",
+        "decision": "answer",
+        "direction": "next",
+        "evidence": [
+          "PX03-A02",
+          "PX03-B05",
+          "PX03-B07",
+          "PX03-B08",
+          "PX03-B09",
+          "PX03-B10"
+        ],
+        "evidence_sufficient": "yes",
+        "hops": [
+          3,
+          2,
+          1
+        ],
+        "id": "N014",
+        "identifiable_entity_ids": [
+          "PX03-B10"
+        ],
+        "lexical_leak": true,
+        "natural": true,
+        "paths": [
+          [
+            "PX03-B07",
+            "PX03-B08",
+            "PX03-B09",
+            "PX03-B10"
+          ],
+          [
+            "PX03-B08",
+            "PX03-B09",
+            "PX03-B10"
+          ],
+          [
+            "PX03-B09",
+            "PX03-B10"
+          ]
+        ],
+        "quotes": [
+          {
+            "event_id": "PX03-A02",
+            "quote": "坐在攤邊吃五十元的湯粄條。芹菜末切得細，湯喝到底還聞得到香味。"
+          },
+          {
+            "event_id": "PX03-B05",
+            "quote": "這回點湯粄條和燙青菜"
+          },
+          {
+            "event_id": "PX03-B07",
+            "quote": "買了一枚一百二十元的木書籤。"
+          },
+          {
+            "event_id": "PX03-B08",
+            "quote": "從三義搭區間車回苗栗。"
+          },
+          {
+            "event_id": "PX03-B09",
+            "quote": "傍晚進去拜拜"
+          },
+          {
+            "event_id": "PX03-B10",
+            "quote": "回到南苗時，早上賣菜的區域已靜下來，市場口還有熟食攤在忙。買了四十元的炸地瓜"
+          }
+        ],
+        "rationale": "秋天搭車回苗栗並拜完廟後，17:26 確實在南苗市場買了炸地瓜。春天同一處記的是早上的湯粄條，金榜麵館的紀錄則都在中午，晚餐營業時段未記載。「炸地瓜」直接定位傍晚的購買紀錄。",
+        "reference_operator": "temporal_range",
+        "requested_fact": "傍晚回程曾實際買到熟食的地點",
+        "sufficient": true,
+        "supported_facts": [
+          "回到南苗時，早上賣菜的區域已靜下來，市場口還有熟食攤在忙。買了四十元的炸地瓜"
+        ],
+        "task": "temporal_range",
+        "temporal_required": true,
+        "unique_scope": true
+      },
+      "lexical": {
+        "competing_max": 0.0392156862745098,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.013422818791946308,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "傍晚",
+          "地瓜",
+          "搭車",
+          "炸地",
+          "熟食",
+          "車回"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.0392156862745098,
+        "specified_hop": false
+      },
+      "owner": "PX03",
+      "query": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？",
+      "reasons": [],
+      "status": "valid"
+    },
+    {
+      "id": "N015",
+      "kind": "core",
+      "owner": "PX01",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "temporal_requirement_unconfirmed",
+        "identifying_fragment"
+      ],
+      "id": "N016",
+      "kind": "direct",
+      "label": {
+        "alternatives": [],
+        "anchors": [
+          "PX02-A03"
+        ],
+        "answers": [
+          "PX02-A03"
+        ],
+        "clarification": "",
+        "corrected_fact": "",
+        "decision": "answer",
+        "direction": "none",
+        "evidence": [
+          "PX02-A03"
+        ],
+        "evidence_sufficient": "yes",
+        "hops": [],
+        "id": "N016",
+        "identifiable_entity_ids": [
+          "PX02-A03"
+        ],
+        "lexical_leak": true,
+        "natural": true,
+        "paths": [],
+        "quotes": [
+          {
+            "event_id": "PX02-A03",
+            "quote": "在河馬區站得最久。起初只看見水面上露著眼睛，過一會兒，牠連耳朵也沉下去了。票根夾在本子的第一頁。"
+          }
+        ],
+        "rationale": "新竹市立動物園這筆同時記下河馬沉入水中和票根夾在本子裡的細節。「河馬」直接定位該筆。",
+        "reference_operator": "direct",
+        "requested_fact": "看河馬並把票根夾在本子裡的動物園名稱",
+        "sufficient": true,
+        "supported_facts": [
+          "在河馬區站得最久。起初只看見水面上露著眼睛，過一會兒，牠連耳朵也沉下去了。票根夾在本子的第一頁。"
+        ],
+        "task": "direct",
+        "temporal_required": false,
+        "unique_scope": true
+      },
+      "lexical": {
+        "competing_max": 0.021739130434782608,
+        "low_overlap": false,
+        "names": [],
+        "p5_anchor_first_max": 0.11494252873563218,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "在本",
+          "在河",
+          "夾在",
+          "朵也",
+          "河馬",
+          "眼睛",
+          "票根",
+          "耳朵",
+          "連耳"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.11494252873563218,
+        "specified_hop": false
+      },
+      "owner": "PX02",
+      "query": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？",
+      "reasons": [
+        "direct_target_stratum_not_met"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "N017",
+      "kind": "core",
+      "owner": "PX02",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N018",
+      "kind": "core",
+      "owner": "PX06",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N019",
+      "kind": "core",
+      "owner": "PX04",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N020",
+      "kind": "core",
+      "owner": "PX05",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N021",
+      "kind": "core",
+      "owner": "PX08",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N022",
+      "kind": "core",
+      "owner": "PX09",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N023",
+      "kind": "core",
+      "owner": "PX05",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N024",
+      "kind": "core",
+      "owner": "PX08",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N025",
+      "kind": "core",
+      "owner": "PX07",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N026",
+      "kind": "core",
+      "owner": "PX09",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "id": "N027",
+      "kind": "clarify",
+      "owner": "PX06",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    },
+    {
+      "core_exclusions": [],
+      "id": "N028",
+      "kind": "correct_premise",
+      "label": {
+        "alternatives": [],
+        "anchors": [
+          "PX07-B03",
+          "PX07-B04",
+          "PX07-B06"
+        ],
+        "answers": [
+          "PX07-B03"
+        ],
+        "clarification": "",
+        "corrected_fact": "買米糕那趟先在 09:49 到朴子第一公有零售市場，再在 10:27 到朴子配天宮看那對龍。",
+        "decision": "answer",
+        "direction": "prev",
+        "evidence": [
+          "PX07-B03",
+          "PX07-B04",
+          "PX07-B06"
+        ],
+        "evidence_sufficient": "yes",
+        "hops": [
+          1,
+          3
+        ],
+        "id": "N028",
+        "identifiable_entity_ids": [
+          "PX07-B03",
+          "PX07-B04",
+          "PX07-B06"
+        ],
+        "lexical_leak": false,
+        "natural": true,
+        "paths": [
+          [
+            "PX07-B04",
+            "PX07-B03"
+          ],
+          [
+            "PX07-B06",
+            "PX07-B05",
+            "PX07-B04",
+            "PX07-B03"
+          ]
+        ],
+        "quotes": [
+          {
+            "event_id": "PX07-B03",
+            "quote": "買 60 元的米糕帶回家"
+          },
+          {
+            "event_id": "PX07-B04",
+            "quote": "上午廊下有風，站在去年等朋友的位置，抬頭就看見那對龍。"
+          },
+          {
+            "event_id": "PX07-B06",
+            "quote": "吃乾麵、餛飩湯和一小碟滷海帶，共 100 元。"
+          }
+        ],
+        "rationale": "買米糕和午餐的細節鎖定了 2026 年 5 月 16 日這趟。市場的紀錄是 09:49，廟宇是 10:27，兩站都在 12:09 的午餐之前，因此可以確定先逛市場。",
+        "reference_operator": "comparison",
+        "requested_fact": "買米糕那趟，在吃乾麵和餛飩湯之前，是先逛市場還是先到廟裡看龍。",
+        "sufficient": true,
+        "supported_facts": [
+          "買 60 元的米糕帶回家"
+        ],
+        "task": "comparison",
+        "temporal_required": true,
+        "unique_scope": true
+      },
+      "lexical": {
+        "competing_max": 0.020618556701030927,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.044642857142857144,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "乾麵",
+          "吃乾",
+          "對龍",
+          "抬頭",
+          "那對",
+          "飩湯",
+          "餛飩"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.044642857142857144,
+        "specified_hop": false
+      },
+      "owner": "PX07",
+      "query": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？",
+      "reasons": [
+        "decision_stratum_not_met"
+      ],
+      "status": "pending"
+    },
+    {
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "temporal_requirement_unconfirmed",
+        "identifying_fragment"
+      ],
+      "id": "N029",
+      "kind": "direct",
+      "label": {
+        "alternatives": [],
+        "anchors": [
+          "PX01-B09"
+        ],
+        "answers": [
+          "PX01-B09"
+        ],
+        "clarification": "",
+        "corrected_fact": "",
+        "decision": "answer",
+        "direction": "none",
+        "evidence": [
+          "PX01-B09"
+        ],
+        "evidence_sufficient": "yes",
+        "hops": [],
+        "id": "N029",
+        "identifiable_entity_ids": [
+          "PX01-B09"
+        ],
+        "lexical_leak": true,
+        "natural": true,
+        "paths": [],
+        "quotes": [
+          {
+            "event_id": "PX01-B09",
+            "quote": "門外都是車聲，跨過門檻後還聽得見，只是偶爾會被擲筊落地的聲音蓋過去。"
+          }
+        ],
+        "rationale": "基隆護國城隍廟是唯一同時記下跨過門檻後仍聽得到車聲，以及擲筊落地聲蓋過車聲的廟。「擲筊」也直接定位該筆。",
+        "reference_operator": "direct",
+        "requested_fact": "進門後仍聽得到車聲、擲筊落地聲一度蓋過車聲的廟名",
+        "sufficient": true,
+        "supported_facts": [
+          "門外都是車聲，跨過門檻後還聽得見，只是偶爾會被擲筊落地的聲音蓋過去。"
+        ],
+        "task": "direct",
+        "temporal_required": false,
+        "unique_scope": true
+      },
+      "lexical": {
+        "competing_max": 0.020202020202020204,
+        "low_overlap": false,
+        "names": [],
+        "p5_anchor_first_max": 0.14634146341463414,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "後還",
+          "得見",
+          "擲筊",
+          "檻後",
+          "聽得",
+          "落地",
+          "蓋過",
+          "跨過",
+          "車聲",
+          "過門",
+          "還聽",
+          "門檻"
+        ],
+        "shared_six_character_spans": [
+          "檻後還聽得見",
+          "跨過門檻後還",
+          "過門檻後還聽",
+          "門檻後還聽得"
+        ],
+        "source_max": 0.14634146341463414,
+        "specified_hop": false
+      },
+      "owner": "PX01",
+      "query": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？",
+      "reasons": [
+        "direct_target_stratum_not_met"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "N030",
+      "kind": "core",
+      "owner": "PX06",
+      "reasons": [
+        "question_or_independent_label_missing"
+      ],
+      "status": "missing"
+    }
+  ],
+  "eligible": {
+    "clarify": 1,
+    "core_candidate_other": 1,
+    "insufficient": 1
+  },
+  "eligible_travelers": {
+    "PX03": 1,
+    "PX08": 1,
+    "PX09": 1
+  },
+  "generated_questions": 29,
+  "generated_travelers": {
+    "PX01": 20,
+    "PX02": 20,
+    "PX03": 20,
+    "PX04": 20,
+    "PX05": 20,
+    "PX06": 20,
+    "PX07": 20,
+    "PX08": 20,
+    "PX09": 20,
+    "PX10": 20
+  },
+  "near_diary_notes": [
+    {
+      "id": "PX01-A01",
+      "nearest_id": "FR07-B22",
+      "overlap": 0.0945945945945946
+    },
+    {
+      "id": "PX01-A02",
+      "nearest_id": "DEV011-B03",
+      "overlap": 0.09090909090909091
+    },
+    {
+      "id": "PX01-A03",
+      "nearest_id": "DEV001-B12",
+      "overlap": 0.056179775280898875
+    },
+    {
+      "id": "PX01-A04",
+      "nearest_id": "DEV011-A17",
+      "overlap": 0.0641025641025641
+    },
+    {
+      "id": "PX01-A05",
+      "nearest_id": "DEV009-A08",
+      "overlap": 0.0821917808219178
+    },
+    {
+      "id": "PX01-A06",
+      "nearest_id": "DEV010-A07",
+      "overlap": 0.07692307692307693
+    },
+    {
+      "id": "PX01-A07",
+      "nearest_id": "DEV008-A19",
+      "overlap": 0.09859154929577464
+    },
+    {
+      "id": "PX01-A08",
+      "nearest_id": "FR12-B04",
+      "overlap": 0.07142857142857142
+    },
+    {
+      "id": "PX01-A09",
+      "nearest_id": "DEV010-A10",
+      "overlap": 0.09876543209876543
+    },
+    {
+      "id": "PX01-A10",
+      "nearest_id": "DEV007-B30",
+      "overlap": 0.08235294117647059
+    },
+    {
+      "id": "PX01-B01",
+      "nearest_id": "PX01-A06",
+      "overlap": 0.0875
+    },
+    {
+      "id": "PX01-B02",
+      "nearest_id": "DEV006-A15",
+      "overlap": 0.06493506493506493
+    },
+    {
+      "id": "PX01-B03",
+      "nearest_id": "FR19-B23",
+      "overlap": 0.04597701149425287
+    },
+    {
+      "id": "PX01-B04",
+      "nearest_id": "PX01-A10",
+      "overlap": 0.05128205128205128
+    },
+    {
+      "id": "PX01-B05",
+      "nearest_id": "DEV001-B12",
+      "overlap": 0.09302325581395349
+    },
+    {
+      "id": "PX01-B06",
+      "nearest_id": "DEV012-A13",
+      "overlap": 0.06666666666666667
+    },
+    {
+      "id": "PX01-B07",
+      "nearest_id": "DEV011-A28",
+      "overlap": 0.056818181818181816
+    },
+    {
+      "id": "PX01-B08",
+      "nearest_id": "DEV011-B03",
+      "overlap": 0.05555555555555555
+    },
+    {
+      "id": "PX01-B09",
+      "nearest_id": "DEV004-A23",
+      "overlap": 0.06666666666666667
+    },
+    {
+      "id": "PX01-B10",
+      "nearest_id": "FR01-A09",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX02-A01",
+      "nearest_id": "PX01-B06",
+      "overlap": 0.06976744186046512
+    },
+    {
+      "id": "PX02-A02",
+      "nearest_id": "DEV008-A25",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX02-A03",
+      "nearest_id": "FR02-A20",
+      "overlap": 0.04819277108433735
+    },
+    {
+      "id": "PX02-A04",
+      "nearest_id": "FR02-B07",
+      "overlap": 0.047058823529411764
+    },
+    {
+      "id": "PX02-A05",
+      "nearest_id": "FR15-A02",
+      "overlap": 0.10843373493975904
+    },
+    {
+      "id": "PX02-A06",
+      "nearest_id": "PX01-A06",
+      "overlap": 0.07228915662650602
+    },
+    {
+      "id": "PX02-A07",
+      "nearest_id": "FR13-A18",
+      "overlap": 0.04878048780487805
+    },
+    {
+      "id": "PX02-A08",
+      "nearest_id": "DEV010-A08",
+      "overlap": 0.06741573033707865
+    },
+    {
+      "id": "PX02-A09",
+      "nearest_id": "DEV009-A01",
+      "overlap": 0.0759493670886076
+    },
+    {
+      "id": "PX02-A10",
+      "nearest_id": "PX02-A01",
+      "overlap": 0.08974358974358974
+    },
+    {
+      "id": "PX02-B01",
+      "nearest_id": "DEV008-B01",
+      "overlap": 0.060240963855421686
+    },
+    {
+      "id": "PX02-B02",
+      "nearest_id": "DEV006-A11",
+      "overlap": 0.041666666666666664
+    },
+    {
+      "id": "PX02-B03",
+      "nearest_id": "FR06-B06",
+      "overlap": 0.04819277108433735
+    },
+    {
+      "id": "PX02-B04",
+      "nearest_id": "DEV001-B28",
+      "overlap": 0.07954545454545454
+    },
+    {
+      "id": "PX02-B05",
+      "nearest_id": "FR17-B05",
+      "overlap": 0.08974358974358974
+    },
+    {
+      "id": "PX02-B06",
+      "nearest_id": "PX01-A06",
+      "overlap": 0.0975609756097561
+    },
+    {
+      "id": "PX02-B07",
+      "nearest_id": "FR16-A19",
+      "overlap": 0.06329113924050633
+    },
+    {
+      "id": "PX02-B08",
+      "nearest_id": "DEV003-A15",
+      "overlap": 0.056179775280898875
+    },
+    {
+      "id": "PX02-B09",
+      "nearest_id": "DEV006-A03",
+      "overlap": 0.06593406593406594
+    },
+    {
+      "id": "PX02-B10",
+      "nearest_id": "DEV003-B05",
+      "overlap": 0.06481481481481481
+    },
+    {
+      "id": "PX03-A01",
+      "nearest_id": "DEV009-B04",
+      "overlap": 0.0375
+    },
+    {
+      "id": "PX03-A02",
+      "nearest_id": "DEV004-A06",
+      "overlap": 0.08536585365853659
+    },
+    {
+      "id": "PX03-A03",
+      "nearest_id": "FR04-B03",
+      "overlap": 0.0375
+    },
+    {
+      "id": "PX03-A04",
+      "nearest_id": "DEV003-B19",
+      "overlap": 0.061855670103092786
+    },
+    {
+      "id": "PX03-A05",
+      "nearest_id": "PX02-A06",
+      "overlap": 0.10256410256410256
+    },
+    {
+      "id": "PX03-A06",
+      "nearest_id": "DEV012-A12",
+      "overlap": 0.06493506493506493
+    },
+    {
+      "id": "PX03-A07",
+      "nearest_id": "DEV004-A09",
+      "overlap": 0.07228915662650602
+    },
+    {
+      "id": "PX03-A08",
+      "nearest_id": "DEV004-B13",
+      "overlap": 0.08791208791208792
+    },
+    {
+      "id": "PX03-A09",
+      "nearest_id": "DEV011-B03",
+      "overlap": 0.053763440860215055
+    },
+    {
+      "id": "PX03-A10",
+      "nearest_id": "DEV011-B29",
+      "overlap": 0.043478260869565216
+    },
+    {
+      "id": "PX03-B01",
+      "nearest_id": "DEV012-B21",
+      "overlap": 0.05102040816326531
+    },
+    {
+      "id": "PX03-B02",
+      "nearest_id": "DEV006-A05",
+      "overlap": 0.08333333333333333
+    },
+    {
+      "id": "PX03-B03",
+      "nearest_id": "DEV003-A22",
+      "overlap": 0.06
+    },
+    {
+      "id": "PX03-B04",
+      "nearest_id": "DEV012-A06",
+      "overlap": 0.05102040816326531
+    },
+    {
+      "id": "PX03-B05",
+      "nearest_id": "PX03-A06",
+      "overlap": 0.06493506493506493
+    },
+    {
+      "id": "PX03-B06",
+      "nearest_id": "PX03-A08",
+      "overlap": 0.06
+    },
+    {
+      "id": "PX03-B07",
+      "nearest_id": "DEV007-B04",
+      "overlap": 0.08139534883720931
+    },
+    {
+      "id": "PX03-B08",
+      "nearest_id": "PX03-A05",
+      "overlap": 0.12162162162162163
+    },
+    {
+      "id": "PX03-B09",
+      "nearest_id": "DEV004-B22",
+      "overlap": 0.04950495049504951
+    },
+    {
+      "id": "PX03-B10",
+      "nearest_id": "PX01-A10",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX04-A01",
+      "nearest_id": "PX01-A01",
+      "overlap": 0.0625
+    },
+    {
+      "id": "PX04-A02",
+      "nearest_id": "DEV011-B18",
+      "overlap": 0.05747126436781609
+    },
+    {
+      "id": "PX04-A03",
+      "nearest_id": "DEV011-B06",
+      "overlap": 0.045871559633027525
+    },
+    {
+      "id": "PX04-A04",
+      "nearest_id": "DEV001-B12",
+      "overlap": 0.06060606060606061
+    },
+    {
+      "id": "PX04-A05",
+      "nearest_id": "FR10-B02",
+      "overlap": 0.06741573033707865
+    },
+    {
+      "id": "PX04-A06",
+      "nearest_id": "FR14-B08",
+      "overlap": 0.0875
+    },
+    {
+      "id": "PX04-A07",
+      "nearest_id": "PX02-A09",
+      "overlap": 0.056818181818181816
+    },
+    {
+      "id": "PX04-A08",
+      "nearest_id": "DEV003-B13",
+      "overlap": 0.056074766355140186
+    },
+    {
+      "id": "PX04-A09",
+      "nearest_id": "FR20-B25",
+      "overlap": 0.0625
+    },
+    {
+      "id": "PX04-A10",
+      "nearest_id": "FR04-B24",
+      "overlap": 0.05555555555555555
+    },
+    {
+      "id": "PX04-B01",
+      "nearest_id": "DEV007-B13",
+      "overlap": 0.09090909090909091
+    },
+    {
+      "id": "PX04-B02",
+      "nearest_id": "FR12-A29",
+      "overlap": 0.045454545454545456
+    },
+    {
+      "id": "PX04-B03",
+      "nearest_id": "PX01-B07",
+      "overlap": 0.05555555555555555
+    },
+    {
+      "id": "PX04-B04",
+      "nearest_id": "PX04-A06",
+      "overlap": 0.07865168539325842
+    },
+    {
+      "id": "PX04-B05",
+      "nearest_id": "DEV001-B11",
+      "overlap": 0.05813953488372093
+    },
+    {
+      "id": "PX04-B06",
+      "nearest_id": "DEV008-B29",
+      "overlap": 0.047619047619047616
+    },
+    {
+      "id": "PX04-B07",
+      "nearest_id": "FR15-A03",
+      "overlap": 0.054945054945054944
+    },
+    {
+      "id": "PX04-B08",
+      "nearest_id": "DEV012-A15",
+      "overlap": 0.07142857142857142
+    },
+    {
+      "id": "PX04-B09",
+      "nearest_id": "FR14-A19",
+      "overlap": 0.04597701149425287
+    },
+    {
+      "id": "PX04-B10",
+      "nearest_id": "DEV004-A27",
+      "overlap": 0.06666666666666667
+    },
+    {
+      "id": "PX05-A01",
+      "nearest_id": "FR16-A04",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX05-A02",
+      "nearest_id": "PX02-A05",
+      "overlap": 0.08333333333333333
+    },
+    {
+      "id": "PX05-A03",
+      "nearest_id": "PX01-A05",
+      "overlap": 0.060240963855421686
+    },
+    {
+      "id": "PX05-A04",
+      "nearest_id": "FR20-A14",
+      "overlap": 0.06521739130434782
+    },
+    {
+      "id": "PX05-A05",
+      "nearest_id": "DEV009-A08",
+      "overlap": 0.07228915662650602
+    },
+    {
+      "id": "PX05-A06",
+      "nearest_id": "DEV001-B15",
+      "overlap": 0.08536585365853659
+    },
+    {
+      "id": "PX05-A07",
+      "nearest_id": "DEV002-A12",
+      "overlap": 0.06741573033707865
+    },
+    {
+      "id": "PX05-A08",
+      "nearest_id": "PX02-A07",
+      "overlap": 0.043478260869565216
+    },
+    {
+      "id": "PX05-A09",
+      "nearest_id": "PX02-B08",
+      "overlap": 0.07954545454545454
+    },
+    {
+      "id": "PX05-A10",
+      "nearest_id": "DEV010-A25",
+      "overlap": 0.04395604395604396
+    },
+    {
+      "id": "PX05-B01",
+      "nearest_id": "PX04-B09",
+      "overlap": 0.06315789473684211
+    },
+    {
+      "id": "PX05-B02",
+      "nearest_id": "PX03-B07",
+      "overlap": 0.043478260869565216
+    },
+    {
+      "id": "PX05-B03",
+      "nearest_id": "DEV004-B02",
+      "overlap": 0.10344827586206896
+    },
+    {
+      "id": "PX05-B04",
+      "nearest_id": "DEV008-A23",
+      "overlap": 0.05319148936170213
+    },
+    {
+      "id": "PX05-B05",
+      "nearest_id": "PX03-A06",
+      "overlap": 0.07058823529411765
+    },
+    {
+      "id": "PX05-B06",
+      "nearest_id": "DEV003-A17",
+      "overlap": 0.053763440860215055
+    },
+    {
+      "id": "PX05-B07",
+      "nearest_id": "FR05-A18",
+      "overlap": 0.053763440860215055
+    },
+    {
+      "id": "PX05-B08",
+      "nearest_id": "PX02-A04",
+      "overlap": 0.06315789473684211
+    },
+    {
+      "id": "PX05-B09",
+      "nearest_id": "PX04-A08",
+      "overlap": 0.11458333333333333
+    },
+    {
+      "id": "PX05-B10",
+      "nearest_id": "PX05-B06",
+      "overlap": 0.061855670103092786
+    },
+    {
+      "id": "PX06-A01",
+      "nearest_id": "DEV010-A22",
+      "overlap": 0.04395604395604396
+    },
+    {
+      "id": "PX06-A02",
+      "nearest_id": "DEV011-B29",
+      "overlap": 0.06521739130434782
+    },
+    {
+      "id": "PX06-A03",
+      "nearest_id": "FR02-A05",
+      "overlap": 0.06315789473684211
+    },
+    {
+      "id": "PX06-A04",
+      "nearest_id": "PX01-A08",
+      "overlap": 0.08333333333333333
+    },
+    {
+      "id": "PX06-A05",
+      "nearest_id": "DEV003-A12",
+      "overlap": 0.16455696202531644
+    },
+    {
+      "id": "PX06-A06",
+      "nearest_id": "FR13-A21",
+      "overlap": 0.06315789473684211
+    },
+    {
+      "id": "PX06-A07",
+      "nearest_id": "DEV012-A13",
+      "overlap": 0.043478260869565216
+    },
+    {
+      "id": "PX06-A08",
+      "nearest_id": "DEV003-A07",
+      "overlap": 0.050505050505050504
+    },
+    {
+      "id": "PX06-A09",
+      "nearest_id": "DEV003-A11",
+      "overlap": 0.050505050505050504
+    },
+    {
+      "id": "PX06-A10",
+      "nearest_id": "PX06-A05",
+      "overlap": 0.057692307692307696
+    },
+    {
+      "id": "PX06-B01",
+      "nearest_id": "PX04-A01",
+      "overlap": 0.04395604395604396
+    },
+    {
+      "id": "PX06-B02",
+      "nearest_id": "FR20-B07",
+      "overlap": 0.07291666666666667
+    },
+    {
+      "id": "PX06-B03",
+      "nearest_id": "DEV004-A11",
+      "overlap": 0.03669724770642202
+    },
+    {
+      "id": "PX06-B04",
+      "nearest_id": "FR15-B04",
+      "overlap": 0.05813953488372093
+    },
+    {
+      "id": "PX06-B05",
+      "nearest_id": "DEV008-A22",
+      "overlap": 0.04950495049504951
+    },
+    {
+      "id": "PX06-B06",
+      "nearest_id": "PX06-A04",
+      "overlap": 0.05825242718446602
+    },
+    {
+      "id": "PX06-B07",
+      "nearest_id": "PX06-A10",
+      "overlap": 0.05454545454545454
+    },
+    {
+      "id": "PX06-B08",
+      "nearest_id": "FR02-A05",
+      "overlap": 0.06818181818181818
+    },
+    {
+      "id": "PX06-B09",
+      "nearest_id": "FR15-A29",
+      "overlap": 0.06060606060606061
+    },
+    {
+      "id": "PX06-B10",
+      "nearest_id": "DEV009-A26",
+      "overlap": 0.06542056074766354
+    },
+    {
+      "id": "PX07-A01",
+      "nearest_id": "PX02-B01",
+      "overlap": 0.07317073170731707
+    },
+    {
+      "id": "PX07-A02",
+      "nearest_id": "DEV006-A15",
+      "overlap": 0.054945054945054944
+    },
+    {
+      "id": "PX07-A03",
+      "nearest_id": "DEV011-A27",
+      "overlap": 0.06315789473684211
+    },
+    {
+      "id": "PX07-A04",
+      "nearest_id": "DEV003-A10",
+      "overlap": 0.06521739130434782
+    },
+    {
+      "id": "PX07-A05",
+      "nearest_id": "FR17-B29",
+      "overlap": 0.05747126436781609
+    },
+    {
+      "id": "PX07-A06",
+      "nearest_id": "DEV001-A08",
+      "overlap": 0.05154639175257732
+    },
+    {
+      "id": "PX07-A07",
+      "nearest_id": "DEV011-A22",
+      "overlap": 0.05319148936170213
+    },
+    {
+      "id": "PX07-A08",
+      "nearest_id": "DEV010-A13",
+      "overlap": 0.042105263157894736
+    },
+    {
+      "id": "PX07-A09",
+      "nearest_id": "FR15-B12",
+      "overlap": 0.06593406593406594
+    },
+    {
+      "id": "PX07-A10",
+      "nearest_id": "DEV008-A10",
+      "overlap": 0.08163265306122448
+    },
+    {
+      "id": "PX07-B01",
+      "nearest_id": "DEV012-A14",
+      "overlap": 0.06172839506172839
+    },
+    {
+      "id": "PX07-B02",
+      "nearest_id": "PX06-B07",
+      "overlap": 0.037383177570093455
+    },
+    {
+      "id": "PX07-B03",
+      "nearest_id": "DEV008-A24",
+      "overlap": 0.046511627906976744
+    },
+    {
+      "id": "PX07-B04",
+      "nearest_id": "DEV011-B07",
+      "overlap": 0.07142857142857142
+    },
+    {
+      "id": "PX07-B05",
+      "nearest_id": "DEV003-A12",
+      "overlap": 0.13924050632911392
+    },
+    {
+      "id": "PX07-B06",
+      "nearest_id": "DEV007-A18",
+      "overlap": 0.06593406593406594
+    },
+    {
+      "id": "PX07-B07",
+      "nearest_id": "FR18-B20",
+      "overlap": 0.05952380952380952
+    },
+    {
+      "id": "PX07-B08",
+      "nearest_id": "DEV008-A06",
+      "overlap": 0.050505050505050504
+    },
+    {
+      "id": "PX07-B09",
+      "nearest_id": "PX05-B10",
+      "overlap": 0.08045977011494253
+    },
+    {
+      "id": "PX07-B10",
+      "nearest_id": "FR08-B19",
+      "overlap": 0.075
+    },
+    {
+      "id": "PX08-A01",
+      "nearest_id": "PX02-A01",
+      "overlap": 0.05405405405405406
+    },
+    {
+      "id": "PX08-A02",
+      "nearest_id": "DEV011-A11",
+      "overlap": 0.05263157894736842
+    },
+    {
+      "id": "PX08-A03",
+      "nearest_id": "DEV011-A11",
+      "overlap": 0.05405405405405406
+    },
+    {
+      "id": "PX08-A04",
+      "nearest_id": "DEV011-B28",
+      "overlap": 0.05263157894736842
+    },
+    {
+      "id": "PX08-A05",
+      "nearest_id": "FR15-B03",
+      "overlap": 0.056179775280898875
+    },
+    {
+      "id": "PX08-A06",
+      "nearest_id": "DEV011-A14",
+      "overlap": 0.07058823529411765
+    },
+    {
+      "id": "PX08-A07",
+      "nearest_id": "PX02-A06",
+      "overlap": 0.0821917808219178
+    },
+    {
+      "id": "PX08-A08",
+      "nearest_id": "DEV003-A18",
+      "overlap": 0.06451612903225806
+    },
+    {
+      "id": "PX08-A09",
+      "nearest_id": "DEV002-A04",
+      "overlap": 0.033707865168539325
+    },
+    {
+      "id": "PX08-A10",
+      "nearest_id": "DEV012-A10",
+      "overlap": 0.046511627906976744
+    },
+    {
+      "id": "PX08-B01",
+      "nearest_id": "PX08-A01",
+      "overlap": 0.05333333333333334
+    },
+    {
+      "id": "PX08-B02",
+      "nearest_id": "DEV002-A01",
+      "overlap": 0.05747126436781609
+    },
+    {
+      "id": "PX08-B03",
+      "nearest_id": "DEV004-A02",
+      "overlap": 0.05263157894736842
+    },
+    {
+      "id": "PX08-B04",
+      "nearest_id": "PX02-B04",
+      "overlap": 0.06382978723404255
+    },
+    {
+      "id": "PX08-B05",
+      "nearest_id": "DEV002-B01",
+      "overlap": 0.08536585365853659
+    },
+    {
+      "id": "PX08-B06",
+      "nearest_id": "PX08-A08",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX08-B07",
+      "nearest_id": "DEV008-A20",
+      "overlap": 0.050505050505050504
+    },
+    {
+      "id": "PX08-B08",
+      "nearest_id": "FR12-A07",
+      "overlap": 0.03896103896103896
+    },
+    {
+      "id": "PX08-B09",
+      "nearest_id": "DEV003-B12",
+      "overlap": 0.07058823529411765
+    },
+    {
+      "id": "PX08-B10",
+      "nearest_id": "PX08-A07",
+      "overlap": 0.046511627906976744
+    },
+    {
+      "id": "PX09-A01",
+      "nearest_id": "DEV008-B18",
+      "overlap": 0.044444444444444446
+    },
+    {
+      "id": "PX09-A02",
+      "nearest_id": "DEV009-A25",
+      "overlap": 0.05154639175257732
+    },
+    {
+      "id": "PX09-A03",
+      "nearest_id": "FR18-A07",
+      "overlap": 0.047619047619047616
+    },
+    {
+      "id": "PX09-A04",
+      "nearest_id": "DEV006-A11",
+      "overlap": 0.050505050505050504
+    },
+    {
+      "id": "PX09-A05",
+      "nearest_id": "FR12-A07",
+      "overlap": 0.04938271604938271
+    },
+    {
+      "id": "PX09-A06",
+      "nearest_id": "DEV008-B29",
+      "overlap": 0.060240963855421686
+    },
+    {
+      "id": "PX09-A07",
+      "nearest_id": "PX08-A08",
+      "overlap": 0.07368421052631578
+    },
+    {
+      "id": "PX09-A08",
+      "nearest_id": "DEV003-A07",
+      "overlap": 0.05263157894736842
+    },
+    {
+      "id": "PX09-A09",
+      "nearest_id": "DEV011-A17",
+      "overlap": 0.031578947368421054
+    },
+    {
+      "id": "PX09-A10",
+      "nearest_id": "FR13-A12",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX09-B01",
+      "nearest_id": "PX01-A07",
+      "overlap": 0.06976744186046512
+    },
+    {
+      "id": "PX09-B02",
+      "nearest_id": "PX06-A04",
+      "overlap": 0.06382978723404255
+    },
+    {
+      "id": "PX09-B03",
+      "nearest_id": "PX09-A08",
+      "overlap": 0.061855670103092786
+    },
+    {
+      "id": "PX09-B04",
+      "nearest_id": "DEV003-B28",
+      "overlap": 0.06930693069306931
+    },
+    {
+      "id": "PX09-B05",
+      "nearest_id": "DEV012-A14",
+      "overlap": 0.04395604395604396
+    },
+    {
+      "id": "PX09-B06",
+      "nearest_id": "DEV004-B01",
+      "overlap": 0.04395604395604396
+    },
+    {
+      "id": "PX09-B07",
+      "nearest_id": "DEV003-B14",
+      "overlap": 0.05102040816326531
+    },
+    {
+      "id": "PX09-B08",
+      "nearest_id": "DEV001-A14",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX09-B09",
+      "nearest_id": "FR08-B17",
+      "overlap": 0.06172839506172839
+    },
+    {
+      "id": "PX09-B10",
+      "nearest_id": "FR01-A09",
+      "overlap": 0.05263157894736842
+    },
+    {
+      "id": "PX10-A01",
+      "nearest_id": "DEV011-B01",
+      "overlap": 0.047058823529411764
+    },
+    {
+      "id": "PX10-A02",
+      "nearest_id": "PX01-A01",
+      "overlap": 0.058823529411764705
+    },
+    {
+      "id": "PX10-A03",
+      "nearest_id": "PX08-A07",
+      "overlap": 0.038461538461538464
+    },
+    {
+      "id": "PX10-A04",
+      "nearest_id": "PX04-A07",
+      "overlap": 0.0425531914893617
+    },
+    {
+      "id": "PX10-A05",
+      "nearest_id": "DEV010-A16",
+      "overlap": 0.06666666666666667
+    },
+    {
+      "id": "PX10-A06",
+      "nearest_id": "PX06-A04",
+      "overlap": 0.050505050505050504
+    },
+    {
+      "id": "PX10-A07",
+      "nearest_id": "DEV006-A04",
+      "overlap": 0.034482758620689655
+    },
+    {
+      "id": "PX10-A08",
+      "nearest_id": "DEV008-A24",
+      "overlap": 0.0449438202247191
+    },
+    {
+      "id": "PX10-A09",
+      "nearest_id": "DEV001-A06",
+      "overlap": 0.05434782608695652
+    },
+    {
+      "id": "PX10-A10",
+      "nearest_id": "DEV012-B07",
+      "overlap": 0.045871559633027525
+    },
+    {
+      "id": "PX10-B01",
+      "nearest_id": "DEV011-A09",
+      "overlap": 0.06451612903225806
+    },
+    {
+      "id": "PX10-B02",
+      "nearest_id": "PX04-B05",
+      "overlap": 0.05263157894736842
+    },
+    {
+      "id": "PX10-B03",
+      "nearest_id": "PX03-A08",
+      "overlap": 0.06451612903225806
+    },
+    {
+      "id": "PX10-B04",
+      "nearest_id": "FR08-B22",
+      "overlap": 0.04597701149425287
+    },
+    {
+      "id": "PX10-B05",
+      "nearest_id": "PX07-B06",
+      "overlap": 0.05825242718446602
+    },
+    {
+      "id": "PX10-B06",
+      "nearest_id": "DEV012-B16",
+      "overlap": 0.05747126436781609
+    },
+    {
+      "id": "PX10-B07",
+      "nearest_id": "FR20-B13",
+      "overlap": 0.09090909090909091
+    },
+    {
+      "id": "PX10-B08",
+      "nearest_id": "DEV011-B08",
+      "overlap": 0.05319148936170213
+    },
+    {
+      "id": "PX10-B09",
+      "nearest_id": "DEV008-B29",
+      "overlap": 0.061224489795918366
+    },
+    {
+      "id": "PX10-B10",
+      "nearest_id": "DEV012-B20",
+      "overlap": 0.042105263157894736
+    }
+  ],
+  "semantic_provenance": "AI-adjudicated; author review pending",
+  "target": {
+    "core": 20,
+    "decision": 5,
+    "direct": 5
+  },
+  "target_travelers": 10,
+  "valid_questions": 3
+}

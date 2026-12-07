@@ -1,0 +1,5379 @@
+{
+  "density": 20,
+  "edges": [
+    {
+      "from_id": "DEV001-A01",
+      "to_id": "DEV001-A02"
+    },
+    {
+      "from_id": "DEV001-A02",
+      "to_id": "DEV001-A03"
+    },
+    {
+      "from_id": "DEV001-A03",
+      "to_id": "DEV001-A08"
+    },
+    {
+      "from_id": "DEV001-A08",
+      "to_id": "DEV001-A14"
+    },
+    {
+      "from_id": "DEV001-A14",
+      "to_id": "DEV001-A15"
+    },
+    {
+      "from_id": "DEV001-A15",
+      "to_id": "DEV001-A16"
+    },
+    {
+      "from_id": "DEV001-A16",
+      "to_id": "DEV001-A27"
+    },
+    {
+      "from_id": "DEV001-A27",
+      "to_id": "DEV001-A28"
+    },
+    {
+      "from_id": "DEV001-A28",
+      "to_id": "DEV001-A30"
+    },
+    {
+      "from_id": "DEV001-B01",
+      "to_id": "DEV001-B02"
+    },
+    {
+      "from_id": "DEV001-B02",
+      "to_id": "DEV001-B03"
+    },
+    {
+      "from_id": "DEV001-B03",
+      "to_id": "DEV001-B08"
+    },
+    {
+      "from_id": "DEV001-B08",
+      "to_id": "DEV001-B14"
+    },
+    {
+      "from_id": "DEV001-B14",
+      "to_id": "DEV001-B15"
+    },
+    {
+      "from_id": "DEV001-B15",
+      "to_id": "DEV001-B16"
+    },
+    {
+      "from_id": "DEV001-B16",
+      "to_id": "DEV001-B27"
+    },
+    {
+      "from_id": "DEV001-B27",
+      "to_id": "DEV001-B28"
+    },
+    {
+      "from_id": "DEV001-B28",
+      "to_id": "DEV001-B30"
+    },
+    {
+      "from_id": "DEV002-A01",
+      "to_id": "DEV002-A02"
+    },
+    {
+      "from_id": "DEV002-A02",
+      "to_id": "DEV002-A03"
+    },
+    {
+      "from_id": "DEV002-A03",
+      "to_id": "DEV002-A08"
+    },
+    {
+      "from_id": "DEV002-A08",
+      "to_id": "DEV002-A14"
+    },
+    {
+      "from_id": "DEV002-A14",
+      "to_id": "DEV002-A15"
+    },
+    {
+      "from_id": "DEV002-A15",
+      "to_id": "DEV002-A16"
+    },
+    {
+      "from_id": "DEV002-A16",
+      "to_id": "DEV002-A27"
+    },
+    {
+      "from_id": "DEV002-A27",
+      "to_id": "DEV002-A28"
+    },
+    {
+      "from_id": "DEV002-A28",
+      "to_id": "DEV002-A30"
+    },
+    {
+      "from_id": "DEV002-B01",
+      "to_id": "DEV002-B02"
+    },
+    {
+      "from_id": "DEV002-B02",
+      "to_id": "DEV002-B03"
+    },
+    {
+      "from_id": "DEV002-B03",
+      "to_id": "DEV002-B08"
+    },
+    {
+      "from_id": "DEV002-B08",
+      "to_id": "DEV002-B14"
+    },
+    {
+      "from_id": "DEV002-B14",
+      "to_id": "DEV002-B15"
+    },
+    {
+      "from_id": "DEV002-B15",
+      "to_id": "DEV002-B16"
+    },
+    {
+      "from_id": "DEV002-B16",
+      "to_id": "DEV002-B27"
+    },
+    {
+      "from_id": "DEV002-B27",
+      "to_id": "DEV002-B28"
+    },
+    {
+      "from_id": "DEV002-B28",
+      "to_id": "DEV002-B30"
+    },
+    {
+      "from_id": "DEV003-A01",
+      "to_id": "DEV003-A02"
+    },
+    {
+      "from_id": "DEV003-A02",
+      "to_id": "DEV003-A03"
+    },
+    {
+      "from_id": "DEV003-A03",
+      "to_id": "DEV003-A08"
+    },
+    {
+      "from_id": "DEV003-A08",
+      "to_id": "DEV003-A14"
+    },
+    {
+      "from_id": "DEV003-A14",
+      "to_id": "DEV003-A15"
+    },
+    {
+      "from_id": "DEV003-A15",
+      "to_id": "DEV003-A16"
+    },
+    {
+      "from_id": "DEV003-A16",
+      "to_id": "DEV003-A27"
+    },
+    {
+      "from_id": "DEV003-A27",
+      "to_id": "DEV003-A28"
+    },
+    {
+      "from_id": "DEV003-A28",
+      "to_id": "DEV003-A30"
+    },
+    {
+      "from_id": "DEV003-B01",
+      "to_id": "DEV003-B02"
+    },
+    {
+      "from_id": "DEV003-B02",
+      "to_id": "DEV003-B03"
+    },
+    {
+      "from_id": "DEV003-B03",
+      "to_id": "DEV003-B08"
+    },
+    {
+      "from_id": "DEV003-B08",
+      "to_id": "DEV003-B14"
+    },
+    {
+      "from_id": "DEV003-B14",
+      "to_id": "DEV003-B15"
+    },
+    {
+      "from_id": "DEV003-B15",
+      "to_id": "DEV003-B16"
+    },
+    {
+      "from_id": "DEV003-B16",
+      "to_id": "DEV003-B27"
+    },
+    {
+      "from_id": "DEV003-B27",
+      "to_id": "DEV003-B28"
+    },
+    {
+      "from_id": "DEV003-B28",
+      "to_id": "DEV003-B30"
+    },
+    {
+      "from_id": "DEV004-A01",
+      "to_id": "DEV004-A02"
+    },
+    {
+      "from_id": "DEV004-A02",
+      "to_id": "DEV004-A03"
+    },
+    {
+      "from_id": "DEV004-A03",
+      "to_id": "DEV004-A08"
+    },
+    {
+      "from_id": "DEV004-A08",
+      "to_id": "DEV004-A14"
+    },
+    {
+      "from_id": "DEV004-A14",
+      "to_id": "DEV004-A15"
+    },
+    {
+      "from_id": "DEV004-A15",
+      "to_id": "DEV004-A16"
+    },
+    {
+      "from_id": "DEV004-A16",
+      "to_id": "DEV004-A27"
+    },
+    {
+      "from_id": "DEV004-A27",
+      "to_id": "DEV004-A28"
+    },
+    {
+      "from_id": "DEV004-A28",
+      "to_id": "DEV004-A30"
+    },
+    {
+      "from_id": "DEV004-B01",
+      "to_id": "DEV004-B02"
+    },
+    {
+      "from_id": "DEV004-B02",
+      "to_id": "DEV004-B03"
+    },
+    {
+      "from_id": "DEV004-B03",
+      "to_id": "DEV004-B08"
+    },
+    {
+      "from_id": "DEV004-B08",
+      "to_id": "DEV004-B14"
+    },
+    {
+      "from_id": "DEV004-B14",
+      "to_id": "DEV004-B15"
+    },
+    {
+      "from_id": "DEV004-B15",
+      "to_id": "DEV004-B16"
+    },
+    {
+      "from_id": "DEV004-B16",
+      "to_id": "DEV004-B27"
+    },
+    {
+      "from_id": "DEV004-B27",
+      "to_id": "DEV004-B28"
+    },
+    {
+      "from_id": "DEV004-B28",
+      "to_id": "DEV004-B30"
+    },
+    {
+      "from_id": "DEV005-A01",
+      "to_id": "DEV005-A02"
+    },
+    {
+      "from_id": "DEV005-A02",
+      "to_id": "DEV005-A03"
+    },
+    {
+      "from_id": "DEV005-A03",
+      "to_id": "DEV005-A08"
+    },
+    {
+      "from_id": "DEV005-A08",
+      "to_id": "DEV005-A14"
+    },
+    {
+      "from_id": "DEV005-A14",
+      "to_id": "DEV005-A15"
+    },
+    {
+      "from_id": "DEV005-A15",
+      "to_id": "DEV005-A16"
+    },
+    {
+      "from_id": "DEV005-A16",
+      "to_id": "DEV005-A27"
+    },
+    {
+      "from_id": "DEV005-A27",
+      "to_id": "DEV005-A28"
+    },
+    {
+      "from_id": "DEV005-A28",
+      "to_id": "DEV005-A30"
+    },
+    {
+      "from_id": "DEV005-B01",
+      "to_id": "DEV005-B02"
+    },
+    {
+      "from_id": "DEV005-B02",
+      "to_id": "DEV005-B03"
+    },
+    {
+      "from_id": "DEV005-B03",
+      "to_id": "DEV005-B08"
+    },
+    {
+      "from_id": "DEV005-B08",
+      "to_id": "DEV005-B14"
+    },
+    {
+      "from_id": "DEV005-B14",
+      "to_id": "DEV005-B15"
+    },
+    {
+      "from_id": "DEV005-B15",
+      "to_id": "DEV005-B16"
+    },
+    {
+      "from_id": "DEV005-B16",
+      "to_id": "DEV005-B27"
+    },
+    {
+      "from_id": "DEV005-B27",
+      "to_id": "DEV005-B28"
+    },
+    {
+      "from_id": "DEV005-B28",
+      "to_id": "DEV005-B30"
+    },
+    {
+      "from_id": "DEV006-A01",
+      "to_id": "DEV006-A02"
+    },
+    {
+      "from_id": "DEV006-A02",
+      "to_id": "DEV006-A03"
+    },
+    {
+      "from_id": "DEV006-A03",
+      "to_id": "DEV006-A08"
+    },
+    {
+      "from_id": "DEV006-A08",
+      "to_id": "DEV006-A14"
+    },
+    {
+      "from_id": "DEV006-A14",
+      "to_id": "DEV006-A15"
+    },
+    {
+      "from_id": "DEV006-A15",
+      "to_id": "DEV006-A16"
+    },
+    {
+      "from_id": "DEV006-A16",
+      "to_id": "DEV006-A27"
+    },
+    {
+      "from_id": "DEV006-A27",
+      "to_id": "DEV006-A28"
+    },
+    {
+      "from_id": "DEV006-A28",
+      "to_id": "DEV006-A30"
+    },
+    {
+      "from_id": "DEV006-B01",
+      "to_id": "DEV006-B02"
+    },
+    {
+      "from_id": "DEV006-B02",
+      "to_id": "DEV006-B03"
+    },
+    {
+      "from_id": "DEV006-B03",
+      "to_id": "DEV006-B08"
+    },
+    {
+      "from_id": "DEV006-B08",
+      "to_id": "DEV006-B14"
+    },
+    {
+      "from_id": "DEV006-B14",
+      "to_id": "DEV006-B15"
+    },
+    {
+      "from_id": "DEV006-B15",
+      "to_id": "DEV006-B16"
+    },
+    {
+      "from_id": "DEV006-B16",
+      "to_id": "DEV006-B27"
+    },
+    {
+      "from_id": "DEV006-B27",
+      "to_id": "DEV006-B28"
+    },
+    {
+      "from_id": "DEV006-B28",
+      "to_id": "DEV006-B30"
+    },
+    {
+      "from_id": "DEV007-A01",
+      "to_id": "DEV007-A02"
+    },
+    {
+      "from_id": "DEV007-A02",
+      "to_id": "DEV007-A03"
+    },
+    {
+      "from_id": "DEV007-A03",
+      "to_id": "DEV007-A08"
+    },
+    {
+      "from_id": "DEV007-A08",
+      "to_id": "DEV007-A14"
+    },
+    {
+      "from_id": "DEV007-A14",
+      "to_id": "DEV007-A15"
+    },
+    {
+      "from_id": "DEV007-A15",
+      "to_id": "DEV007-A16"
+    },
+    {
+      "from_id": "DEV007-A16",
+      "to_id": "DEV007-A27"
+    },
+    {
+      "from_id": "DEV007-A27",
+      "to_id": "DEV007-A28"
+    },
+    {
+      "from_id": "DEV007-A28",
+      "to_id": "DEV007-A30"
+    },
+    {
+      "from_id": "DEV007-B01",
+      "to_id": "DEV007-B02"
+    },
+    {
+      "from_id": "DEV007-B02",
+      "to_id": "DEV007-B03"
+    },
+    {
+      "from_id": "DEV007-B03",
+      "to_id": "DEV007-B08"
+    },
+    {
+      "from_id": "DEV007-B08",
+      "to_id": "DEV007-B14"
+    },
+    {
+      "from_id": "DEV007-B14",
+      "to_id": "DEV007-B15"
+    },
+    {
+      "from_id": "DEV007-B15",
+      "to_id": "DEV007-B16"
+    },
+    {
+      "from_id": "DEV007-B16",
+      "to_id": "DEV007-B27"
+    },
+    {
+      "from_id": "DEV007-B27",
+      "to_id": "DEV007-B28"
+    },
+    {
+      "from_id": "DEV007-B28",
+      "to_id": "DEV007-B30"
+    },
+    {
+      "from_id": "DEV008-A01",
+      "to_id": "DEV008-A02"
+    },
+    {
+      "from_id": "DEV008-A02",
+      "to_id": "DEV008-A03"
+    },
+    {
+      "from_id": "DEV008-A03",
+      "to_id": "DEV008-A08"
+    },
+    {
+      "from_id": "DEV008-A08",
+      "to_id": "DEV008-A14"
+    },
+    {
+      "from_id": "DEV008-A14",
+      "to_id": "DEV008-A15"
+    },
+    {
+      "from_id": "DEV008-A15",
+      "to_id": "DEV008-A16"
+    },
+    {
+      "from_id": "DEV008-A16",
+      "to_id": "DEV008-A27"
+    },
+    {
+      "from_id": "DEV008-A27",
+      "to_id": "DEV008-A28"
+    },
+    {
+      "from_id": "DEV008-A28",
+      "to_id": "DEV008-A30"
+    },
+    {
+      "from_id": "DEV008-B01",
+      "to_id": "DEV008-B02"
+    },
+    {
+      "from_id": "DEV008-B02",
+      "to_id": "DEV008-B03"
+    },
+    {
+      "from_id": "DEV008-B03",
+      "to_id": "DEV008-B08"
+    },
+    {
+      "from_id": "DEV008-B08",
+      "to_id": "DEV008-B14"
+    },
+    {
+      "from_id": "DEV008-B14",
+      "to_id": "DEV008-B15"
+    },
+    {
+      "from_id": "DEV008-B15",
+      "to_id": "DEV008-B16"
+    },
+    {
+      "from_id": "DEV008-B16",
+      "to_id": "DEV008-B27"
+    },
+    {
+      "from_id": "DEV008-B27",
+      "to_id": "DEV008-B28"
+    },
+    {
+      "from_id": "DEV008-B28",
+      "to_id": "DEV008-B30"
+    },
+    {
+      "from_id": "DEV009-A01",
+      "to_id": "DEV009-A02"
+    },
+    {
+      "from_id": "DEV009-A02",
+      "to_id": "DEV009-A03"
+    },
+    {
+      "from_id": "DEV009-A03",
+      "to_id": "DEV009-A08"
+    },
+    {
+      "from_id": "DEV009-A08",
+      "to_id": "DEV009-A14"
+    },
+    {
+      "from_id": "DEV009-A14",
+      "to_id": "DEV009-A15"
+    },
+    {
+      "from_id": "DEV009-A15",
+      "to_id": "DEV009-A16"
+    },
+    {
+      "from_id": "DEV009-A16",
+      "to_id": "DEV009-A27"
+    },
+    {
+      "from_id": "DEV009-A27",
+      "to_id": "DEV009-A28"
+    },
+    {
+      "from_id": "DEV009-A28",
+      "to_id": "DEV009-A30"
+    },
+    {
+      "from_id": "DEV009-B01",
+      "to_id": "DEV009-B02"
+    },
+    {
+      "from_id": "DEV009-B02",
+      "to_id": "DEV009-B03"
+    },
+    {
+      "from_id": "DEV009-B03",
+      "to_id": "DEV009-B08"
+    },
+    {
+      "from_id": "DEV009-B08",
+      "to_id": "DEV009-B14"
+    },
+    {
+      "from_id": "DEV009-B14",
+      "to_id": "DEV009-B15"
+    },
+    {
+      "from_id": "DEV009-B15",
+      "to_id": "DEV009-B16"
+    },
+    {
+      "from_id": "DEV009-B16",
+      "to_id": "DEV009-B27"
+    },
+    {
+      "from_id": "DEV009-B27",
+      "to_id": "DEV009-B28"
+    },
+    {
+      "from_id": "DEV009-B28",
+      "to_id": "DEV009-B30"
+    },
+    {
+      "from_id": "DEV010-A01",
+      "to_id": "DEV010-A02"
+    },
+    {
+      "from_id": "DEV010-A02",
+      "to_id": "DEV010-A03"
+    },
+    {
+      "from_id": "DEV010-A03",
+      "to_id": "DEV010-A08"
+    },
+    {
+      "from_id": "DEV010-A08",
+      "to_id": "DEV010-A14"
+    },
+    {
+      "from_id": "DEV010-A14",
+      "to_id": "DEV010-A15"
+    },
+    {
+      "from_id": "DEV010-A15",
+      "to_id": "DEV010-A16"
+    },
+    {
+      "from_id": "DEV010-A16",
+      "to_id": "DEV010-A27"
+    },
+    {
+      "from_id": "DEV010-A27",
+      "to_id": "DEV010-A28"
+    },
+    {
+      "from_id": "DEV010-A28",
+      "to_id": "DEV010-A30"
+    },
+    {
+      "from_id": "DEV010-B01",
+      "to_id": "DEV010-B02"
+    },
+    {
+      "from_id": "DEV010-B02",
+      "to_id": "DEV010-B03"
+    },
+    {
+      "from_id": "DEV010-B03",
+      "to_id": "DEV010-B08"
+    },
+    {
+      "from_id": "DEV010-B08",
+      "to_id": "DEV010-B14"
+    },
+    {
+      "from_id": "DEV010-B14",
+      "to_id": "DEV010-B15"
+    },
+    {
+      "from_id": "DEV010-B15",
+      "to_id": "DEV010-B16"
+    },
+    {
+      "from_id": "DEV010-B16",
+      "to_id": "DEV010-B27"
+    },
+    {
+      "from_id": "DEV010-B27",
+      "to_id": "DEV010-B28"
+    },
+    {
+      "from_id": "DEV010-B28",
+      "to_id": "DEV010-B30"
+    },
+    {
+      "from_id": "DEV011-A01",
+      "to_id": "DEV011-A02"
+    },
+    {
+      "from_id": "DEV011-A02",
+      "to_id": "DEV011-A03"
+    },
+    {
+      "from_id": "DEV011-A03",
+      "to_id": "DEV011-A08"
+    },
+    {
+      "from_id": "DEV011-A08",
+      "to_id": "DEV011-A14"
+    },
+    {
+      "from_id": "DEV011-A14",
+      "to_id": "DEV011-A15"
+    },
+    {
+      "from_id": "DEV011-A15",
+      "to_id": "DEV011-A16"
+    },
+    {
+      "from_id": "DEV011-A16",
+      "to_id": "DEV011-A27"
+    },
+    {
+      "from_id": "DEV011-A27",
+      "to_id": "DEV011-A28"
+    },
+    {
+      "from_id": "DEV011-A28",
+      "to_id": "DEV011-A30"
+    },
+    {
+      "from_id": "DEV011-B01",
+      "to_id": "DEV011-B02"
+    },
+    {
+      "from_id": "DEV011-B02",
+      "to_id": "DEV011-B03"
+    },
+    {
+      "from_id": "DEV011-B03",
+      "to_id": "DEV011-B08"
+    },
+    {
+      "from_id": "DEV011-B08",
+      "to_id": "DEV011-B14"
+    },
+    {
+      "from_id": "DEV011-B14",
+      "to_id": "DEV011-B15"
+    },
+    {
+      "from_id": "DEV011-B15",
+      "to_id": "DEV011-B16"
+    },
+    {
+      "from_id": "DEV011-B16",
+      "to_id": "DEV011-B27"
+    },
+    {
+      "from_id": "DEV011-B27",
+      "to_id": "DEV011-B28"
+    },
+    {
+      "from_id": "DEV011-B28",
+      "to_id": "DEV011-B30"
+    },
+    {
+      "from_id": "DEV012-A01",
+      "to_id": "DEV012-A02"
+    },
+    {
+      "from_id": "DEV012-A02",
+      "to_id": "DEV012-A03"
+    },
+    {
+      "from_id": "DEV012-A03",
+      "to_id": "DEV012-A08"
+    },
+    {
+      "from_id": "DEV012-A08",
+      "to_id": "DEV012-A14"
+    },
+    {
+      "from_id": "DEV012-A14",
+      "to_id": "DEV012-A15"
+    },
+    {
+      "from_id": "DEV012-A15",
+      "to_id": "DEV012-A16"
+    },
+    {
+      "from_id": "DEV012-A16",
+      "to_id": "DEV012-A27"
+    },
+    {
+      "from_id": "DEV012-A27",
+      "to_id": "DEV012-A28"
+    },
+    {
+      "from_id": "DEV012-A28",
+      "to_id": "DEV012-A30"
+    },
+    {
+      "from_id": "DEV012-B01",
+      "to_id": "DEV012-B02"
+    },
+    {
+      "from_id": "DEV012-B02",
+      "to_id": "DEV012-B03"
+    },
+    {
+      "from_id": "DEV012-B03",
+      "to_id": "DEV012-B08"
+    },
+    {
+      "from_id": "DEV012-B08",
+      "to_id": "DEV012-B14"
+    },
+    {
+      "from_id": "DEV012-B14",
+      "to_id": "DEV012-B15"
+    },
+    {
+      "from_id": "DEV012-B15",
+      "to_id": "DEV012-B16"
+    },
+    {
+      "from_id": "DEV012-B16",
+      "to_id": "DEV012-B27"
+    },
+    {
+      "from_id": "DEV012-B27",
+      "to_id": "DEV012-B28"
+    },
+    {
+      "from_id": "DEV012-B28",
+      "to_id": "DEV012-B30"
+    }
+  ],
+  "events": [
+    {
+      "address": "",
+      "aliases": [
+        "嘉義火車站"
+      ],
+      "category": "交通",
+      "city": "嘉義市",
+      "date": "2024-09-27",
+      "district": "西區",
+      "id": "DEV001-A01",
+      "notes": "早上八點抵達，從前站出來時，站前已有早餐店在煎蛋。把原本抄好的散步路線摺進口袋，先循著香味走。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-0b4b913b6f9b",
+      "place_name": "嘉義車站",
+      "position": 0,
+      "time": "08:00",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "嘉義市",
+      "date": "2024-09-27",
+      "district": "西區",
+      "id": "DEV001-A02",
+      "notes": "點蔥蛋餅和無糖豆漿，一共七十五元。餅皮邊緣煎得脆，掉了幾片在盤子上，最後用筷子一片片夾起來吃。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-2638a4e61c4f",
+      "place_name": "薄窗早食",
+      "position": 1,
+      "time": "08:15",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "嘉義市",
+      "date": "2024-09-27",
+      "district": "西區",
+      "id": "DEV001-A03",
+      "notes": "離入住還早，櫃檯收了背包，交給我一張寫著袋號的小紙卡。我抽出水壺和筆記本，輕裝往東區走。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-61c1d315d931",
+      "place_name": "日瓦旅店",
+      "position": 2,
+      "time": "09:15",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "嘉義市",
+      "date": "2024-09-27",
+      "district": "東區",
+      "id": "DEV001-A08",
+      "notes": "傍晚沿木屋間的小徑走，斜光正好落在其中一扇木窗上。剛才在咖啡店只畫了窗格，這裡站的位置夠遠，總算把屋簷也畫進去。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-06f2761996dd",
+      "place_name": "檜意森活村",
+      "position": 3,
+      "time": "16:45",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "嘉義市",
+      "date": "2024-09-28",
+      "district": "東區",
+      "id": "DEV001-A14",
+      "notes": "上二樓看木器展，有一只舊抽屜拉開展示，側邊露出一排咬合的木榫。昨天摸過刨平的木板，今天才有機會從側面看兩塊板怎麼接在一起。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-0175a6ed1b1a",
+      "place_name": "二層木器室",
+      "position": 4,
+      "time": "11:00",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "嘉義市",
+      "date": "2024-09-28",
+      "district": "東區",
+      "id": "DEV001-A15",
+      "notes": "午餐點雞肉飯加滷蛋。這碗鋪的是細雞絲，和昨晚吃的切片口感差很多，雞油也淋得較勻，拌到碗底還有香氣。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-8a5b9f5a6ebb",
+      "place_name": "榕腳雞肉飯",
+      "position": 5,
+      "time": "12:15",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "嘉義市",
+      "date": "2024-09-28",
+      "district": "東區",
+      "id": "DEV001-A16",
+      "notes": "回到昨天畫窗的地方，點小杯熱美式帶走。站在門邊先喝兩口，有一點烤堅果味，今天也終於趁熱喝到最後一口。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-f9648524fa9f",
+      "place_name": "半窗咖啡",
+      "position": 6,
+      "time": "13:00",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "嘉義市",
+      "date": "2024-09-29",
+      "district": "東區",
+      "id": "DEV001-A27",
+      "notes": "又坐到昨天吃雞肉飯的位置，這回點雞片湯和涼豆腐。湯裡帶皮的肉片有點彈，和昨天拌在飯裡的細雞絲是兩種口感。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-8a5b9f5a6ebb",
+      "place_name": "榕腳雞肉飯",
+      "position": 7,
+      "time": "18:30",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "嘉義市",
+      "date": "2024-09-29",
+      "district": "西區",
+      "id": "DEV001-A28",
+      "notes": "臨走前又買了一串米血。今天請攤上只灑花生粉和香菜，少了蒜味，反而吃得出米血邊緣那一圈焦香。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-50740f7b37ff",
+      "place_name": "炭角米血攤",
+      "position": 8,
+      "time": "19:00",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "嘉義火車站"
+      ],
+      "category": "交通",
+      "city": "嘉義市",
+      "date": "2024-09-29",
+      "district": "西區",
+      "id": "DEV001-A30",
+      "notes": "晚上八點回到車站，進站前買了水。候車時在新冊第一頁寫下三天最想記住的聲音，寫到下雨打在冰室遮雨棚那一段，車就進站了。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-0b4b913b6f9b",
+      "place_name": "嘉義車站",
+      "position": 9,
+      "time": "20:00",
+      "trip_id": "DEV001-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "中山站"
+      ],
+      "category": "交通",
+      "city": "臺北市",
+      "date": "2024-11-07",
+      "district": "中山區",
+      "id": "DEV001-B01",
+      "notes": "八點一刻從捷運站出來，沿中山北路那側走。通勤的人一下就散進各條巷子，我在路口停了一次，把旅店的方向畫在上趟做的小冊裡。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-756f1ed33af0",
+      "place_name": "捷運中山站",
+      "position": 0,
+      "time": "08:15",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺北市",
+      "date": "2024-11-07",
+      "district": "中山區",
+      "id": "DEV001-B02",
+      "notes": "坐在靠門的小桌吃鹹豆漿，油條掰成兩半，一半先吃，一半泡到碗底。泡軟的那段吸了醋和豆漿，和第一口的酥脆差很多。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-586131e55063",
+      "place_name": "沿樹早餐室",
+      "position": 1,
+      "time": "09:45",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "臺北市",
+      "date": "2024-11-07",
+      "district": "中山區",
+      "id": "DEV001-B03",
+      "notes": "先把行李寄在旅店，從側袋抽出還剩幾格底片的相機。櫃檯旁的巷弄圖剛好標了相館，我便走去看能不能補一捲。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-6ecd1f1274e2",
+      "place_name": "梧窗旅店",
+      "position": 2,
+      "time": "10:30",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "臺北市",
+      "date": "2024-11-07",
+      "district": "中山區",
+      "id": "DEV001-B08",
+      "notes": "六點回去領行李和房卡。房間的窗臺夠深，小冊、底片盒和地圖攤開還有空位，我把今天拍過的地方逐一勾起來。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-6ecd1f1274e2",
+      "place_name": "梧窗旅店",
+      "position": 3,
+      "time": "18:00",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺北市",
+      "date": "2024-11-08",
+      "district": "萬華區",
+      "id": "DEV001-B14",
+      "notes": "午餐吃鹹粥和炸豆腐。粥裡的米粒還分得開，豆腐皮一碰湯匙就裂，趁還脆時配一口粥剛剛好。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-5821eda1b035",
+      "place_name": "澄碗鹹粥",
+      "position": 4,
+      "time": "11:45",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺北市",
+      "date": "2024-11-08",
+      "district": "萬華區",
+      "id": "DEV001-B15",
+      "notes": "買一杯去冰無糖烏龍外帶。剛入口是焙火味，走了半條街再喝，嘴裡還留著一點甜。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-49a0480572f1",
+      "place_name": "石縫茶室",
+      "position": 5,
+      "time": "12:15",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "臺北市",
+      "date": "2024-11-08",
+      "district": "萬華區",
+      "id": "DEV001-B16",
+      "notes": "看中一塊藍灰色棉布，放到門邊才看清裡頭織了細白線。買一小片收進小冊，打算回家用它補封面角上被袋口磨出的毛邊。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-a838aa1ede77",
+      "place_name": "長沿布行",
+      "position": 6,
+      "time": "12:30",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "臺北市",
+      "date": "2024-11-09",
+      "district": "大同區",
+      "id": "DEV001-B27",
+      "notes": "沿小誌折角標的那段路回到碼頭，今天改走靠河的低處。第一天遠看對岸屋頂，這回蹲下拍腳邊的欄杆影子，風小到能在回程把小誌翻完。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-af4399591c6f",
+      "place_name": "大稻埕碼頭",
+      "position": 7,
+      "time": "14:45",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "臺北市",
+      "date": "2024-11-09",
+      "district": "大同區",
+      "id": "DEV001-B28",
+      "notes": "離開大稻埕前到書房挑一張河景明信片。架上的照片正好拍到今天走過的欄杆，我在背面寫下兩趟到碼頭時光線落的位置。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-042df5e986cf",
+      "place_name": "河背書房",
+      "position": 8,
+      "time": "16:30",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "台北轉運站"
+      ],
+      "category": "交通",
+      "city": "臺北市",
+      "date": "2024-11-09",
+      "district": "大同區",
+      "id": "DEV001-B30",
+      "notes": "五點半找到客運月臺，趁還沒上車把袋裡剩下的花生糖吃完。九月離開嘉義時我在車站記聲音，這次在小冊末頁記下河面那天的風和今天的光。",
+      "owner_id": "DEV001",
+      "place_id": "DEV001-PL-db6686cf8319",
+      "place_name": "臺北轉運站",
+      "position": 9,
+      "time": "17:30",
+      "trip_id": "DEV001-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-09",
+      "district": "魚池鄉",
+      "id": "DEV002-A01",
+      "notes": "七點半到魚池，先在路口買一份香菇飯糰，付了四十五元。老闆把油條掰成兩截塞進去，走到湖邊時還咬得到脆聲。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-4d1b677aed46",
+      "place_name": "稻埕飯糰",
+      "position": 0,
+      "time": "07:30",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "南投縣",
+      "date": "2024-11-09",
+      "district": "魚池鄉",
+      "id": "DEV002-A02",
+      "notes": "坐在船埠外側的石階吃完飯糰。清早的霧貼著岸邊，第一艘船駛過後，水紋一路推到鞋尖下方的石縫。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-06294ecb9dea",
+      "place_name": "蘆影船埠",
+      "position": 1,
+      "time": "08:15",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣",
+      "date": "2024-11-09",
+      "district": "魚池鄉",
+      "id": "DEV002-A03",
+      "notes": "租了一輛有前籃的自行車，把外套和水壺都放進去。店員調低半格座墊，我在門口試騎一圈，雙腳終於能穩穩踩地。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-b0ebdb47c99a",
+      "place_name": "湖口單車行",
+      "position": 2,
+      "time": "08:45",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "杉窗"
+      ],
+      "category": "住宿",
+      "city": "南投縣",
+      "date": "2024-11-09",
+      "district": "魚池鄉",
+      "id": "DEV002-A08",
+      "notes": "下午一路慢走，五點才到旅宿辦入住。房間窗台夠深，我把踩過濕落葉的鞋墊抽出來，和襪子一起攤在窗邊晾。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-088e26894c5b",
+      "place_name": "杉窗旅宿",
+      "position": 3,
+      "time": "17:00",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "長埕"
+      ],
+      "category": "住宿",
+      "city": "南投縣",
+      "date": "2024-11-10",
+      "district": "埔里鎮",
+      "id": "DEV002-A14",
+      "notes": "五點領到房門鑰匙，把背包放在門邊，找出兩個空瓶。這間房的燈在床頭右側，晚上剛好可以坐在床沿寫字。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-5d808134a94f",
+      "place_name": "長埕客棧",
+      "position": 4,
+      "time": "17:00",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "南投縣",
+      "date": "2024-11-10",
+      "district": "埔里鎮",
+      "id": "DEV002-A15",
+      "notes": "出門買水前繞到後巷的水圳。傍晚最後一點光從矮牆投到對岸，我沿著同一側走到小橋，看橋影慢慢混進水色。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-654100785fd4",
+      "place_name": "長埕水圳小徑",
+      "position": 5,
+      "time": "17:15",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "南投縣",
+      "date": "2024-11-10",
+      "district": "埔里鎮",
+      "id": "DEV002-A16",
+      "notes": "在雜貨店買兩顆鹹酸梅糖和一瓶水。糖裝在玻璃罐裡，可以單顆挑，我各拿了一顆有裹糖粉和沒裹糖粉的，留著明早搭車吃。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-33b8e3d0e76f",
+      "place_name": "禾埕雜貨店",
+      "position": 6,
+      "time": "17:45",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "集集鎮",
+      "id": "DEV002-A27",
+      "notes": "飯後在遮棚下站了一會，看列車進站前，原本散在各處的人陸續走向入口。上午在展室看票根，到了這裡才聽見列車進站的聲音。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-5f488f8ea9cb",
+      "place_name": "集集車站站前廣場",
+      "position": 7,
+      "time": "13:15",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "活動",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "鹿谷鄉",
+      "id": "DEV002-A28",
+      "notes": "下午到茶坊，試喝同一款烏龍的兩次沖泡。第一杯放涼後有烤米香，第二杯吞下去才回甘。我把兩杯並排放著，輪流各抿一口。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-d484fb9d58a6",
+      "place_name": "竹籬焙茶坊",
+      "position": 8,
+      "time": "15:30",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "埔里鎮",
+      "id": "DEV002-A30",
+      "notes": "回到埔里時已快八點，在小館點一碟煎豆腐和白飯。等菜時挪開背包裡的茶葉，摸到信封的四個角都還平整，才放心把包塞到椅子底下。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-1df93ab2a142",
+      "place_name": "榕燈小館",
+      "position": 9,
+      "time": "19:45",
+      "trip_id": "DEV002-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "基隆市",
+      "date": "2025-01-25",
+      "district": "仁愛區",
+      "id": "DEV002-B01",
+      "notes": "到基隆先喝一碗虱目魚粥，五十元。攤上給的是細匙，我吹著吃，碗裡的薑絲一路沉到最後幾口才撈乾淨。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-3287ccf17d0e",
+      "place_name": "石階魚粥攤",
+      "position": 0,
+      "time": "07:30",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2025-01-25",
+      "district": "仁愛區",
+      "id": "DEV002-B02",
+      "notes": "吃完沿階梯往上走，在轉角看見港面從兩排房子之間露出來。扶欄上一層細水珠，手才搭一下就沾濕了。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-0836307b8d10",
+      "place_name": "港背長階",
+      "position": 1,
+      "time": "09:00",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "基隆市",
+      "date": "2025-01-25",
+      "district": "仁愛區",
+      "id": "DEV002-B03",
+      "notes": "長階下方有一面老街招牌展牆。我在騎樓讀每塊牌旁的店名，發現有一塊被翻過來再用，背面還看得出原先漆的紅字。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-08feab0861ec",
+      "place_name": "港背街屋展廊",
+      "position": 2,
+      "time": "09:15",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "雨臺"
+      ],
+      "category": "住宿",
+      "city": "基隆市",
+      "date": "2025-01-25",
+      "district": "仁愛區",
+      "id": "DEV002-B08",
+      "notes": "七點多走到旅店，領了房卡先把背包卸下來。房間靠街，關窗後仍聽得到路口的號誌聲，我把手機鬧鐘調小聲一格。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-acc4591b6d50",
+      "place_name": "雨臺旅店",
+      "position": 3,
+      "time": "19:15",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "活動",
+      "city": "基隆市",
+      "date": "2025-01-26",
+      "district": "安樂區",
+      "id": "DEV002-B14",
+      "notes": "在展間附近的工作室試印一張版畫。第一張滾墨太厚，屋瓦間的線糊在一起，第二張少滾了一趟，連煙囪旁的兩道細紋都印出來了。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-720be4d9dedb",
+      "place_name": "後埕版畫室",
+      "position": 4,
+      "time": "15:00",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "基隆市",
+      "date": "2025-01-26",
+      "district": "安樂區",
+      "id": "DEV002-B15",
+      "notes": "趁版畫晾乾，到隔壁喝了一杯帶柚皮香的淺焙手沖。店員也給了我半杯常溫的，同一壺放涼後酸味更明顯，喝得出像柚子白囊的尾韻。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-da0796cb9260",
+      "place_name": "坡雨手沖",
+      "position": 5,
+      "time": "15:30",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2025-01-26",
+      "district": "信義區",
+      "id": "DEV002-B16",
+      "notes": "回信義區時走到一處小平台，剛好看見雲底有一道亮邊。早上走菜園階時，我忙著看路，現在坐下來，能慢慢數坡上陸續亮起的窗戶。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-bfc581749a2a",
+      "place_name": "半山望雨台",
+      "position": 6,
+      "time": "17:00",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "基隆市",
+      "date": "2025-01-27",
+      "district": "仁愛區",
+      "id": "DEV002-B27",
+      "notes": "傍晚回到仁愛區，進照相館改成的展室看港邊照片。有一張拍的是收攤後的魚市場，地上空了，牆邊還疊著沒收走的藍色塑膠籃。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-212490c8fa2d",
+      "place_name": "留光照相館展室",
+      "position": 7,
+      "time": "17:15",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "基隆市",
+      "date": "2025-01-27",
+      "district": "仁愛區",
+      "id": "DEV002-B28",
+      "notes": "最後一餐點了咖哩炒麵，請店員另外放一匙辣醬。吃到一半才拌進去，同一盤麵前半段吃得到洋蔥甜，後半段每口都帶一點辣蒜味。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-50f1f7511f12",
+      "place_name": "騎樓咖哩炒麵",
+      "position": 8,
+      "time": "18:30",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "基隆市",
+      "date": "2025-01-27",
+      "district": "仁愛區",
+      "id": "DEV002-B30",
+      "notes": "到基隆站刷卡進站，在月台等車時把花生糖移到背包前袋，免得壓到版畫。上車坐定後翻開本子，才發現今天抄的路名旁還沾著一圈淡淡的咖啡杯印。",
+      "owner_id": "DEV002",
+      "place_id": "DEV002-PL-086aba041f84",
+      "place_name": "基隆車站",
+      "position": 9,
+      "time": "19:45",
+      "trip_id": "DEV002-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "臺中舊站"
+      ],
+      "category": "景點",
+      "city": "臺中市",
+      "date": "2024-01-01",
+      "district": "中區",
+      "id": "DEV003-A01",
+      "notes": "元旦早上從新站出來，先繞到舊站正面。紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-1c4833bbcec8",
+      "place_name": "舊臺中車站",
+      "position": 0,
+      "time": "10:00",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "臺中市",
+      "date": "2024-01-01",
+      "district": "中區",
+      "id": "DEV003-A02",
+      "notes": "沿著站前街道走到宮原眼科，隔著玻璃看見一整面深色書架。轉到騎樓另一端回望，才發現剛才拍的照片把樓上的拱窗全裁掉了。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-bd1a72507448",
+      "place_name": "宮原眼科",
+      "position": 1,
+      "time": "10:15",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "第二市場"
+      ],
+      "category": "餐飲",
+      "city": "臺中市",
+      "date": "2024-01-01",
+      "district": "中區",
+      "id": "DEV003-A03",
+      "notes": "十一點多在市場裡吃蘿蔔糕配糯米腸。蘿蔔糕的邊一夾就碎，糯米腸切面還看得見米粒。我先各吃一口，最後才把盤底的醬拌進去。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-4542e92323ac",
+      "place_name": "臺中第二市場",
+      "position": 2,
+      "time": "11:15",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "柳川"
+      ],
+      "category": "景點",
+      "city": "臺中市",
+      "date": "2024-01-01",
+      "district": "中區",
+      "id": "DEV003-A08",
+      "notes": "傍晚又走回柳川。中午走的是河邊下層，這回留在橋上看對岸。水面先映出斜照的牆，沒多久就只剩幾扇亮窗，剛才站過的石階已經在陰影裡。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-ef338ea3c07c",
+      "place_name": "柳川水岸步道",
+      "position": 3,
+      "time": "16:45",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "科博館前廣場"
+      ],
+      "category": "景點",
+      "city": "臺中市",
+      "date": "2024-01-02",
+      "district": "北區",
+      "id": "DEV003-A14",
+      "notes": "到科博館時離預計進館的時間還有一刻鐘，我在廣場邊攤開導覽圖。昨天做的街區筆記都靠路口和轉角，這次得先找出展廳和樓層的對應。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-250094577630",
+      "place_name": "國立自然科學博物館前廣場",
+      "position": 4,
+      "time": "13:15",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "科博館"
+      ],
+      "category": "文化",
+      "city": "臺中市",
+      "date": "2024-01-02",
+      "district": "北區",
+      "id": "DEV003-A15",
+      "notes": "在生命科學廳的恐龍展示前停了很久。從正面只覺得頭大，走到側面才看見尾巴拉出去多長。我在手帳上補了張側面輪廓，才繼續往前走。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-5d4999fe33b4",
+      "place_name": "國立自然科學博物館",
+      "position": 5,
+      "time": "13:30",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "臺中市",
+      "date": "2024-01-02",
+      "district": "北區",
+      "id": "DEV003-A16",
+      "notes": "出館後沿植物園外側慢走。夕陽照過玻璃外牆，裡頭高葉片的影子透出來。我把剛畫完骨架的筆記翻到下一頁，記了幾種葉片的形狀。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-701bed12ff03",
+      "place_name": "科博館植物園外側步道",
+      "position": 6,
+      "time": "16:45",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "原臺灣省議會"
+      ],
+      "category": "文化",
+      "city": "臺中市",
+      "date": "2024-01-03",
+      "district": "霧峰區",
+      "id": "DEV003-A27",
+      "notes": "兩點半到民主議政園區，在舊議事大樓外看入口旁的歷史解說。上午在林家宅院得穿過幾重門才看見戲臺，這裡隔著草地就能一眼看完議事大樓的正面。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-c98a93de32b0",
+      "place_name": "立法院民主議政園區",
+      "position": 7,
+      "time": "14:30",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2024-01-03",
+      "district": "霧峰區",
+      "id": "DEV003-A28",
+      "notes": "三點半回到霧峰市區等車，看到車頭顯示往臺中車站才招手。上車坐穩後剝了市場買的橘子，第一顆比試吃的那瓣甜，橘皮的味道則一路留在指尖。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-38642d9c2017",
+      "place_name": "霧峰市區公車站",
+      "position": 8,
+      "time": "15:30",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "臺鐵臺中站"
+      ],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2024-01-03",
+      "district": "中區",
+      "id": "DEV003-A30",
+      "notes": "八點一刻拖著行李進站，刷票後跟著月臺指標往上走。等車時翻到第一天拍的舊站正面，才想起這趟是從同一個地方出站開始的。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-e0a85912307f",
+      "place_name": "臺中車站",
+      "position": 9,
+      "time": "20:15",
+      "trip_id": "DEV003-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆南站"
+      ],
+      "category": "交通",
+      "city": "基隆市",
+      "date": "2024-04-09",
+      "district": "仁愛區",
+      "id": "DEV003-B01",
+      "notes": "四月這趟一早到基隆，七點四十五分從南站出來。風把車票的紙角吹得直翻。我先把票塞進背包，再沿港邊走去旅店寄放行李。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-522e205f2e71",
+      "place_name": "基隆車站南站",
+      "position": 0,
+      "time": "07:45",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2024-04-09",
+      "district": "仁愛區",
+      "id": "DEV003-B02",
+      "notes": "寄好行李，吃完早餐才到海洋廣場。站在欄杆邊看一艘小船從碼頭前開過，船已經轉遠，尾流還一下一下拍到腳下的岸壁。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-e195a64fccf0",
+      "place_name": "海洋廣場",
+      "position": 1,
+      "time": "09:45",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2024-04-09",
+      "district": "中正區",
+      "id": "DEV003-B03",
+      "notes": "第一次到基隆塔，從義二路這側搭電梯上去。從上面找剛走過的海洋廣場，先認出一段沿水折過去的欄杆，才找到自己看船時站的位置。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-26a11362dfb2",
+      "place_name": "基隆塔",
+      "position": 2,
+      "time": "10:30",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "海門天險",
+        "二沙灣砲台"
+      ],
+      "category": "文化",
+      "city": "基隆市",
+      "date": "2024-04-09",
+      "district": "中正區",
+      "id": "DEV003-B08",
+      "notes": "雨小了才上二沙灣砲臺。穿過刻著「海門天險」的石門，滴水聲在門洞裡格外清楚。走出去後回頭看，門內的暗處剛好框住來時那幾級亮亮的濕石階。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-2727f5adca38",
+      "place_name": "二沙灣砲臺",
+      "position": 3,
+      "time": "16:00",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "基隆市",
+      "date": "2024-04-10",
+      "district": "中正區",
+      "id": "DEV003-B14",
+      "notes": "沿園路到主普壇，在壇前把傘收起來，好抬頭看屋脊。幾簇細細的裝飾從屋瓦上翹起，我走到廣場邊緣，才拍得下屋脊的兩頭。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-ce96f3d5f8c0",
+      "place_name": "主普壇",
+      "position": 4,
+      "time": "11:00",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2024-04-10",
+      "district": "中正區",
+      "id": "DEV003-B15",
+      "notes": "這次從主普壇旁步行過天橋到基隆塔。昨天從街上搭電梯，門一開就到了高處，今天在橋上能一路看著山坡下的屋頂接到街道，連昨天等電梯的那側街口都找到了。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-26a11362dfb2",
+      "place_name": "基隆塔",
+      "position": 5,
+      "time": "11:15",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "基隆市",
+      "date": "2024-04-10",
+      "district": "仁愛區",
+      "id": "DEV003-B16",
+      "notes": "下到市區後逛委託行街區，在一個櫥窗前看到一頂有兩道車線的帆布帽。店員讓我試戴，帽簷放下來有點遮眼，我摺起一邊才看見鏡子裡的自己。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-c540df546f71",
+      "place_name": "委託行街區",
+      "position": 6,
+      "time": "11:45",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2024-04-11",
+      "district": "中正區",
+      "id": "DEV003-B27",
+      "notes": "三點四十五分到潮境公園，海風吹得背帶一直拍外套。我在草坡上看同一排浪打向不同高度的岩面，有幾波翻出白沫，有幾波到了石縫前就散了。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-18c3abd2aa76",
+      "place_name": "潮境公園",
+      "position": 7,
+      "time": "15:45",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "望海巷"
+      ],
+      "category": "景點",
+      "city": "基隆市",
+      "date": "2024-04-11",
+      "district": "中正區",
+      "id": "DEV003-B28",
+      "notes": "五點從公園往回走，在望海巷海灣旁停了一下。剛才在草坡上聽得最清楚的是風，走到這段路邊，等車聲過去，就能聽見浪退回礫石間的細響。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-cab52aafe43d",
+      "place_name": "望海巷海灣",
+      "position": 8,
+      "time": "17:00",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆南站"
+      ],
+      "category": "交通",
+      "city": "基隆市",
+      "date": "2024-04-11",
+      "district": "仁愛區",
+      "id": "DEV003-B30",
+      "notes": "回市區吃晚飯、領完行李，八點四十五分回到南站。第一天出站時忙著找港邊的路，今晚在同一處停下拉好行李拉鍊，從包裡摸出海苔，留著上車後再吃。",
+      "owner_id": "DEV003",
+      "place_id": "DEV003-PL-522e205f2e71",
+      "place_name": "基隆車站南站",
+      "position": 9,
+      "time": "20:45",
+      "trip_id": "DEV003-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "宜蘭站"
+      ],
+      "category": "交通",
+      "city": "宜蘭縣",
+      "date": "2025-11-03",
+      "district": "宜蘭市",
+      "id": "DEV004-A01",
+      "notes": "八點半出站，雨水正沿著站前的雨棚滴成一排。我把原本夾在背包外袋的紙地圖收進防水袋，才往早餐店走。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-43e39fe6d6e4",
+      "place_name": "宜蘭車站",
+      "position": 0,
+      "time": "08:30",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2025-11-03",
+      "district": "宜蘭市",
+      "id": "DEV004-A02",
+      "notes": "坐在煎台旁吃蘿蔔糕加蛋。糕邊煎得酥脆，底下沾了一點甜辣醬，吃完才發現外套袖口也沾到一小點。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-81d818fec642",
+      "place_name": "東門米香早餐店",
+      "position": 1,
+      "time": "09:00",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "簷下"
+      ],
+      "category": "咖啡",
+      "city": "宜蘭縣",
+      "date": "2025-11-03",
+      "district": "宜蘭市",
+      "id": "DEV004-A03",
+      "notes": "點了杯熱手沖，帳單上寫著一百三十元。趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-a2be9a79e1f6",
+      "place_name": "簷下咖啡",
+      "position": 2,
+      "time": "09:30",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "簷下"
+      ],
+      "category": "咖啡",
+      "city": "宜蘭縣",
+      "date": "2025-11-03",
+      "district": "宜蘭市",
+      "id": "DEV004-A08",
+      "notes": "下午十二點後的雨已經停了，回到簷下時便選了門口的長凳。早上捧著熱手沖取暖，這回慢慢喝冰拿鐵，看積水裡的屋簷倒影被單車輾散。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-a2be9a79e1f6",
+      "place_name": "簷下咖啡",
+      "position": 3,
+      "time": "15:45",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "宜蘭縣",
+      "date": "2025-11-04",
+      "district": "頭城鎮",
+      "id": "DEV004-A14",
+      "notes": "四點一刻走到港邊，水面上浮著兩道細長的船尾波。我留在欄杆內側，看波紋撞上港壁，再從兩邊慢慢折回來。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-bb6a527bb235",
+      "place_name": "烏石港岸邊步道",
+      "position": 4,
+      "time": "16:15",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "宜蘭縣",
+      "date": "2025-11-04",
+      "district": "頭城鎮",
+      "id": "DEV004-A15",
+      "notes": "港邊的小店把明信片夾在木衣夾上。我買了張畫著橘色浮球的，背面記下剛才那片灰藍色的港水，免得日後只記得卡片上畫的顏色。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-b2fb5afd4287",
+      "place_name": "潮繩雜貨舖",
+      "position": 5,
+      "time": "16:30",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "宜蘭縣",
+      "date": "2025-11-04",
+      "district": "頭城鎮",
+      "id": "DEV004-A16",
+      "notes": "在五點那杯美式喝到一半時，靠港的一面玻璃已經映出店裡的燈。我借了桌上的原子筆，把明信片上被海風吹歪的那行字接著寫完。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-1558956863a2",
+      "place_name": "港窗咖啡",
+      "position": 6,
+      "time": "17:00",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "宜蘭縣",
+      "date": "2025-11-05",
+      "district": "蘇澳鎮",
+      "id": "DEV004-A27",
+      "notes": "回到早上試吃的乾貨攤，買了一小包烤魷魚和一包海苔。收據上兩樣合計一百八十元，我把魷魚留到回程車上再拆。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-a952005e9571",
+      "place_name": "海風乾貨舖",
+      "position": 7,
+      "time": "15:15",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "宜蘭縣",
+      "date": "2025-11-05",
+      "district": "蘇澳鎮",
+      "id": "DEV004-A28",
+      "notes": "三點半喝了杯熱拿鐵，隔著窗看船頭的繩子隨水位起伏。昨天在頭城忙著寫明信片，今天坐到杯底見了，只在筆記本畫下繩子垂著的弧度。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-081b3804f9e5",
+      "place_name": "泊邊咖啡",
+      "position": 8,
+      "time": "15:30",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "宜蘭縣",
+      "date": "2025-11-05",
+      "district": "羅東鎮",
+      "id": "DEV004-A30",
+      "notes": "六點一刻回旅宿取行李，把乾貨塞進側袋。怕鐵花窗版畫一路被壓出摺痕，我把它夾在筆記本和背包背板之間，背好才出門。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-2a76fc2d4fea",
+      "place_name": "稻埕小旅",
+      "position": 9,
+      "time": "18:15",
+      "trip_id": "DEV004-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "臺中站"
+      ],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2025-12-02",
+      "district": "中區",
+      "id": "DEV004-B01",
+      "notes": "八點一刻抵達，從站口望出去已經有一排人等公車。我上趟到宜蘭先忙著收地圖躲雨，這次能在站前站定，循著路牌找早餐店。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-e0a85912307f",
+      "place_name": "臺中車站",
+      "position": 0,
+      "time": "08:15",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺中市",
+      "date": "2025-12-02",
+      "district": "中區",
+      "id": "DEV004-B02",
+      "notes": "點了一個飯糰和一杯溫豆漿。咬了兩口才碰到中間那截脆油條，包飯糰的紙都快讓熱氣蒸軟了，油條還是咬得出聲音。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-b5a002c23372",
+      "place_name": "站前糯米早餐舖",
+      "position": 1,
+      "time": "08:30",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "玻璃門"
+      ],
+      "category": "咖啡",
+      "city": "臺中市",
+      "date": "2025-12-02",
+      "district": "中區",
+      "id": "DEV004-B03",
+      "notes": "九點半坐進玻璃門旁的位置，點了杯濃縮。吧台端來一小杯水，我先喝水再喝咖啡，杯底剩下的一點甜味像烤過的堅果。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-e015606cfe57",
+      "place_name": "玻璃門咖啡",
+      "position": 2,
+      "time": "09:30",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "臺中市",
+      "date": "2025-12-02",
+      "district": "西區",
+      "id": "DEV004-B08",
+      "notes": "下午點了冰黑咖啡，加一片烤奶油吐司。早上的濃縮幾口就喝完，這杯有大冰塊，我坐到吐司吃完才喝了一半。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-8df4dbb76a3d",
+      "place_name": "斜光咖啡",
+      "position": 3,
+      "time": "15:15",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺中市",
+      "date": "2025-12-03",
+      "district": "北區",
+      "id": "DEV004-B14",
+      "notes": "中午吃豆皮飯捲，切面看得到小黃瓜和一層薄蛋。吃到後半捲時，才從紙套底下倒出兩顆一路滾下去的醃蘿蔔丁。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-ce39266e7a39",
+      "place_name": "白盤飯捲舖",
+      "position": 4,
+      "time": "11:45",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "臺中市",
+      "date": "2025-12-03",
+      "district": "北區",
+      "id": "DEV004-B15",
+      "notes": "翻到一本舊街屋圖冊，夾頁上附著一張泛黃的格紙。我照書脊上的貼紙付了九十元，把格紙留在原頁，記住那張畫了半圓瓦的圖。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-2f53485683a7",
+      "place_name": "折頁二手書店",
+      "position": 5,
+      "time": "12:30",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "活動",
+      "city": "臺中市",
+      "date": "2025-12-03",
+      "district": "北區",
+      "id": "DEV004-B16",
+      "notes": "下午用一塊瓦片做拓印。上趟在宜蘭把花紋刻進橡皮板，今天用指腹把薄紙按進瓦紋，紙乾一點再揭起來，細線才跟著浮出。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-edfdd3c9a953",
+      "place_name": "瓦紋拓印室",
+      "position": 6,
+      "time": "13:45",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2025-12-04",
+      "district": "霧峰區",
+      "id": "DEV004-B27",
+      "notes": "四點在街口等往市區的公車。上車後我把剩下的米香放在腿上抱著，免得塞進裝了圖冊和拓印的背包裡壓碎。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-d18fe2bde518",
+      "place_name": "霧峰街口公車站",
+      "position": 7,
+      "time": "16:00",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "玻璃門"
+      ],
+      "category": "咖啡",
+      "city": "臺中市",
+      "date": "2025-12-04",
+      "district": "中區",
+      "id": "DEV004-B28",
+      "notes": "五點半回到第一天喝濃縮的店。這次點熱牛奶，坐在同一扇玻璃門旁，把霧峰老宅天井的四個角補進速寫裡。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-e015606cfe57",
+      "place_name": "玻璃門咖啡",
+      "position": 8,
+      "time": "17:30",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "臺中站"
+      ],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2025-12-04",
+      "district": "中區",
+      "id": "DEV004-B30",
+      "notes": "八點回到車站，驗票前在大廳把票卡和筆記本拿出來。翻到夾著頭城明信片的那一頁時，我把今天沾了一點米屑的車票也收了進去。",
+      "owner_id": "DEV004",
+      "place_id": "DEV004-PL-e0a85912307f",
+      "place_name": "臺中車站",
+      "position": 9,
+      "time": "20:00",
+      "trip_id": "DEV004-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "苗栗縣",
+      "date": "2025-08-10",
+      "district": "苑裡鎮",
+      "id": "DEV005-A01",
+      "notes": "八點四十五分坐上騎樓最靠外的板凳。鹹米漿裡有細碎的蘿蔔乾，喝到碗底還有一點胡椒辣。點單上印著四十五元，我把它夾進手記。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-fa059b84f2b6",
+      "place_name": "禾口米漿店",
+      "position": 0,
+      "time": "08:45",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "禾埕街市"
+      ],
+      "category": "購物",
+      "city": "苗栗縣",
+      "date": "2025-08-10",
+      "district": "苑裡鎮",
+      "id": "DEV005-A02",
+      "notes": "從早餐店走幾分鐘就進了街市。靠後門那攤把青梅按大小分成三籃，我挑了一小袋偏黃的，打算一路帶到海邊吃。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-bd833d4f1d43",
+      "place_name": "禾埕市場",
+      "position": 1,
+      "time": "09:15",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "一束藺草"
+      ],
+      "category": "文化",
+      "city": "苗栗縣",
+      "date": "2025-08-10",
+      "district": "苑裡鎮",
+      "id": "DEV005-A03",
+      "notes": "桌上有一把乾草和一把用濕布包過的草。我各折了一根，乾的在指節旁裂開，濕的還能拉回來重新編。試編剩下的三根草被我夾進折頁。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-29109fad73e0",
+      "place_name": "一束藺草工房",
+      "position": 2,
+      "time": "10:45",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "岬邊小屋"
+      ],
+      "category": "住宿",
+      "city": "苗栗縣",
+      "date": "2025-08-10",
+      "district": "通霄鎮",
+      "id": "DEV005-A08",
+      "notes": "六點到小屋拿鑰匙，房門外有一張可以擱鞋的矮凳。我把護岸帶回來的細砂倒在門外，才把行李拖進房間。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-b0c026da5b3f",
+      "place_name": "岬邊小屋旅宿",
+      "position": 3,
+      "time": "18:00",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "苗栗縣",
+      "date": "2025-08-11",
+      "district": "三義鄉",
+      "id": "DEV005-A14",
+      "notes": "轉出雨棚巷就聞到薑絲的味道。十二點十五分點了湯粄條，芹菜梗切得細，最後幾口才吃到沉在底下的肉燥。昨天那碗是乾拌，辣椒油的味道更重。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-a415d1fbda27",
+      "place_name": "杉下湯粄條",
+      "position": 4,
+      "time": "12:15",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "霧埕茶房"
+      ],
+      "category": "餐飲",
+      "city": "苗栗縣",
+      "date": "2025-08-11",
+      "district": "銅鑼鄉",
+      "id": "DEV005-A15",
+      "notes": "午飯後開到銅鑼，兩點四十五分喝第一盞熱茶。桌上的沖泡卡記著三回出湯時間，第二回香氣最像熟梨。第三回放到稍涼才喝，尾韻帶一點澀。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-685ed1d0706a",
+      "place_name": "霧埕茶試所",
+      "position": 5,
+      "time": "14:45",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "緩坡旅店"
+      ],
+      "category": "住宿",
+      "city": "苗栗縣",
+      "date": "2025-08-11",
+      "district": "銅鑼鄉",
+      "id": "DEV005-A16",
+      "notes": "五點十五分入住，房間窗戶朝著坡上的菜圃。我把昨晚用過的收據拆開，將草片夾進硬殼手記，把半濕的襪子晾上門後的橫桿。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-afc8fb822788",
+      "place_name": "緩坡小旅店",
+      "position": 6,
+      "time": "17:15",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "禾埕街市"
+      ],
+      "category": "景點",
+      "city": "苗栗縣",
+      "date": "2025-08-12",
+      "district": "苑裡鎮",
+      "id": "DEV005-A27",
+      "notes": "七點半回到第一天買青梅的市場，白天的攤桌已收進去。我沿著外側騎樓走，靠後門還留著用粉筆寫的水果價目。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-bd833d4f1d43",
+      "place_name": "禾埕市場",
+      "position": 7,
+      "time": "19:30",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "苗栗縣",
+      "date": "2025-08-12",
+      "district": "苑裡鎮",
+      "id": "DEV005-A28",
+      "notes": "七點四十五分坐在市場後方的小廣場。白天被攤桌擋住的排水紋路，這時從階梯上看得很清楚，我照著地磚補畫了第一天的街市路線。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-2e31f61255a7",
+      "place_name": "禾埕後街廣場",
+      "position": 8,
+      "time": "19:45",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "苗栗縣",
+      "date": "2025-08-12",
+      "district": "苑裡鎮",
+      "id": "DEV005-A30",
+      "notes": "八點十五分走到候車棚時，剛買的紙袋還在手上。我把它跟茶葉一起塞進背包，車燈轉進街口才拉上拉鍊。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-adec7491c9c6",
+      "place_name": "禾埕候車亭",
+      "position": 9,
+      "time": "20:15",
+      "trip_id": "DEV005-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "高雄市",
+      "date": "2025-09-24",
+      "district": "前金區",
+      "id": "DEV005-B01",
+      "notes": "八點吃到剛起鍋的蘿蔔絲蛋餅。和上趟在苑裡喝的鹹米漿相比，這份蘿蔔絲帶水氣，咬開餅皮才聞得到白胡椒。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-575c1e5e27da",
+      "place_name": "河口晨餅",
+      "position": 0,
+      "time": "08:00",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "高雄市",
+      "date": "2025-09-24",
+      "district": "前金區",
+      "id": "DEV005-B02",
+      "notes": "八點半沿河走，朝東那段欄杆已經被日頭曬熱。我在橋下陰影裡攤開地圖，先記住一面紅磚牆，等下午走回這一帶就有個辨認方向的地方。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-c38651ebe6ba",
+      "place_name": "河彎南岸步道",
+      "position": 1,
+      "time": "08:30",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "港邊印房"
+      ],
+      "category": "文化",
+      "city": "高雄市",
+      "date": "2025-09-24",
+      "district": "鹽埕區",
+      "id": "DEV005-B03",
+      "notes": "九點四十五分到印房看活字展示。照著桌上的字模索引找到一個缺角的「港」字，試印紙上那一角果然留了白。我帶走一張現場試印。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-0474bb0781b9",
+      "place_name": "港邊活字印房",
+      "position": 2,
+      "time": "09:45",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "鹽路旅店"
+      ],
+      "category": "住宿",
+      "city": "高雄市",
+      "date": "2025-09-24",
+      "district": "鹽埕區",
+      "id": "DEV005-B08",
+      "notes": "兩點半到櫃檯辦入住，順便拿了一張附近街道的小圖。早上的試印被我攤在書桌底板下，晾平從咖啡店帶回來的那點潮氣。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-200ff05a643c",
+      "place_name": "鹽路小旅店",
+      "position": 3,
+      "time": "14:30",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "高雄市",
+      "date": "2025-09-25",
+      "district": "旗津區",
+      "id": "DEV005-B14",
+      "notes": "九點往望海坡上走，階梯最後一段照不到樹蔭。在坡頂把手記橫過來畫航道，剛才搭船經過的轉彎比從水面上看起來要寬。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-85e7a11fcca1",
+      "place_name": "旗角望海坡",
+      "position": 4,
+      "time": "09:00",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "高雄市",
+      "date": "2025-09-25",
+      "district": "旗津區",
+      "id": "DEV005-B15",
+      "notes": "十點下到沙地，鞋脫了走一小段，濕砂上留得住腳印，乾砂上的很快就被風吹平。昨天夜裡在鹽埕隔著欄杆看水，今天一退潮就能跟著往前走。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-250ffc277d1a",
+      "place_name": "西潮沙岸",
+      "position": 5,
+      "time": "10:00",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "高雄市",
+      "date": "2025-09-25",
+      "district": "旗津區",
+      "id": "DEV005-B16",
+      "notes": "十一點四十五分在巷口點小卷米粉，湯面撒的是芹菜末。小卷切圈，筷子一壓就能夾斷，和昨晚大片剝開的虱目魚是另一種口感。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-c89f98a6dd4c",
+      "place_name": "榕下小卷米粉",
+      "position": 6,
+      "time": "11:45",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "兩岸書店"
+      ],
+      "category": "文化",
+      "city": "高雄市",
+      "date": "2025-09-26",
+      "district": "前金區",
+      "id": "DEV005-B27",
+      "notes": "兩點四十五分翻到一本港區散步冊，圖上的舊照片把繫船平台畫得很窄。我把上午的速寫擺在膝上對照，認出兩幅圖裡都有同一處凸出的階梯。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-8aaabb3d8880",
+      "place_name": "兩岸舊書室",
+      "position": 7,
+      "time": "14:45",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "高雄市",
+      "date": "2025-09-26",
+      "district": "前金區",
+      "id": "DEV005-B28",
+      "notes": "三點四十五分再走到河彎，第一天認過的紅磚牆很快就找到了。早上只有橋底有陰影，這個鐘點牆的影子已經伸過半條人行道。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-c38651ebe6ba",
+      "place_name": "河彎南岸步道",
+      "position": 8,
+      "time": "15:45",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "高雄市",
+      "date": "2025-09-26",
+      "district": "前金區",
+      "id": "DEV005-B30",
+      "notes": "晚飯後沿河回到八點的候車亭。手記裡新添了兩張卡片和一張活字試印，翻到夾著藺草的那頁，還摸得到八月折下去的那道草梗。",
+      "owner_id": "DEV005",
+      "place_id": "DEV005-PL-f1d99bee8428",
+      "place_name": "前金河口候車亭",
+      "position": 9,
+      "time": "20:00",
+      "trip_id": "DEV005-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "阿麥早餐"
+      ],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2024-10-16",
+      "district": "頭城鎮",
+      "id": "DEV006-A01",
+      "notes": "在騎樓下吃了蔥蛋餅。餅皮靠鍋邊的地方煎得特別脆，我先咬那一圈，最後才吃中間沾到醬油膏的部分。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-f104b0a1966c",
+      "place_name": "阿麥早餐攤",
+      "position": 0,
+      "time": "08:30",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "宜蘭縣",
+      "date": "2024-10-16",
+      "district": "頭城鎮",
+      "id": "DEV006-A02",
+      "notes": "走進一間放老照片的小展室。照片裡的店家把竹籃吊在門楣下，我回到街上抬頭看，對面那排屋子還留著幾根掛東西的鐵鉤。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-a1096464df14",
+      "place_name": "石板巷影像室",
+      "position": 1,
+      "time": "11:00",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2024-10-16",
+      "district": "頭城鎮",
+      "id": "DEV006-A03",
+      "notes": "點小碗魚丸米粉，價目板寫六十五元。喝到碗底才發現芹菜末全沉下去了，最後一口比剛端上來時香得多。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-2732bd4f3661",
+      "place_name": "灰瓦魚丸米粉",
+      "position": 2,
+      "time": "12:45",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2024-10-16",
+      "district": "宜蘭市",
+      "id": "DEV006-A08",
+      "notes": "晚餐吃韭菜水餃，咬破時先嚐到肉汁，接著才是韭菜味。吃到一半加了桌上的辣油，盤底那點醋也跟著紅了。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-b43f099a03d8",
+      "place_name": "青磚水餃店",
+      "position": 3,
+      "time": "18:15",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2024-10-17",
+      "district": "蘇澳鎮",
+      "id": "DEV006-A14",
+      "notes": "先喝一碗虱目魚湯，夾起魚肉時，嫩薑絲跟著掛在筷子上。湯喝到一半，手才從港邊吹了一上午的風裡暖回來。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-086053ede23e",
+      "place_name": "藍門魚湯攤",
+      "position": 4,
+      "time": "12:15",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2024-10-17",
+      "district": "蘇澳鎮",
+      "id": "DEV006-A15",
+      "notes": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。外層煎得硬脆，竹籤得從切開的那一面才戳得進去。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-8ac94868c700",
+      "place_name": "木盤煎粿攤",
+      "position": 5,
+      "time": "12:30",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "泊光咖啡"
+      ],
+      "category": "咖啡",
+      "city": "宜蘭縣",
+      "date": "2024-10-17",
+      "district": "蘇澳鎮",
+      "id": "DEV006-A16",
+      "notes": "在吧檯點冰拿鐵，等午飯後的熱氣散一點。這回坐在磨豆機旁邊，每次機器一停，牆上的時鐘就忽然變得很大聲。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-0b0818c12363",
+      "place_name": "泊光咖啡間",
+      "position": 6,
+      "time": "13:00",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "宜蘭縣",
+      "date": "2024-10-18",
+      "district": "羅東鎮",
+      "id": "DEV006-A27",
+      "notes": "傍晚再吃一回餃子，這次點高麗菜煎餃。和宜蘭市那盤韭菜水餃相比，這盤最讓我想再夾一顆的是底下一咬就碎的焦邊。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-db337841fe12",
+      "place_name": "晚灶煎餃舖",
+      "position": 7,
+      "time": "17:15",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "木屑咖啡"
+      ],
+      "category": "咖啡",
+      "city": "宜蘭縣",
+      "date": "2024-10-18",
+      "district": "羅東鎮",
+      "id": "DEV006-A28",
+      "notes": "回咖啡屋等天黑，改點熱可可。下午那張桌子有人坐了，換到門邊才發現玻璃一暗，位置剛好能照見身後的整排杯子。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-62add8ef190c",
+      "place_name": "木屑咖啡屋",
+      "position": 8,
+      "time": "18:00",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "羅東站"
+      ],
+      "category": "交通",
+      "city": "宜蘭縣",
+      "date": "2024-10-18",
+      "district": "羅東鎮",
+      "id": "DEV006-A30",
+      "notes": "在候車區把三天的票根依日期夾進手帳。回程車進站前，最後把畫著竹籃和鐵鉤的杯套折小一點，跟頭城那天的車票放在一起。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-97ed3a656e4f",
+      "place_name": "羅東車站",
+      "position": 9,
+      "time": "20:30",
+      "trip_id": "DEV006-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "埔里鎮",
+      "id": "DEV006-B01",
+      "notes": "在市場入口買了兩顆百香果，挑有點皺、拿在手上仍沉甸甸的。怕一路壓破，先把它們放進背包最上層。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-a9a50e154694",
+      "place_name": "東埕果物攤",
+      "position": 0,
+      "time": "11:30",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "埔里鎮",
+      "id": "DEV006-B02",
+      "notes": "隔幾個攤位坐下吃切仔麵，加點海帶。海帶切得厚，筷子夾起來還會滑回碟子，後來索性跟麵一起夾。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-2f276a3b9f17",
+      "place_name": "粗碗切仔麵",
+      "position": 1,
+      "time": "11:45",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "埔里鎮",
+      "id": "DEV006-B03",
+      "notes": "飯後去吃花生豆花，請店家少淋一點糖水。花生煮得一抿就散，我慢慢吃，碗底那幾口反而最有花生香。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-f8da6cdedc98",
+      "place_name": "半匙豆花舖",
+      "position": 2,
+      "time": "12:30",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-11",
+      "district": "魚池鄉",
+      "id": "DEV006-B08",
+      "notes": "晚飯點香菇雞湯和白飯。香菇吸了湯，夾起來得停一下才不會滴在桌上，我就把兩朵都放進飯碗裡慢慢吃。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-86f0fc78fd51",
+      "place_name": "松煙家常飯館",
+      "position": 3,
+      "time": "19:00",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-12",
+      "district": "魚池鄉",
+      "id": "DEV006-B14",
+      "notes": "還車後到附近吃瓜仔肉飯，配一小碟醃瓜。昨晚雞湯裡的香菇讓飯變得很濕，這碗只淋一點肉汁，還吃得到一粒一粒的飯。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-9f0cc2b461b6",
+      "place_name": "木匙飯桌",
+      "position": 4,
+      "time": "12:00",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "埕邊客棧"
+      ],
+      "category": "住宿",
+      "city": "南投縣",
+      "date": "2024-11-12",
+      "district": "集集鎮",
+      "id": "DEV006-B15",
+      "notes": "午後移動到集集，進房先把騎車那件上衣晾在窗旁。窗臺夠深，放得下手帳和早上從魚池帶走的那顆百香果。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-bfc0ed1b2b2b",
+      "place_name": "埕邊小客棧",
+      "position": 5,
+      "time": "17:15",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-12",
+      "district": "集集鎮",
+      "id": "DEV006-B16",
+      "notes": "晚餐要了一碗麻醬麵，桌上還有一小壺麵湯。我倒兩匙拌開，碗底的醬才沿著麵條裹上來。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-2713f349f808",
+      "place_name": "鐵窗麵攤",
+      "position": 6,
+      "time": "18:15",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "溪焙茶屋"
+      ],
+      "category": "活動",
+      "city": "南投縣",
+      "date": "2024-11-13",
+      "district": "鹿谷鄉",
+      "id": "DEV006-B27",
+      "notes": "坐下試泡剛才聞過的深色茶樣。第一泡聞起來像烤過的堅果，第二泡喝完再聞杯底，香味淡了，舌頭兩側反而多了一點甜。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-6ecff3868c6b",
+      "place_name": "溪焙茶屋",
+      "position": 7,
+      "time": "14:30",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2024-11-13",
+      "district": "鹿谷鄉",
+      "id": "DEV006-B28",
+      "notes": "換到街尾吃冷泡茶凍。茶屋那杯趁熱喝最有香氣，這一碗冰涼，吞下去才有一點清甜留在嘴裡，我把另附的糖漿留到最後一口才加。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-72d92fc100bb",
+      "place_name": "尾巷茶點舖",
+      "position": 8,
+      "time": "16:00",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣",
+      "date": "2024-11-13",
+      "district": "集集鎮",
+      "id": "DEV006-B30",
+      "notes": "在回程接駁的候車區翻出硬紙信封，紙卡的毛邊一路都沒折到。上車前在封面寫下「魚池的燈、鹿谷的竹」，讓自己回家拆開就知道畫的是哪兩段路。",
+      "owner_id": "DEV006",
+      "place_id": "DEV006-PL-516e3540820e",
+      "place_name": "南埕接駁候車區",
+      "position": 9,
+      "time": "20:45",
+      "trip_id": "DEV006-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "新竹縣",
+      "date": "2025-08-27",
+      "district": "北埔鄉",
+      "id": "DEV007-A01",
+      "notes": "背著一個小包在石階旁下車，站牌底下還留著昨晚的雨水。我看了站牌附的街圖，沿騎樓走去找早餐。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-85b8bb2db6b4",
+      "place_name": "石階候車亭",
+      "position": 0,
+      "time": "08:15",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新竹縣",
+      "date": "2025-08-27",
+      "district": "北埔鄉",
+      "id": "DEV007-A02",
+      "notes": "點了一碗水粄，收了五十元。老闆把炒得乾香的菜脯堆在中間，我用湯匙從邊緣切下去，挖到碗底還有菜脯碎。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-952fa5748c01",
+      "place_name": "竹篩米食攤",
+      "position": 1,
+      "time": "09:00",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "木窗"
+      ],
+      "category": "咖啡",
+      "city": "新竹縣",
+      "date": "2025-08-27",
+      "district": "北埔鄉",
+      "id": "DEV007-A03",
+      "notes": "門口木牌只寫「木窗」，杯貼印著完整店名。外帶一杯七十元的熱美式，走到街角才喝第一口，烤堅果的香氣很明顯。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-5c0975f564ac",
+      "place_name": "木窗咖啡",
+      "position": 2,
+      "time": "09:15",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "新竹縣",
+      "date": "2025-08-27",
+      "district": "北埔鄉",
+      "id": "DEV007-A08",
+      "notes": "在半瓦拿到二樓的木牌房鑰匙，房間窗戶正對隔壁的瓦頂。先洗掉一路流的汗，再把濕襪子晾起來，等天色暗一點才出門。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-a49ea336f53c",
+      "place_name": "半瓦旅店",
+      "position": 3,
+      "time": "17:30",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "新竹縣",
+      "date": "2025-08-28",
+      "district": "竹東鎮",
+      "id": "DEV007-A14",
+      "notes": "沿線小間的牆上並排掛著兩張車站周邊地圖。我對著圖上的舊貨運線看了好一會兒，找到早上路過的轉角，現在那裡是一排店面。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-712a9e6bcea8",
+      "place_name": "沿線小間",
+      "position": 4,
+      "time": "14:30",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "活動",
+      "city": "新竹縣",
+      "date": "2025-08-28",
+      "district": "竹東鎮",
+      "id": "DEV007-A15",
+      "notes": "花一百八十元做了一張凸版車票。第一壓偏了，第二次才把站名壓在紙的正中央。等紙面晾乾時，我在門外吃掉早上留的鹹菜餅。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-992974bf2cbc",
+      "place_name": "裁日紙室",
+      "position": 5,
+      "time": "15:45",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "新竹縣",
+      "date": "2025-08-28",
+      "district": "竹東鎮",
+      "id": "DEV007-A16",
+      "notes": "在公車候車區把手做的車票夾進筆記本，免得擠壞凸紋。往關西的車來時，我又確認了一次車頭的目的地才上車。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-dc97fa2a6f54",
+      "place_name": "竹東轉乘站",
+      "position": 6,
+      "time": "17:15",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "新竹縣",
+      "date": "2025-08-29",
+      "district": "新埔鎮",
+      "id": "DEV007-A27",
+      "notes": "買了一個兩百元的靛藍小布袋。店家拿出幾種尺寸讓我比，我挑的這個放得下筆記本，拉繩收緊後，夾在本子裡的車票也不容易滑出來。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-e9de4e369b49",
+      "place_name": "菜葉布包鋪",
+      "position": 7,
+      "time": "16:30",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "新竹縣",
+      "date": "2025-08-29",
+      "district": "新埔鎮",
+      "id": "DEV007-A28",
+      "notes": "傍晚沿花磚水道散步，有幾塊水面下的磚還看得出青色。北埔洗衫埕的石沿適合蹲著看，這段渠邊窄，我站在跨渠的小橋上看水流過。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-9ac7fddf41d9",
+      "place_name": "花磚水道",
+      "position": 8,
+      "time": "17:45",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "石埕站"
+      ],
+      "category": "交通",
+      "city": "新竹縣",
+      "date": "2025-08-29",
+      "district": "新埔鎮",
+      "id": "DEV007-A30",
+      "notes": "照下午拍下的時刻提早走回石埕站。長椅一端還是濕的，我抱著裝筆記本的布袋站在路燈下，看到車頭亮起才揹好背包。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-b9bf6e049448",
+      "place_name": "石埕候車亭",
+      "position": 9,
+      "time": "20:30",
+      "trip_id": "DEV007-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆南站"
+      ],
+      "category": "交通",
+      "city": "基隆市",
+      "date": "2025-10-20",
+      "district": "仁愛區",
+      "id": "DEV007-B01",
+      "notes": "早上從基隆車站南站出來，風一下把外套吹鼓。我把拉鍊拉好，沿著有騎樓的街口往早餐攤走。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-522e205f2e71",
+      "place_name": "基隆車站南站",
+      "position": 0,
+      "time": "08:00",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "基隆市",
+      "date": "2025-10-20",
+      "district": "仁愛區",
+      "id": "DEV007-B02",
+      "notes": "買了一籠六十元的菜包。麵皮厚，趁熱撕開一顆，裡面還有高麗菜的脆聲，和北埔一匙就挖得開的水粄很不一樣。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-c9c2df6eb960",
+      "place_name": "港前小蒸籠",
+      "position": 1,
+      "time": "08:15",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "波紋"
+      ],
+      "category": "咖啡",
+      "city": "基隆市",
+      "date": "2025-10-20",
+      "district": "仁愛區",
+      "id": "DEV007-B03",
+      "notes": "在波紋點一杯小杯熱拿鐵。店員把杯子放在摺好的方巾上，我喝到一半，才注意到窗上有一排昨晚雨水乾掉的白點。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-2914b00edbe0",
+      "place_name": "波紋咖啡",
+      "position": 2,
+      "time": "09:00",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "基隆市",
+      "date": "2025-10-20",
+      "district": "中正區",
+      "id": "DEV007-B08",
+      "notes": "海折的清魚湯九十元，湯裡有薑絲和帶皮魚塊。我先喝幾口原湯，後來只加了半匙芹菜珠，魚皮的油香還留得住。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-16e7c1291972",
+      "place_name": "海折魚湯",
+      "position": 3,
+      "time": "18:15",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "基隆市",
+      "date": "2025-10-21",
+      "district": "信義區",
+      "id": "DEV007-B14",
+      "notes": "在寄坡郵史間讀了舊投遞路線的手繪圖。圖上在階梯旁註明雨天要繞道，我認出那段陡坡就在早上歇腳的公園下方。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-d2ed6c625abf",
+      "place_name": "寄坡郵史間",
+      "position": 4,
+      "time": "13:15",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "活動",
+      "city": "基隆市",
+      "date": "2025-10-21",
+      "district": "信義區",
+      "id": "DEV007-B15",
+      "notes": "到隔壁印務室印一張階梯圖案的明信片，材料費一百二十元。竹東做車票時是把站名壓凸，這次得先滾勻兩色油墨，手指碰一下就有印子。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-dec6a559d4fc",
+      "place_name": "斜坡印務室",
+      "position": 5,
+      "time": "13:45",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "基隆市",
+      "date": "2025-10-21",
+      "district": "信義區",
+      "id": "DEV007-B16",
+      "notes": "在青格窗點八十五元的熱美式，把剛印的明信片攤在桌角晾。咖啡只喝到一半就看到巷口雨停了，我請店員換了外帶杯。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-d199094b906c",
+      "place_name": "青格窗咖啡",
+      "position": 6,
+      "time": "14:30",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "波紋"
+      ],
+      "category": "咖啡",
+      "city": "基隆市",
+      "date": "2025-10-22",
+      "district": "仁愛區",
+      "id": "DEV007-B27",
+      "notes": "回波紋點店裡晚間也有賣的低咖啡因美式。第一天坐的窗邊有人，這次坐吧檯，從斜角看出去，窗上的水痕剛好把對街招牌切成兩截。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-2914b00edbe0",
+      "place_name": "波紋咖啡",
+      "position": 7,
+      "time": "19:15",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "基隆市",
+      "date": "2025-10-22",
+      "district": "仁愛區",
+      "id": "DEV007-B28",
+      "notes": "回雨簷魚市時，早上的鮮魚攤早已收了，賣魚乾那家還亮著燈。前晚那包已經快吃完，我又買一包，這次請攤主留著封口，回家再開。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-ead86c2edbf8",
+      "place_name": "雨簷魚市",
+      "position": 8,
+      "time": "19:45",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "基隆南站"
+      ],
+      "category": "交通",
+      "city": "基隆市",
+      "date": "2025-10-22",
+      "district": "仁愛區",
+      "id": "DEV007-B30",
+      "notes": "從來時的南站進站，刷卡前把繩子鬆掉的紙票包重新綁緊。早上走出這裡還在找早餐，這一刻手上多了一包魚乾，紙袋一直窸窣響。",
+      "owner_id": "DEV007",
+      "place_id": "DEV007-PL-522e205f2e71",
+      "place_name": "基隆車站南站",
+      "position": 9,
+      "time": "20:15",
+      "trip_id": "DEV007-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "站前吐司"
+      ],
+      "category": "餐飲",
+      "city": "臺中市",
+      "date": "2024-06-21",
+      "district": "中區",
+      "id": "DEV008-A01",
+      "notes": "七點四十五分在車站旁吃炭烤蛋吐司，一份 45 元。吐司邊烤得乾脆，我咬第一口就掉了屑，只好把紙袋往上捲一圈接著吃。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-4f41a5735beb",
+      "place_name": "站前炭烤吐司",
+      "position": 0,
+      "time": "07:45",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "臺中火車站",
+        "台中車站"
+      ],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2024-06-21",
+      "district": "中區",
+      "id": "DEV008-A02",
+      "notes": "八點半折回臺中車站寄放背包。背包塞進置物櫃後，才發現水壺還掛在側邊，趁著櫃門還開著先取了下來。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-e0a85912307f",
+      "place_name": "臺中車站",
+      "position": 1,
+      "time": "08:30",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "柳川窗邊"
+      ],
+      "category": "咖啡",
+      "city": "臺中市",
+      "date": "2024-06-21",
+      "district": "中區",
+      "id": "DEV008-A03",
+      "notes": "九點半點了 110 元的熱黑咖啡，坐在窗邊看送貨的人把推車抬過門檻。咖啡放到溫了才喝出尾段有點像烤杏仁。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-c2635d002ae4",
+      "place_name": "柳川窗邊咖啡",
+      "position": 2,
+      "time": "09:30",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "綠園道小桌"
+      ],
+      "category": "咖啡",
+      "city": "臺中市",
+      "date": "2024-06-21",
+      "district": "西區",
+      "id": "DEV008-A08",
+      "notes": "四點一刻點了 140 元的冰拿鐵，坐吧檯末端抄下等會兒要找的書名。冰塊還沒化多少，杯底的水珠就已經在紙上暈開一角。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-8c06ffa0e351",
+      "place_name": "綠園道小桌咖啡",
+      "position": 3,
+      "time": "16:15",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "霧峰林家宮保第",
+        "宮保第園區"
+      ],
+      "category": "文化",
+      "city": "臺中市",
+      "date": "2024-06-22",
+      "district": "霧峰區",
+      "id": "DEV008-A14",
+      "notes": "一點到園區入口，在報到處攤開導覽圖。工作人員指給我看集合的院子，我沿著圖上的折角把那一處折出來，邊走邊認門。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-857826fcf783",
+      "place_name": "霧峰林家宮保第園區",
+      "position": 4,
+      "time": "13:00",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "霧峰林家宮保第",
+        "宮保第園區"
+      ],
+      "category": "文化",
+      "city": "臺中市",
+      "date": "2024-06-22",
+      "district": "霧峰區",
+      "id": "DEV008-A15",
+      "notes": "一點一刻跟著導覽往裡走。到大花廳時我先站在正中央看戲臺，換到側邊後才留意到柱子把左右的視線切得很不一樣。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-857826fcf783",
+      "place_name": "霧峰林家宮保第園區",
+      "position": 5,
+      "time": "13:15",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "田埂邊"
+      ],
+      "category": "咖啡",
+      "city": "臺中市",
+      "date": "2024-06-22",
+      "district": "霧峰區",
+      "id": "DEV008-A16",
+      "notes": "三點一刻坐下喝一杯 120 元的冰美式，把園區導覽圖攤平。背面剛好空了一塊，我憑印象畫下大花廳裡自己換過的兩個位置。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-b2d493788226",
+      "place_name": "田埂邊咖啡",
+      "position": 6,
+      "time": "15:15",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "平等街旅館"
+      ],
+      "category": "住宿",
+      "city": "臺中市",
+      "date": "2024-06-23",
+      "district": "中區",
+      "id": "DEV008-A27",
+      "notes": "六點持寄放牌領回背包。怕一路背著把書角磨破，我把書夾進衣服中間，再把需要隨手取用的車票移到外袋。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-0f7aba8cc9e3",
+      "place_name": "平等街小旅館",
+      "position": 7,
+      "time": "18:00",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "車站前湯餃"
+      ],
+      "category": "餐飲",
+      "city": "臺中市",
+      "date": "2024-06-23",
+      "district": "中區",
+      "id": "DEV008-A28",
+      "notes": "六點半吃了 85 元的酸辣湯餃。餃子泡到最後一顆還能整粒夾起來，湯裡的白胡椒倒是越喝越明顯，我吃完又倒了一杯水。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-eac06e57c062",
+      "place_name": "車站前湯餃店",
+      "position": 8,
+      "time": "18:30",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "臺中火車站",
+        "台中車站"
+      ],
+      "category": "交通",
+      "city": "臺中市",
+      "date": "2024-06-23",
+      "district": "中區",
+      "id": "DEV008-A30",
+      "notes": "八點半在月臺候車，身上已經沒有第一天早上那疊用來寄物的零錢，只剩布袋裡幾枚硬幣。車來前，我摸了摸背包頂，兩塊餅都還平整。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-e0a85912307f",
+      "place_name": "臺中車站",
+      "position": 9,
+      "time": "20:30",
+      "trip_id": "DEV008-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏東火車站"
+      ],
+      "category": "交通",
+      "city": "屏東縣",
+      "date": "2024-08-09",
+      "district": "屏東市",
+      "id": "DEV008-B01",
+      "notes": "上午十點抵達屏東。出站前先把紙本地圖從背包底抽出來，這次行李很輕，從車站慢慢散步也不用先找置物櫃。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-94d030ac1ef5",
+      "place_name": "屏東車站",
+      "position": 0,
+      "time": "10:00",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "光復路飯糰"
+      ],
+      "category": "餐飲",
+      "city": "屏東縣",
+      "date": "2024-08-09",
+      "district": "屏東市",
+      "id": "DEV008-B02",
+      "notes": "十點一刻買了 55 元的鹹飯糰。這顆包的是菜脯和煎蛋，菜脯切得細，最後一口還吃得到，不用把餡往前推。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-df20f1715e0e",
+      "place_name": "光復路飯糰攤",
+      "position": 1,
+      "time": "10:15",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "瓦簷咖啡"
+      ],
+      "category": "咖啡",
+      "city": "屏東縣",
+      "date": "2024-08-09",
+      "district": "屏東市",
+      "id": "DEV008-B03",
+      "notes": "十點半坐下喝 120 元的冰美式。窗邊正曬，我改坐靠牆的長椅，把車站拿的地圖攤在桌上，先折出下午要用的東港那一面。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-77c258bbc583",
+      "place_name": "站南瓦簷咖啡",
+      "position": 2,
+      "time": "10:30",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "港邊食堂"
+      ],
+      "category": "餐飲",
+      "city": "屏東縣",
+      "date": "2024-08-09",
+      "district": "東港鎮",
+      "id": "DEV008-B08",
+      "notes": "六點半吃了 150 元的鮪魚咖哩飯。中午喝的是清湯，這盤鮪魚外緣煎過，有一點焦香，配上帶甜味的洋蔥醬汁剛好。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-a797d8a59635",
+      "place_name": "港邊小灶食堂",
+      "position": 3,
+      "time": "18:30",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "車城潮間展間"
+      ],
+      "category": "文化",
+      "city": "屏東縣",
+      "date": "2024-08-10",
+      "district": "車城鄉",
+      "id": "DEV008-B14",
+      "notes": "一點四十五分進展間，一張長桌擺著三種不同網目的漁網樣本。玻璃罩外留了一小片可以摸的樣本，粗線一拉直，手上立刻感覺得到。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-a6b377496411",
+      "place_name": "潮間小展間",
+      "position": 4,
+      "time": "13:45",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "車城潮間展間"
+      ],
+      "category": "文化",
+      "city": "屏東縣",
+      "date": "2024-08-10",
+      "district": "車城鄉",
+      "id": "DEV008-B15",
+      "notes": "兩點留在同一間展室聽示範。示範的人把手上的線放鬆，讓我看見打結前的線是怎麼交叉的。我照著做，第一回拉歪，拆掉重打才成形。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-a6b377496411",
+      "place_name": "潮間小展間",
+      "position": 5,
+      "time": "14:00",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "海口風窗"
+      ],
+      "category": "咖啡",
+      "city": "屏東縣",
+      "date": "2024-08-10",
+      "district": "車城鄉",
+      "id": "DEV008-B16",
+      "notes": "兩點四十五分點了 130 元的冰拿鐵。風一直把飲料單吹起來，我用杯墊壓住一角，把剛學會的線結畫在自己的筆記本裡。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-67271cb07fea",
+      "place_name": "海口風窗咖啡",
+      "position": 6,
+      "time": "14:45",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "站前湯麵"
+      ],
+      "category": "餐飲",
+      "city": "屏東縣",
+      "date": "2024-08-11",
+      "district": "屏東市",
+      "id": "DEV008-B27",
+      "notes": "六點一刻在車站附近吃 75 元的餛飩湯麵。中午的魚丸彈得住，這家的餛飩皮薄，筷子稍一用力就滑掉，我改拿湯匙一顆顆舀。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-af65e1874022",
+      "place_name": "站前湯麵舖",
+      "position": 7,
+      "time": "18:15",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "慈鳳宮",
+        "媽祖廟"
+      ],
+      "category": "文化",
+      "city": "屏東縣",
+      "date": "2024-08-11",
+      "district": "屏東市",
+      "id": "DEV008-B28",
+      "notes": "六點四十五分走到慈鳳宮前。車城那次在正午讀沿革，這時天色暗了，我只在廟埕停一會兒，聽門邊的鐘聲散進街上的車聲裡。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-da209bc20f65",
+      "place_name": "屏東慈鳳宮",
+      "position": 8,
+      "time": "18:45",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "屏東火車站"
+      ],
+      "category": "交通",
+      "city": "屏東縣",
+      "date": "2024-08-11",
+      "district": "屏東市",
+      "id": "DEV008-B30",
+      "notes": "七點一刻回到第一天出站的地方，照著電子看板找到月臺。上車坐定才把明信片抽出來，兩張的角都還直，鉛筆記號也沒被磨掉。",
+      "owner_id": "DEV008",
+      "place_id": "DEV008-PL-94d030ac1ef5",
+      "place_name": "屏東車站",
+      "position": 9,
+      "time": "19:15",
+      "trip_id": "DEV008-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺北市",
+      "date": "2024-11-17",
+      "district": "大同區",
+      "id": "DEV009-A01",
+      "notes": "早上在騎樓下吃蘿蔔糕。煎得最脆的是貼著鐵板的那一面，我把蒜蓉醬撥到盤邊，留了最後一口吃原味。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-91b7f2f7fe08",
+      "place_name": "朝禾煎臺",
+      "position": 0,
+      "time": "08:30",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "小展間"
+      ],
+      "category": "文化",
+      "city": "臺北市",
+      "date": "2024-11-17",
+      "district": "大同區",
+      "id": "DEV009-A02",
+      "notes": "接近中午才走進展間。窗邊攤著幾張布行的舊帳頁，賒帳那欄有一筆被畫了三道橫線。我在手帳上只抄了展名，打算回程前再來看另一側的木印。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-e1b88af36daa",
+      "place_name": "永線布行小展間",
+      "position": 1,
+      "time": "11:15",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "留窗"
+      ],
+      "category": "咖啡",
+      "city": "臺北市",
+      "date": "2024-11-17",
+      "district": "大同區",
+      "id": "DEV009-A03",
+      "notes": "第一次來坐在窗前，點了一杯冰美式。收據上的金額是 110 元。杯子在桌上留了一圈水，我拿杯墊壓住手帳，免得紙角沾濕。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-afdf81af0a92",
+      "place_name": "留窗咖啡",
+      "position": 2,
+      "time": "11:45",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺北市",
+      "date": "2024-11-17",
+      "district": "中山區",
+      "id": "DEV009-A08",
+      "notes": "點了一碗蛤蜊雞湯和一小碗飯。先喝的那口有薑絲的辛味，吃到後來拿湯拌飯，碗底還撈到兩顆蛤蜊。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-5ea208d27ffa",
+      "place_name": "葉巷湯飯",
+      "position": 3,
+      "time": "19:15",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "臺北市",
+      "date": "2024-11-18",
+      "district": "大安區",
+      "id": "DEV009-A14",
+      "notes": "在有樹蔭的長椅上歇腳。小徑剛掃過，落葉被堆在步道兩側。我繞了兩圈，第二圈特地走靠草地的那條路，多曬了一點太陽。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-c53c6106a79f",
+      "place_name": "榕影公園",
+      "position": 4,
+      "time": "15:00",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "活動",
+      "city": "臺北市",
+      "date": "2024-11-18",
+      "district": "大安區",
+      "id": "DEV009-A15",
+      "notes": "把兩色圓點分開壓到同一張卡紙上。第一次沒把紙推到定位角，第二色偏出去一點，我索性沿著那個偏移的方向補了第三顆點。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-584a09735444",
+      "place_name": "小格活版室",
+      "position": 5,
+      "time": "16:45",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "臺北市",
+      "date": "2024-11-18",
+      "district": "大安區",
+      "id": "DEV009-A16",
+      "notes": "手上還有洗不掉的油墨，就在吧檯用沒沾到的那隻手捧杯。熱拿鐵喝到一半，才想起把剛印好的卡片攤開晾著。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-b45ca212043c",
+      "place_name": "木階咖啡",
+      "position": 6,
+      "time": "17:30",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "留窗"
+      ],
+      "category": "咖啡",
+      "city": "臺北市",
+      "date": "2024-11-19",
+      "district": "大同區",
+      "id": "DEV009-A27",
+      "notes": "又到留窗，這次坐內側喝熱手沖，把第一天抄的展名和今天畫的木印排在同一頁。咖啡放涼後有一點柑橘皮的苦味，喝完才收手帳。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-afdf81af0a92",
+      "place_name": "留窗咖啡",
+      "position": 7,
+      "time": "16:45",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "臺北市",
+      "date": "2024-11-19",
+      "district": "大同區",
+      "id": "DEV009-A28",
+      "notes": "離開大同前吃了一碗餛飩。湯裡有切得很細的芹菜，餛飩皮薄到能看見內餡，我全撈起來吃完才慢慢喝湯。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-d80ecadd601e",
+      "place_name": "稻穗餛飩攤",
+      "position": 8,
+      "time": "18:15",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "臺北市",
+      "date": "2024-11-19",
+      "district": "中山區",
+      "id": "DEV009-A30",
+      "notes": "拖著行李到巷口候車，輪子一跨過排水溝就響得特別大。車來時我先讓靠站牌的人上去，再把袋子豎著抱上車。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-fac54222bab8",
+      "place_name": "松枝巷公車站",
+      "position": 9,
+      "time": "20:00",
+      "trip_id": "DEV009-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "苗栗縣",
+      "date": "2025-01-30",
+      "district": "苑裡鎮",
+      "id": "DEV009-B01",
+      "notes": "早上抵達苑裡，出了月臺才把圍巾繞緊。車站前的風比車廂裡感覺到的大，攤開手帳查路時只好用手掌把整頁壓住。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-a514767aa2f6",
+      "place_name": "苑裡車站",
+      "position": 0,
+      "time": "09:00",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "苗栗縣",
+      "date": "2025-01-30",
+      "district": "苑裡鎮",
+      "id": "DEV009-B02",
+      "notes": "車站附近的早餐攤把菜脯包在蛋餅裡一起煎。外皮有幾處焦得像鍋巴，餡裡的菜脯切得粗，吃完齒間還有鹹香。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-5e74c1f03322",
+      "place_name": "田頭蛋餅攤",
+      "position": 1,
+      "time": "09:15",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "苗栗縣",
+      "date": "2025-01-30",
+      "district": "苑裡鎮",
+      "id": "DEV009-B03",
+      "notes": "上午沿街走走停停，中午到市場邊吃乾粄條。粄條寬而滑，我用筷子拌了好幾下，才把沉在碗底的油蔥均勻裹上去。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-ae0928867155",
+      "place_name": "新埕粄條攤",
+      "position": 2,
+      "time": "12:15",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "風田厝"
+      ],
+      "category": "住宿",
+      "city": "苗栗縣",
+      "date": "2025-01-30",
+      "district": "苑裡鎮",
+      "id": "DEV009-B08",
+      "notes": "傍晚到民宿放包。房外有條窄廊，我站在廊上把鞋底沾的田土磕掉，拉開房門時才聽清屋簷下風鈴的聲音。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-aad1d27df5bd",
+      "place_name": "風田厝民宿",
+      "position": 3,
+      "time": "17:00",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "苗栗縣",
+      "date": "2025-01-31",
+      "district": "三義鄉",
+      "id": "DEV009-B14",
+      "notes": "午餐吃湯粄條，湯裡浮著韭菜和肉末。昨天的乾粄條靠油蔥提味，今天多了韭菜那股生香，我喝到碗底才吃完麵。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-a388821ff874",
+      "place_name": "山腳湯粄條",
+      "position": 4,
+      "time": "12:30",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "苗栗縣",
+      "date": "2025-01-31",
+      "district": "三義鄉",
+      "id": "DEV009-B15",
+      "notes": "飯後沿著山徑慢慢走上去。背陰的泥土還濕，鞋底踩過去會黏住碎葉。我在第一處能看見屋頂的空地停下來，等呼吸平了才往下走。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-df2aed450896",
+      "place_name": "樟彎山徑",
+      "position": 5,
+      "time": "13:00",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "苗栗縣",
+      "date": "2025-01-31",
+      "district": "三義鄉",
+      "id": "DEV009-B16",
+      "notes": "下山後點了手沖，坐在門邊曬午後的光。昨天在苑裡只顧著把手暖回來，今天杯子放到微溫才喝，這時才喝出一點像熟梨的甜味。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-e11b5f3290d1",
+      "place_name": "山窗咖啡",
+      "position": 6,
+      "time": "15:00",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "苗栗縣",
+      "date": "2025-02-01",
+      "district": "通霄鎮",
+      "id": "DEV009-B27",
+      "notes": "在海堤後的小店點一杯熱美式，喝完才走去堤上。跟三義那杯放涼後帶甜的手沖相比，這杯趁熱喝時有明顯的烤麵包香。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-4a6d0c187aad",
+      "place_name": "堤後咖啡",
+      "position": 7,
+      "time": "16:45",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "苗栗縣",
+      "date": "2025-02-01",
+      "district": "通霄鎮",
+      "id": "DEV009-B28",
+      "notes": "走到堤頂往下看，才看清方才觀景臺上那道亮線是浪沫沿著沙面往回退。風把外套袖口吹得啪啪響，我把手帳留在包裡，拍了一張堤腳的照片。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-1aa6e43c40bd",
+      "place_name": "望潮海堤",
+      "position": 8,
+      "time": "17:15",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "苗栗縣",
+      "date": "2025-02-01",
+      "district": "通霄鎮",
+      "id": "DEV009-B30",
+      "notes": "吃過晚飯才進站等回程車。坐下整理背包時摸到昨天磨的那枚書籤，就把它夾在海堤那一頁，露出一小截沒上漆的木邊。",
+      "owner_id": "DEV009",
+      "place_id": "DEV009-PL-8132edaf2d3c",
+      "place_name": "通霄車站",
+      "position": 9,
+      "time": "19:30",
+      "trip_id": "DEV009-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "板橋站"
+      ],
+      "category": "交通",
+      "city": "新北市",
+      "date": "2024-07-16",
+      "district": "板橋區",
+      "id": "DEV010-A01",
+      "notes": "到板橋時把背包往肩上提了兩次，才發現水壺一直敲著站內的欄杆。我在出口旁停下來，把它塞進包包側袋才出站。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-666a195533f6",
+      "place_name": "板橋車站",
+      "position": 0,
+      "time": "09:15",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2024-07-16",
+      "district": "板橋區",
+      "id": "DEV010-A02",
+      "notes": "蔥蛋是從鍋邊鏟起來才夾進燒餅的，邊緣還脆著。加一杯無糖豆漿共付了六十五元，走出門才發現衣襟上全是芝麻。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-589e2670d089",
+      "place_name": "醒木豆漿",
+      "position": 1,
+      "time": "09:30",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "巷尾旅舍"
+      ],
+      "category": "住宿",
+      "city": "新北市",
+      "date": "2024-07-16",
+      "district": "板橋區",
+      "id": "DEV010-A03",
+      "notes": "房間下午才整理好，我先把大背包交給櫃檯，拿到一張手寫的寄物牌。出門前從側袋抽出折傘，後來證明這是早上做得最對的一件事。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-a05040ec8e71",
+      "place_name": "巷尾小旅舍",
+      "position": 2,
+      "time": "09:45",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "新北市",
+      "date": "2024-07-16",
+      "district": "淡水區",
+      "id": "DEV010-A08",
+      "notes": "點一杯冰美式坐在窗邊。雨停後，窗外欄杆上的水珠一顆顆被風吹掉，我喝完才去走剛才看中的那段河岸。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-42c3d61bc1da",
+      "place_name": "潮線咖啡",
+      "position": 3,
+      "time": "16:00",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "藍針工作室"
+      ],
+      "category": "活動",
+      "city": "新北市",
+      "date": "2024-07-17",
+      "district": "三峽區",
+      "id": "DEV010-A14",
+      "notes": "把布折成小方塊再綁進染缸。昨天印版畫時得讓每個角落都吃到力，今天倒是綁得最緊的地方留下了我最喜歡的一道白線。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-1a5053e01f1d",
+      "place_name": "藍針染布工作室",
+      "position": 4,
+      "time": "10:45",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "新北市",
+      "date": "2024-07-17",
+      "district": "三峽區",
+      "id": "DEV010-A15",
+      "notes": "染好的布洗過還要晾，我趁空走到河邊坐了一會兒。橋下的淺水裡看得見石頭，和昨天在淡水看出去那一大片水面很不一樣。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-4095d7809982",
+      "place_name": "三峽河畔步道",
+      "position": 5,
+      "time": "11:00",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2024-07-17",
+      "district": "三峽區",
+      "id": "DEV010-A16",
+      "notes": "回工作室取了布，才去吃午餐。筍丁飯糰是現捏的，捏在手裡還溫熱，咬到第二口就吃到帶點椒香的脆筍。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-61eb199aa506",
+      "place_name": "榕角飯糰",
+      "position": 6,
+      "time": "12:00",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "新北市",
+      "date": "2024-07-18",
+      "district": "板橋區",
+      "id": "DEV010-A27",
+      "notes": "喝了一杯熱手沖，放到微溫才喝出像紅李的酸味。等取畫的這段空檔，我把昨天畫的窗框翻到今天的橋旁邊，兩頁都只畫到一半。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-fdf70dc7ec6c",
+      "place_name": "刻度咖啡",
+      "position": 7,
+      "time": "15:00",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "白窗印房"
+      ],
+      "category": "購物",
+      "city": "新北市",
+      "date": "2024-07-18",
+      "district": "板橋區",
+      "id": "DEV010-A28",
+      "notes": "拿取件單換回那張樓梯版畫，先在桌上攤開確認四個角都平了。上午買的硬紙袋剛好派上用場，印著扶手的那端能完整塞進去。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-148495b447db",
+      "place_name": "白窗版畫室",
+      "position": 8,
+      "time": "16:45",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "板橋站"
+      ],
+      "category": "交通",
+      "city": "新北市",
+      "date": "2024-07-18",
+      "district": "板橋區",
+      "id": "DEV010-A30",
+      "notes": "上車後把版畫立在膝間一路扶著。來時嫌包包太重，回去多了一張薄紙，反而更留心每次開門時有沒有人碰到它。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-666a195533f6",
+      "place_name": "板橋車站",
+      "position": 9,
+      "time": "20:00",
+      "trip_id": "DEV010-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "彰化站"
+      ],
+      "category": "交通",
+      "city": "彰化縣",
+      "date": "2024-08-23",
+      "district": "彰化市",
+      "id": "DEV010-B01",
+      "notes": "火車到彰化時，月台被太陽曬得很亮。我在站外先戴上帽子，才走去寄放背包，這趟把折傘收在最容易拿的外袋。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-2d59f82a06a8",
+      "place_name": "彰化車站",
+      "position": 0,
+      "time": "10:45",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "南窗旅店"
+      ],
+      "category": "住宿",
+      "city": "彰化縣",
+      "date": "2024-08-23",
+      "district": "彰化市",
+      "id": "DEV010-B02",
+      "notes": "午前把背包寄在旅店，櫃檯用紙帶把我的提把和掛牌扣在一起。我從包裡取出一個薄布袋，下午買的小東西都打算裝在裡頭。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-18ec043a8178",
+      "place_name": "南窗小旅店",
+      "position": 1,
+      "time": "11:00",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "彰化縣",
+      "date": "2024-08-23",
+      "district": "彰化市",
+      "id": "DEV010-B03",
+      "notes": "肉圓剪開後，先吃到一塊帶汁的筍丁。比起上個月在淡水吃的阿給，這一碗我最喜歡的是外皮，沾一點甜醬還是嚼得到彈性。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-a739b0b98be6",
+      "place_name": "石臼肉圓",
+      "position": 2,
+      "time": "12:00",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "彰化縣",
+      "date": "2024-08-23",
+      "district": "彰化市",
+      "id": "DEV010-B08",
+      "notes": "晚飯後點了一杯小杯的冰拿鐵，坐在靠牆的位置把下午做的紙扇畫進新冊子。畫到鼓起來的那格時，我特地多描了一道邊。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-bc38828c05c5",
+      "place_name": "慢瓦咖啡",
+      "position": 3,
+      "time": "19:00",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "彰化縣",
+      "date": "2024-08-24",
+      "district": "鹿港鎮",
+      "id": "DEV010-B14",
+      "notes": "下午點一壺熱烏龍，第一杯喝完還有焙火香，第二杯放涼了才喝，舌頭上多出一點甜。坐到杯底不燙手，才把早上畫的門閂補完。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-ebd548537b6a",
+      "place_name": "半埕茶室",
+      "position": 4,
+      "time": "14:45",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "彰化縣",
+      "date": "2024-08-24",
+      "district": "鹿港鎮",
+      "id": "DEV010-B15",
+      "notes": "替上個月在板橋帶回家的樓梯版畫挑了一對木夾，付一百六十元。我用小冊的封底試夾，發現其中一個夾口有毛邊，店裡請我晚點回來拿磨好的。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-fa77aa632ec3",
+      "place_name": "合頁木作舖",
+      "position": 5,
+      "time": "15:00",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "彰化縣",
+      "date": "2024-08-24",
+      "district": "鹿港鎮",
+      "id": "DEV010-B16",
+      "notes": "等木夾時走到河邊。七月在碧潭我停下來畫橋，今天只挑了一處有風的欄杆靠著，聽水拍岸，等茶喝出來的那點熱退下去。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-ae4263edf02d",
+      "place_name": "鹿港溪河岸步道",
+      "position": 6,
+      "time": "15:30",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "彰化縣",
+      "date": "2024-08-25",
+      "district": "田尾鄉",
+      "id": "DEV010-B27",
+      "notes": "還車後拎著帽子走到站牌，等往員林的公車。上車找到靠窗座位時，袖口還聞得到剛才擦過車把手後留下的一點金屬味。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-36b04fd64ac1",
+      "place_name": "田尾公路花園公車站",
+      "position": 7,
+      "time": "15:30",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "彰化縣",
+      "date": "2024-08-25",
+      "district": "員林市",
+      "id": "DEV010-B28",
+      "notes": "到員林點杯冰手沖，第一口喝起來像青葡萄，和昨天在鹿港喝到的苦香差很多。我把車行那張收據夾進小冊，杯底的水圈留在桌上慢慢乾。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-42899a9ac187",
+      "place_name": "柚枝咖啡",
+      "position": 8,
+      "time": "16:30",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "員林站"
+      ],
+      "category": "交通",
+      "city": "彰化縣",
+      "date": "2024-08-25",
+      "district": "員林市",
+      "id": "DEV010-B30",
+      "notes": "在月台等車時，用自己做的紙扇搧了幾下，那格起過泡的紙還撐得住。進車廂後我用小冊把扇子壓平，免得挨著木夾又多一道折痕。",
+      "owner_id": "DEV010",
+      "place_id": "DEV010-PL-eb8d33deaa93",
+      "place_name": "員林車站",
+      "position": 9,
+      "time": "20:00",
+      "trip_id": "DEV010-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣",
+      "date": "2025-03-11",
+      "district": "魚池鄉",
+      "id": "DEV011-A01",
+      "notes": "八點把車停在水社。我把外套從後車廂翻出來，沿湖走到早餐店時，袖口還沾了幾滴欄杆上的露水。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-542548b3da89",
+      "place_name": "水社停車場",
+      "position": 0,
+      "time": "08:00",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2025-03-11",
+      "district": "魚池鄉",
+      "id": "DEV011-A02",
+      "notes": "點了蘿蔔糕加蛋和一杯熱豆漿，兩樣合計七十五元。蘿蔔糕切得厚，我把最後一小角留著沾盤底的蒜蓉醬。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-017933eede78",
+      "place_name": "晨霧早餐舖",
+      "position": 1,
+      "time": "08:45",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣",
+      "date": "2025-03-11",
+      "district": "魚池鄉",
+      "id": "DEV011-A03",
+      "notes": "到碼頭先把船票買好，趁候船那段空檔沿欄杆走了一圈。上船後坐靠窗的位置，船身一轉，剛才遮住對岸的山坡就從窗框裡退開了。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-8de0211083e5",
+      "place_name": "水社碼頭",
+      "position": 2,
+      "time": "09:00",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "南投縣",
+      "date": "2025-03-11",
+      "district": "魚池鄉",
+      "id": "DEV011-A08",
+      "notes": "回到早上搭船的碼頭，候船區已經有一半落在陰影裡。早上一直在看船什麼時候來，這次下船後倒是站著看工作人員把纜繩圈好才走。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-8de0211083e5",
+      "place_name": "水社碼頭",
+      "position": 3,
+      "time": "16:45",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "南投縣",
+      "date": "2025-03-12",
+      "district": "埔里鎮",
+      "id": "DEV011-A14",
+      "notes": "在酒廠看紹興酒的舊照片，停最久的是那張拍到一排酒甕的。照片裡的人站到甕旁邊，我才看出甕比原先想像的大。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-ac080de57e54",
+      "place_name": "埔里酒廠",
+      "position": 4,
+      "time": "10:30",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "南投縣",
+      "date": "2025-03-12",
+      "district": "埔里鎮",
+      "id": "DEV011-A15",
+      "notes": "點乾麵和一小盤燙茭白筍。麵拌開有油蔥香，筍只沾了一次醬油，後面幾口直接吃，還比較吃得出甜味。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-54d1264c21d4",
+      "place_name": "禾埕麵攤",
+      "position": 5,
+      "time": "11:45",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "南投縣",
+      "date": "2025-03-12",
+      "district": "埔里鎮",
+      "id": "DEV011-A16",
+      "notes": "在窗邊喝了一杯熱手沖，一百四十元寫在收據上。第一口只覺得酸，等我寫完上午那幾行再喝，杯子涼了些，反倒有橘皮的香氣。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-3ae2248bc0de",
+      "place_name": "折光咖啡室",
+      "position": 6,
+      "time": "12:30",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "新武昌宮"
+      ],
+      "category": "文化",
+      "city": "南投縣",
+      "date": "2025-03-13",
+      "district": "集集鎮",
+      "id": "DEV011-A27",
+      "notes": "到武昌宮先在現今的廟前停車，站遠一點看屋脊。有人捧著香經過，我退到柱邊讓路，才留意到屋簷下還有一排細小的雕飾。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-d367c9c7b40e",
+      "place_name": "集集武昌宮",
+      "position": 7,
+      "time": "15:30",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "舊武昌宮"
+      ],
+      "category": "文化",
+      "city": "南投縣",
+      "date": "2025-03-13",
+      "district": "集集鎮",
+      "id": "DEV011-A28",
+      "notes": "接著走到旁邊的舊殿，在圍欄外看傾斜的屋頂。原先只想拍一張，看到柱子和屋簷歪斜的角度各不相同，又沿著圍欄多看了一圈。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-bae658072193",
+      "place_name": "集集武昌宮舊廟遺址",
+      "position": 8,
+      "time": "15:45",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "南投縣",
+      "date": "2025-03-13",
+      "district": "集集鎮",
+      "id": "DEV011-A30",
+      "notes": "在旅宿把溪頭的照片傳進手機相簿。有一張完全對焦在欄杆上，我還是留了下來，那天走到那裡，手摸過去的確就是那麼濕。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-671290501ecd",
+      "place_name": "集集木窗旅宿",
+      "position": 9,
+      "time": "20:30",
+      "trip_id": "DEV011-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "淡水站"
+      ],
+      "category": "交通",
+      "city": "新北市",
+      "date": "2025-04-03",
+      "district": "淡水區",
+      "id": "DEV011-B01",
+      "notes": "八點刷卡出站。這趟只帶一個背包，出閘門就能直接往河邊走，在站外站了一下才決定先去吃早餐。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-22e483ba43f7",
+      "place_name": "捷運淡水站",
+      "position": 0,
+      "time": "08:00",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2025-04-03",
+      "district": "淡水區",
+      "id": "DEV011-B02",
+      "notes": "買一份燒餅夾蛋和無糖豆漿，付了六十五元。跟水社那杯熱豆漿比，這杯是冰的，我開著蓋子喝，免得風一吹就把吸管紙捲走。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-48ec44e0c321",
+      "place_name": "河口燒餅舖",
+      "position": 1,
+      "time": "08:15",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "淡水河岸步道"
+      ],
+      "category": "景點",
+      "city": "新北市",
+      "date": "2025-04-03",
+      "district": "淡水區",
+      "id": "DEV011-B03",
+      "notes": "早上的河面有點灰，對岸的山反而看得清楚。我在同一段欄杆邊站了好一會兒，直到逆風騎車的人下車用牽的，才把外套拉鍊拉到最上面。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-d365e4483662",
+      "place_name": "淡水金色水岸",
+      "position": 2,
+      "time": "09:15",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "淡水河岸步道"
+      ],
+      "category": "景點",
+      "city": "新北市",
+      "date": "2025-04-03",
+      "district": "淡水區",
+      "id": "DEV011-B08",
+      "notes": "傍晚回到早上吹風的河岸。斜光照得水面一閃一閃，我在明信片背面寫下早上的灰和現在的亮，寫到一半還得用手肘壓住紙袋。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-d365e4483662",
+      "place_name": "淡水金色水岸",
+      "position": 3,
+      "time": "16:45",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "林家花園"
+      ],
+      "category": "文化",
+      "city": "新北市",
+      "date": "2025-04-04",
+      "district": "板橋區",
+      "id": "DEV011-B14",
+      "notes": "在林家花園沿著迴廊走，從兩扇相鄰的窗洞往外看，一扇只框到樹枝，另一扇剛好多了半個屋角。我來回走了兩步才拍下來。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-507b9540843e",
+      "place_name": "林本源園邸",
+      "position": 4,
+      "time": "13:15",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "三峽民權老街"
+      ],
+      "category": "景點",
+      "city": "新北市",
+      "date": "2025-04-04",
+      "district": "三峽區",
+      "id": "DEV011-B15",
+      "notes": "到三峽後從騎樓往街裡走。淡水那段總想回頭看河，這裡我一路抬頭找牌樓上的字，有一塊被招牌擋住，走到對面才讀得到。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-f0cc7ff96226",
+      "place_name": "三峽老街",
+      "position": 5,
+      "time": "15:15",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "長福巖"
+      ],
+      "category": "文化",
+      "city": "新北市",
+      "date": "2025-04-04",
+      "district": "三峽區",
+      "id": "DEV011-B16",
+      "notes": "走進祖師廟時剛好有人從正門出來，我站近一根石柱讓路。等人走過，才看清石雕的枝葉一層疊一層，最深的地方幾乎照不到光。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-05737367a68c",
+      "place_name": "三峽清水祖師廟",
+      "position": 6,
+      "time": "16:45",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "435藝文特區"
+      ],
+      "category": "文化",
+      "city": "新北市",
+      "date": "2025-04-05",
+      "district": "板橋區",
+      "id": "DEV011-B27",
+      "notes": "下午回到板橋，在藝文特區的戶外廣場走了一圈。昨天在林家花園隔著窗洞看樹，今天找了張露天長椅坐著，看廣場上的樹影一路拖到腳邊。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-388bbd01c77d",
+      "place_name": "板橋435藝文特區",
+      "position": 7,
+      "time": "17:15",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "新北市",
+      "date": "2025-04-05",
+      "district": "板橋區",
+      "id": "DEV011-B28",
+      "notes": "搭車回府中後，又進了昨天買冰美式的店。這次點熱拿鐵，在靠窗的位置坐到杯子見底，把背包裡一直沒寄出去的明信片又拿出來看了一遍。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-0bdd9f6f9668",
+      "place_name": "府中窄門咖啡",
+      "position": 8,
+      "time": "18:00",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "新北市",
+      "date": "2025-04-05",
+      "district": "板橋區",
+      "id": "DEV011-B30",
+      "notes": "再到板橋車站時，直接往月台走。等車那幾分鐘，我把明信片換到筆記本的封底，跟上一趟帶回來的船票隔著一疊寫滿的紙。",
+      "owner_id": "DEV011",
+      "place_id": "DEV011-PL-666a195533f6",
+      "place_name": "板橋車站",
+      "position": 9,
+      "time": "19:30",
+      "trip_id": "DEV011-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "桃園市",
+      "date": "2024-09-01",
+      "district": "大溪區",
+      "id": "DEV012-A01",
+      "notes": "八點坐在騎樓吃韭菜蛋餅，餅邊煎得酥。喝完溫豆漿才攤開手寫地圖，發現往木埕的路得從石階上去。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-87f0f3061e3d",
+      "place_name": "溪階豆漿鋪",
+      "position": 0,
+      "time": "08:00",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "木埕"
+      ],
+      "category": "文化",
+      "city": "桃園市",
+      "date": "2024-09-01",
+      "district": "大溪區",
+      "id": "DEV012-A02",
+      "notes": "十點走進展間，照著桌上的剖面圖試組兩片榫接木塊。出口的小牌寫著下午會把街屋窗格的圖樣做成印章，我先在地圖上圈了這裡。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-185225e582e1",
+      "place_name": "木埕生活館",
+      "position": 1,
+      "time": "10:00",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "桃園市",
+      "date": "2024-09-01",
+      "district": "大溪區",
+      "id": "DEV012-A03",
+      "notes": "十一點十五分走進窄巷。昨天有沒有下雨不知道，今早背陰的石階還泛著水光，我扶著牆慢慢走，順手拍下一扇缺了角的窗格。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-e4a7d4ffe57d",
+      "place_name": "洗石巷",
+      "position": 2,
+      "time": "11:15",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [
+        "木埕"
+      ],
+      "category": "活動",
+      "city": "桃園市",
+      "date": "2024-09-01",
+      "district": "大溪區",
+      "id": "DEV012-A08",
+      "notes": "三點四十五分回到木埕，拿巷裡拍的照片和印桌上的圖卡對照，挑了一枚同樣是斜格的章。米色紙上的細線比較清楚，灰紙只在四角吃到墨，我把兩張都留下。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-185225e582e1",
+      "place_name": "木埕生活館",
+      "position": 3,
+      "time": "15:45",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "桃園市",
+      "date": "2024-09-02",
+      "district": "龍潭區",
+      "id": "DEV012-A14",
+      "notes": "一點十五分在站牌前核對往中壢的方向。候車椅一半曬得到太陽，我往旁邊挪了兩次，最後站到樹蔭底下等車。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-41227f3a13df",
+      "place_name": "塘北街公車站",
+      "position": 4,
+      "time": "13:15",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "桃園市",
+      "date": "2024-09-02",
+      "district": "中壢區",
+      "id": "DEV012-A15",
+      "notes": "四點進書店翻了一本舊街市圖冊。圖說把騎樓下的雨遮逐一標出，我看到其中一張窄木窗，才想起昨天照片裡那扇窗少了一角。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-f8d5c400675b",
+      "place_name": "側頁書房",
+      "position": 5,
+      "time": "16:00",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "住宿",
+      "city": "桃園市",
+      "date": "2024-09-02",
+      "district": "中壢區",
+      "id": "DEV012-A16",
+      "notes": "四點半辦好入住，先依房卡套上的指示找到飲水機。房裡靠窗的插座就在矮桌旁，出門吃飯前總算能把手機接上電。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-0ae41e783a6e",
+      "place_name": "染井小旅店",
+      "position": 6,
+      "time": "16:30",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "桃園市",
+      "date": "2024-09-03",
+      "district": "桃園區",
+      "id": "DEV012-A27",
+      "notes": "十二點吃午間黑板上寫的瓜仔肉飯。醬汁有一股脆瓜的酸甜，我把白飯留了一半，等吃到碗底再一起拌開。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-bfea80cb8815",
+      "place_name": "南門飯桌",
+      "position": 7,
+      "time": "12:00",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "桃園市",
+      "date": "2024-09-03",
+      "district": "桃園區",
+      "id": "DEV012-A28",
+      "notes": "午後在廊下看書，把照片日期也補好了，天暗才想起晚餐。七點十五分坐進食堂，點了一份薑絲煎魚，魚皮上黏著幾根煎得金黃的薑絲。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-64c2137b4a77",
+      "place_name": "階燈食堂",
+      "position": 8,
+      "time": "19:15",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "桃園市",
+      "date": "2024-09-03",
+      "district": "桃園區",
+      "id": "DEV012-A30",
+      "notes": "八點四十五分回到早上到站的地方。這次照看板找返程月台，進站前把旅行本從外袋移進背包，免得上車時碰折那兩張印樣。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-7ce7265d585d",
+      "place_name": "桃園車站",
+      "position": 9,
+      "time": "20:45",
+      "trip_id": "DEV012-A",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2024-11-30",
+      "district": "板橋區",
+      "id": "DEV012-B01",
+      "notes": "九點買了一顆紫米飯糰。攤主把油條折短才塞進去，我咬了兩口就遇到脆的那一截。吃完擦乾手，才翻開九月用過的旅行本。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-d5cc23a81072",
+      "place_name": "榕階飯糰",
+      "position": 0,
+      "time": "09:00",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "新北市",
+      "date": "2024-11-30",
+      "district": "板橋區",
+      "id": "DEV012-B02",
+      "notes": "十一點翻街景相簿，看到同一條街在兩張照片裡換了招牌，騎樓柱腳的花磚卻對得上。我抄下相簿索引的頁碼，留著下午回來再找。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-2c0b090f4968",
+      "place_name": "長廊圖書室",
+      "position": 1,
+      "time": "11:00",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2024-11-30",
+      "district": "板橋區",
+      "id": "DEV012-B03",
+      "notes": "十二點點了一籠鮮肉蒸餃。餃皮收口那一圈比底下厚，我先咬開一個小口讓熱氣散掉，再沾桌上的烏醋。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-1f5460c754f6",
+      "place_name": "巷口蒸籠館",
+      "position": 2,
+      "time": "12:00",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2024-11-30",
+      "district": "板橋區",
+      "id": "DEV012-B08",
+      "notes": "六點四十五分吃蘿蔔煮物。蘿蔔舀起來還完整，湯匙輕輕一壓就分開，我拿最後半碗飯把那點清湯也吃完。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-ad8257d42352",
+      "place_name": "埕口煮物",
+      "position": 3,
+      "time": "18:45",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "文化",
+      "city": "新北市",
+      "date": "2024-12-01",
+      "district": "淡水區",
+      "id": "DEV012-B14",
+      "notes": "一點在展室看一張河口圖，圖例用細虛線畫出舊渡路。隔著窗回頭找岸線，只對得上一處彎角，我便在早上的速寫旁補了那一筆。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-2cea0aa21ff8",
+      "place_name": "斜坡海圖室",
+      "position": 4,
+      "time": "13:00",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "咖啡",
+      "city": "新北市",
+      "date": "2024-12-01",
+      "district": "淡水區",
+      "id": "DEV012-B15",
+      "notes": "三點四十五分喝熱手沖，點的是風味卡寫著柑橘的那款。第一口只覺得香，等杯子放到能握住時，才喝出一點像橘皮的微苦。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-420200ad027a",
+      "place_name": "風背咖啡",
+      "position": 5,
+      "time": "15:45",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "景點",
+      "city": "新北市",
+      "date": "2024-12-01",
+      "district": "淡水區",
+      "id": "DEV012-B16",
+      "notes": "四點十五分上觀景臺。早上在低處只看得到一小段水面，從這裡往下看，能一路追到波紋撞上岸邊消失的地方。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-5aa91cffd78e",
+      "place_name": "風階觀景臺",
+      "position": 6,
+      "time": "16:15",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "購物",
+      "city": "新北市",
+      "date": "2024-12-02",
+      "district": "三峽區",
+      "id": "DEV012-B27",
+      "notes": "五點半挑了一小塊深藍印花布。板橋的套印紙邊收得很整齊，這塊布攤開能看見白線順著布紋微微散開，我特地選了留有完整一朵花的那塊。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-ee4ed02d2f40",
+      "place_name": "青線印花布行",
+      "position": 7,
+      "time": "17:30",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "餐飲",
+      "city": "新北市",
+      "date": "2024-12-02",
+      "district": "三峽區",
+      "id": "DEV012-B28",
+      "notes": "六點吃米粉湯，這碗用的是粗米粉，比九月在中壢吃的炒米粉更有嚼勁。我拿湯匙托著咬，才沒讓湯滴到剛買的布袋上。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-828a1c7b0913",
+      "place_name": "埕尾米粉桌",
+      "position": 8,
+      "time": "18:00",
+      "trip_id": "DEV012-B",
+      "version": 1
+    },
+    {
+      "address": "",
+      "aliases": [],
+      "category": "交通",
+      "city": "新北市",
+      "date": "2024-12-02",
+      "district": "板橋區",
+      "id": "DEV012-B30",
+      "notes": "八點四十五分照車票上的車次對好月台。等車時把三峽的花布、淡水的水紋和新店的溪階各在本子裡留了一頁，翻回九月那張灰紙，才發現沾墨的四個角一路都沒蹭花。",
+      "owner_id": "DEV012",
+      "place_id": "DEV012-PL-666a195533f6",
+      "place_name": "板橋車站",
+      "position": 9,
+      "time": "20:45",
+      "trip_id": "DEV012-B",
+      "version": 1
+    }
+  ],
+  "synthetic": true,
+  "trips": [
+    {
+      "description": "",
+      "end_date": "2024-09-29",
+      "id": "DEV001-A",
+      "name": "嘉義市三日手記",
+      "owner_id": "DEV001",
+      "start_date": "2024-09-27",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-11-09",
+      "id": "DEV001-B",
+      "name": "臺北市三日手記",
+      "owner_id": "DEV001",
+      "start_date": "2024-11-07",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-11-11",
+      "id": "DEV002-A",
+      "name": "南投縣三日手記",
+      "owner_id": "DEV002",
+      "start_date": "2024-11-09",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-01-27",
+      "id": "DEV002-B",
+      "name": "基隆市三日手記",
+      "owner_id": "DEV002",
+      "start_date": "2025-01-25",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-01-03",
+      "id": "DEV003-A",
+      "name": "臺中市三日手記",
+      "owner_id": "DEV003",
+      "start_date": "2024-01-01",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-04-11",
+      "id": "DEV003-B",
+      "name": "基隆市三日手記",
+      "owner_id": "DEV003",
+      "start_date": "2024-04-09",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-11-05",
+      "id": "DEV004-A",
+      "name": "宜蘭縣三日手記",
+      "owner_id": "DEV004",
+      "start_date": "2025-11-03",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-12-04",
+      "id": "DEV004-B",
+      "name": "臺中市三日手記",
+      "owner_id": "DEV004",
+      "start_date": "2025-12-02",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-08-12",
+      "id": "DEV005-A",
+      "name": "苗栗縣三日手記",
+      "owner_id": "DEV005",
+      "start_date": "2025-08-10",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-09-26",
+      "id": "DEV005-B",
+      "name": "高雄市三日手記",
+      "owner_id": "DEV005",
+      "start_date": "2025-09-24",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-10-18",
+      "id": "DEV006-A",
+      "name": "宜蘭縣三日手記",
+      "owner_id": "DEV006",
+      "start_date": "2024-10-16",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-11-13",
+      "id": "DEV006-B",
+      "name": "南投縣三日手記",
+      "owner_id": "DEV006",
+      "start_date": "2024-11-11",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-08-29",
+      "id": "DEV007-A",
+      "name": "新竹縣三日手記",
+      "owner_id": "DEV007",
+      "start_date": "2025-08-27",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-10-22",
+      "id": "DEV007-B",
+      "name": "基隆市三日手記",
+      "owner_id": "DEV007",
+      "start_date": "2025-10-20",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-06-23",
+      "id": "DEV008-A",
+      "name": "臺中市三日手記",
+      "owner_id": "DEV008",
+      "start_date": "2024-06-21",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-08-11",
+      "id": "DEV008-B",
+      "name": "屏東縣三日手記",
+      "owner_id": "DEV008",
+      "start_date": "2024-08-09",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-11-19",
+      "id": "DEV009-A",
+      "name": "臺北市三日手記",
+      "owner_id": "DEV009",
+      "start_date": "2024-11-17",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-02-01",
+      "id": "DEV009-B",
+      "name": "苗栗縣三日手記",
+      "owner_id": "DEV009",
+      "start_date": "2025-01-30",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-07-18",
+      "id": "DEV010-A",
+      "name": "新北市三日手記",
+      "owner_id": "DEV010",
+      "start_date": "2024-07-16",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-08-25",
+      "id": "DEV010-B",
+      "name": "彰化縣三日手記",
+      "owner_id": "DEV010",
+      "start_date": "2024-08-23",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-03-13",
+      "id": "DEV011-A",
+      "name": "南投縣三日手記",
+      "owner_id": "DEV011",
+      "start_date": "2025-03-11",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2025-04-05",
+      "id": "DEV011-B",
+      "name": "新北市三日手記",
+      "owner_id": "DEV011",
+      "start_date": "2025-04-03",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-09-03",
+      "id": "DEV012-A",
+      "name": "桃園市三日手記",
+      "owner_id": "DEV012",
+      "start_date": "2024-09-01",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    },
+    {
+      "description": "",
+      "end_date": "2024-12-02",
+      "id": "DEV012-B",
+      "name": "新北市三日手記",
+      "owner_id": "DEV012",
+      "start_date": "2024-11-30",
+      "timezone": "Asia/Taipei",
+      "version": 1
+    }
+  ],
+  "version": "sol-core-v1"
+}

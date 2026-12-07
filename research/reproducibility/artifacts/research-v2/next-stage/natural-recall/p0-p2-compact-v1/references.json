@@ -1,0 +1,6239 @@
+{
+  "Luna20/Q001": {
+    "question": "我好像是在台南的水池邊買了明信片，可以幫我確認這個印象跟當天的活動有沒有對上嗎？",
+    "owner": "FR11",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR11-A05",
+      "FR11-A06"
+    ],
+    "legacy_evidence": [
+      "FR11-A05",
+      "FR11-A06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q002": {
+    "question": "早上的攤位逛完後，午餐吃了什麼？我想找吃完午餐後那段午後散步的回憶。",
+    "owner": "FR11",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "legacy_evidence": [
+      "FR11-A03",
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "compound",
+    "answer_values": [
+      "蝦仁肉圓",
+      "魚皮湯",
+      "河樂廣場"
+    ],
+    "evidence_groups": [
+      [
+        "FR11-A03",
+        "FR11-A04",
+        "FR11-A05"
+      ]
+    ],
+    "scope": "both lunch and walk",
+    "source_notes": {
+      "FR11-A03": {
+        "notes": "我沿著攤位慢慢看，聽老闆招呼熟客，也看見幾種叫不出名字的乾貨。沒有特別買東西，只記下市場裡熱鬧又熟悉的氣味。",
+        "place": "永樂市場",
+        "date": "2024-11-02",
+        "city": "台南市"
+      },
+      "FR11-A04": {
+        "notes": "我點了半份蝦仁肉圓和一碗魚皮湯，湯頭清爽，肉圓外皮帶點脆。午餐吃得剛好，坐在窗邊看人群來來去去，心情也安定下來。",
+        "place": "阿霞飯店",
+        "date": "2024-11-02",
+        "city": "台南市"
+      },
+      "FR11-A05": {
+        "notes": "我沿著水池邊散步，看孩子追著水花跑，自己找陰影坐了一會兒。午後光線落在水面上，城市聲音像退遠了，適合把步調放慢。",
+        "place": "河樂廣場",
+        "date": "2024-11-02",
+        "city": "台南市"
+      }
+    }
+  },
+  "Luna20/Q003": {
+    "question": "我當時在港邊喝的咖啡是多大杯或多少容量啊？",
+    "owner": "FR01",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR01-A04",
+      "FR01-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "missing_fact",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR01-A04",
+        "FR01-B04"
+      ]
+    ],
+    "scope": "both relevant coffee visits; full notes",
+    "source_notes": {
+      "FR01-A04": {
+        "notes": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片。店裡安靜，窗外仍看得到碼頭，短暫歇腳後再繼續走。",
+        "place": "港邊小窗咖啡",
+        "date": "2024-01-02",
+        "city": "高雄"
+      },
+      "FR01-B04": {
+        "notes": "我到港邊小窗咖啡點冰美式，坐在窗旁休息並整理照片。店裡放著輕柔音樂，窗外的碼頭景色不斷變化，讓這段停留格外自在。",
+        "place": "港邊小窗咖啡",
+        "date": "2024-01-16",
+        "city": "高雄"
+      }
+    }
+  },
+  "Luna20/Q004": {
+    "question": "港邊散步那天，我在窗邊歇腳整理照片時喝的是什麼啊？",
+    "owner": "FR01",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR01-A04",
+      "FR01-B04"
+    ],
+    "legacy_evidence": [
+      "FR01-A04",
+      "FR01-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q005": {
+    "question": "逛完倉庫展覽、看過港灣船影，也在橋上吹過海風之後，後來那段能坐在窗邊整理照片的休息時光，是什麼時候啊？",
+    "owner": "FR01",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR01-A02",
+      "FR01-A03",
+      "FR01-A04",
+      "FR01-B02",
+      "FR01-B03",
+      "FR01-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q006": {
+    "question": "逛完舊倉庫改成的展覽空間、在橋上看船拍港灣後，中途坐下休息時我好像點了什麼呢？",
+    "owner": "FR01",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR01-A04",
+      "FR01-B04"
+    ],
+    "legacy_evidence": [
+      "FR01-A02",
+      "FR01-A03",
+      "FR01-A04",
+      "FR01-B02",
+      "FR01-B03",
+      "FR01-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q007": {
+    "question": "2024年1月2日早上在港區散步時，找了一段有海風吹、可以坐下整理照片的停留，當時選的飲品是什麼啊？",
+    "owner": "FR01",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR01-A04"
+    ],
+    "legacy_evidence": [
+      "FR01-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "attribute",
+    "answer_values": [
+      "冰美式"
+    ],
+    "evidence_groups": [
+      [
+        "FR01-A04"
+      ]
+    ],
+    "scope": "single dated event",
+    "source_notes": {
+      "FR01-A04": {
+        "notes": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片。店裡安靜，窗外仍看得到碼頭，短暫歇腳後再繼續走。",
+        "place": "港邊小窗咖啡",
+        "date": "2024-01-02",
+        "city": "高雄"
+      }
+    }
+  },
+  "Luna20/Q008": {
+    "question": "高雄那趟，我有一晚跟不認識的人坐在一起吃飯，是哪一晚啊？",
+    "owner": "FR11",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR11-B09"
+    ],
+    "legacy_evidence": [
+      "FR11-B09"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q010": {
+    "question": "高雄那趟行程裡有安排去博物館看短片嗎？",
+    "owner": "FR11",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR11-B03",
+      "FR11-B06"
+    ],
+    "legacy_evidence": [
+      "FR11-B03",
+      "FR11-B06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q011": {
+    "question": "我記得 2024 年 7 月 2 日到了南投縣，當時是到哪裡啊？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A01"
+    ],
+    "legacy_evidence": [
+      "FR07-A01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q012": {
+    "question": "早上在湖邊散完步後，我們是在哪裡坐下來喝點熱的，順便休息一下的啊？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A04",
+      "FR07-B04"
+    ],
+    "legacy_evidence": [
+      "FR07-A03",
+      "FR07-A04",
+      "FR07-B03",
+      "FR07-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "水社茶亭"
+    ],
+    "evidence_groups": [
+      [
+        "FR07-A03",
+        "FR07-A04"
+      ],
+      [
+        "FR07-B03",
+        "FR07-B04"
+      ]
+    ],
+    "scope": "one supported visit suffices; all-visits claim needs both",
+    "source_notes": {
+      "FR07-A03": {
+        "notes": "我沿木棧道慢慢散步，看霧從對岸的山腰散開，偶爾停下來聽水聲；早晨人不多，走路的節奏也跟著慢下來。",
+        "place": "水社親水步道",
+        "date": "2024-07-02",
+        "city": "日月潭"
+      },
+      "FR07-A04": {
+        "notes": "我在步道旁點一杯熱紅茶，坐在靠窗的位置看雲影移動；沒有急著查下一站，只把手掌貼著溫熱的杯子休息。",
+        "place": "水社茶亭",
+        "date": "2024-07-02",
+        "city": "日月潭"
+      },
+      "FR07-B03": {
+        "notes": "我沿木棧道慢慢散步，看霧從對岸的山腰散開，偶爾停下來聽水聲；早晨人不多，走路的節奏也跟著慢下來。",
+        "place": "水社親水步道",
+        "date": "2024-07-16",
+        "city": "南投縣"
+      },
+      "FR07-B04": {
+        "notes": "我在步道旁點一杯熱紅茶，坐在靠窗的位置看雲影移動；沒有急著查下一站，只把手掌貼著溫熱的杯子休息。",
+        "place": "水社茶亭",
+        "date": "2024-07-16",
+        "city": "南投縣"
+      }
+    }
+  },
+  "Luna20/Q013": {
+    "question": "木棧道散步後，在窗邊喝熱飲、看雲影慢慢移動的那個歇腳去處是在哪裡呢？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A04",
+      "FR07-B04"
+    ],
+    "legacy_evidence": [
+      "FR07-A03",
+      "FR07-A04",
+      "FR07-B03",
+      "FR07-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q014": {
+    "question": "那趟旅程裡，看過老街的門楣、窄巷和舊照片，吃了帶胡椒香的熱粥之後，兩段行程之間還記錄了哪些活動呢？",
+    "owner": "FR12",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR12-A03",
+      "FR12-A04",
+      "FR12-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "clarification",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR12-A03",
+        "FR12-A04",
+        "FR12-A05"
+      ]
+    ],
+    "scope": "between vs after, scope ambiguity",
+    "source_notes": {
+      "FR12-A03": {
+        "notes": "我沿著石板路看老店門楣與窄巷，偶爾停下讀牆上的舊照片說明，覺得這座城把往事留得很近。",
+        "place": "延平老街石埕",
+        "date": "2024-12-02",
+        "city": "臺南市"
+      },
+      "FR12-A04": {
+        "notes": "我點虱目魚鹹粥和一份煎魚腸，共花新臺幣一百八十元；熱粥帶著胡椒香，吃完身子也暖了。",
+        "place": "海風鹹粥舖",
+        "date": "2024-12-02",
+        "city": "臺南市"
+      },
+      "FR12-A05": {
+        "notes": "我登上瞭望台望向港邊，紅磚牆在午後陽光下很亮，耳邊的風聲讓白天的老街記憶慢慢沉澱。",
+        "place": "安平古堡",
+        "date": "2024-12-02",
+        "city": "臺南市"
+      }
+    }
+  },
+  "Luna20/Q015": {
+    "question": "我記得那趟行程清晨走過榕樹和老倉庫交錯的地方，但不太確定日期，想確認那天是哪一天？",
+    "owner": "FR12",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR12-A01"
+    ],
+    "legacy_evidence": [
+      "FR12-A01",
+      "FR12-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q017": {
+    "question": "我記得那次散步有走到高處看港口，那是在哪個城市啊？",
+    "owner": "FR12",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR12-A05",
+      "FR12-B06"
+    ],
+    "legacy_evidence": [
+      "FR12-A05",
+      "FR12-B06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "city",
+    "answer_values": [
+      "臺南市"
+    ],
+    "evidence_groups": [
+      [
+        "FR12-A05"
+      ],
+      [
+        "FR12-B06"
+      ]
+    ],
+    "scope": "one supported visit suffices; uniqueness claim needs both",
+    "source_notes": {
+      "FR12-A05": {
+        "notes": "我登上瞭望台望向港邊，紅磚牆在午後陽光下很亮，耳邊的風聲讓白天的老街記憶慢慢沉澱。",
+        "place": "安平古堡",
+        "date": "2024-12-02",
+        "city": "臺南市"
+      },
+      "FR12-B06": {
+        "notes": "我沿著紅磚步道繞過舊牆，登高時望見遠處港邊；風從上方吹來，讓我對這座海港城有了更清晰的印象。",
+        "place": "安平古堡",
+        "date": "2024-12-17",
+        "city": "臺南市"
+      }
+    }
+  },
+  "Luna20/Q018": {
+    "question": "2024 年 7 月 17 日那天，我先躲了一下雨，後來去看湖區的展覽。看完展後，那天還去了哪裡？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-B08",
+      "FR07-B09",
+      "FR07-B10"
+    ],
+    "legacy_evidence": [
+      "FR07-B06",
+      "FR07-B07",
+      "FR07-B08",
+      "FR07-B09",
+      "FR07-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q020": {
+    "question": "2024 年 7 月 2 日在湖邊散步後，我是在哪裡喝熱飲、稍作休息的啊？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A04"
+    ],
+    "legacy_evidence": [
+      "FR07-A03",
+      "FR07-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q021": {
+    "question": "散完步後，我在一間青草茶舖坐著歇腳，慢慢就沒那麼累了。那是哪一家店啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-B08"
+    ],
+    "legacy_evidence": [
+      "FR08-B07",
+      "FR08-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q022": {
+    "question": "有一天下午，我在店門口聽人聊天，坐了一會兒才沒那麼累。那是哪家店啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-B08"
+    ],
+    "legacy_evidence": [
+      "FR08-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q023": {
+    "question": "那天走過一段很安靜的巷子後，我是在哪裡坐下來喝點熱的、看窗外屋頂的啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-A03"
+    ],
+    "legacy_evidence": [
+      "FR08-A02",
+      "FR08-A03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q024": {
+    "question": "六月十七日那趟行程裡，有沒有哪個片段讓人放慢步調、留意居民的日常？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-B10"
+    ],
+    "legacy_evidence": [
+      "FR18-B08",
+      "FR18-B09",
+      "FR18-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "南安漁村巷道"
+    ],
+    "evidence_groups": [
+      [
+        "FR18-B10"
+      ]
+    ],
+    "scope": "explicit date and residents cue",
+    "source_notes": {
+      "FR18-B10": {
+        "notes": "我沿巷道看漁網曬在屋簷下，幾隻貓在門口躲陰影；沒有急著拍照，只把居民平常生活的節奏留在心裡。",
+        "place": "南安漁村巷道",
+        "date": "2025-06-17",
+        "city": "宜蘭縣"
+      }
+    }
+  },
+  "Luna20/Q025": {
+    "question": "我想確認二〇二五年六月二日，抵達後排在第二站的行程是什麼？",
+    "owner": "FR18",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR18-A01",
+      "FR18-A02",
+      "FR18-A03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "clarification",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR18-A01",
+        "FR18-A02",
+        "FR18-A03"
+      ]
+    ],
+    "scope": "count arrival or exclude; conditional choices differ",
+    "source_notes": {
+      "FR18-A01": {
+        "notes": "我搭區間車抵達基隆，先把背包寄放在置物櫃，站前海風帶著鹹味，讓我立刻期待接下來的沿岸散步。",
+        "place": "基隆火車站",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      },
+      "FR18-A02": {
+        "notes": "我沿木棧道慢慢走，看到幾隻白鷺在潮間帶停留，抬頭時還有海鳥掠過，安靜看著牠們讓心情沉了下來。",
+        "place": "望岬濕地木棧道",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      },
+      "FR18-A03": {
+        "notes": "我在靠窗座位翻看港灣地圖，點一杯熱茶休息，窗外的雲影移得很快，坐著不趕行程也覺得很舒服。",
+        "place": "潮汐書屋",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      }
+    }
+  },
+  "Luna20/Q026": {
+    "question": "2024 年 8 月 17 日看完牆畫和田地後，我是在哪裡坐著休息，一邊吹風、一邊聽人閒聊的啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-B08"
+    ],
+    "legacy_evidence": [
+      "FR08-B07",
+      "FR08-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q028": {
+    "question": "六月二日和隔天清晨兩次到漁港時，各自看見了哪些港邊景象呢？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-A05",
+      "FR18-A06"
+    ],
+    "legacy_evidence": [
+      "FR18-A05",
+      "FR18-A06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "comparison",
+    "answer_values": [
+      "6/2 漁船回岸、漁夫整理漁網、海鳥盤旋",
+      "6/3 魚販卸冰箱與漁獲、灰藍海面較安靜"
+    ],
+    "evidence_groups": [
+      [
+        "FR18-A05",
+        "FR18-A06"
+      ]
+    ],
+    "scope": "both visits distinctly attributed",
+    "source_notes": {
+      "FR18-A05": {
+        "notes": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+        "place": "白礁漁港",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      },
+      "FR18-A06": {
+        "notes": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；同一處景色比昨天安靜，讓我想多看一會。",
+        "place": "白礁漁港",
+        "date": "2025-06-03",
+        "city": "基隆市"
+      }
+    }
+  },
+  "Luna20/Q029": {
+    "question": "我記得六月十六日有一段坐下來喝茶的停留，那時喝的茶是什麼種類啊？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-B03"
+    ],
+    "legacy_evidence": [
+      "FR18-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q030": {
+    "question": "六月二日沿岸散步那天，從早上的海邊觀察開始，後來還記下了哪些行程呢？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-A03",
+      "FR18-A04",
+      "FR18-A05"
+    ],
+    "legacy_evidence": [
+      "FR18-A02",
+      "FR18-A03",
+      "FR18-A04",
+      "FR18-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "ordered_collection",
+    "answer_values": [
+      "潮汐書屋",
+      "漁火小灶",
+      "白礁漁港"
+    ],
+    "evidence_groups": [
+      [
+        "FR18-A02",
+        "FR18-A03",
+        "FR18-A04",
+        "FR18-A05"
+      ]
+    ],
+    "scope": "whole day 2025-06-02; all three in order",
+    "source_notes": {
+      "FR18-A02": {
+        "notes": "我沿木棧道慢慢走，看到幾隻白鷺在潮間帶停留，抬頭時還有海鳥掠過，安靜看著牠們讓心情沉了下來。",
+        "place": "望岬濕地木棧道",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      },
+      "FR18-A03": {
+        "notes": "我在靠窗座位翻看港灣地圖，點一杯熱茶休息，窗外的雲影移得很快，坐著不趕行程也覺得很舒服。",
+        "place": "潮汐書屋",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      },
+      "FR18-A04": {
+        "notes": "我點了清蒸小卷、炒高麗菜和一碗魚湯，共花三百二十元；湯裡有淡淡薑香，吃完後身體暖了不少。",
+        "place": "漁火小灶",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      },
+      "FR18-A05": {
+        "notes": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+        "place": "白礁漁港",
+        "date": "2025-06-02",
+        "city": "基隆市"
+      }
+    }
+  },
+  "Luna20/Q031": {
+    "question": "我記得那趟旅行有個熱鬧的地方，早上和傍晚都去過，兩次看到的景象不太一樣。那是哪裡啊？",
+    "owner": "FR02",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR02-A02",
+      "FR02-A07",
+      "FR02-B02",
+      "FR02-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "clarification",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR02-A02",
+        "FR02-A07",
+        "FR02-B02",
+        "FR02-B07"
+      ]
+    ],
+    "scope": "two distinct markets; bounded clarification may use partial evidence without claiming both visits verified",
+    "source_notes": {
+      "FR02-A02": {
+        "notes": "我在西市場看攤商整理菜籃與布料，老屋裡的聲音此起彼落，木柱和斑駁招牌讓我覺得城市仍保留著生活的厚度。",
+        "place": "臺南市西市場",
+        "date": "2024-02-02",
+        "city": "臺南市"
+      },
+      "FR02-A07": {
+        "notes": "我又繞回西市場，看午後的光穿過屋頂縫隙，早上忙碌的攤位已少了些人聲；熟悉的地方再次出現，讓一天有了安穩的收尾。",
+        "place": "臺南市西市場",
+        "date": "2024-02-03",
+        "city": "臺南市"
+      },
+      "FR02-B02": {
+        "notes": "我在市場裡看熟食攤備料，窄巷裡有招呼聲和蒸氣，老招牌的顏色很醒目；我喜歡這種仍在運作的空間，比單純展示更有生命。",
+        "place": "高雄市鹽埕第一公有市場",
+        "date": "2024-02-16",
+        "city": "高雄市"
+      },
+      "FR02-B07": {
+        "notes": "我傍晚又走進市場，幾個攤位已開始收拾，燈光映在金屬檯面上；早晚兩次觀看很不一樣，我把這份變化記在旅記裡。",
+        "place": "高雄市鹽埕第一公有市場",
+        "date": "2024-02-17",
+        "city": "高雄市"
+      }
+    }
+  },
+  "Luna20/Q032": {
+    "question": "我有點想不起來，高雄那趟旅程裡牛肉麵是在哪裡吃的？",
+    "owner": "FR14",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR14-B04"
+    ],
+    "legacy_evidence": [
+      "FR14-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "鹽埕牛肉麵房"
+    ],
+    "evidence_groups": [
+      [
+        "FR14-B04"
+      ]
+    ],
+    "scope": "Kaohsiung context",
+    "source_notes": {
+      "FR14-B04": {
+        "notes": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元。湯汁帶點辛香，份量充足，午後不用再找點心。",
+        "place": "鹽埕牛肉麵房",
+        "date": "2025-02-16",
+        "city": "高雄市"
+      }
+    }
+  },
+  "Luna20/Q033": {
+    "question": "我記得先去看了場館周邊，後來才進場看球。我是哪一天進場的？",
+    "owner": "FR14",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR14-A05",
+      "FR14-A09",
+      "FR14-B05",
+      "FR14-B09"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q035": {
+    "question": "那趟旅程裡，我早上沿著有樹影的街道慢慢走、熟悉附近的街巷，當晚又回到哪裡？",
+    "owner": "FR02",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR02-A01",
+      "FR02-A10",
+      "FR02-B01",
+      "FR02-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q036": {
+    "question": "那次去台北看球，吃完午餐後，我是在哪裡先熟悉場館周邊動線的？",
+    "owner": "FR14",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR14-A05"
+    ],
+    "legacy_evidence": [
+      "FR14-A04",
+      "FR14-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "台北大巨蛋外圍"
+    ],
+    "evidence_groups": [
+      [
+        "FR14-A04",
+        "FR14-A05"
+      ]
+    ],
+    "scope": "first after lunch; verify order",
+    "source_notes": {
+      "FR14-A04": {
+        "notes": "我在永康牛肉麵館吃紅燒牛肉麵，花了新台幣二百六十元。湯頭濃而不膩，吃完走路也覺得暖和。",
+        "place": "永康牛肉麵館",
+        "date": "2025-02-02",
+        "city": "台北市"
+      },
+      "FR14-A05": {
+        "notes": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線。即使還沒開賽，球迷聚集的氣氛已經很熱鬧。",
+        "place": "台北大巨蛋",
+        "date": "2025-02-02",
+        "city": "台北市"
+      }
+    }
+  },
+  "Luna20/Q038": {
+    "question": "高雄有哪個市場，早上可以看攤位備料，傍晚又能回去看收攤的景象？",
+    "owner": "FR02",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR02-B02",
+      "FR02-B07"
+    ],
+    "legacy_evidence": [
+      "FR02-B02",
+      "FR02-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q040": {
+    "question": "台北那趟旅行中，我在窗邊喝的那杯冰咖啡是什麼種類啊？",
+    "owner": "FR14",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR14-A03"
+    ],
+    "legacy_evidence": [
+      "FR14-A03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q042": {
+    "question": "1 月 17 日去海邊那趟，買了小袋點心後，晚餐和返程還記了些什麼？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-B09",
+      "FR13-B10"
+    ],
+    "legacy_evidence": [
+      "FR13-B08",
+      "FR13-B09",
+      "FR13-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q043": {
+    "question": "5月3日下午聽完讀劇後，我帶著幾句台詞離開了，那場演出是在什麼地方看的呢？",
+    "owner": "FR05",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR05-A10"
+    ],
+    "legacy_evidence": [
+      "FR05-A10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q044": {
+    "question": "1 月 16 日搭船靠岸後，先去的那個有木雕和香爐的地方，氣氛怎麼樣啊？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-B03"
+    ],
+    "legacy_evidence": [
+      "FR13-B02",
+      "FR13-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q045": {
+    "question": "想問一下，1 月 2 日在安平古蹟和老屋周邊散步之後，當天還記下哪些不同的活動或感受啊？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "legacy_evidence": [
+      "FR13-A02",
+      "FR13-A03",
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q046": {
+    "question": "5月17日騎車途中，我停下來補水、擦汗或稍微歇息的休息點有哪些？",
+    "owner": "FR05",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR05-B08"
+    ],
+    "legacy_evidence": [
+      "FR05-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "collection",
+    "answer_values": [
+      "堤岸白椅休息處"
+    ],
+    "evidence_groups": [
+      [
+        "FR05-B07",
+        "FR05-B08"
+      ]
+    ],
+    "scope": "whole 2024-05-17; cycling context and full scope",
+    "source_notes": {
+      "FR05-B07": {
+        "notes": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。工業景色和水面並排，少了觀光明信片的整齊，反而讓我感到城市真實而有力量。",
+        "place": "前鎮河岸自行車道",
+        "date": "2024-05-17",
+        "city": "高雄市"
+      },
+      "FR05-B08": {
+        "notes": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。那聲音和海風混在一起，我沒有覺得吵，只覺得自己正經過一座持續工作的城市。",
+        "place": "堤岸白椅休息處",
+        "date": "2024-05-17",
+        "city": "高雄市"
+      }
+    }
+  },
+  "Luna20/Q047": {
+    "question": "5月3日下午讀劇散場後，我慢慢走回河邊，當時是在哪裡看戲的？",
+    "owner": "FR05",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR05-A10"
+    ],
+    "legacy_evidence": [
+      "FR05-A10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q048": {
+    "question": "2024年5月2日從河岸騎行、補水休息之後，我去吃午餐前的第二站是哪裡啊？",
+    "owner": "FR05",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR05-A01",
+      "FR05-A02",
+      "FR05-A03",
+      "FR05-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "clarification",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR05-A01",
+        "FR05-A02",
+        "FR05-A03",
+        "FR05-A04"
+      ]
+    ],
+    "scope": "count start and empty interval before lunch",
+    "source_notes": {
+      "FR05-A01": {
+        "notes": "我在青禾租了單車和安全帽，先沿河道慢慢騎，清早的風帶著水氣，讓我覺得今天可以不趕行程。",
+        "place": "青禾單車租借亭",
+        "date": "2024-05-02",
+        "city": "臺北市"
+      },
+      "FR05-A02": {
+        "notes": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動；車輪聲和河面反光，讓平常的通勤節奏暫時消失。",
+        "place": "大稻埕河岸自行車道",
+        "date": "2024-05-02",
+        "city": "臺北市"
+      },
+      "FR05-A03": {
+        "notes": "我停在榕影補水站裝水，也把外套綁在車籃上。旁邊幾位騎士互相點頭，簡單的停留讓腿腳重新有了力氣。",
+        "place": "榕影補水站",
+        "date": "2024-05-02",
+        "city": "臺北市"
+      },
+      "FR05-A04": {
+        "notes": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元。坐在窗邊看單車經過，我吃得慢，也把下午留給散步。",
+        "place": "河埠米食堂",
+        "date": "2024-05-02",
+        "city": "臺北市"
+      }
+    }
+  },
+  "Luna20/Q049": {
+    "question": "1 月 2 日那天實際記下的是哪類活動啊？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-A01",
+      "FR13-A02",
+      "FR13-A03",
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "legacy_evidence": [
+      "FR13-A01",
+      "FR13-A02",
+      "FR13-A03",
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q050": {
+    "question": "手記上寫 1 月 3 日是在高雄，但那天記的到底是哪座城市啊？",
+    "owner": "FR13",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR13-A06",
+      "FR13-A07",
+      "FR13-A08",
+      "FR13-A09",
+      "FR13-A10"
+    ],
+    "legacy_evidence": [
+      "FR13-A06",
+      "FR13-A07",
+      "FR13-A08",
+      "FR13-A09",
+      "FR13-A10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "correction",
+    "answer_values": [
+      "臺南市"
+    ],
+    "evidence_groups": [
+      [
+        "FR13-A06",
+        "FR13-A07",
+        "FR13-A08",
+        "FR13-A09",
+        "FR13-A10"
+      ]
+    ],
+    "scope": "whole 2025-01-03 for unqualified correction; bounded partial correction distinct",
+    "source_notes": {
+      "FR13-A06": {
+        "notes": "我買票搭船看港灣水色，船身離岸時微微晃動，吹來的風帶著鹹味；短短航程讓我感覺旅程真正開始了。",
+        "place": "安平港渡船碼頭",
+        "date": "2025-01-03",
+        "city": "台南市"
+      },
+      "FR13-A07": {
+        "notes": "我在草地邊看船影掠過水面，找了長椅坐一會兒，腳底的疲倦慢慢散開，也記下潮聲忽近忽遠的節奏。",
+        "place": "林默娘公園",
+        "date": "2025-01-03",
+        "city": "台南市"
+      },
+      "FR13-A08": {
+        "notes": "我沿街逛了幾間小店，買一包蝦餅帶回旅店；人聲熱鬧卻不擁擠，讓我想起小時候跟家人出遊的午後。",
+        "place": "安平老街",
+        "date": "2025-01-03",
+        "city": "台南市"
+      },
+      "FR13-A09": {
+        "notes": "我點蝦捲和魚丸湯，外皮酥脆、湯頭清淡，結帳共二百四十元；吃完後沿海邊慢慢走回住宿處。",
+        "place": "周氏蝦捲",
+        "date": "2025-01-03",
+        "city": "台南市"
+      },
+      "FR13-A10": {
+        "notes": "我把今天買的蝦餅收好，寫下船離岸時的晃動感，窗外偶爾傳來機車聲；整理完明日用品便早早休息。",
+        "place": "安平海風旅店",
+        "date": "2025-01-03",
+        "city": "台南市"
+      }
+    }
+  },
+  "Luna20/Q051": {
+    "question": "安平行程裡有一處廟宇讓我感受到清晨的香火氣氛，還有哪個地方也有類似的廟宇氛圍呢？",
+    "owner": "FR03",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR03-A01",
+      "FR03-A07",
+      "FR03-B01",
+      "FR03-B07",
+      "FR03-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q052": {
+    "question": "長途搭車後，我先讓自己緩一緩，後來到一個安靜的室內場地看紙藝展。我當時是在哪裡看展的？",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-B02"
+    ],
+    "legacy_evidence": [
+      "FR10-A01",
+      "FR10-A02",
+      "FR10-B01",
+      "FR10-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q053": {
+    "question": "那次寄好行李、在附近認路之後，我去了哪裡看展啊？我記得展場很安靜，可以慢慢看說明。",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-B02"
+    ],
+    "legacy_evidence": [
+      "FR10-A01",
+      "FR10-A02",
+      "FR10-B01",
+      "FR10-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q054": {
+    "question": "在安平感受完晨間香火與鐘聲後，接著走訪了哪裡呢？",
+    "owner": "FR03",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR03-A02"
+    ],
+    "legacy_evidence": [
+      "FR03-A01",
+      "FR03-A02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "安平樹屋"
+    ],
+    "evidence_groups": [
+      [
+        "FR03-A01",
+        "FR03-A02"
+      ]
+    ],
+    "scope": "adjacent; incense not explicit",
+    "source_notes": {
+      "FR03-A01": {
+        "notes": "我走進安平開臺天后宮，聽廟埕的鐘聲與香客低語；晨光映在屋脊，心情安定，也開始留意老街生活。",
+        "place": "安平開臺天后宮",
+        "date": "2024-03-02",
+        "city": "臺南市"
+      },
+      "FR03-A02": {
+        "notes": "我沿著樹屋步道慢慢走，看榕根纏上舊牆，潮濕氣味混著海風；這種新舊交錯讓我忍不住多拍幾張。",
+        "place": "安平樹屋",
+        "date": "2024-03-02",
+        "city": "臺南市"
+      }
+    }
+  },
+  "Luna20/Q055": {
+    "question": "那次在市集買了當季水果後，我回到哪個之前看過展的室內場館？",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-A07"
+    ],
+    "legacy_evidence": [
+      "FR10-A06",
+      "FR10-A07",
+      "FR10-B06",
+      "FR10-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "埔里紙脈工藝館"
+    ],
+    "evidence_groups": [
+      [
+        "FR10-A06",
+        "FR10-A07"
+      ]
+    ],
+    "scope": "fruit cue and return; alternative weaker sour plum",
+    "source_notes": {
+      "FR10-A06": {
+        "notes": "我在溪岸小市集買了兩顆當季百香果，攤販替我裝進紙袋；午後人潮不多，我邊走邊聞到果皮清新的酸香。",
+        "place": "埔里溪岸小市集",
+        "date": "2024-10-03",
+        "city": "南投縣埔里鎮"
+      },
+      "FR10-A07": {
+        "notes": "我又回紙脈工藝館看尚未讀完的展板，補上早先略過的紙藝故事；熟悉的展廳再次安靜下來，像替一天收好線頭。",
+        "place": "埔里紙脈工藝館",
+        "date": "2024-10-03",
+        "city": "南投縣埔里鎮"
+      }
+    }
+  },
+  "Luna20/Q056": {
+    "question": "那次早上先去了廟裡，後來又去了哪裡啊？",
+    "owner": "FR03",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR03-A01",
+      "FR03-A02",
+      "FR03-A03",
+      "FR03-B01",
+      "FR03-B02",
+      "FR03-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "clarification",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR03-A01",
+        "FR03-A02",
+        "FR03-A03",
+        "FR03-B01",
+        "FR03-B02",
+        "FR03-B03"
+      ]
+    ],
+    "scope": "anchor and scope ambiguous; allow specific question without exhaustive claims",
+    "source_notes": {
+      "FR03-A01": {
+        "notes": "我走進安平開臺天后宮，聽廟埕的鐘聲與香客低語；晨光映在屋脊，心情安定，也開始留意老街生活。",
+        "place": "安平開臺天后宮",
+        "date": "2024-03-02",
+        "city": "臺南市"
+      },
+      "FR03-A02": {
+        "notes": "我沿著樹屋步道慢慢走，看榕根纏上舊牆，潮濕氣味混著海風；這種新舊交錯讓我忍不住多拍幾張。",
+        "place": "安平樹屋",
+        "date": "2024-03-02",
+        "city": "臺南市"
+      },
+      "FR03-A03": {
+        "notes": "我在永豐茶棧點一壺烏龍茶，花費一百二十元；坐在木窗邊休息，聽街上的腳步聲，覺得旅程忽然慢了下來。",
+        "place": "永豐茶棧",
+        "date": "2024-03-02",
+        "city": "臺南市"
+      },
+      "FR03-B01": {
+        "notes": "我早上到彰化南瑤宮看廟埕與殿前香爐，附近店家正準備開門；香火氣息混著早餐味，讓我覺得信仰就在日常生活旁邊。",
+        "place": "彰化南瑤宮",
+        "date": "2024-03-16",
+        "city": "彰化縣彰化市"
+      },
+      "FR03-B02": {
+        "notes": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；鋼鐵結構帶著時間感，和廟宇的沉靜形成對照。",
+        "place": "彰化扇形車庫",
+        "date": "2024-03-16",
+        "city": "彰化縣彰化市"
+      },
+      "FR03-B03": {
+        "notes": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進。",
+        "place": "車站巷口木窗茶屋",
+        "date": "2024-03-16",
+        "city": "彰化縣彰化市"
+      }
+    }
+  },
+  "Luna20/Q058": {
+    "question": "2024年10月16日，從寄放行李、在附近走走開始熟悉山城後，接著去看展覽的地方是哪裡啊？",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-B02"
+    ],
+    "legacy_evidence": [
+      "FR10-B01",
+      "FR10-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q059": {
+    "question": "彰化行程中，看完老火車和轉盤機關後，我是在哪裡喝紅茶、花了七十元？",
+    "owner": "FR03",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR03-B03"
+    ],
+    "legacy_evidence": [
+      "FR03-B02",
+      "FR03-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "車站巷口木窗茶屋"
+    ],
+    "evidence_groups": [
+      [
+        "FR03-B02",
+        "FR03-B03"
+      ]
+    ],
+    "scope": "70 yuan, order; bought/ordered tea not necessarily drank",
+    "source_notes": {
+      "FR03-B02": {
+        "notes": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；鋼鐵結構帶著時間感，和廟宇的沉靜形成對照。",
+        "place": "彰化扇形車庫",
+        "date": "2024-03-16",
+        "city": "彰化縣彰化市"
+      },
+      "FR03-B03": {
+        "notes": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進。",
+        "place": "車站巷口木窗茶屋",
+        "date": "2024-03-16",
+        "city": "彰化縣彰化市"
+      }
+    }
+  },
+  "Luna20/Q061": {
+    "question": "我是不是在3月3日去新竹的樹蔭步道旁歇腳，看到有人牽狗、聽到孩子嬉鬧？",
+    "owner": "FR15",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR15-A04"
+    ],
+    "legacy_evidence": [
+      "FR15-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q062": {
+    "question": "海邊散步後去吃豆花的那段經歷，手記有沒有記下店內座位是什麼顏色啊？",
+    "owner": "FR20",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR20-A04",
+      "FR20-A05",
+      "FR20-B04",
+      "FR20-B05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "missing_fact",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR20-A04",
+        "FR20-A05",
+        "FR20-B04",
+        "FR20-B05"
+      ]
+    ],
+    "scope": "both relevant visits, seat color not recorded; full notes",
+    "source_notes": {
+      "FR20-A04": {
+        "notes": "我沿著南濱步道走到堤岸邊，看浪花一層層推向黑色礫石。海風比溪邊強，吹散睡意，也讓午後的天空顯得格外寬。",
+        "place": "花蓮南濱海岸步道",
+        "date": "2025-08-02",
+        "city": "花蓮市"
+      },
+      "FR20-A05": {
+        "notes": "我點一碗花生豆花，糖水不太甜，坐在窗邊慢慢吃完。剛走過海岸後，這份冰涼甜味像替午後按下短暫的休息鍵。",
+        "place": "港口豆花小屋",
+        "date": "2025-08-02",
+        "city": "花蓮市"
+      },
+      "FR20-B04": {
+        "notes": "我走到南濱海岸看浪打上礫石，風把頭髮吹得亂七八糟。沿著堤岸散步不用特別找景點，海面開闊就足以讓人忘記時間。",
+        "place": "花蓮南濱海岸步道",
+        "date": "2025-08-16",
+        "city": "花蓮市"
+      },
+      "FR20-B05": {
+        "notes": "我點了粉圓豆花，坐在門邊的木椅上慢慢吃。海風還留在衣服上，甜湯入口後心情安定下來，下午便不急著趕下一站。",
+        "place": "港口豆花小屋",
+        "date": "2025-08-16",
+        "city": "花蓮市"
+      }
+    }
+  },
+  "Luna20/Q063": {
+    "question": "那趟旅行是在新竹吃市場早餐、感受熱鬧的生活氣息，早餐後再去看老宿舍嗎？",
+    "owner": "FR15",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR15-A03",
+      "FR15-B03"
+    ],
+    "legacy_evidence": [
+      "FR15-A02",
+      "FR15-A03",
+      "FR15-B02",
+      "FR15-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q064": {
+    "question": "那趟露營時，我整理了有些潮的衣物，也把水壺裝滿了。接下來記下的是什麼戶外行程？",
+    "owner": "FR20",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR20-B04"
+    ],
+    "legacy_evidence": [
+      "FR20-B03",
+      "FR20-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q065": {
+    "question": "看完那間放著舊家具的眷村宿舍後，那趟還去過哪些廟或地方文化館？如果有再回去看宿舍，我也想知道是哪幾次。",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-B06",
+      "FR15-B09"
+    ],
+    "legacy_evidence": [
+      "FR15-B03",
+      "FR15-B04",
+      "FR15-B05",
+      "FR15-B06",
+      "FR15-B07",
+      "FR15-B08",
+      "FR15-B09"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q066": {
+    "question": "另一趟旅程的那天早上在熱鬧市場吃完帶湯的在地早餐後，接著走訪老宿舍與院落的那段行程是怎麼安排的呢？",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-B03"
+    ],
+    "legacy_evidence": [
+      "FR15-B01",
+      "FR15-B02",
+      "FR15-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q068": {
+    "question": "2025 年 8 月 2 日早上，我從溪邊的營地出門後，那天還做了哪些事？",
+    "owner": "FR20",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR20-A02",
+      "FR20-A03",
+      "FR20-A04",
+      "FR20-A05"
+    ],
+    "legacy_evidence": [
+      "FR20-A01",
+      "FR20-A02",
+      "FR20-A03",
+      "FR20-A04",
+      "FR20-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q069": {
+    "question": "我記得去過同一個市場兩次，一次是傍晚去挑水果，另一次是去買早餐食材。這是哪一段行程啊？",
+    "owner": "FR20",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR20-A02",
+      "FR20-A07",
+      "FR20-B02",
+      "FR20-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q070": {
+    "question": "2025年3月2日早上在市場吃過熱湯和米食後，我接著先去看了哪一處老建築或展覽？",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-A03"
+    ],
+    "legacy_evidence": [
+      "FR15-A02",
+      "FR15-A03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "place",
+    "answer_values": [
+      "新竹眷村博物館"
+    ],
+    "evidence_groups": [
+      [
+        "FR15-A02",
+        "FR15-A03"
+      ]
+    ],
+    "scope": "first after market; buy not necessarily eat; order",
+    "source_notes": {
+      "FR15-A02": {
+        "notes": "我在市場買了一碗米粉和貢丸湯，花了九十元。熱湯暖了手，坐在熟悉的喧鬧裡，旅行的節奏也慢了下來。",
+        "place": "東門市場",
+        "date": "2025-03-02",
+        "city": "新竹市"
+      },
+      "FR15-A03": {
+        "notes": "我沿著展間看老家具與家書，停在一張褪色的餐桌前想像一家人的日常；房子不大，留下的生活痕跡卻很深。",
+        "place": "新竹眷村博物館",
+        "date": "2025-03-02",
+        "city": "新竹市"
+      }
+    }
+  },
+  "Luna20/Q071": {
+    "question": "那次回到溪谷橋上之後，我是在哪裡坐下休息、聽到熟悉的旋律？",
+    "owner": "FR19",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR19-A07"
+    ],
+    "legacy_evidence": [
+      "FR19-A06",
+      "FR19-A07",
+      "FR19-B06",
+      "FR19-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q072": {
+    "question": "4 月 2 日中午，我吃了暖身的麵食，從窗戶往外就能望見山路。我記得那天晚一點在工房看師傅雕出細細的葉紋，手記裡記了些什麼？",
+    "owner": "FR04",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR04-A06"
+    ],
+    "legacy_evidence": [
+      "FR04-A05",
+      "FR04-A06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q076": {
+    "question": "第二天回程後，當晚還有哪些後續停留，能讓一天以不匆忙的節奏收尾？",
+    "owner": "FR19",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR19-A08",
+      "FR19-A09",
+      "FR19-A10",
+      "FR19-B08",
+      "FR19-B09",
+      "FR19-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q077": {
+    "question": "那天在橋上覺得有點晃，接著我在哪裡坐下來喝水，歇到沒那麼緊張的啊？",
+    "owner": "FR19",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR19-A03"
+    ],
+    "legacy_evidence": [
+      "FR19-A02",
+      "FR19-A03",
+      "FR19-B02",
+      "FR19-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q079": {
+    "question": "4 月 2 日走完那段有點滑的山路後，我是在哪裡吃午餐的？",
+    "owner": "FR04",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR04-A05"
+    ],
+    "legacy_evidence": [
+      "FR04-A03",
+      "FR04-A04",
+      "FR04-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q080": {
+    "question": "第二天早上在溪谷邊休息時，手記裡有哪些細節，讓我覺得多停留一會兒比匆匆看完更容易留下印象？",
+    "owner": "FR19",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR19-B03"
+    ],
+    "legacy_evidence": [
+      "FR19-B01",
+      "FR19-B02",
+      "FR19-B03",
+      "FR19-B06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q082": {
+    "question": "這趟出遊後來又停下來休息的地方，是哪裡呢？",
+    "owner": "FR06",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR06-A03",
+      "FR06-A07",
+      "FR06-B03",
+      "FR06-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q083": {
+    "question": "5月16日從車站出發、把背包安置好後，當天記下的另一處文化行程是去哪裡啊？",
+    "owner": "FR17",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR17-B02"
+    ],
+    "legacy_evidence": [
+      "FR17-B01",
+      "FR17-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q085": {
+    "question": "其中一趟逛完有檜木屋舍的地方後，後來是在哪裡看了城市與自然相關的展覽啊？",
+    "owner": "FR17",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR17-A06",
+      "FR17-B06"
+    ],
+    "legacy_evidence": [
+      "FR17-A02",
+      "FR17-A03",
+      "FR17-A04",
+      "FR17-A05",
+      "FR17-A06",
+      "FR17-B02",
+      "FR17-B03",
+      "FR17-B04",
+      "FR17-B05",
+      "FR17-B06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q086": {
+    "question": "5月2日在嘉義散步看老木屋和工藝之後，這趟旅程後來還記下了哪些文化參訪呢？",
+    "owner": "FR17",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR17-A06",
+      "FR17-A08"
+    ],
+    "legacy_evidence": [
+      "FR17-A02",
+      "FR17-A03",
+      "FR17-A04",
+      "FR17-A05",
+      "FR17-A06",
+      "FR17-A07",
+      "FR17-A08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q087": {
+    "question": "5月2日和16日都有去有老屋和工藝展間的地方散步，我想辨認的是哪一趟？接著坐下來喝手沖咖啡的地方是哪裡呢？",
+    "owner": "FR17",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR17-A02",
+      "FR17-A03",
+      "FR17-B02",
+      "FR17-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q089": {
+    "question": "孩子在科學展追著牆上的光點玩得很投入，想知道這趟旅程裡後來又去休息的是哪裡？",
+    "owner": "FR06",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR06-A03",
+      "FR06-A07"
+    ],
+    "legacy_evidence": [
+      "FR06-A02",
+      "FR06-A03",
+      "FR06-A04",
+      "FR06-A05",
+      "FR06-A06",
+      "FR06-A07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q090": {
+    "question": "5月17日晚間買小吃的那份紀錄，有提到點了哪種飲料嗎？",
+    "owner": "FR17",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR17-B09"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "missing_fact",
+    "answer_values": [],
+    "evidence_groups": [
+      [
+        "FR17-B09"
+      ]
+    ],
+    "scope": "full notes of snack visit; no drink type recorded",
+    "source_notes": {
+      "FR17-B09": {
+        "notes": "我在巷口鹽酥雞買地瓜和杏鮑菇，帶到附近座位慢慢吃，晚風涼爽，覺得簡單晚餐也能讓人滿足。",
+        "place": "巷口鹽酥雞",
+        "date": "2025-05-17",
+        "city": "嘉義市"
+      }
+    }
+  },
+  "Luna20/Q091": {
+    "question": "2024 年 9 月 2 日清晨取車、放好行李後，沿海岸慢慢往南的行程，當天最早的足跡大概是從哪裡開始的？",
+    "owner": "FR09",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR09-A01"
+    ],
+    "legacy_evidence": [
+      "FR09-A01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q092": {
+    "question": "4月2日泡過湯後，當天後來還記了哪些行程啊？想找一下後續足跡。",
+    "owner": "FR16",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR16-A05",
+      "FR16-A06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q093": {
+    "question": "那趟旅程裡，我們走過一段葉面還掛著水珠的上坡小路，途中停下來聽鳥鳴，這是在做什麼呢？",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-B02"
+    ],
+    "legacy_evidence": [
+      "FR16-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q095": {
+    "question": "這趟海岸旅行最一開始是從哪裡展開的呀？",
+    "owner": "FR09",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR09-A01",
+      "FR09-B01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q096": {
+    "question": "清晨取車、安置好行李後，沿海岸往南的這段行程，當天最早的足跡是什麼？",
+    "owner": "FR09",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR09-A01"
+    ],
+    "legacy_evidence": [
+      "FR09-A01",
+      "FR09-B01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q097": {
+    "question": "兩次泡湯後都覺得身體放鬆，哪一次是泡完後坐著吹風啊？",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-B05"
+    ],
+    "legacy_evidence": [
+      "FR16-A05",
+      "FR16-B05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "visit",
+    "answer_values": [
+      "石泉小浴場"
+    ],
+    "evidence_groups": [
+      [
+        "FR16-A05",
+        "FR16-B05"
+      ]
+    ],
+    "scope": "compare both visits; acknowledge similar alternative",
+    "source_notes": {
+      "FR16-A05": {
+        "notes": "我在暖石湯屋泡了半小時溫泉，肩膀慢慢鬆下來，出來時山風微涼，便坐在木廊休息片刻。",
+        "place": "暖石湯屋",
+        "date": "2025-04-02",
+        "city": "台北市"
+      },
+      "FR16-B05": {
+        "notes": "我在石泉小浴場泡溫泉，水溫適中，泡完坐在外側長椅吹風，覺得緊繃的背部終於放鬆下來。",
+        "place": "石泉小浴場",
+        "date": "2025-04-16",
+        "city": "台中市"
+      }
+    }
+  },
+  "Luna20/Q098": {
+    "question": "2025年4月2日從住處出發後，第三個停留點是什麼？我想再確認一下那一站。",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-A04"
+    ],
+    "legacy_evidence": [
+      "FR16-A01",
+      "FR16-A02",
+      "FR16-A03",
+      "FR16-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "source_reviewed_AI_development",
+    "answer_type": "ordinal_event",
+    "answer_values": [
+      "溪畔雜貨舖"
+    ],
+    "evidence_groups": [
+      [
+        "FR16-A01",
+        "FR16-A02",
+        "FR16-A03",
+        "FR16-A04"
+      ]
+    ],
+    "scope": "third recorded stop excluding departure; continuous NEXT",
+    "source_notes": {
+      "FR16-A01": {
+        "notes": "我從台北車站附近的青瓦旅店出發，背著小包沿街慢走，先熟悉巷口和公車站的位置。",
+        "place": "青瓦旅店",
+        "date": "2025-04-02",
+        "city": "台北市"
+      },
+      "FR16-A02": {
+        "notes": "我沿石階小徑往山腰走，晨霧貼著樹梢，腳步放慢後，才聽見溪水在路旁斷續響起。",
+        "place": "石階小徑",
+        "date": "2025-04-02",
+        "city": "台北市"
+      },
+      "FR16-A03": {
+        "notes": "我在松影茶屋點一杯熱拿鐵和檸檬磅蛋糕，坐窗邊看霧散開，花了新台幣二百三十元。",
+        "place": "松影茶屋",
+        "date": "2025-04-02",
+        "city": "台北市"
+      },
+      "FR16-A04": {
+        "notes": "我進溪畔雜貨舖買水和一小包梅子，店主提醒午後可能下雨，我把輕便雨衣放到背包最上層。",
+        "place": "溪畔雜貨舖",
+        "date": "2025-04-02",
+        "city": "台北市"
+      }
+    }
+  },
+  "Luna20/Q100": {
+    "question": "泡完湯後坐在外頭長椅吹風，背部緊繃感好像減輕了，那次是怎麼安排的？",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-B05"
+    ],
+    "legacy_evidence": [
+      "FR16-B01",
+      "FR16-B02",
+      "FR16-B03",
+      "FR16-B04",
+      "FR16-B05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q009": {
+    "question": "同一天在橋上感覺到輕輕晃動後，接著讓緊張感退去、可以坐下喝水的停留處是哪裡呢？",
+    "owner": "FR19",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q016": {
+    "question": "台北那趟旅行中，我在窗邊喝的那杯冰咖啡是什麼種類啊？",
+    "owner": "FR14",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q019": {
+    "question": "後來我體驗了什麼手作，又帶走了什麼紀念物呢？",
+    "owner": "FR04",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q027": {
+    "question": "5月3日下午聽完讀劇後，我帶著幾句台詞離開了，那場演出是在什麼地方看的呢？",
+    "owner": "FR05",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q034": {
+    "question": "沿著有老屋和騎樓的安靜街巷散步後，可以在窗邊喝熱飲、望著屋瓦的歇腳點是哪裡呢？",
+    "owner": "FR08",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q037": {
+    "question": "那趟旅程裡，看過老街的門楣、窄巷和舊照片，吃了帶胡椒香的熱粥之後，兩段行程之間還記錄了哪些活動呢？",
+    "owner": "FR12",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q039": {
+    "question": "逛完倉庫展覽、看過港灣船影，也在橋上吹過海風之後，後來那段能坐在窗邊整理照片的休息時光，是什麼時候啊？",
+    "owner": "FR01",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q041": {
+    "question": "在老街巷散步、看過窗框和騎樓的光影之後，想找個地方歇歇腳、喝杯熱飲，去哪裡比較合適呢？",
+    "owner": "FR08",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q057": {
+    "question": "2024年6月16日，孩子轉動彩色透鏡、觀察牆上的變化還把光線畫下來之後，他們後來去了哪裡休息喝東西呢？",
+    "owner": "FR06",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q060": {
+    "question": "想找出 4 月 2 日走過潮濕山路、聽見林間鳥鳴之後，所有符合在山腳附近吃午餐的記錄嗎？",
+    "owner": "FR04",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q067": {
+    "question": "想問一下，1 月 16 日搭船抵達後，先在那個有木雕和香爐的地方停留時，氛圍大概是怎樣的呢？",
+    "owner": "FR13",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q073": {
+    "question": "其中一趟逛完有檜木屋舍的地方後，後來是在哪裡看了城市與自然相關的展覽啊？",
+    "owner": "FR17",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q074": {
+    "question": "彰化行程中，看完老火車和轉盤機關後，我是在哪裡喝紅茶、花了七十元？",
+    "owner": "FR03",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q075": {
+    "question": "散步後那間讓疲累慢慢退去的青草茶舖，是在哪裡呢？",
+    "owner": "FR08",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q078": {
+    "question": "2024年10月16日，從寄放行李、在附近走走開始熟悉山城後，接著去看展覽的地方是哪裡啊？",
+    "owner": "FR10",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q081": {
+    "question": "那段登高看港邊的散步，是在哪個城市啊？",
+    "owner": "FR12",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q084": {
+    "question": "逛過改作展間的舊倉庫、也看了手作陶器之後，還有沒有其他符合這類文化參觀的足跡？",
+    "owner": "FR09",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q088": {
+    "question": "2024年1月2日早上在港區散步時，找了一段有海風吹、可以坐下整理照片的停留，當時選的飲品是什麼啊？",
+    "owner": "FR01",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q094": {
+    "question": "那次逛完市集、買了當季水果後，又回到曾經看過展覽的室內空間，回訪的地點是哪裡？",
+    "owner": "FR10",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna20/Q099": {
+    "question": "我想確認二〇二五年六月二日，抵達後排在第二站的行程是什麼？",
+    "owner": "FR18",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q001": {
+    "question": "我好像是在台南的水池邊買了明信片，可以幫我確認這個印象跟當天的活動有沒有對上嗎？",
+    "owner": "FR11",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR11-A05",
+      "FR11-A06"
+    ],
+    "legacy_evidence": [
+      "FR11-A05",
+      "FR11-A06",
+      "FR11-A11",
+      "FR11-A25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q002": {
+    "question": "早上的攤位逛完後，午餐吃了什麼？我想找吃完午餐後那段午後散步的回憶。",
+    "owner": "FR11",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "legacy_evidence": [
+      "FR11-A03",
+      "FR11-A04",
+      "FR11-A05",
+      "FR11-A23",
+      "FR11-A24",
+      "FR11-A25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q003": {
+    "question": "我當時在港邊喝的咖啡是多大杯或多少容量啊？",
+    "owner": "FR01",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR01-A04",
+      "FR01-A24",
+      "FR01-B04",
+      "FR01-B24"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q004": {
+    "question": "港邊散步那天，我在窗邊歇腳整理照片時喝的是什麼啊？",
+    "owner": "FR01",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR01-A04",
+      "FR01-A24",
+      "FR01-B04",
+      "FR01-B24"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q005": {
+    "question": "逛完倉庫展覽、看過港灣船影，也在橋上吹過海風之後，後來那段能坐在窗邊整理照片的休息時光，是什麼時候啊？",
+    "owner": "FR01",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR01-A02",
+      "FR01-A03",
+      "FR01-A04",
+      "FR01-A22",
+      "FR01-A23",
+      "FR01-A24",
+      "FR01-B02",
+      "FR01-B03",
+      "FR01-B04",
+      "FR01-B22",
+      "FR01-B23",
+      "FR01-B24"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q006": {
+    "question": "逛完舊倉庫改成的展覽空間、在橋上看船拍港灣後，中途坐下休息時我好像點了什麼呢？",
+    "owner": "FR01",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR01-A04",
+      "FR01-B04"
+    ],
+    "legacy_evidence": [
+      "FR01-A02",
+      "FR01-A03",
+      "FR01-A04",
+      "FR01-A22",
+      "FR01-A23",
+      "FR01-A24",
+      "FR01-B02",
+      "FR01-B03",
+      "FR01-B04",
+      "FR01-B22",
+      "FR01-B23",
+      "FR01-B24"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q007": {
+    "question": "2024年1月2日早上在港區散步時，找了一段有海風吹、可以坐下整理照片的停留，當時選的飲品是什麼啊？",
+    "owner": "FR01",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR01-A04"
+    ],
+    "legacy_evidence": [
+      "FR01-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q008": {
+    "question": "高雄那趟，我有一晚跟不認識的人坐在一起吃飯，是哪一晚啊？",
+    "owner": "FR11",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR11-B09"
+    ],
+    "legacy_evidence": [
+      "FR11-B09",
+      "FR11-B29"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q010": {
+    "question": "高雄那趟行程裡有安排去博物館看短片嗎？",
+    "owner": "FR11",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR11-B03",
+      "FR11-B06",
+      "FR11-B23",
+      "FR11-B26"
+    ],
+    "legacy_evidence": [
+      "FR11-B03",
+      "FR11-B06",
+      "FR11-B23",
+      "FR11-B26"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q011": {
+    "question": "我記得 2024 年 7 月 2 日到了南投縣，當時是到哪裡啊？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A01"
+    ],
+    "legacy_evidence": [
+      "FR07-A01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q012": {
+    "question": "早上在湖邊散完步後，我們是在哪裡坐下來喝點熱的，順便休息一下的啊？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A04",
+      "FR07-B04"
+    ],
+    "legacy_evidence": [
+      "FR07-A03",
+      "FR07-A04",
+      "FR07-A23",
+      "FR07-A25",
+      "FR07-B03",
+      "FR07-B04",
+      "FR07-B23",
+      "FR07-B25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q013": {
+    "question": "木棧道散步後，在窗邊喝熱飲、看雲影慢慢移動的那個歇腳去處是在哪裡呢？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A04",
+      "FR07-B04"
+    ],
+    "legacy_evidence": [
+      "FR07-A03",
+      "FR07-A04",
+      "FR07-A17",
+      "FR07-A23",
+      "FR07-A25",
+      "FR07-B03",
+      "FR07-B04",
+      "FR07-B17",
+      "FR07-B23",
+      "FR07-B25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q014": {
+    "question": "那趟旅程裡，看過老街的門楣、窄巷和舊照片，吃了帶胡椒香的熱粥之後，兩段行程之間還記錄了哪些活動呢？",
+    "owner": "FR12",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR12-A03",
+      "FR12-A04",
+      "FR12-A05",
+      "FR12-A23",
+      "FR12-B13"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q015": {
+    "question": "我記得那趟行程清晨走過榕樹和老倉庫交錯的地方，但不太確定日期，想確認那天是哪一天？",
+    "owner": "FR12",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR12-A01",
+      "FR12-A11",
+      "FR12-B10",
+      "FR12-B16"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q017": {
+    "question": "我記得那次散步有走到高處看港口，那是在哪個城市啊？",
+    "owner": "FR12",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR12-A05",
+      "FR12-B06",
+      "FR12-B19"
+    ],
+    "legacy_evidence": [
+      "FR12-A05",
+      "FR12-B06",
+      "FR12-B19"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q018": {
+    "question": "2024 年 7 月 17 日那天，我先躲了一下雨，後來去看湖區的展覽。看完展後，那天還去了哪裡？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-B08",
+      "FR07-B09",
+      "FR07-B10"
+    ],
+    "legacy_evidence": [
+      "FR07-B06",
+      "FR07-B07",
+      "FR07-B08",
+      "FR07-B09",
+      "FR07-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q020": {
+    "question": "2024 年 7 月 2 日在湖邊散步後，我是在哪裡喝熱飲、稍作休息的啊？",
+    "owner": "FR07",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR07-A04"
+    ],
+    "legacy_evidence": [
+      "FR07-A03",
+      "FR07-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q021": {
+    "question": "散完步後，我在一間青草茶舖坐著歇腳，慢慢就沒那麼累了。那是哪一家店啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-B08",
+      "FR08-A18"
+    ],
+    "legacy_evidence": [
+      "FR08-A17",
+      "FR08-A18",
+      "FR08-B07",
+      "FR08-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q022": {
+    "question": "有一天下午，我在店門口聽人聊天，坐了一會兒才沒那麼累。那是哪家店啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-B08"
+    ],
+    "legacy_evidence": [
+      "FR08-A18",
+      "FR08-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q023": {
+    "question": "那天走過一段很安靜的巷子後，我是在哪裡坐下來喝點熱的、看窗外屋頂的啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-A03"
+    ],
+    "legacy_evidence": [
+      "FR08-A02",
+      "FR08-A03",
+      "FR08-A22",
+      "FR08-A23"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q024": {
+    "question": "六月十七日那趟行程裡，有沒有哪個片段讓人放慢步調、留意居民的日常？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-B10"
+    ],
+    "legacy_evidence": [
+      "FR18-B08",
+      "FR18-B09",
+      "FR18-B10",
+      "FR18-B25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q025": {
+    "question": "我想確認二〇二五年六月二日，抵達後排在第二站的行程是什麼？",
+    "owner": "FR18",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR18-A01",
+      "FR18-A02",
+      "FR18-A03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q026": {
+    "question": "2024 年 8 月 17 日看完牆畫和田地後，我是在哪裡坐著休息，一邊吹風、一邊聽人閒聊的啊？",
+    "owner": "FR08",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR08-B08"
+    ],
+    "legacy_evidence": [
+      "FR08-A17",
+      "FR08-A18",
+      "FR08-B07",
+      "FR08-B08",
+      "FR08-B27",
+      "FR08-B28"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q028": {
+    "question": "六月二日和隔天清晨兩次到漁港時，各自看見了哪些港邊景象呢？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-A05",
+      "FR18-A06"
+    ],
+    "legacy_evidence": [
+      "FR18-A05",
+      "FR18-A06",
+      "FR18-A15",
+      "FR18-A21"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q029": {
+    "question": "我記得六月十六日有一段坐下來喝茶的停留，那時喝的茶是什麼種類啊？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-B03"
+    ],
+    "legacy_evidence": [
+      "FR18-B03",
+      "FR18-B12",
+      "FR18-B27"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q030": {
+    "question": "六月二日沿岸散步那天，從早上的海邊觀察開始，後來還記下了哪些行程呢？",
+    "owner": "FR18",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR18-A03",
+      "FR18-A04",
+      "FR18-A05"
+    ],
+    "legacy_evidence": [
+      "FR18-A02",
+      "FR18-A03",
+      "FR18-A04",
+      "FR18-A05",
+      "FR18-A11",
+      "FR18-A12",
+      "FR18-A15"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q031": {
+    "question": "我記得那趟旅行有個熱鬧的地方，早上和傍晚都去過，兩次看到的景象不太一樣。那是哪裡啊？",
+    "owner": "FR02",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR02-A02",
+      "FR02-A07",
+      "FR02-A12",
+      "FR02-A17",
+      "FR02-A22",
+      "FR02-A27",
+      "FR02-B02",
+      "FR02-B07",
+      "FR02-B12",
+      "FR02-B17",
+      "FR02-B22",
+      "FR02-B27"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q032": {
+    "question": "我有點想不起來，高雄那趟旅程裡牛肉麵是在哪裡吃的？",
+    "owner": "FR14",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR14-B04"
+    ],
+    "legacy_evidence": [
+      "FR14-B04",
+      "FR14-B14",
+      "FR14-B24"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q033": {
+    "question": "我記得先去看了場館周邊，後來才進場看球。我是哪一天進場的？",
+    "owner": "FR14",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR14-A05",
+      "FR14-A09",
+      "FR14-A29",
+      "FR14-B05",
+      "FR14-B09",
+      "FR14-B29"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q035": {
+    "question": "那趟旅程裡，我早上沿著有樹影的街道慢慢走、熟悉附近的街巷，當晚又回到哪裡？",
+    "owner": "FR02",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR02-A01",
+      "FR02-A10",
+      "FR02-A11",
+      "FR02-A21",
+      "FR02-A30",
+      "FR02-B01",
+      "FR02-B10",
+      "FR02-B11",
+      "FR02-B21",
+      "FR02-B30"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q036": {
+    "question": "那次去台北看球，吃完午餐後，我是在哪裡先熟悉場館周邊動線的？",
+    "owner": "FR14",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR14-A05"
+    ],
+    "legacy_evidence": [
+      "FR14-A04",
+      "FR14-A05",
+      "FR14-A14",
+      "FR14-A15",
+      "FR14-A24",
+      "FR14-A25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q038": {
+    "question": "高雄有哪個市場，早上可以看攤位備料，傍晚又能回去看收攤的景象？",
+    "owner": "FR02",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR02-B02",
+      "FR02-B07"
+    ],
+    "legacy_evidence": [
+      "FR02-B02",
+      "FR02-B07",
+      "FR02-B12",
+      "FR02-B17",
+      "FR02-B22",
+      "FR02-B27"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q040": {
+    "question": "台北那趟旅行中，我在窗邊喝的那杯冰咖啡是什麼種類啊？",
+    "owner": "FR14",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR14-A03"
+    ],
+    "legacy_evidence": [
+      "FR14-A03",
+      "FR14-A13",
+      "FR14-A23"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q042": {
+    "question": "1 月 17 日去海邊那趟，買了小袋點心後，晚餐和返程還記了些什麼？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-B09",
+      "FR13-B10"
+    ],
+    "legacy_evidence": [
+      "FR13-B08",
+      "FR13-B09",
+      "FR13-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q043": {
+    "question": "5月3日下午聽完讀劇後，我帶著幾句台詞離開了，那場演出是在什麼地方看的呢？",
+    "owner": "FR05",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR05-A10"
+    ],
+    "legacy_evidence": [
+      "FR05-A10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q044": {
+    "question": "1 月 16 日搭船靠岸後，先去的那個有木雕和香爐的地方，氣氛怎麼樣啊？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-B03"
+    ],
+    "legacy_evidence": [
+      "FR13-B02",
+      "FR13-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q045": {
+    "question": "想問一下，1 月 2 日在安平古蹟和老屋周邊散步之後，當天還記下哪些不同的活動或感受啊？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "legacy_evidence": [
+      "FR13-A02",
+      "FR13-A03",
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q046": {
+    "question": "5月17日騎車途中，我停下來補水、擦汗或稍微歇息的休息點有哪些？",
+    "owner": "FR05",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR05-B08"
+    ],
+    "legacy_evidence": [
+      "FR05-B08"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q047": {
+    "question": "5月3日下午讀劇散場後，我慢慢走回河邊，當時是在哪裡看戲的？",
+    "owner": "FR05",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR05-A10"
+    ],
+    "legacy_evidence": [
+      "FR05-A10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q048": {
+    "question": "2024年5月2日從河岸騎行、補水休息之後，我去吃午餐前的第二站是哪裡啊？",
+    "owner": "FR05",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR05-A01",
+      "FR05-A02",
+      "FR05-A03",
+      "FR05-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q049": {
+    "question": "1 月 2 日那天實際記下的是哪類活動啊？",
+    "owner": "FR13",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR13-A01",
+      "FR13-A02",
+      "FR13-A03",
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "legacy_evidence": [
+      "FR13-A01",
+      "FR13-A02",
+      "FR13-A03",
+      "FR13-A04",
+      "FR13-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q050": {
+    "question": "手記上寫 1 月 3 日是在高雄，但那天記的到底是哪座城市啊？",
+    "owner": "FR13",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR13-A06",
+      "FR13-A07",
+      "FR13-A08",
+      "FR13-A09",
+      "FR13-A10"
+    ],
+    "legacy_evidence": [
+      "FR13-A06",
+      "FR13-A07",
+      "FR13-A08",
+      "FR13-A09",
+      "FR13-A10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q051": {
+    "question": "安平行程裡有一處廟宇讓我感受到清晨的香火氣氛，還有哪個地方也有類似的廟宇氛圍呢？",
+    "owner": "FR03",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR03-A01",
+      "FR03-A07",
+      "FR03-A13",
+      "FR03-A19",
+      "FR03-A25",
+      "FR03-A30",
+      "FR03-B01",
+      "FR03-B07",
+      "FR03-B08",
+      "FR03-B13",
+      "FR03-B14",
+      "FR03-B19",
+      "FR03-B25",
+      "FR03-B29"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q052": {
+    "question": "長途搭車後，我先讓自己緩一緩，後來到一個安靜的室內場地看紙藝展。我當時是在哪裡看展的？",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-B02"
+    ],
+    "legacy_evidence": [
+      "FR10-A01",
+      "FR10-A02",
+      "FR10-B01",
+      "FR10-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q053": {
+    "question": "那次寄好行李、在附近認路之後，我去了哪裡看展啊？我記得展場很安靜，可以慢慢看說明。",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-B02"
+    ],
+    "legacy_evidence": [
+      "FR10-A01",
+      "FR10-A02",
+      "FR10-B01",
+      "FR10-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q054": {
+    "question": "在安平感受完晨間香火與鐘聲後，接著走訪了哪裡呢？",
+    "owner": "FR03",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR03-A02"
+    ],
+    "legacy_evidence": [
+      "FR03-A01",
+      "FR03-A02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q055": {
+    "question": "那次在市集買了當季水果後，我回到哪個之前看過展的室內場館？",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-A07"
+    ],
+    "legacy_evidence": [
+      "FR10-A06",
+      "FR10-A07",
+      "FR10-A25",
+      "FR10-B06",
+      "FR10-B07",
+      "FR10-B25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q056": {
+    "question": "那次早上先去了廟裡，後來又去了哪裡啊？",
+    "owner": "FR03",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR03-A01",
+      "FR03-A02",
+      "FR03-A03",
+      "FR03-B01",
+      "FR03-B02",
+      "FR03-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q058": {
+    "question": "2024年10月16日，從寄放行李、在附近走走開始熟悉山城後，接著去看展覽的地方是哪裡啊？",
+    "owner": "FR10",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR10-B02"
+    ],
+    "legacy_evidence": [
+      "FR10-B01",
+      "FR10-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q059": {
+    "question": "彰化行程中，看完老火車和轉盤機關後，我是在哪裡喝紅茶、花了七十元？",
+    "owner": "FR03",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR03-B03"
+    ],
+    "legacy_evidence": [
+      "FR03-B02",
+      "FR03-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q061": {
+    "question": "我是不是在3月3日去新竹的樹蔭步道旁歇腳，看到有人牽狗、聽到孩子嬉鬧？",
+    "owner": "FR15",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR15-A04"
+    ],
+    "legacy_evidence": [
+      "FR15-A04",
+      "FR15-A19",
+      "FR15-A27"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q062": {
+    "question": "海邊散步後去吃豆花的那段經歷，手記有沒有記下店內座位是什麼顏色啊？",
+    "owner": "FR20",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR20-A04",
+      "FR20-A05",
+      "FR20-B04",
+      "FR20-B05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q063": {
+    "question": "那趟旅行是在新竹吃市場早餐、感受熱鬧的生活氣息，早餐後再去看老宿舍嗎？",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-A23"
+    ],
+    "legacy_evidence": [
+      "FR15-A02",
+      "FR15-A03",
+      "FR15-A22",
+      "FR15-A23",
+      "FR15-B02",
+      "FR15-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q064": {
+    "question": "那趟露營時，我整理了有些潮的衣物，也把水壺裝滿了。接下來記下的是什麼戶外行程？",
+    "owner": "FR20",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR20-B04"
+    ],
+    "legacy_evidence": [
+      "FR20-B03",
+      "FR20-B04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q065": {
+    "question": "看完那間放著舊家具的眷村宿舍後，那趟還去過哪些廟或地方文化館？如果有再回去看宿舍，我也想知道是哪幾次。",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-B06",
+      "FR15-B09",
+      "FR15-B19",
+      "FR15-B23",
+      "FR15-B26",
+      "FR15-B29"
+    ],
+    "legacy_evidence": [
+      "FR15-B03",
+      "FR15-B04",
+      "FR15-B05",
+      "FR15-B06",
+      "FR15-B07",
+      "FR15-B08",
+      "FR15-B09",
+      "FR15-B10",
+      "FR15-B11",
+      "FR15-B12",
+      "FR15-B13",
+      "FR15-B14",
+      "FR15-B15",
+      "FR15-B16",
+      "FR15-B17",
+      "FR15-B18",
+      "FR15-B19",
+      "FR15-B20",
+      "FR15-B21",
+      "FR15-B22",
+      "FR15-B23",
+      "FR15-B24",
+      "FR15-B25",
+      "FR15-B26",
+      "FR15-B27",
+      "FR15-B28",
+      "FR15-B29"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q066": {
+    "question": "另一趟旅程的那天早上在熱鬧市場吃完帶湯的在地早餐後，接著走訪老宿舍與院落的那段行程是怎麼安排的呢？",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-B03"
+    ],
+    "legacy_evidence": [
+      "FR15-B02",
+      "FR15-B03",
+      "FR15-B22",
+      "FR15-B23"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q068": {
+    "question": "2025 年 8 月 2 日早上，我從溪邊的營地出門後，那天還做了哪些事？",
+    "owner": "FR20",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR20-A02",
+      "FR20-A03",
+      "FR20-A04",
+      "FR20-A05"
+    ],
+    "legacy_evidence": [
+      "FR20-A01",
+      "FR20-A02",
+      "FR20-A03",
+      "FR20-A04",
+      "FR20-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q069": {
+    "question": "我記得去過同一個市場兩次，一次是傍晚去挑水果，另一次是去買早餐食材。這是哪一段行程啊？",
+    "owner": "FR20",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR20-A02",
+      "FR20-A07",
+      "FR20-A12",
+      "FR20-A18",
+      "FR20-A22",
+      "FR20-B02",
+      "FR20-B07",
+      "FR20-B12",
+      "FR20-B18",
+      "FR20-B22"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q070": {
+    "question": "2025年3月2日早上在市場吃過熱湯和米食後，我接著先去看了哪一處老建築或展覽？",
+    "owner": "FR15",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR15-A03"
+    ],
+    "legacy_evidence": [
+      "FR15-A02",
+      "FR15-A03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q071": {
+    "question": "那次回到溪谷橋上之後，我是在哪裡坐下休息、聽到熟悉的旋律？",
+    "owner": "FR19",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR19-A07"
+    ],
+    "legacy_evidence": [
+      "FR19-A06",
+      "FR19-A07",
+      "FR19-B06",
+      "FR19-B07"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q072": {
+    "question": "4 月 2 日中午，我吃了暖身的麵食，從窗戶往外就能望見山路。我記得那天晚一點在工房看師傅雕出細細的葉紋，手記裡記了些什麼？",
+    "owner": "FR04",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR04-A06"
+    ],
+    "legacy_evidence": [
+      "FR04-A05",
+      "FR04-A06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q076": {
+    "question": "第二天回程後，當晚還有哪些後續停留，能讓一天以不匆忙的節奏收尾？",
+    "owner": "FR19",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR19-A08",
+      "FR19-A09",
+      "FR19-A10",
+      "FR19-B08",
+      "FR19-B09",
+      "FR19-B10"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q077": {
+    "question": "那天在橋上覺得有點晃，接著我在哪裡坐下來喝水，歇到沒那麼緊張的啊？",
+    "owner": "FR19",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR19-A03"
+    ],
+    "legacy_evidence": [
+      "FR19-A02",
+      "FR19-A03",
+      "FR19-B02",
+      "FR19-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q079": {
+    "question": "4 月 2 日走完那段有點滑的山路後，我是在哪裡吃午餐的？",
+    "owner": "FR04",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR04-A05"
+    ],
+    "legacy_evidence": [
+      "FR04-A03",
+      "FR04-A04",
+      "FR04-A05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q080": {
+    "question": "第二天早上在溪谷邊休息時，手記裡有哪些細節，讓我覺得多停留一會兒比匆匆看完更容易留下印象？",
+    "owner": "FR19",
+    "decision": "correct_premise",
+    "legacy_gold": [
+      "FR19-B03"
+    ],
+    "legacy_evidence": [
+      "FR19-B01",
+      "FR19-B02",
+      "FR19-B03",
+      "FR19-B06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q082": {
+    "question": "這趟出遊後來又停下來休息的地方，是哪裡呢？",
+    "owner": "FR06",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR06-A03",
+      "FR06-A07",
+      "FR06-A13",
+      "FR06-A23",
+      "FR06-A27",
+      "FR06-B03",
+      "FR06-B07",
+      "FR06-B13",
+      "FR06-B17",
+      "FR06-B23",
+      "FR06-B27"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q083": {
+    "question": "5月16日從車站出發、把背包安置好後，當天記下的另一處文化行程是去哪裡啊？",
+    "owner": "FR17",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR17-B02"
+    ],
+    "legacy_evidence": [
+      "FR17-B01",
+      "FR17-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q085": {
+    "question": "其中一趟逛完有檜木屋舍的地方後，後來是在哪裡看了城市與自然相關的展覽啊？",
+    "owner": "FR17",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR17-A06",
+      "FR17-B06"
+    ],
+    "legacy_evidence": [
+      "FR17-A02",
+      "FR17-A03",
+      "FR17-A04",
+      "FR17-A05",
+      "FR17-A06",
+      "FR17-B02",
+      "FR17-B03",
+      "FR17-B04",
+      "FR17-B05",
+      "FR17-B06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q086": {
+    "question": "5月2日在嘉義散步看老木屋和工藝之後，這趟旅程後來還記下了哪些文化參訪呢？",
+    "owner": "FR17",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR17-A06",
+      "FR17-A08",
+      "FR17-A13",
+      "FR17-A26",
+      "FR17-A28"
+    ],
+    "legacy_evidence": [
+      "FR17-A02",
+      "FR17-A03",
+      "FR17-A04",
+      "FR17-A05",
+      "FR17-A06",
+      "FR17-A07",
+      "FR17-A08",
+      "FR17-A09",
+      "FR17-A10",
+      "FR17-A11",
+      "FR17-A12",
+      "FR17-A13",
+      "FR17-A14",
+      "FR17-A15",
+      "FR17-A16",
+      "FR17-A17",
+      "FR17-A18",
+      "FR17-A19",
+      "FR17-A20",
+      "FR17-A21",
+      "FR17-A22",
+      "FR17-A23",
+      "FR17-A24",
+      "FR17-A25",
+      "FR17-A26",
+      "FR17-A27",
+      "FR17-A28"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q087": {
+    "question": "5月2日和16日都有去有老屋和工藝展間的地方散步，我想辨認的是哪一趟？接著坐下來喝手沖咖啡的地方是哪裡呢？",
+    "owner": "FR17",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR17-A02",
+      "FR17-A03",
+      "FR17-B02",
+      "FR17-B03"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q089": {
+    "question": "孩子在科學展追著牆上的光點玩得很投入，想知道這趟旅程裡後來又去休息的是哪裡？",
+    "owner": "FR06",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR06-A02",
+      "FR06-A03",
+      "FR06-A07",
+      "FR06-A13",
+      "FR06-A23",
+      "FR06-A27"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q090": {
+    "question": "5月17日晚間買小吃的那份紀錄，有提到點了哪種飲料嗎？",
+    "owner": "FR17",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR17-B09"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q091": {
+    "question": "2024 年 9 月 2 日清晨取車、放好行李後，沿海岸慢慢往南的行程，當天最早的足跡大概是從哪裡開始的？",
+    "owner": "FR09",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR09-A01"
+    ],
+    "legacy_evidence": [
+      "FR09-A01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q092": {
+    "question": "4月2日泡過湯後，當天後來還記了哪些行程啊？想找一下後續足跡。",
+    "owner": "FR16",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR16-A05",
+      "FR16-A06"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q093": {
+    "question": "那趟旅程裡，我們走過一段葉面還掛著水珠的上坡小路，途中停下來聽鳥鳴，這是在做什麼呢？",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-B02"
+    ],
+    "legacy_evidence": [
+      "FR16-B02"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q095": {
+    "question": "這趟海岸旅行最一開始是從哪裡展開的呀？",
+    "owner": "FR09",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "FR09-A01",
+      "FR09-B01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q096": {
+    "question": "清晨取車、安置好行李後，沿海岸往南的這段行程，當天最早的足跡是什麼？",
+    "owner": "FR09",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR09-A01"
+    ],
+    "legacy_evidence": [
+      "FR09-A01",
+      "FR09-B01"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q097": {
+    "question": "兩次泡湯後都覺得身體放鬆，哪一次是泡完後坐著吹風啊？",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-B05"
+    ],
+    "legacy_evidence": [
+      "FR16-A05",
+      "FR16-A25",
+      "FR16-B05",
+      "FR16-B25"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q098": {
+    "question": "2025年4月2日從住處出發後，第三個停留點是什麼？我想再確認一下那一站。",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-A04"
+    ],
+    "legacy_evidence": [
+      "FR16-A01",
+      "FR16-A02",
+      "FR16-A03",
+      "FR16-A04"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q100": {
+    "question": "泡完湯後坐在外頭長椅吹風，背部緊繃感好像減輕了，那次是怎麼安排的？",
+    "owner": "FR16",
+    "decision": "answer",
+    "legacy_gold": [
+      "FR16-B05"
+    ],
+    "legacy_evidence": [
+      "FR16-B01",
+      "FR16-B02",
+      "FR16-B03",
+      "FR16-B04",
+      "FR16-B05"
+    ],
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q009": {
+    "question": "同一天在橋上感覺到輕輕晃動後，接著讓緊張感退去、可以坐下喝水的停留處是哪裡呢？",
+    "owner": "FR19",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q016": {
+    "question": "台北那趟旅行中，我在窗邊喝的那杯冰咖啡是什麼種類啊？",
+    "owner": "FR14",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q019": {
+    "question": "後來我體驗了什麼手作，又帶走了什麼紀念物呢？",
+    "owner": "FR04",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q027": {
+    "question": "5月3日下午聽完讀劇後，我帶著幾句台詞離開了，那場演出是在什麼地方看的呢？",
+    "owner": "FR05",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q034": {
+    "question": "沿著有老屋和騎樓的安靜街巷散步後，可以在窗邊喝熱飲、望著屋瓦的歇腳點是哪裡呢？",
+    "owner": "FR08",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q037": {
+    "question": "那趟旅程裡，看過老街的門楣、窄巷和舊照片，吃了帶胡椒香的熱粥之後，兩段行程之間還記錄了哪些活動呢？",
+    "owner": "FR12",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q039": {
+    "question": "逛完倉庫展覽、看過港灣船影，也在橋上吹過海風之後，後來那段能坐在窗邊整理照片的休息時光，是什麼時候啊？",
+    "owner": "FR01",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q041": {
+    "question": "在老街巷散步、看過窗框和騎樓的光影之後，想找個地方歇歇腳、喝杯熱飲，去哪裡比較合適呢？",
+    "owner": "FR08",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q057": {
+    "question": "2024年6月16日，孩子轉動彩色透鏡、觀察牆上的變化還把光線畫下來之後，他們後來去了哪裡休息喝東西呢？",
+    "owner": "FR06",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q060": {
+    "question": "想找出 4 月 2 日走過潮濕山路、聽見林間鳥鳴之後，所有符合在山腳附近吃午餐的記錄嗎？",
+    "owner": "FR04",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q067": {
+    "question": "想問一下，1 月 16 日搭船抵達後，先在那個有木雕和香爐的地方停留時，氛圍大概是怎樣的呢？",
+    "owner": "FR13",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q073": {
+    "question": "其中一趟逛完有檜木屋舍的地方後，後來是在哪裡看了城市與自然相關的展覽啊？",
+    "owner": "FR17",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q074": {
+    "question": "彰化行程中，看完老火車和轉盤機關後，我是在哪裡喝紅茶、花了七十元？",
+    "owner": "FR03",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q075": {
+    "question": "散步後那間讓疲累慢慢退去的青草茶舖，是在哪裡呢？",
+    "owner": "FR08",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q078": {
+    "question": "2024年10月16日，從寄放行李、在附近走走開始熟悉山城後，接著去看展覽的地方是哪裡啊？",
+    "owner": "FR10",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q081": {
+    "question": "那段登高看港邊的散步，是在哪個城市啊？",
+    "owner": "FR12",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q084": {
+    "question": "逛過改作展間的舊倉庫、也看了手作陶器之後，還有沒有其他符合這類文化參觀的足跡？",
+    "owner": "FR09",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q088": {
+    "question": "2024年1月2日早上在港區散步時，找了一段有海風吹、可以坐下整理照片的停留，當時選的飲品是什麼啊？",
+    "owner": "FR01",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q094": {
+    "question": "那次逛完市集、買了當季水果後，又回到曾經看過展覽的室內空間，回訪的地點是哪裡？",
+    "owner": "FR10",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "Luna60/Q099": {
+    "question": "我想確認二〇二五年六月二日，抵達後排在第二站的行程是什麼？",
+    "owner": "FR18",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "source": "P6 revised existing labels; mixed AI/author",
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null
+  },
+  "independent/N001": {
+    "question": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？",
+    "owner": "PX03",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX03-A04"
+    ],
+    "legacy_evidence": [
+      "PX03-A04"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N008": {
+    "question": "我記得第一次是早上下車後、吃午餐前，風很大，我靠著欄杆看拖船轉彎，第二次是下午看完一棟屋頂缺了一大塊的舊建築後、吃油飯前，我在欄杆旁坐到對岸慢慢亮燈，印象中兩次是同一段欄杆，你知道那個港邊廣場叫什麼嗎？",
+    "owner": "PX01",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N011": {
+    "question": "天熱那趟，我搭區間車換了地方，在去水渠散步前從一本講聚落的書裡抄了個地名，天冷再去的那趟，我早上先在住宅區巷子裡看了露紅磚和抹灰的門框，後來才走到水渠邊，你知道我第二趟看到門樓的那幾座老屋合起來叫什麼嗎？",
+    "owner": "PX02",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N012": {
+    "question": "春天那次我吃完乾粄條才去看木雕，後來還親手替木鴨上色，秋天那次是看完山谷裡的磚橋墩才去看木雕，裡頭有件鳥形木雕，晚些時候我才買木書籤，我有點把木雕店和展場記混了，你知道我兩次都進去看作品的是哪個場館嗎？",
+    "owner": "PX03",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N014": {
+    "question": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？",
+    "owner": "PX03",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX03-B10"
+    ],
+    "legacy_evidence": [
+      "PX03-A02",
+      "PX03-B05",
+      "PX03-B07",
+      "PX03-B08",
+      "PX03-B09",
+      "PX03-B10"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N015": {
+    "question": "我記得兩次都從車站走去買小吃，一次是吃完港邊的午飯後買紅豆餅，等雨停才走上河上的橋，另一次是早上吃煎蘿蔔糕，後來去了山上的廟才搭車，但我可能把上午和下午的方向記反了，那條街叫什麼，哪一趟是先去那條街才往港邊走的？",
+    "owner": "PX01",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N016": {
+    "question": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？",
+    "owner": "PX02",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX02-A03"
+    ],
+    "legacy_evidence": [
+      "PX02-A03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N017": {
+    "question": "天熱那次我翻完講聚落的書才去水邊散步，走到能跨水的地方就折返，晚些才到高鐵站，天冷那次是早上先看老屋，沿水邊走完才吃午餐、搭車回市區，兩趟都有走到紅磚房那邊，我記得第二次有走過原本折返的地方，但忘了後面還能走多遠，你知道能從那裡接著走的是哪段水邊步道嗎？",
+    "owner": "PX02",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N029": {
+    "question": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？",
+    "owner": "PX01",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX01-B09"
+    ],
+    "legacy_evidence": [
+      "PX01-B09"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N002": {
+    "question": "那次我親手抄紙，撈紙漿時手抬得太急，紙漿全偏到一角，重做的那張還是有一邊比較厚，我想不起來那個地方叫什麼，你知道是在哪裡嗎？",
+    "owner": "PX05",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX05-A07"
+    ],
+    "legacy_evidence": [
+      "PX05-A07"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N006": {
+    "question": "那天早上我和媽媽分吃了一顆肉圓，後來到一個曬得很熱的院子，我蹲著拍石柱底座，媽媽在院子另一邊拍屋脊，回家翻照片才發現她也拍到了同一根柱子的上半截，我記得從院子走進陰涼的側廊，卻想不起來後來怎麼走出去，下午走上坡、坐在樹下吃芭樂又是在那之後，那個院子是在哪裡啊？",
+    "owner": "PX04",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX04-A04"
+    ],
+    "legacy_evidence": [
+      "PX04-A02",
+      "PX04-A04",
+      "PX04-A07"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N007": {
+    "question": "媽媽看中一張畫陽台盆栽的小畫，說塑膠花盆曬到褪色的樣子跟家裡一模一樣，我只記得畫不大，想不起展覽叫什麼，那張畫是在哪個展館看到的啊？",
+    "owner": "PX04",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX04-A05"
+    ],
+    "legacy_evidence": [
+      "PX04-A05"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N018": {
+    "question": "那天出站後我先坐在長椅上調相機日期，本來想拍整排店面，走著走著卻開始拍店門口的字，還在對街等了好一會兒，等影子從一塊褪色的舊直招牌最後一個字上移開，我想不起招牌寫了什麼，只記得那是在午餐加烏醋、翻看早上拍的照片之前，我當時站的是哪一段街啊？",
+    "owner": "PX06",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX06-A03"
+    ],
+    "legacy_evidence": [
+      "PX06-A01",
+      "PX06-A03",
+      "PX06-A06"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N019": {
+    "question": "那天我和媽媽先在市場吃麵線糊，逛了一陣才看到那張老梳妝臺，媽媽在前面站了很久，說外婆會把梳子放在鏡子後面，她小時候要搬張凳子才搆得到，後來我們還買了糕餅，等車前就拆開吃了，我只記得裡面還擺了其他舊家具，那張梳妝臺是在哪裡看到的啊？",
+    "owner": "PX04",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX04-B07"
+    ],
+    "legacy_evidence": [
+      "PX04-B04",
+      "PX04-B07",
+      "PX04-B10"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N020": {
+    "question": "那天午飯吃了醉雞和茭白筍，下午才去抄紙，我和同行的人各做了一張，我第一次提簾框太快，紙漿全擠到右下角，重做時把手放平，晾出來的紙還是有一邊特別厚，晚一點到池邊時我還把那裡的門票放進裝紙的袋子，那間我想不起名字的工坊是哪一間啊？",
+    "owner": "PX05",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX05-A07"
+    ],
+    "legacy_evidence": [
+      "PX05-A05",
+      "PX05-A07",
+      "PX05-A09"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N027": {
+    "question": "我原本以為是先跟姊姊分吃冰裡的一塊芋頭，等冰快吃到碗底才拿出畫給她的窗格明信片，印象中在同一家店，但也可能把兩次吃冰混在一起了，明信片跟分芋頭真的是同一次的事嗎？",
+    "owner": "PX06",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N030": {
+    "question": "那天早上看了蜜蜂展板、試了蜂蜜，午飯後才走到橋上，我過橋前特地把相機揹帶調短，走到另一頭才回身拍，還聽得到橋下的水聲，姊姊已經走到前面，打手勢叫我先找個陰涼處，後來她送我去搭火車，我又在月台拍了軌道旁的草，我想不起是從哪個入口走進去的，那座橋是在哪條步道上啊？",
+    "owner": "PX06",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX06-B06"
+    ],
+    "legacy_evidence": [
+      "PX06-B03",
+      "PX06-B05",
+      "PX06-B06",
+      "PX06-B09"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N004": {
+    "question": "那天在車站外喝完自己帶的茶、去排隊吃魚頭和豆皮之前，我是在哪個展館看到那幅忘了名字、遠看灰成一片、走近才看得見幾筆淡藍的畫？",
+    "owner": "PX07",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX07-A03"
+    ],
+    "legacy_evidence": [
+      "PX07-A01",
+      "PX07-A03",
+      "PX07-A05"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N005": {
+    "question": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？",
+    "owner": "PX08",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "PX08-A01",
+      "PX08-A06",
+      "PX08-A07",
+      "PX08-A08",
+      "PX08-A10"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N021": {
+    "question": "那天在圖書館靠窗翻過地方誌、搭火車去另一個鎮吃冰之前，我是在哪個展館折回去拍那張工人站在比人還高的機器旁的工作照，我已經想不起來那台機器是做什麼用的？",
+    "owner": "PX08",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX08-A06"
+    ],
+    "legacy_evidence": [
+      "PX08-A04",
+      "PX08-A06",
+      "PX08-A07",
+      "PX08-A08"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N024": {
+    "question": "那天早上在市場買了芭樂、中午喝了牛肉湯，下午搭了一段車去走步道，回到鎮上才買冬瓜茶，我坐在樹影下吃芭樂、聽見葉聲蓋過路人說話聲的那條步道是在哪個園區，我已經不記得入口長什麼樣了？",
+    "owner": "PX08",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX08-B07"
+    ],
+    "legacy_evidence": [
+      "PX08-B02",
+      "PX08-B05",
+      "PX08-B07",
+      "PX08-B09"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N025": {
+    "question": "那天逛完市場、買了要帶回家的米糕之後，去公園找背陰的長椅喝水之前，我是在哪裡買了印著舊窗格的明信片，又坐在屋簷下寫地址，汗還把第一個字弄糊了，我只記得附近有一排老宿舍？",
+    "owner": "PX07",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX07-B05"
+    ],
+    "legacy_evidence": [
+      "PX07-B03",
+      "PX07-B05",
+      "PX07-B07"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N028": {
+    "question": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？",
+    "owner": "PX07",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX07-B03"
+    ],
+    "legacy_evidence": [
+      "PX07-B03",
+      "PX07-B04",
+      "PX07-B06"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N003": {
+    "question": "那天我們在圖書館各自翻過書，還沒去看老街牌樓、買滷豆干，媽媽是在哪個展館看到展櫃裡一張我已經記不清的照片，想起小時候有人準備拜拜時她在旁邊幫忙遞抹布的事？",
+    "owner": "PX10",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX10-A06"
+    ],
+    "legacy_evidence": [
+      "PX10-A03",
+      "PX10-A06",
+      "PX10-A08"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N009": {
+    "question": "那次回到風大的橋上，接著補畫先前只畫了幾盞燈的橋景，後來才去找老屋二樓的花紋，我畫欄杆時是怎麼按住畫紙的，我記得好像是媽媽伸手幫我按著本子，但會不會是把兩次在橋上遇到大風的情景記混了？",
+    "owner": "PX10",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "independent/N010": {
+    "question": "那次先畫了有台階的建築、把圖傳給媽媽看，還沒回到風大的橋上時，我是在哪座老宅的院子裡畫了靠地面那幾排顏色較深的紅磚，還特地把照得到光的地方留白，我只記得那一小段牆，整間老屋的樣子有點模糊？",
+    "owner": "PX10",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX10-B06"
+    ],
+    "legacy_evidence": [
+      "PX10-B04",
+      "PX10-B06",
+      "PX10-B08"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N013": {
+    "question": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？",
+    "owner": "PX09",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "PX09-A08",
+      "PX09-B03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "independent/N022": {
+    "question": "那天在行李箱裝置旁拍過水窪倒影、還沒去看酒廠的舊器具時，雨突然下大，我站在相鄰兩處老建築的哪一處屋簷下，看著碎石地上的水分成兩道，其中一道還流到鞋尖附近？",
+    "owner": "PX09",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX09-A04"
+    ],
+    "legacy_evidence": [
+      "PX09-A02",
+      "PX09-A03",
+      "PX09-A04",
+      "PX09-A06"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "independent/N026": {
+    "question": "晴天那趟，下午搭火車下車時我挪了一下被水瓶壓到的蛋糕，後來看完展又回到以前下雨時待過的木廊，中間是在哪個展館看到那件忘了名字、斜看紙影之間有空隙、回到正面就合在一起的薄紙作品？",
+    "owner": "PX09",
+    "decision": "answer",
+    "legacy_gold": [
+      "PX09-B08"
+    ],
+    "legacy_evidence": [
+      "PX09-B06",
+      "PX09-B08",
+      "PX09-B09"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "repaired"
+  },
+  "sol20/DEV001-C1": {
+    "question": "這張有畫到屋簷的木屋速寫，我是在哪一站畫的啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV001-C2": {
+    "question": "後來我回去走的是哪一段河岸？那張河景明信片又是在哪裡挑的？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV001-C3": {
+    "question": "我想一下，從上樓看木器，到買了熱咖啡帶走，這兩站也算進去的話，我一路是先後去了哪些地方啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV001-C4": {
+    "question": "我想拿來補小冊子封面那個毛邊的棉布，是在哪裡買的啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV001-C5": {
+    "question": "欸，我只記得那頓早餐有豆漿，那家店是在我去哪裡玩的時候吃的啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV001-C6": {
+    "question": "我在臺北轉運站等車的時候，在小冊最後一頁寫了些什麼啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV002-C1": {
+    "question": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-A03"
+    ],
+    "legacy_evidence": [
+      "DEV002-A01",
+      "DEV002-A03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV002-C2": {
+    "question": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-B27",
+      "DEV002-B28"
+    ],
+    "legacy_evidence": [
+      "DEV002-B15",
+      "DEV002-B27",
+      "DEV002-B28"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV002-C3": {
+    "question": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？",
+    "owner": "DEV002",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV002-C4": {
+    "question": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？",
+    "owner": "DEV002",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV002-C5": {
+    "question": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？",
+    "owner": "DEV002",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "DEV002-A28"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV002-C6": {
+    "question": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？",
+    "owner": "DEV002",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV003-C1": {
+    "question": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？",
+    "owner": "DEV003",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV003-A03"
+    ],
+    "legacy_evidence": [
+      "DEV003-A01",
+      "DEV003-A03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV003-C2": {
+    "question": "雨後走過石門的隔天早上，看完屋脊、還沒吃午飯那段，我走天橋到了哪裡，後來又在哪裡試戴帽子啊？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV003-C3": {
+    "question": "畫展品側面輪廓的隔天下午，從隔著草地看那棟大樓，到搭車回市區前，我都在哪些地方停過啊？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV003-C4": {
+    "question": "出站收好車票後，我在水邊看完船，接著是去哪裡搭電梯上去俯瞰港邊的啊？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV003-C5": {
+    "question": "午飯後去過河邊，傍晚又繞回去，那時看到對岸那幾扇亮著燈的窗，我是站在石階下的水邊看的，還是把兩趟記混了？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV003-C6": {
+    "question": "2024 年 4 月 11 日那天，我在潮境公園看完浪，回程是在哪裡停下來聽浪退過礫石的？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV004-C1": {
+    "question": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-A30"
+    ],
+    "legacy_evidence": [
+      "DEV004-A27",
+      "DEV004-A30"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV004-C2": {
+    "question": "那天出站看到有人排隊等公車之後，到辦入住前，我先後在哪幾家店喝了咖啡啊？",
+    "owner": "DEV004",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "DEV004-B01",
+      "DEV004-B03",
+      "DEV004-B08"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV004-C3": {
+    "question": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-A14",
+      "DEV004-A15",
+      "DEV004-A16"
+    ],
+    "legacy_evidence": [
+      "DEV004-A03",
+      "DEV004-A14",
+      "DEV004-A15",
+      "DEV004-A16"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV004-C4": {
+    "question": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-B16"
+    ],
+    "legacy_evidence": [
+      "DEV004-B14",
+      "DEV004-B16"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV004-C5": {
+    "question": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-A03",
+      "DEV004-A08"
+    ],
+    "legacy_evidence": [
+      "DEV004-A03",
+      "DEV004-A08"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV004-C6": {
+    "question": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-B15"
+    ],
+    "legacy_evidence": [
+      "DEV004-B15"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV005-C1": {
+    "question": "早餐喝鹹米漿那次，我後來是在哪裡試著編草，發現乾草一彎就裂的啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV005-C2": {
+    "question": "試印隔天到了對岸，從上坡看航道到坐下吃午飯，那一路先後去了哪幾個地方？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV005-C3": {
+    "question": "我記得試完茶才到住處，那趟快結束時，傍晚回到已經收攤的街市，後來還坐下來補畫走法，那一小段我是從哪裡走到哪裡啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV005-C4": {
+    "question": "那次吃午飯前，我不是有光腳走過一段沙地嗎？後來我是在哪裡翻到那本散步冊，拿裡頭的舊照片跟自己的速寫對照啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV005-C5": {
+    "question": "我走過有紅磚牆的那段河邊之後，接著去了哪裡啊？",
+    "owner": "DEV005",
+    "decision": "clarify",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "DEV005-B02",
+      "DEV005-B03",
+      "DEV005-B28",
+      "DEV005-B30"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV005-C6": {
+    "question": "在河口晨餅吃完蘿蔔絲蛋餅後，手記下一筆寫的是哪裡啊？",
+    "owner": "DEV005",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV005-B02"
+    ],
+    "legacy_evidence": [
+      "DEV005-B01",
+      "DEV005-B02"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV006-C1": {
+    "question": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？",
+    "owner": "DEV006",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV006-C2": {
+    "question": "吃水餃那晚的隔天中午，從喝完熱湯到坐下來喝冰的，中間先後去了哪些地方？",
+    "owner": "DEV006",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV006-C3": {
+    "question": "喝雞湯那晚的隔天，我從進房放東西到坐下吃麵，先後去了哪些地方？",
+    "owner": "DEV006",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV006-C4": {
+    "question": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？",
+    "owner": "DEV006",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV006-C5": {
+    "question": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？",
+    "owner": "DEV006",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "DEV006-A15"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV006-C6": {
+    "question": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？",
+    "owner": "DEV006",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV006-A28"
+    ],
+    "legacy_evidence": [
+      "DEV006-A27",
+      "DEV006-A28"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol20/DEV007-C1": {
+    "question": "我那天早上下車先去找吃的，後來那杯外帶熱咖啡是在哪家買的啊？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV007-C2": {
+    "question": "從看完那張舊送信路線圖到搭車回家前，我在哪幾家店喝過咖啡？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV007-C3": {
+    "question": "早上外帶咖啡那次之後，從看舊地圖到等公車那段，我先後去了哪些地方？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV007-C4": {
+    "question": "最後一晚喝完低咖啡因美式之後，我是從哪個站口進去搭車回家的啊？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV007-C5": {
+    "question": "我先做了紙車票，後來那張階梯明信片的圖案是怎麼印上去的，真的也是把字壓凸嗎？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol20/DEV007-C6": {
+    "question": "頭一晚去海折魚湯吃晚餐，端上來後我先喝了幾口湯，那次我點的是哪一碗，付了多少錢啊？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV001-C1": {
+    "question": "這張有畫到屋簷的木屋速寫，我是在哪一站畫的啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV001-C2": {
+    "question": "後來我回去走的是哪一段河岸？那張河景明信片又是在哪裡挑的？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV001-C3": {
+    "question": "我想一下，從上樓看木器，到買了熱咖啡帶走，這兩站也算進去的話，我一路是先後去了哪些地方啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV001-C4": {
+    "question": "我想拿來補小冊子封面那個毛邊的棉布，是在哪裡買的啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV001-C5": {
+    "question": "欸，我只記得那頓早餐有豆漿，那家店是在我去哪裡玩的時候吃的啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV001-C6": {
+    "question": "我在臺北轉運站等車的時候，在小冊最後一頁寫了些什麼啊？",
+    "owner": "DEV001",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV002-C1": {
+    "question": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-A03"
+    ],
+    "legacy_evidence": [
+      "DEV002-A01",
+      "DEV002-A03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV002-C2": {
+    "question": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-B27",
+      "DEV002-B28"
+    ],
+    "legacy_evidence": [
+      "DEV002-B15",
+      "DEV002-B27",
+      "DEV002-B28"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV002-C3": {
+    "question": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-A14",
+      "DEV002-A15",
+      "DEV002-A16"
+    ],
+    "legacy_evidence": [
+      "DEV002-A02",
+      "DEV002-A14",
+      "DEV002-A15",
+      "DEV002-A16"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV002-C4": {
+    "question": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-B03"
+    ],
+    "legacy_evidence": [
+      "DEV002-B01",
+      "DEV002-B02",
+      "DEV002-B03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV002-C5": {
+    "question": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？",
+    "owner": "DEV002",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "DEV002-A28",
+      "DEV002-A29"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV002-C6": {
+    "question": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？",
+    "owner": "DEV002",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV002-B30"
+    ],
+    "legacy_evidence": [
+      "DEV002-B29",
+      "DEV002-B30"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV003-C1": {
+    "question": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？",
+    "owner": "DEV003",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV003-A03"
+    ],
+    "legacy_evidence": [
+      "DEV003-A01",
+      "DEV003-A03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV003-C2": {
+    "question": "雨後走過石門的隔天早上，看完屋脊、還沒吃午飯那段，我走天橋到了哪裡，後來又在哪裡試戴帽子啊？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV003-C3": {
+    "question": "畫展品側面輪廓的隔天下午，從隔著草地看那棟大樓，到搭車回市區前，我都在哪些地方停過啊？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV003-C4": {
+    "question": "出站收好車票後，我在水邊看完船，接著是去哪裡搭電梯上去俯瞰港邊的啊？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV003-C5": {
+    "question": "午飯後去過河邊，傍晚又繞回去，那時看到對岸那幾扇亮著燈的窗，我是站在石階下的水邊看的，還是把兩趟記混了？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV003-C6": {
+    "question": "2024 年 4 月 11 日那天，我在潮境公園看完浪，回程是在哪裡停下來聽浪退過礫石的？",
+    "owner": "DEV003",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV004-C1": {
+    "question": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-A30"
+    ],
+    "legacy_evidence": [
+      "DEV004-A27",
+      "DEV004-A21",
+      "DEV004-A30"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV004-C2": {
+    "question": "那天出站看到有人排隊等公車之後，到辦入住前，我先後在哪幾家店喝了咖啡啊？",
+    "owner": "DEV004",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV004-C3": {
+    "question": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-A14",
+      "DEV004-A15",
+      "DEV004-A16"
+    ],
+    "legacy_evidence": [
+      "DEV004-A03",
+      "DEV004-A14",
+      "DEV004-A15",
+      "DEV004-A16"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV004-C4": {
+    "question": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-B16"
+    ],
+    "legacy_evidence": [
+      "DEV004-B14",
+      "DEV004-B16"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV004-C5": {
+    "question": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-A03",
+      "DEV004-A08"
+    ],
+    "legacy_evidence": [
+      "DEV004-A03",
+      "DEV004-A08"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV004-C6": {
+    "question": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？",
+    "owner": "DEV004",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV004-B15"
+    ],
+    "legacy_evidence": [
+      "DEV004-B15"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV005-C1": {
+    "question": "早餐喝鹹米漿那次，我後來是在哪裡試著編草，發現乾草一彎就裂的啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV005-C2": {
+    "question": "試印隔天到了對岸，從上坡看航道到坐下吃午飯，那一路先後去了哪幾個地方？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV005-C3": {
+    "question": "我記得試完茶才到住處，那趟快結束時，傍晚回到已經收攤的街市，後來還坐下來補畫走法，那一小段我是從哪裡走到哪裡啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV005-C4": {
+    "question": "那次吃午飯前，我不是有光腳走過一段沙地嗎？後來我是在哪裡翻到那本散步冊，拿裡頭的舊照片跟自己的速寫對照啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV005-C5": {
+    "question": "我走過有紅磚牆的那段河邊之後，接著去了哪裡啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV005-C6": {
+    "question": "在河口晨餅吃完蘿蔔絲蛋餅後，手記下一筆寫的是哪裡啊？",
+    "owner": "DEV005",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV006-C1": {
+    "question": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？",
+    "owner": "DEV006",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV006-A03"
+    ],
+    "legacy_evidence": [
+      "DEV006-A01",
+      "DEV006-A03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV006-C2": {
+    "question": "吃水餃那晚的隔天中午，從喝完熱湯到坐下來喝冰的，中間先後去了哪些地方？",
+    "owner": "DEV006",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV006-C3": {
+    "question": "喝雞湯那晚的隔天，我從進房放東西到坐下吃麵，先後去了哪些地方？",
+    "owner": "DEV006",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV006-C4": {
+    "question": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？",
+    "owner": "DEV006",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV006-B03"
+    ],
+    "legacy_evidence": [
+      "DEV006-B01",
+      "DEV006-B02",
+      "DEV006-B03"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV006-C5": {
+    "question": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？",
+    "owner": "DEV006",
+    "decision": "insufficient",
+    "legacy_gold": [],
+    "legacy_evidence": [
+      "DEV006-A14",
+      "DEV006-A15"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV006-C6": {
+    "question": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？",
+    "owner": "DEV006",
+    "decision": "answer",
+    "legacy_gold": [
+      "DEV006-A28"
+    ],
+    "legacy_evidence": [
+      "DEV006-A27",
+      "DEV006-A28"
+    ],
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "verified"
+  },
+  "sol60/DEV007-C1": {
+    "question": "我那天早上下車先去找吃的，後來那杯外帶熱咖啡是在哪家買的啊？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV007-C2": {
+    "question": "從看完那張舊送信路線圖到搭車回家前，我在哪幾家店喝過咖啡？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV007-C3": {
+    "question": "早上外帶咖啡那次之後，從看舊地圖到等公車那段，我先後去了哪些地方？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV007-C4": {
+    "question": "最後一晚喝完低咖啡因美式之後，我是從哪個站口進去搭車回家的啊？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV007-C5": {
+    "question": "我先做了紙車票，後來那張階梯明信片的圖案是怎麼印上去的，真的也是把字壓凸嗎？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  },
+  "sol60/DEV007-C6": {
+    "question": "頭一晚去海折魚湯吃晚餐，端上來後我先喝了幾口湯，那次我點的是哪一碗，付了多少錢啊？",
+    "owner": "DEV007",
+    "decision": null,
+    "legacy_gold": null,
+    "legacy_evidence": null,
+    "review": "pending",
+    "answer_type": null,
+    "answer_values": null,
+    "evidence_groups": null,
+    "scope": null,
+    "source": "recovery/v2",
+    "validation_status": "unresolved"
+  }
+}

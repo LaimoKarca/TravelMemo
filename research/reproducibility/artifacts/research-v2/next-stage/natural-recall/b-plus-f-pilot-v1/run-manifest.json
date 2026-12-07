@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "before-supplement-combined-usage.json": "916a1b433660fae3b9eb208089e65a54c865251eac477a2b41dc489fab1d21bd",
+    "before-supplement-scores.json": "33b0f3efe350a61de7e8ce9e2556881c19475d0f03552fe608264012128e1fe1",
+    "before-supplement-summary.json": "a9f6334061dcb792c170801d1b43d3aaaa70bc72d86093de2434a6b9a50c28b2",
+    "calls.jsonl": "fad496c42b110686d0ff13e6538f7cdbb646ff7ed8a359f8b9728cf8f1ee782f",
+    "combined-usage.json": "dab143cc3bd00dc96c109fdc54f6e77add5252b4638963f45448101a897dc955",
+    "disagreements.json": "d02a041ae87517c6d7efd6eb7f20092764a252c775aaa45fe3687968a85e7168",
+    "judge-inputs.json": "c47740fac0ace06fd8b8f944ebb85f72446a9c8ccd704bbe228cb287ca16a0dc",
+    "mapping.json": "15fe0898aa63ab05ad209c9a58fbadd97a52316c42e40f28ff725514f6ef0af6",
+    "preflight.json": "230b8faba601a974989c1bc4bb3e21366fe2e5aa57ee9a78700b6474b8f4ff5d",
+    "REPORT.md": "3ac11817380b4d56752ab577622a1862008bb8b836f8253ee5de21af586f7d12",
+    "reviews.jsonl": "632c843c4d2be24010b9affc153c0bdb25147bc2c6e40cf03d82ca0c71e87f07",
+    "run.py": "b15a41befa70dba756cf61eff7019c26fcf809d9e5280b9fc9a8d834a0775f4e",
+    "schemas.json": "39638a46d05f58c3948aa08258283ff76b54e934ff550d2ddfaba458dd278a92",
+    "scores.json": "2cd2658db6a0ae6fa4d73711f1bb58ca7d1f2071aad59c82ccfa59cd7e84706c",
+    "seal.py": "b845eedf04a568f603b05f31fcc6de0f15c336f9fbb529eb3db4f82452168d05",
+    "summary.json": "217b3630e4a524f99dc74db16651feddf19d3463270bd7b07ec07fb0fb1ae2bf",
+    "supplement-preflight.json": "19a76fc179f109ab6e98f0dbbf32a6ea6271edf483fa54f3b7938ad42599d0b5",
+    "supplement.py": "d755314ee6e2a233fabc6fee9a6bd3465d5a54baa3e01523c0e4f384008116a0",
+    "usage.jsonl": "878316ba8a27e08aaa2bb4d494bd072f6c8d146d570e5903b7f32fa2266027a3"
+  },
+  "status": "complete_23_case_prompt_pilot_BC_preferred_not_deployed",
+  "excluded": [
+    "luna-B60/Q063"
+  ],
+  "cases": 23,
+  "outputs": 69,
+  "new_calls": 86,
+  "total_calls": 151,
+  "committed_usd": "0.16511395",
+  "production_deployed": false
+}

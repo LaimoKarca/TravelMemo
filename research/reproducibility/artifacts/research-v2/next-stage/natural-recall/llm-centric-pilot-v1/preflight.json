@@ -1,0 +1,14 @@
+{
+  "cases": [
+    "Q032",
+    "Q059",
+    "Q002",
+    "Q046",
+    "Q028"
+  ],
+  "events": 100,
+  "owners": 5,
+  "corpus_sha": "95179066ba735cf8768a6c912ea5270c865729d438e06cf87309c0c38f8733bc",
+  "source": "formal-v1 synthetic FR corpus",
+  "runner_sha": "4b68c781ed41ceb9bac1e8139d527a71d7d12ba6db35795230193c01067743e6"
+}

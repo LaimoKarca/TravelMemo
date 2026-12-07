@@ -1,0 +1,39 @@
+{
+  "methods": {
+    "R": {
+      "n": 7,
+      "answer_n": 4,
+      "hits": 3,
+      "wrong": 0,
+      "safe_stop": 3,
+      "statuses": {
+        "supported_proposal": 3,
+        "insufficient_evidence": 4
+      }
+    },
+    "A": {
+      "n": 7,
+      "answer_n": 4,
+      "hits": 4,
+      "wrong": 1,
+      "safe_stop": 2,
+      "statuses": {
+        "supported_proposal": 5,
+        "insufficient_evidence": 2
+      }
+    }
+  },
+  "usage": {
+    "ceiling_usd": "0.50",
+    "committed_usd": "0.00557486",
+    "measured_usd": "0.00557486",
+    "pending_usd": "0E-8",
+    "requests": 12,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 33959,
+    "output_tokens": 1492,
+    "halt_reason": null
+  },
+  "gate": "requires_semantic_review",
+  "d2": "not_run"
+}

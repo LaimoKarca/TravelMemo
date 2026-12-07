@@ -1,0 +1,1009 @@
+{
+  "dataset": {
+    "split": "test",
+    "queries": 3000,
+    "travelers": 30,
+    "events_in_split": 2880,
+    "unique_target_families": 600,
+    "distinct_anchors": 265
+  },
+  "settings": {
+    "model": "intfloat/multilingual-e5-small",
+    "top_k": 50,
+    "rrf_k": 60,
+    "relation_weight": 0.5,
+    "ranking_cutoff": 50,
+    "anchor_top_k": 5
+  },
+  "methods": {
+    "bm25": {
+      "overall": {
+        "queries": 2400,
+        "mrr_at_50": 0.5856147164972626,
+        "success_at_1": 0.4995833333333333,
+        "success_at_5": 0.68875,
+        "hard_negative_win_rate": 0.7879166666666667
+      },
+      "by_variant": {
+        "colloquial": {
+          "queries": 600,
+          "mrr_at_50": 0.6487498739212715,
+          "success_at_1": 0.5516666666666666,
+          "success_at_5": 0.7483333333333333,
+          "hard_negative_win_rate": 0.7883333333333333
+        },
+        "exact": {
+          "queries": 600,
+          "mrr_at_50": 0.753998075998076,
+          "success_at_1": 0.6533333333333333,
+          "success_at_5": 0.94,
+          "hard_negative_win_rate": 0.9933333333333333
+        },
+        "no_name": {
+          "queries": 600,
+          "mrr_at_50": 0.5768391822065827,
+          "success_at_1": 0.49,
+          "success_at_5": 0.6366666666666667,
+          "hard_negative_win_rate": 0.8166666666666667
+        },
+        "weak": {
+          "queries": 600,
+          "mrr_at_50": 0.3628717338631201,
+          "success_at_1": 0.30333333333333334,
+          "success_at_5": 0.43,
+          "hard_negative_win_rate": 0.5533333333333333
+        }
+      },
+      "by_query_type": {
+        "relational": {
+          "queries": 800,
+          "mrr_at_50": 0.1273162253046727,
+          "success_at_1": 0.0,
+          "success_at_5": 0.28375,
+          "hard_negative_win_rate": 0.5325
+        },
+        "semantic": {
+          "queries": 800,
+          "mrr_at_50": 0.7941461349108409,
+          "success_at_1": 0.73125,
+          "success_at_5": 0.87125,
+          "hard_negative_win_rate": 0.8775
+        },
+        "time_place": {
+          "queries": 800,
+          "mrr_at_50": 0.8353817892762743,
+          "success_at_1": 0.7675,
+          "success_at_5": 0.91125,
+          "hard_negative_win_rate": 0.95375
+        }
+      },
+      "by_query_type_and_variant": {
+        "relational": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.1434162884304812,
+            "success_at_1": 0.0,
+            "success_at_5": 0.245,
+            "hard_negative_win_rate": 0.48
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.28199422799422796,
+            "success_at_1": 0.0,
+            "success_at_5": 0.82,
+            "hard_negative_win_rate": 0.98
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.06800392625318659,
+            "success_at_1": 0.0,
+            "success_at_5": 0.04,
+            "hard_negative_win_rate": 0.54
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.015850458540795025,
+            "success_at_1": 0.0,
+            "success_at_5": 0.03,
+            "hard_negative_win_rate": 0.13
+          }
+        },
+        "semantic": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.9029166666666667,
+            "success_at_1": 0.83,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.945
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 1.0,
+            "success_at_1": 1.0,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.8027103541882954,
+            "success_at_1": 0.695,
+            "success_at_5": 0.91,
+            "hard_negative_win_rate": 0.935
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.47095751878840114,
+            "success_at_1": 0.4,
+            "success_at_5": 0.575,
+            "hard_negative_win_rate": 0.63
+          }
+        },
+        "time_place": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.8999166666666666,
+            "success_at_1": 0.825,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.94
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.98,
+            "success_at_1": 0.96,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.8598032661782662,
+            "success_at_1": 0.775,
+            "success_at_5": 0.96,
+            "hard_negative_win_rate": 0.975
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.6018072242601641,
+            "success_at_1": 0.51,
+            "success_at_5": 0.685,
+            "hard_negative_win_rate": 0.9
+          }
+        }
+      },
+      "weak_minus_exact_rr": {
+        "pairs": 600,
+        "travelers": 30,
+        "delta": -0.3911263421349559,
+        "ci95": [
+          -0.4155410588133889,
+          -0.3674464030783587
+        ],
+        "wins": 8,
+        "ties": 180,
+        "losses": 412
+      },
+      "boundary": {
+        "multi_queries": 200,
+        "multi_recall_at_5": 0.87375,
+        "expected_clarification_queries": 200,
+        "expected_clarification_rate": 0.0,
+        "no_evidence_queries": 200,
+        "no_evidence_returned_candidates_rate": 1.0
+      }
+    },
+    "e5": {
+      "overall": {
+        "queries": 2400,
+        "mrr_at_50": 0.6243145726523311,
+        "success_at_1": 0.5379166666666667,
+        "success_at_5": 0.7320833333333333,
+        "hard_negative_win_rate": 0.8075
+      },
+      "by_variant": {
+        "colloquial": {
+          "queries": 600,
+          "mrr_at_50": 0.5906431977776241,
+          "success_at_1": 0.49,
+          "success_at_5": 0.6983333333333334,
+          "hard_negative_win_rate": 0.735
+        },
+        "exact": {
+          "queries": 600,
+          "mrr_at_50": 0.7409630230880231,
+          "success_at_1": 0.6116666666666667,
+          "success_at_5": 0.9683333333333334,
+          "hard_negative_win_rate": 0.9316666666666666
+        },
+        "no_name": {
+          "queries": 600,
+          "mrr_at_50": 0.664389489051569,
+          "success_at_1": 0.6166666666666667,
+          "success_at_5": 0.7033333333333334,
+          "hard_negative_win_rate": 0.83
+        },
+        "weak": {
+          "queries": 600,
+          "mrr_at_50": 0.5012625806921082,
+          "success_at_1": 0.43333333333333335,
+          "success_at_5": 0.5583333333333333,
+          "hard_negative_win_rate": 0.7333333333333333
+        }
+      },
+      "by_query_type": {
+        "relational": {
+          "queries": 800,
+          "mrr_at_50": 0.15131634188777698,
+          "success_at_1": 0.035,
+          "success_at_5": 0.30375,
+          "hard_negative_win_rate": 0.60875
+        },
+        "semantic": {
+          "queries": 800,
+          "mrr_at_50": 0.8915980963211867,
+          "success_at_1": 0.85375,
+          "success_at_5": 0.93125,
+          "hard_negative_win_rate": 0.96125
+        },
+        "time_place": {
+          "queries": 800,
+          "mrr_at_50": 0.8300292797480298,
+          "success_at_1": 0.725,
+          "success_at_5": 0.96125,
+          "hard_negative_win_rate": 0.8525
+        }
+      },
+      "by_query_type_and_variant": {
+        "relational": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.10825926366254279,
+            "success_at_1": 0.01,
+            "success_at_5": 0.16,
+            "hard_negative_win_rate": 0.51
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.38768073593073593,
+            "success_at_1": 0.125,
+            "success_at_5": 0.915,
+            "hard_negative_win_rate": 0.995
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.08073791159915171,
+            "success_at_1": 0.0,
+            "success_at_5": 0.125,
+            "hard_negative_win_rate": 0.53
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.028587456358677453,
+            "success_at_1": 0.005,
+            "success_at_5": 0.015,
+            "hard_negative_win_rate": 0.4
+          }
+        },
+        "semantic": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.9833333333333333,
+            "success_at_1": 0.97,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.995
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 1.0,
+            "success_at_1": 1.0,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.9478472222222223,
+            "success_at_1": 0.91,
+            "success_at_5": 0.99,
+            "hard_negative_win_rate": 0.97
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.6352118297291912,
+            "success_at_1": 0.535,
+            "success_at_5": 0.735,
+            "hard_negative_win_rate": 0.88
+          }
+        },
+        "time_place": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.6803369963369963,
+            "success_at_1": 0.49,
+            "success_at_5": 0.935,
+            "hard_negative_win_rate": 0.7
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.8352083333333333,
+            "success_at_1": 0.71,
+            "success_at_5": 0.99,
+            "hard_negative_win_rate": 0.8
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.9645833333333332,
+            "success_at_1": 0.94,
+            "success_at_5": 0.995,
+            "hard_negative_win_rate": 0.99
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.8399884559884561,
+            "success_at_1": 0.76,
+            "success_at_5": 0.925,
+            "hard_negative_win_rate": 0.92
+          }
+        }
+      },
+      "weak_minus_exact_rr": {
+        "pairs": 600,
+        "travelers": 30,
+        "delta": -0.23970044239591487,
+        "ci95": [
+          -0.264649743138432,
+          -0.21434674236615914
+        ],
+        "wins": 52,
+        "ties": 216,
+        "losses": 332
+      },
+      "boundary": {
+        "multi_queries": 200,
+        "multi_recall_at_5": 0.9325,
+        "expected_clarification_queries": 200,
+        "expected_clarification_rate": 0.0,
+        "no_evidence_queries": 200,
+        "no_evidence_returned_candidates_rate": 1.0
+      }
+    },
+    "rrf": {
+      "overall": {
+        "queries": 2400,
+        "mrr_at_50": 0.6509471014847691,
+        "success_at_1": 0.5745833333333333,
+        "success_at_5": 0.7483333333333333,
+        "hard_negative_win_rate": 0.8229166666666666
+      },
+      "by_variant": {
+        "colloquial": {
+          "queries": 600,
+          "mrr_at_50": 0.6840881908999698,
+          "success_at_1": 0.6016666666666667,
+          "success_at_5": 0.7733333333333333,
+          "hard_negative_win_rate": 0.7916666666666666
+        },
+        "exact": {
+          "queries": 600,
+          "mrr_at_50": 0.7811237373737374,
+          "success_at_1": 0.6633333333333333,
+          "success_at_5": 0.995,
+          "hard_negative_win_rate": 0.9766666666666667
+        },
+        "no_name": {
+          "queries": 600,
+          "mrr_at_50": 0.6663058287853918,
+          "success_at_1": 0.6183333333333333,
+          "success_at_5": 0.705,
+          "hard_negative_win_rate": 0.8166666666666667
+        },
+        "weak": {
+          "queries": 600,
+          "mrr_at_50": 0.4722706488799773,
+          "success_at_1": 0.415,
+          "success_at_5": 0.52,
+          "hard_negative_win_rate": 0.7066666666666667
+        }
+      },
+      "by_query_type": {
+        "relational": {
+          "queries": 800,
+          "mrr_at_50": 0.15964943093310802,
+          "success_at_1": 0.015,
+          "success_at_5": 0.3625,
+          "hard_negative_win_rate": 0.59125
+        },
+        "semantic": {
+          "queries": 800,
+          "mrr_at_50": 0.8895366918972676,
+          "success_at_1": 0.86,
+          "success_at_5": 0.91625,
+          "hard_negative_win_rate": 0.94625
+        },
+        "time_place": {
+          "queries": 800,
+          "mrr_at_50": 0.9036551816239315,
+          "success_at_1": 0.84875,
+          "success_at_5": 0.96625,
+          "hard_negative_win_rate": 0.93125
+        }
+      },
+      "by_query_type_and_variant": {
+        "relational": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.15143123936657601,
+            "success_at_1": 0.0,
+            "success_at_5": 0.32,
+            "hard_negative_win_rate": 0.53
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.3783712121212121,
+            "success_at_1": 0.06,
+            "success_at_5": 0.985,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.08275081968950886,
+            "success_at_1": 0.0,
+            "success_at_5": 0.115,
+            "hard_negative_win_rate": 0.495
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.026044452555135066,
+            "success_at_1": 0.0,
+            "success_at_5": 0.03,
+            "hard_negative_win_rate": 0.34
+          }
+        },
+        "semantic": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.9875,
+            "success_at_1": 0.975,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.99
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 1.0,
+            "success_at_1": 1.0,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.95475,
+            "success_at_1": 0.92,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.965
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.6158967675890702,
+            "success_at_1": 0.545,
+            "success_at_5": 0.665,
+            "hard_negative_win_rate": 0.83
+          }
+        },
+        "time_place": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.9133333333333333,
+            "success_at_1": 0.83,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.855
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.965,
+            "success_at_1": 0.93,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.93
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.9614166666666667,
+            "success_at_1": 0.935,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.99
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.7748707264957265,
+            "success_at_1": 0.7,
+            "success_at_5": 0.865,
+            "hard_negative_win_rate": 0.95
+          }
+        }
+      },
+      "weak_minus_exact_rr": {
+        "pairs": 600,
+        "travelers": 30,
+        "delta": -0.30885308849376014,
+        "ci95": [
+          -0.33875556387771205,
+          -0.27927966358844186
+        ],
+        "wins": 12,
+        "ties": 240,
+        "losses": 348
+      },
+      "boundary": {
+        "multi_queries": 200,
+        "multi_recall_at_5": 0.9725,
+        "expected_clarification_queries": 200,
+        "expected_clarification_rate": 0.0,
+        "no_evidence_queries": 200,
+        "no_evidence_returned_candidates_rate": 1.0
+      }
+    },
+    "next": {
+      "overall": {
+        "queries": 2400,
+        "mrr_at_50": 0.7614959872874659,
+        "success_at_1": 0.6970833333333334,
+        "success_at_5": 0.8283333333333334,
+        "hard_negative_win_rate": 0.83625
+      },
+      "by_variant": {
+        "colloquial": {
+          "queries": 600,
+          "mrr_at_50": 0.7711329102184366,
+          "success_at_1": 0.6216666666666667,
+          "success_at_5": 0.9383333333333334,
+          "hard_negative_win_rate": 0.7416666666666667
+        },
+        "exact": {
+          "queries": 600,
+          "mrr_at_50": 0.9858333333333333,
+          "success_at_1": 0.9716666666666667,
+          "success_at_5": 1.0,
+          "hard_negative_win_rate": 0.9766666666666667
+        },
+        "no_name": {
+          "queries": 600,
+          "mrr_at_50": 0.7279170900265484,
+          "success_at_1": 0.6933333333333334,
+          "success_at_5": 0.7633333333333333,
+          "hard_negative_win_rate": 0.8483333333333334
+        },
+        "weak": {
+          "queries": 600,
+          "mrr_at_50": 0.5611006155715454,
+          "success_at_1": 0.5016666666666667,
+          "success_at_5": 0.6116666666666667,
+          "hard_negative_win_rate": 0.7783333333333333
+        }
+      },
+      "by_query_type": {
+        "relational": {
+          "queries": 800,
+          "mrr_at_50": 0.5776502550078652,
+          "success_at_1": 0.53375,
+          "success_at_5": 0.61,
+          "hard_negative_win_rate": 0.76375
+        },
+        "semantic": {
+          "queries": 800,
+          "mrr_at_50": 0.8055783585639342,
+          "success_at_1": 0.71,
+          "success_at_5": 0.91375,
+          "hard_negative_win_rate": 0.81875
+        },
+        "time_place": {
+          "queries": 800,
+          "mrr_at_50": 0.9012593482905983,
+          "success_at_1": 0.8475,
+          "success_at_5": 0.96125,
+          "hard_negative_win_rate": 0.92625
+        }
+      },
+      "by_query_type_and_variant": {
+        "relational": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.7473987306553096,
+            "success_at_1": 0.66,
+            "success_at_5": 0.82,
+            "hard_negative_win_rate": 0.885
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.9925,
+            "success_at_1": 0.985,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.27258460341297813,
+            "success_at_1": 0.23,
+            "success_at_5": 0.295,
+            "hard_negative_win_rate": 0.595
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.2981176859631729,
+            "success_at_1": 0.26,
+            "success_at_5": 0.325,
+            "hard_negative_win_rate": 0.575
+          }
+        },
+        "semantic": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.6526666666666666,
+            "success_at_1": 0.375,
+            "success_at_5": 0.995,
+            "hard_negative_win_rate": 0.485
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 1.0,
+            "success_at_1": 1.0,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.95475,
+            "success_at_1": 0.92,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.965
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.6148967675890702,
+            "success_at_1": 0.545,
+            "success_at_5": 0.66,
+            "hard_negative_win_rate": 0.825
+          }
+        },
+        "time_place": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.9133333333333333,
+            "success_at_1": 0.83,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.855
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.965,
+            "success_at_1": 0.93,
+            "success_at_5": 1.0,
+            "hard_negative_win_rate": 0.93
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.9564166666666667,
+            "success_at_1": 0.93,
+            "success_at_5": 0.995,
+            "hard_negative_win_rate": 0.985
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.7702873931623931,
+            "success_at_1": 0.7,
+            "success_at_5": 0.85,
+            "hard_negative_win_rate": 0.935
+          }
+        }
+      },
+      "weak_minus_exact_rr": {
+        "pairs": 600,
+        "travelers": 30,
+        "delta": -0.4247327177617879,
+        "ci95": [
+          -0.4681910985916978,
+          -0.3846246227397167
+        ],
+        "wins": 10,
+        "ties": 292,
+        "losses": 298
+      },
+      "boundary": {
+        "multi_queries": 200,
+        "multi_recall_at_5": 0.9725,
+        "expected_clarification_queries": 200,
+        "expected_clarification_rate": 0.695,
+        "no_evidence_queries": 200,
+        "no_evidence_returned_candidates_rate": 1.0
+      }
+    },
+    "next_no_edges": {
+      "overall": {
+        "queries": 800,
+        "mrr_at_50": 0.28694020345698257,
+        "success_at_1": 0.23375,
+        "success_at_5": 0.32,
+        "hard_negative_win_rate": 0.56625
+      },
+      "by_variant": {
+        "colloquial": {
+          "queries": 200,
+          "mrr_at_50": 0.12591211671404945,
+          "success_at_1": 0.035,
+          "success_at_5": 0.185,
+          "hard_negative_win_rate": 0.48
+        },
+        "exact": {
+          "queries": 200,
+          "mrr_at_50": 0.9379166666666667,
+          "success_at_1": 0.895,
+          "success_at_5": 0.995,
+          "hard_negative_win_rate": 1.0
+        },
+        "no_name": {
+          "queries": 200,
+          "mrr_at_50": 0.057279697070329184,
+          "success_at_1": 0.005,
+          "success_at_5": 0.07,
+          "hard_negative_win_rate": 0.445
+        },
+        "weak": {
+          "queries": 200,
+          "mrr_at_50": 0.026652333376885055,
+          "success_at_1": 0.0,
+          "success_at_5": 0.03,
+          "hard_negative_win_rate": 0.34
+        }
+      },
+      "by_query_type": {
+        "relational": {
+          "queries": 800,
+          "mrr_at_50": 0.28694020345698257,
+          "success_at_1": 0.23375,
+          "success_at_5": 0.32,
+          "hard_negative_win_rate": 0.56625
+        }
+      },
+      "by_query_type_and_variant": {
+        "relational": {
+          "colloquial": {
+            "queries": 200,
+            "mrr_at_50": 0.12591211671404945,
+            "success_at_1": 0.035,
+            "success_at_5": 0.185,
+            "hard_negative_win_rate": 0.48
+          },
+          "exact": {
+            "queries": 200,
+            "mrr_at_50": 0.9379166666666667,
+            "success_at_1": 0.895,
+            "success_at_5": 0.995,
+            "hard_negative_win_rate": 1.0
+          },
+          "no_name": {
+            "queries": 200,
+            "mrr_at_50": 0.057279697070329184,
+            "success_at_1": 0.005,
+            "success_at_5": 0.07,
+            "hard_negative_win_rate": 0.445
+          },
+          "weak": {
+            "queries": 200,
+            "mrr_at_50": 0.026652333376885055,
+            "success_at_1": 0.0,
+            "success_at_5": 0.03,
+            "hard_negative_win_rate": 0.34
+          }
+        }
+      },
+      "weak_minus_exact_rr": {
+        "pairs": 200,
+        "travelers": 30,
+        "delta": -0.9112643332897816,
+        "ci95": [
+          -0.9378789423220313,
+          -0.8829031650109267
+        ],
+        "wins": 0,
+        "ties": 0,
+        "losses": 200
+      }
+    }
+  },
+  "paired_comparisons": {
+    "e5_minus_bm25": {
+      "rr": {
+        "pairs": 2400,
+        "travelers": 30,
+        "delta": 0.03869985615506856,
+        "ci95": [
+          0.025472133201182245,
+          0.05267777547599003
+        ],
+        "wins": 681,
+        "ties": 1176,
+        "losses": 543
+      },
+      "success_at_1": {
+        "pairs": 2400,
+        "travelers": 30,
+        "delta": 0.03833333333333333,
+        "ci95": [
+          0.017083333333333332,
+          0.060843749999999946
+        ],
+        "wins": 279,
+        "ties": 1934,
+        "losses": 187
+      }
+    },
+    "rrf_minus_bm25": {
+      "rr": {
+        "pairs": 2400,
+        "travelers": 30,
+        "delta": 0.06533238498750649,
+        "ci95": [
+          0.05658816138601443,
+          0.07408467058811123
+        ],
+        "wins": 759,
+        "ties": 1391,
+        "losses": 250
+      },
+      "success_at_1": {
+        "pairs": 2400,
+        "travelers": 30,
+        "delta": 0.075,
+        "ci95": [
+          0.059166666666666666,
+          0.09041666666666667
+        ],
+        "wins": 221,
+        "ties": 2138,
+        "losses": 41
+      }
+    },
+    "rrf_minus_e5": {
+      "rr": {
+        "pairs": 2400,
+        "travelers": 30,
+        "delta": 0.026632528832437923,
+        "ci95": [
+          0.017035697888725,
+          0.03643786709887972
+        ],
+        "wins": 635,
+        "ties": 1445,
+        "losses": 320
+      },
+      "success_at_1": {
+        "pairs": 2400,
+        "travelers": 30,
+        "delta": 0.03666666666666667,
+        "ci95": [
+          0.020416666666666666,
+          0.05291666666666667
+        ],
+        "wins": 180,
+        "ties": 2128,
+        "losses": 92
+      }
+    },
+    "next_minus_rrf": {
+      "rr": {
+        "pairs": 800,
+        "travelers": 30,
+        "delta": 0.41800082407475714,
+        "ci95": [
+          0.3894551198274373,
+          0.44776356799495926
+        ],
+        "wins": 492,
+        "ties": 172,
+        "losses": 136
+      },
+      "success_at_1": {
+        "pairs": 800,
+        "travelers": 30,
+        "delta": 0.51875,
+        "ci95": [
+          0.48989770804491617,
+          0.5475654185561957
+        ],
+        "wins": 415,
+        "ties": 385,
+        "losses": 0
+      }
+    },
+    "next_minus_next_no_edges": {
+      "rr": {
+        "pairs": 800,
+        "travelers": 30,
+        "delta": 0.2907100515508826,
+        "ci95": [
+          0.25972006607232184,
+          0.32263878216495767
+        ],
+        "wins": 321,
+        "ties": 411,
+        "losses": 68
+      },
+      "success_at_1": {
+        "pairs": 800,
+        "travelers": 30,
+        "delta": 0.3,
+        "ci95": [
+          0.265,
+          0.335821837780793
+        ],
+        "wins": 246,
+        "ties": 548,
+        "losses": 6
+      }
+    }
+  },
+  "direction": {
+    "overall": {
+      "queries": 800,
+      "parsed": 667,
+      "correct_direction": 667,
+      "gold_anchor_attempted": 512,
+      "gold_edge_reached_before_filters": 512,
+      "gold_edge_passed_category": 512,
+      "target_ranked_with_gold_edge": 511
+    },
+    "colloquial": {
+      "queries": 200,
+      "parsed": 192,
+      "correct_direction": 192,
+      "gold_anchor_attempted": 178,
+      "gold_edge_reached_before_filters": 178,
+      "gold_edge_passed_category": 178,
+      "target_ranked_with_gold_edge": 178
+    },
+    "exact": {
+      "queries": 200,
+      "parsed": 200,
+      "correct_direction": 200,
+      "gold_anchor_attempted": 200,
+      "gold_edge_reached_before_filters": 200,
+      "gold_edge_passed_category": 200,
+      "target_ranked_with_gold_edge": 200
+    },
+    "no_name": {
+      "queries": 200,
+      "parsed": 171,
+      "correct_direction": 171,
+      "gold_anchor_attempted": 62,
+      "gold_edge_reached_before_filters": 62,
+      "gold_edge_passed_category": 62,
+      "target_ranked_with_gold_edge": 62
+    },
+    "weak": {
+      "queries": 200,
+      "parsed": 104,
+      "correct_direction": 104,
+      "gold_anchor_attempted": 72,
+      "gold_edge_reached_before_filters": 72,
+      "gold_edge_passed_category": 72,
+      "target_ranked_with_gold_edge": 71
+    }
+  },
+  "uncached_latency": {
+    "bm25": {
+      "queries": 75,
+      "p50_ms": 9.285199921578169,
+      "p95_ms": 16.245300183072686
+    },
+    "rrf": {
+      "queries": 75,
+      "p50_ms": 35.747600020840764,
+      "p95_ms": 64.50639991089702
+    },
+    "e5": {
+      "queries": 75,
+      "p50_ms": 26.67940012179315,
+      "p95_ms": 49.25159993581474
+    },
+    "next": {
+      "queries": 75,
+      "p50_ms": 39.63590017519891,
+      "p95_ms": 107.9069001134485
+    }
+  }
+}

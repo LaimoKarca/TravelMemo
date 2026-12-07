@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "cpu_executor.py": "531cd8115b78ae1459c852efc5f5f7d06a65c9e4f312f2b10e4862b026a5eb5c",
+    "event-index.json": "345e5b2c9f1ffea0673c8043445dd7feafca498936286236854cfce28467b2d6",
+    "fix.py": "6b3326e8e62b06d9fa33619b1136fa882041a02a858fffb9f8c2784c3f0ad287",
+    "initial-cpu_executor.py": "1a389ab0cc9ce5685fa32f4ccde8c50cf3318fdd0e0f523feafbd98f3a2442c5",
+    "initial-results.json": "a55dd21c71334c177268463372029b1c609e7027ee4eade4e5e1432e4e80a478",
+    "initial-summary.json": "767951725a0ceff140ecc973f262b207b56ee88e2177ff8f492626238fa38e83",
+    "initial-test_cpu.py": "607925e8d8f55877542e76cd207d107f3981cf9c187aa7f3baac1f48b0ed73d0",
+    "initial-unscored.json": "848d270a46ad2b22db0e61b0bc8d7dceabc7acbb5fbcc3718cf32a61db31148c",
+    "LITERATURE.md": "eb279d0218b12d7f426d6c3b7f18b05e6792c89a7d77a4a129f29611bf1171ee",
+    "PROTOCOL.md": "067902ce1b249cbe621815ab9957d2a503b8ed88ea05425666e57b4a2470a52d",
+    "REPORT.md": "4997d017287ae2e4e6b7b845be216a1b59d8afffe2357196248c6f91a6f99cae",
+    "results.json": "e9290e2727707745008b262ee7499465a05358675cb1bb73e95798c70e2c9a4d",
+    "run_pilot.py": "5e173aab2ee26b4a5d71617cd94fb9fa8345697931b0fc25d065afc2216edfd6",
+    "seal.py": "701124eeb19439d60cc31f8329afd2f87d6172b01239c658d97615d87b1e70de",
+    "summary.json": "051f4222e38914165efd4d8c8d6c431e4bb14575b65c092d6a55b1a80e88da2b",
+    "test_cpu.py": "513b2aa00fe8140748d45cd92f48b3b168a9454a2ea7140c773428ba935627bb",
+    "tests.log": "8b1c618c1a073b3209848a161d9a0792b24e0f314e72f01032cbffc97f7dba46",
+    "unscored.json": "8fc28493d32d002f482fb07aacc56eeb8838d9901c961a9fd64b2d0889b333fc"
+  },
+  "sources": {
+    "query-understanding-v1-experiment": "e83976916133270bf64ebad932a30fc9a2af61503c985385fcdc85f5fba12f94",
+    "query-understanding-v2-pilot": "f63cabfe2fad7fc93e1e9bd55f2373764fde1fd72f2c99dbe83095abf3cb04e2",
+    "query-understanding-v2-pilot-r1": "da6161edc23d5f0037321b7fc455fb14d9d8fcc84d0023432a1c9c6afe221389",
+    "query-understanding-evidence-v1": "4ed36492ee955cec0835ea2310b686471d5d2f7d93819c08b3d05e08bebabe79",
+    "query-understanding-paired-v1": "ab1cce0bc98e6c873627fe9f1530f6ac0cc991af4cf0b6d73e9acc863b1d4275"
+  },
+  "status": "D1_no_go",
+  "new_api_calls": 0
+}

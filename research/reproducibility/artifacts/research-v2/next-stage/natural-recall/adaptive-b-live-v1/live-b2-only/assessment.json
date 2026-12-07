@@ -1,0 +1,382 @@
+{
+  "mode": "live-b2-only",
+  "passed_mechanical_checks": true,
+  "checks": {
+    "two_turns": true,
+    "valid_b1_replay": true,
+    "same_conversation": true,
+    "budget_and_stages": true,
+    "rendered_answer": true,
+    "open_citations": true,
+    "verified_next": true,
+    "owned_current_sources": true
+  },
+  "run_stop": null,
+  "usage": {
+    "requests": 2,
+    "b_requests": 1,
+    "input_tokens": 2170,
+    "cached_input_tokens": 0,
+    "output_tokens": 219,
+    "standard_usd_verified_usage_estimate": "0.0003265"
+  },
+  "budget": {
+    "ceiling_usd": "0.01",
+    "committed_usd": "0.00042425",
+    "measured_usd": "0.00042425",
+    "pending_usd": "0E-8",
+    "requests": 2,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 2170,
+    "output_tokens": 219,
+    "halt_reason": null
+  },
+  "b1_offline_calls": [
+    {
+      "turn": "B1",
+      "request_id": "6619088c-1046-444e-8b0c-80c8be9a18e1",
+      "stage": "safety",
+      "input_reservation": 5901,
+      "output_limit": 512,
+      "transport": "fixture",
+      "http_status": 200,
+      "provider_status": "completed",
+      "usage": {
+        "input_tokens": 100,
+        "output_tokens": 50,
+        "total_tokens": 150,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "ms": 0.5,
+      "attempted": false
+    },
+    {
+      "turn": "B1",
+      "request_id": "6619088c-1046-444e-8b0c-80c8be9a18e1",
+      "stage": "title",
+      "input_reservation": 4869,
+      "output_limit": 512,
+      "transport": "fixture",
+      "http_status": 200,
+      "provider_status": "completed",
+      "usage": {
+        "input_tokens": 100,
+        "output_tokens": 50,
+        "total_tokens": 150,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "ms": 0.47,
+      "attempted": false
+    },
+    {
+      "turn": "B1",
+      "request_id": "6619088c-1046-444e-8b0c-80c8be9a18e1",
+      "stage": "b",
+      "input_reservation": 10422,
+      "output_limit": 4000,
+      "transport": "fixture",
+      "http_status": 200,
+      "provider_status": "completed",
+      "usage": {
+        "input_tokens": 100,
+        "output_tokens": 50,
+        "total_tokens": 150,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "ms": 0.57,
+      "attempted": false
+    }
+  ],
+  "b2_latency_ms": 9058,
+  "luna_original_draft": [
+    {
+      "type": "output_text",
+      "text": "{\"status\":\"supported_proposal\",\"parts\":[{\"answer\":\"從紙藝館離開後，第二站是海堤；紀錄提到你在那裡走了一小段。\",\"target_source_ids\":[\"S008\",\"S013\"],\"context_source_ids\":[\"S001\",\"S002\",\"S003\",\"S009\",\"S010\"],\"checks\":[{\"kind\":\"after\",\"event_id\":\"bcc4e7d1-bc04-4964-97db-c3f1b41aef14\",\"reference_id\":\"a6b5bc0c-e439-4d3f-a8da-d41834638ef2\",\"value\":\"\",\"query_span\":\"從紙藝館離開後，第二站是哪裡？\"}]}],\"collection_scope\":\"none\",\"scope_value\":\"\",\"clarification\":\"\"}",
+      "refusal": null
+    }
+  ],
+  "research_verifier": "verified",
+  "product_guard": "ordinal_unverified",
+  "recovery_trigger": null,
+  "deterministic_recovery": {
+    "kind": "recovered_ordinal",
+    "anchor_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+    "target_ids": [
+      "bdffeb04-6448-4134-ba6b-973c0e22c025"
+    ]
+  },
+  "final_product_decision": "recovered_ordinal",
+  "final_product_reply": {
+    "id": "a9d01805-6106-5f39-89fd-5c4f1e26ad6b",
+    "role": "assistant",
+    "content": "從「紙藝館」往後數第 2 站是「木作廊」。",
+    "status": "answered",
+    "citations": [
+      {
+        "event_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+        "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+        "date": "2026-06-10",
+        "place_name": "紙藝館",
+        "version": 1,
+        "state": "current",
+        "address": "",
+        "map_url": null
+      },
+      {
+        "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+        "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+        "date": "2026-06-10",
+        "place_name": "木作廊",
+        "version": 1,
+        "state": "current",
+        "address": "",
+        "map_url": null,
+        "temporal_evidence": {
+          "source": "NEXT",
+          "anchor_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+          "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+          "trip_version": 6,
+          "hops": 2,
+          "direction": "next",
+          "steps": [
+            {
+              "event_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+              "place_name": "紙藝館",
+              "date": "2026-06-10",
+              "position": 0,
+              "version": 1
+            },
+            {
+              "event_id": "bcc4e7d1-bc04-4964-97db-c3f1b41aef14",
+              "place_name": "海堤",
+              "date": "2026-06-10",
+              "position": 1,
+              "version": 1
+            },
+            {
+              "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+              "place_name": "木作廊",
+              "date": "2026-06-10",
+              "position": 2,
+              "version": 1
+            }
+          ]
+        }
+      }
+    ],
+    "created_at": "2026-12-03T08:15:45.857401+00:00",
+    "photo_ids": [],
+    "photo_citations": [],
+    "answer_scope": "memory",
+    "trip_citations": [],
+    "request_id": "9c4d3136-8a93-443c-bb1c-142aa0129b4d",
+    "recall_state": {
+      "id": "e8913b46-9e8a-49c5-b400-eecac00822d1",
+      "original_query": "從紙藝館離開後，第二站是哪裡？",
+      "anchor_clues": [],
+      "end_anchor_clues": [],
+      "target_clues": [],
+      "candidate_role": "target",
+      "anchor_side": "start",
+      "candidates": [
+        {
+          "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+          "version": 1,
+          "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+          "trip_version": 6,
+          "place_name": "木作廊",
+          "trip_name": "海邊週末",
+          "date": "2026-06-10",
+          "time": "14:00",
+          "category": "文化",
+          "city": "臺南",
+          "exclusion_scope": null
+        }
+      ],
+      "seen": {
+        "bdffeb04-6448-4134-ba6b-973c0e22c025": {
+          "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+          "version": 1,
+          "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+          "trip_version": 6,
+          "place_name": "木作廊",
+          "trip_name": "海邊週末",
+          "date": "2026-06-10",
+          "time": "14:00",
+          "category": "文化",
+          "city": "臺南",
+          "exclusion_scope": null
+        }
+      },
+      "exclusions": [],
+      "asked": [],
+      "offered": [
+        "event",
+        "bdffeb04-6448-4134-ba6b-973c0e22c025"
+      ],
+      "no_information": 0,
+      "progress": false,
+      "status": "proposed",
+      "selected_anchor": null,
+      "selected_end_anchor": null,
+      "selected_target": null,
+      "resolved_task": "direct"
+    },
+    "recall_session": {
+      "id": "e8913b46-9e8a-49c5-b400-eecac00822d1",
+      "status": "proposed",
+      "clarification_turns": 0,
+      "candidates": [
+        {
+          "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+          "version": 1,
+          "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+          "trip_version": 6,
+          "place_name": "木作廊",
+          "trip_name": "海邊週末",
+          "date": "2026-06-10",
+          "time": "14:00",
+          "category": "文化",
+          "city": "臺南",
+          "exclusion_scope": null
+        }
+      ],
+      "reversible": [],
+      "confirmable": true
+    }
+  },
+  "ui": {
+    "group": "B",
+    "turn": "B2",
+    "request_id": "9c4d3136-8a93-443c-bb1c-142aa0129b4d",
+    "request": {
+      "content": "從紙藝館離開後，第二站是哪裡？",
+      "request_id": "9c4d3136-8a93-443c-bb1c-142aa0129b4d"
+    },
+    "terminal": {
+      "id": "9c4d3136-8a93-443c-bb1c-142aa0129b4d",
+      "conversation_id": "d86616d3-b882-4651-a42f-3bf89d732d77",
+      "status": "completed",
+      "created_at": "2026-12-03T08:15:38.618120+00:00",
+      "updated_at": "2026-12-03T08:15:45.870145+00:00",
+      "message": {
+        "id": "a9d01805-6106-5f39-89fd-5c4f1e26ad6b",
+        "role": "assistant",
+        "content": "從「紙藝館」往後數第 2 站是「木作廊」。",
+        "status": "answered",
+        "citations": [
+          {
+            "event_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+            "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+            "date": "2026-06-10",
+            "place_name": "紙藝館",
+            "version": 1,
+            "state": "current",
+            "relation": null,
+            "address": "",
+            "map_url": null
+          },
+          {
+            "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+            "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+            "date": "2026-06-10",
+            "place_name": "木作廊",
+            "version": 1,
+            "state": "current",
+            "relation": null,
+            "address": "",
+            "map_url": null,
+            "temporal_evidence": {
+              "source": "NEXT",
+              "anchor_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+              "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+              "trip_version": 6,
+              "hops": 2,
+              "direction": "next",
+              "steps": [
+                {
+                  "event_id": "a6b5bc0c-e439-4d3f-a8da-d41834638ef2",
+                  "place_name": "紙藝館",
+                  "date": "2026-06-10",
+                  "position": 0,
+                  "version": 1
+                },
+                {
+                  "event_id": "bcc4e7d1-bc04-4964-97db-c3f1b41aef14",
+                  "place_name": "海堤",
+                  "date": "2026-06-10",
+                  "position": 1,
+                  "version": 1
+                },
+                {
+                  "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+                  "place_name": "木作廊",
+                  "date": "2026-06-10",
+                  "position": 2,
+                  "version": 1
+                }
+              ]
+            }
+          }
+        ],
+        "created_at": "2026-12-03T08:15:45.857401+00:00",
+        "photos": [],
+        "photo_citations": [],
+        "trip_citations": [],
+        "answer_scope": "memory",
+        "recall_session": {
+          "id": "e8913b46-9e8a-49c5-b400-eecac00822d1",
+          "status": "proposed",
+          "clarification_turns": 0,
+          "candidates": [
+            {
+              "event_id": "bdffeb04-6448-4134-ba6b-973c0e22c025",
+              "version": 1,
+              "trip_id": "8755ae5d-7760-4231-8fad-035cb19f1eaf",
+              "trip_version": 6,
+              "place_name": "木作廊",
+              "trip_name": "海邊週末",
+              "date": "2026-06-10",
+              "time": "14:00",
+              "category": "文化",
+              "city": "臺南",
+              "exclusion_scope": null
+            }
+          ],
+          "reversible": [],
+          "confirmable": true
+        }
+      },
+      "error": null
+    },
+    "reloaded": false,
+    "accepted_ms": 78,
+    "api_terminal_ms": 7889,
+    "citation_opened": true,
+    "rendered_ms": 9058,
+    "rendered": true,
+    "visible_reply": "從「紙藝館」往後數第 2 站是「木作廊」。",
+    "candidate_ui": [
+      "木作廊 2026-06-10 14:00 海邊週末是這筆略過"
+    ],
+    "opened_citations": [
+      "紙藝館 2026-06-10",
+      "木作廊 2026-06-10"
+    ]
+  }
+}

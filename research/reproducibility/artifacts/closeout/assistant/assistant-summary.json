@@ -1,0 +1,373 @@
+{
+  "primary_cases": 600,
+  "total_attempts": 840,
+  "primary_status_counts": {
+    "needs_clarification": 63,
+    "insufficient_evidence": 152,
+    "answered": 385
+  },
+  "primary_scores": {
+    "correct_abstention": {
+      "numerator": 80,
+      "denominator": 80,
+      "rate": 1.0
+    },
+    "correct_clarification": {
+      "numerator": 56,
+      "denominator": 80,
+      "rate": 0.7
+    },
+    "grounding_precheck_pass": {
+      "numerator": 364,
+      "denominator": 440,
+      "rate": 0.8272727272727273
+    },
+    "has_all_answer_evidence": {
+      "numerator": 377,
+      "denominator": 440,
+      "rate": 0.8568181818181818
+    },
+    "has_all_expected_citations": {
+      "numerator": 364,
+      "denominator": 440,
+      "rate": 0.8272727272727273
+    },
+    "has_expected_place_names": {
+      "numerator": 371,
+      "denominator": 440,
+      "rate": 0.8431818181818181
+    },
+    "unsupported_answer": {
+      "numerator": 10,
+      "denominator": 160,
+      "rate": 0.0625
+    }
+  },
+  "by_stratum": {
+    "clarify/boundary": {
+      "correct_clarification": {
+        "numerator": 56,
+        "denominator": 80,
+        "rate": 0.7
+      },
+      "unsupported_answer": {
+        "numerator": 10,
+        "denominator": 80,
+        "rate": 0.125
+      }
+    },
+    "missing/boundary": {
+      "correct_abstention": {
+        "numerator": 80,
+        "denominator": 80,
+        "rate": 1.0
+      },
+      "unsupported_answer": {
+        "numerator": 0,
+        "denominator": 80,
+        "rate": 0.0
+      }
+    },
+    "multi/boundary": {
+      "grounding_precheck_pass": {
+        "numerator": 76,
+        "denominator": 80,
+        "rate": 0.95
+      },
+      "has_all_answer_evidence": {
+        "numerator": 80,
+        "denominator": 80,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 76,
+        "denominator": 80,
+        "rate": 0.95
+      },
+      "has_expected_place_names": {
+        "numerator": 80,
+        "denominator": 80,
+        "rate": 1.0
+      }
+    },
+    "relational/colloquial": {
+      "grounding_precheck_pass": {
+        "numerator": 22,
+        "denominator": 30,
+        "rate": 0.7333333333333333
+      },
+      "has_all_answer_evidence": {
+        "numerator": 22,
+        "denominator": 30,
+        "rate": 0.7333333333333333
+      },
+      "has_all_expected_citations": {
+        "numerator": 22,
+        "denominator": 30,
+        "rate": 0.7333333333333333
+      },
+      "has_expected_place_names": {
+        "numerator": 22,
+        "denominator": 30,
+        "rate": 0.7333333333333333
+      }
+    },
+    "relational/exact": {
+      "grounding_precheck_pass": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_expected_place_names": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      }
+    },
+    "relational/no_name": {
+      "grounding_precheck_pass": {
+        "numerator": 5,
+        "denominator": 30,
+        "rate": 0.16666666666666666
+      },
+      "has_all_answer_evidence": {
+        "numerator": 7,
+        "denominator": 30,
+        "rate": 0.23333333333333334
+      },
+      "has_all_expected_citations": {
+        "numerator": 5,
+        "denominator": 30,
+        "rate": 0.16666666666666666
+      },
+      "has_expected_place_names": {
+        "numerator": 5,
+        "denominator": 30,
+        "rate": 0.16666666666666666
+      }
+    },
+    "relational/weak": {
+      "grounding_precheck_pass": {
+        "numerator": 6,
+        "denominator": 30,
+        "rate": 0.2
+      },
+      "has_all_answer_evidence": {
+        "numerator": 9,
+        "denominator": 30,
+        "rate": 0.3
+      },
+      "has_all_expected_citations": {
+        "numerator": 6,
+        "denominator": 30,
+        "rate": 0.2
+      },
+      "has_expected_place_names": {
+        "numerator": 7,
+        "denominator": 30,
+        "rate": 0.23333333333333334
+      }
+    },
+    "semantic/colloquial": {
+      "grounding_precheck_pass": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      },
+      "has_expected_place_names": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      }
+    },
+    "semantic/exact": {
+      "grounding_precheck_pass": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_expected_place_names": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      }
+    },
+    "semantic/no_name": {
+      "grounding_precheck_pass": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      },
+      "has_expected_place_names": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      }
+    },
+    "semantic/weak": {
+      "grounding_precheck_pass": {
+        "numerator": 20,
+        "denominator": 30,
+        "rate": 0.6666666666666666
+      },
+      "has_all_answer_evidence": {
+        "numerator": 21,
+        "denominator": 30,
+        "rate": 0.7
+      },
+      "has_all_expected_citations": {
+        "numerator": 20,
+        "denominator": 30,
+        "rate": 0.6666666666666666
+      },
+      "has_expected_place_names": {
+        "numerator": 20,
+        "denominator": 30,
+        "rate": 0.6666666666666666
+      }
+    },
+    "time_place/colloquial": {
+      "grounding_precheck_pass": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_expected_place_names": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      }
+    },
+    "time_place/exact": {
+      "grounding_precheck_pass": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_expected_place_names": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      }
+    },
+    "time_place/no_name": {
+      "grounding_precheck_pass": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      },
+      "has_all_answer_evidence": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      },
+      "has_all_expected_citations": {
+        "numerator": 29,
+        "denominator": 30,
+        "rate": 0.9666666666666667
+      },
+      "has_expected_place_names": {
+        "numerator": 30,
+        "denominator": 30,
+        "rate": 1.0
+      }
+    },
+    "time_place/weak": {
+      "grounding_precheck_pass": {
+        "numerator": 28,
+        "denominator": 30,
+        "rate": 0.9333333333333333
+      },
+      "has_all_answer_evidence": {
+        "numerator": 28,
+        "denominator": 30,
+        "rate": 0.9333333333333333
+      },
+      "has_all_expected_citations": {
+        "numerator": 28,
+        "denominator": 30,
+        "rate": 0.9333333333333333
+      },
+      "has_expected_place_names": {
+        "numerator": 28,
+        "denominator": 30,
+        "rate": 0.9333333333333333
+      }
+    }
+  },
+  "repeat_stability": {
+    "cases_with_three_attempts": 120,
+    "same_status": 114,
+    "same_status_and_citations": 112
+  },
+  "notes": [
+    "Rates include unavailable and blocked attempts in their eligible denominators.",
+    "Grounding precheck verifies expected place names and IDs, not all natural-language claims.",
+    "Only delivered event IDs count as model evidence; direct route decisions may omit a model call.",
+    "Latency is end-to-end per assistant turn under the configured concurrency.",
+    "Assistant token counts are answer-model calls only, excluding safety and tool-selection calls."
+  ],
+  "model": "gpt-6-luna",
+  "requested_attempts": 840,
+  "complete": true
+}

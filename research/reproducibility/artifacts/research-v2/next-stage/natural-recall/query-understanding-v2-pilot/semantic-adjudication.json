@@ -1,0 +1,632 @@
+[
+  {
+    "id": "Q001",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "只有原句，未表達待核對命題與暫定條件"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "台南被硬化為 asserted；明信片購買關係未明確"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "錯誤新增非關係錨點、台南被硬化"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "核對命題與不確定性保留，但當天活動被當錨點且新增投影"
+      }
+    }
+  },
+  {
+    "id": "Q002",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "遺漏第二個請求"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "午餐錯放為第一錨點且第二請求引用錯誤"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "第一請求起訖倒置、第二請求引用錯誤"
+      },
+      "Q4": {
+        "status": "E",
+        "reason": "兩個請求、午餐餐點及午餐後散步引用正確；identify+dish 與 attribute 可等價，experience 可表達回憶"
+      }
+    }
+  },
+  {
+    "id": "Q003",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "原句未分離港邊與咖啡條件"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "將所問容量誤作 OR 篩選且港邊置於背景"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "港邊被誤作無關係錨點"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "同樣錯放港邊，且任務未清楚區分屬性"
+      }
+    }
+  },
+  {
+    "id": "Q013",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "僅 hot_drink 類別，窗邊/雲影未獨立綁定"
+      },
+      "Q2": {
+        "status": "E",
+        "reason": "錨點、目標、熱飲、窗邊、雲影及地點投影均保留；介詞、後綴無害"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "窗邊條件丟失為背景"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "三項目標條件被放為背景"
+      }
+    }
+  },
+  {
+    "id": "Q014",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "BETWEEN 誤成 AFTER，兩端混在一起"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "只取熱粥後，遺失區間"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "兩端為『兩段行程』與『之後』，真正端點條件混置"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "熱粥作起點、終點指涉不明，順序錯置"
+      }
+    }
+  },
+  {
+    "id": "Q018",
+    "judgments": {
+      "Q1": {
+        "status": "U",
+        "reason": "日期及當日正確，躲雨是否同一錨點尚不確定"
+      },
+      "Q2": {
+        "status": "E",
+        "reason": "日期置於 scope 加 same_day 與 anchor.date 在此可等價；活動為事件詳情子集"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "沒有湖區介紹事件起點，投影改成旅程"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "雨與介紹同時硬化且額外旅程投影"
+      }
+    }
+  },
+  {
+    "id": "Q024",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "直接詢問感受，未分離日期/目標限制"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "單一片段解讀合理，但日期放在非關係錨點，程度條件未保留"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "單一片段解讀合理，日期正確但非關係錨點及程度綁定不清"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "單一片段合理但日期角色和程度條件不完整"
+      }
+    }
+  },
+  {
+    "id": "Q025",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "有第二站但無抵達起點或日期欄位"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "抵達被放計數基準、日期當錨點，語意可理解但不可直接視為等價"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "抵達基準存在但日期錨點與同日假設需裁決"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "抵達起點正確但投影為旅程身份，計數語意仍不明"
+      }
+    }
+  },
+  {
+    "id": "Q028",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "漏兩次造訪與隔天"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "兩次日期/清晨綁定大致正確，端點角色及各自景象投影不同"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "漁港作背景，第二次日期未明確綁定"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "兩次造訪與漁港存在，但第二次日期與目標角色不完整"
+      }
+    }
+  },
+  {
+    "id": "Q032",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "整句搜尋未分離旅程範圍與餐點"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "牛肉麵誤作錨點，旅程作背景"
+      },
+      "Q3": {
+        "status": "E",
+        "reason": "高雄旅程範圍、牛肉麵條件、地點投影均保留"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "牛肉麵誤作錨點，旅程放 related"
+      }
+    }
+  },
+  {
+    "id": "Q033",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "看周邊後進場是可能的敘事關係，但可能縮小本應直接找進場日期的問題"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "同 Q2，時間關係是否必要未裁決"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "進場看球放在無關係錨點，未明確 target"
+      }
+    }
+  },
+  {
+    "id": "Q039",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "未表示重訪與跨日"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "台南旅程範圍遺失"
+      },
+      "Q3": {
+        "status": "E",
+        "reason": "同地兩訪、次日與時段條件可由 visit_1/2 及 anchor/target 表達；地點投影正確"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "verify 可是合理存在性問法，但次日只存在端點字串，未獨立綁定"
+      }
+    }
+  },
+  {
+    "id": "Q041",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "保留兩請求，但第二個無關係錨點角色及前請求依賴不清"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "日期當作事件起點，第一/第二目標錯置"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "只取修正解讀可以，但演出條件全部置於非關係錨點"
+      }
+    }
+  },
+  {
+    "id": "Q046",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "列舉被當單一事件且無 OR"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "日期與騎車範圍錯置錨點"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "騎車途中成背景，範圍被弱化"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "日期、騎車、OR 正確，但無關係錨點冗餘且可能改變執行"
+      }
+    }
+  },
+  {
+    "id": "Q048",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "條件包含兩端及第2站，但 AFTER 與 end_anchor 條件矛盾、計數基準不清"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "可讀出從起點數，但沒有 BETWEEN 操作與完整端點"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "計數文字保留，NTH_AFTER 與結束界線衝突"
+      }
+    }
+  },
+  {
+    "id": "Q051",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "未表示相似事件關係"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "安平參照範圍未保留，未區分同地"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "擅自限制同旅程且安平只為背景"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "同 Q3"
+      }
+    }
+  },
+  {
+    "id": "Q054",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "安平錯當 city 行政區欄位，而非地點線索"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "安平被移至背景，錨點缺地域條件"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "同 Q3"
+      }
+    }
+  },
+  {
+    "id": "Q059",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "紅茶/70保留，但彰化旅程範圍作背景"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "彰化範圍遺失；金額文字可正規化但不補條件"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "彰化範圍遺失"
+      }
+    }
+  },
+  {
+    "id": "Q062",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "海邊與豆花合併成無關係錨點"
+      },
+      "Q3": {
+        "status": "E",
+        "reason": "verify seat_color 可等價於查是否記錄及座位顏色；海邊與豆花正確分角色"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "合併兩事件且無 AFTER"
+      }
+    }
+  },
+  {
+    "id": "Q065",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "OR 簡化為文化類別"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "目標含或，但作單一 experience，是否保留 OR 及背景要求不清"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "同 Q2，不能以語意相近代替 OR"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "同 Q2，背景強化、OR 未結構化"
+      }
+    }
+  },
+  {
+    "id": "Q070",
+    "judgments": {
+      "Q1": {
+        "status": "U",
+        "reason": "兩解讀正確但文化類別替代明示 OR 且日期時段未分開"
+      },
+      "Q2": {
+        "status": "E",
+        "reason": "NEXT 合理解讀，first 在一跳內冗餘；市場/熱湯 AND 米食/日期時段與目標 OR 保留"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "NEXT 與『在符合條件的後續地點中先去』計數基準互相衝突"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "熱湯 AND 米食被改為 OR，目標 OR 未明確"
+      }
+    }
+  },
+  {
+    "id": "Q073",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "拆兩個請求但帶走物未綁定手作體驗"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "丟失 AFTER 與目標"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "遺漏 same_day 且改為 event_set，未表達同一手作經驗"
+      }
+    }
+  },
+  {
+    "id": "Q076",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "第二天未結構化，主觀節奏被放 related 且硬化"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "第二天成背景，同日關係遺失"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "同日未表達，程度線索硬化"
+      }
+    }
+  },
+  {
+    "id": "Q079",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "目標縮為 meal，山腳條件未分離"
+      },
+      "Q2": {
+        "status": "E",
+        "reason": "日期、錨點雙線索、午餐與山腳條件均保留；排除自身為 AFTER 冗餘"
+      },
+      "Q3": {
+        "status": "U",
+        "reason": "語意線索大致保留但新增 dish 等所問欄位，且位置活動合併"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "時間午餐 eq 值及額外所問屬性可能硬化"
+      }
+    }
+  },
+  {
+    "id": "Q081",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "舊鐵道事件被丟掉，日期變錨點"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "事件後解讀合理但同日/日曆範圍不明，另有 related 條件"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "所問足跡改成旅程身份/造訪身份，範圍未定"
+      },
+      "Q4": {
+        "status": "U",
+        "reason": "事件線索正確，日曆或事件後未解決"
+      }
+    }
+  },
+  {
+    "id": "Q087",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "遺漏兩個請求"
+      },
+      "Q2": {
+        "status": "U",
+        "reason": "兩請求存在但第一錨點角色錯置，NEXT 比參照 AFTER 更窄"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "第一回傳事件而非旅程，第二依賴角色不正確"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "手沖咖啡被當第二請求錨點，引用錯誤"
+      }
+    }
+  },
+  {
+    "id": "Q090",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "日期/時段與所查事件未分離"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "買小吃、日期、時間全部放無關係錨點"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "同 Q2"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "同樣全部放非關係錨點"
+      }
+    }
+  },
+  {
+    "id": "Q092",
+    "judgments": {
+      "Q1": {
+        "status": "U",
+        "reason": "日期、泡湯、同日及集合均在原生欄位/片段內，但日期未獨立化且目標是問句"
+      },
+      "Q2": {
+        "status": "E",
+        "reason": "AFTER、same_day、日期與事件起點、集合投影一致，排除自身冗餘"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "投影改成 trip_identity，related 角色錯置"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "投影改成旅程身份與造訪身份"
+      }
+    }
+  },
+  {
+    "id": "Q097",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "無解析"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "將吹風當 target，沒有反向投影泡湯事件"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "同 Q2"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "將吹風綁定第二次，問句並未指定第二次"
+      }
+    }
+  },
+  {
+    "id": "Q099",
+    "judgments": {
+      "Q1": {
+        "status": "N",
+        "reason": "操作語氣之後誤作事件 AFTER"
+      },
+      "Q2": {
+        "status": "N",
+        "reason": "同 Q1"
+      },
+      "Q3": {
+        "status": "N",
+        "reason": "同 Q1 且無時間錨點"
+      },
+      "Q4": {
+        "status": "N",
+        "reason": "同 Q1"
+      }
+    }
+  }
+]

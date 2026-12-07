@@ -1,0 +1,417 @@
+{
+  "date_scope": [
+    {
+      "id": "Q007",
+      "old": [
+        "FR01-A04",
+        "FR01-A03",
+        "FR01-A02",
+        "FR01-A05",
+        "FR01-A01",
+        "FR01-B04",
+        "FR01-B03",
+        "FR01-B01",
+        "FR01-B08",
+        "FR01-A06"
+      ],
+      "shared_normalized": [
+        "FR01-A04",
+        "FR01-A03",
+        "FR01-A02",
+        "FR01-A05",
+        "FR01-A01",
+        "FR01-B04",
+        "FR01-B03",
+        "FR01-B01",
+        "FR01-B08",
+        "FR01-A06"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [
+        {
+          "span": "2024年1月2日",
+          "value": "2024-01-02"
+        }
+      ],
+      "coverage": [
+        {
+          "date": "2024-01-02",
+          "total": 5,
+          "old": 5,
+          "new": 5
+        }
+      ]
+    },
+    {
+      "id": "Q012",
+      "old": [
+        "FR07-A04",
+        "FR07-B04",
+        "FR07-B02",
+        "FR07-A02",
+        "FR07-A03",
+        "FR07-B03",
+        "FR07-B10",
+        "FR07-A10",
+        "FR07-B01",
+        "FR07-A01"
+      ],
+      "shared_normalized": [
+        "FR07-A04",
+        "FR07-B04",
+        "FR07-B02",
+        "FR07-A02",
+        "FR07-A03",
+        "FR07-B03",
+        "FR07-B10",
+        "FR07-A10",
+        "FR07-B01",
+        "FR07-A01"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    },
+    {
+      "id": "Q017",
+      "old": [
+        "FR12-B01",
+        "FR12-A05",
+        "FR12-B05",
+        "FR12-A06",
+        "FR12-A07",
+        "FR12-B04",
+        "FR12-A01",
+        "FR12-A10",
+        "FR12-B06",
+        "FR12-A03"
+      ],
+      "shared_normalized": [
+        "FR12-B01",
+        "FR12-A05",
+        "FR12-B05",
+        "FR12-A06",
+        "FR12-A07",
+        "FR12-B04",
+        "FR12-A01",
+        "FR12-A10",
+        "FR12-B06",
+        "FR12-A03"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    },
+    {
+      "id": "Q036",
+      "old": [
+        "FR14-A05",
+        "FR14-B05",
+        "FR14-B01",
+        "FR14-A08",
+        "FR14-A04",
+        "FR14-B08",
+        "FR14-A10",
+        "FR14-A07",
+        "FR14-B10",
+        "FR14-A09"
+      ],
+      "shared_normalized": [
+        "FR14-A05",
+        "FR14-B05",
+        "FR14-B01",
+        "FR14-A08",
+        "FR14-A04",
+        "FR14-B08",
+        "FR14-A10",
+        "FR14-A07",
+        "FR14-B10",
+        "FR14-A09"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    },
+    {
+      "id": "Q030",
+      "old": [
+        "FR18-A01",
+        "FR18-A03",
+        "FR18-A02",
+        "FR18-A05",
+        "FR18-A04",
+        "FR18-A09",
+        "FR18-B07",
+        "FR18-B04",
+        "FR18-A07",
+        "FR18-B02"
+      ],
+      "shared_normalized": [
+        "FR18-A01",
+        "FR18-A03",
+        "FR18-A02",
+        "FR18-A05",
+        "FR18-A04",
+        "FR18-A09",
+        "FR18-B07",
+        "FR18-B04",
+        "FR18-A07",
+        "FR18-B02"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [
+        {
+          "span": "六月二日",
+          "value": "06-02"
+        }
+      ],
+      "coverage": [
+        {
+          "date": "06-02",
+          "total": 5,
+          "old": 5,
+          "new": 5
+        }
+      ]
+    },
+    {
+      "id": "Q055",
+      "old": [
+        "FR10-A06",
+        "FR10-B06",
+        "FR10-B07",
+        "FR10-B10",
+        "FR10-A10",
+        "FR10-A07",
+        "FR10-B02",
+        "FR10-B03",
+        "FR10-A03",
+        "FR10-A02"
+      ],
+      "shared_normalized": [
+        "FR10-A06",
+        "FR10-B06",
+        "FR10-B07",
+        "FR10-B10",
+        "FR10-A10",
+        "FR10-A07",
+        "FR10-B02",
+        "FR10-B03",
+        "FR10-A03",
+        "FR10-A02"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    },
+    {
+      "id": "Q098",
+      "old": [
+        "FR16-A01",
+        "FR16-A02",
+        "FR16-A05",
+        "FR16-A03",
+        "FR16-A04",
+        "FR16-B06",
+        "FR16-A10",
+        "FR16-B01",
+        "FR16-A06",
+        "FR16-A09"
+      ],
+      "shared_normalized": [
+        "FR16-A01",
+        "FR16-A02",
+        "FR16-A05",
+        "FR16-A03",
+        "FR16-A04",
+        "FR16-B06",
+        "FR16-A10",
+        "FR16-B01",
+        "FR16-A06",
+        "FR16-A09"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [
+        {
+          "span": "2025年4月2日",
+          "value": "2025-04-02"
+        }
+      ],
+      "coverage": [
+        {
+          "date": "2025-04-02",
+          "total": 5,
+          "old": 5,
+          "new": 5
+        }
+      ]
+    },
+    {
+      "id": "Q031",
+      "old": [
+        "FR02-A07",
+        "FR02-B07",
+        "FR02-A10",
+        "FR02-A03",
+        "FR02-B03",
+        "FR02-A06",
+        "FR02-B10",
+        "FR02-A09",
+        "FR02-B09",
+        "FR02-A01"
+      ],
+      "shared_normalized": [
+        "FR02-A07",
+        "FR02-B07",
+        "FR02-A10",
+        "FR02-A03",
+        "FR02-B03",
+        "FR02-A06",
+        "FR02-B10",
+        "FR02-A09",
+        "FR02-B09",
+        "FR02-A01"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    },
+    {
+      "id": "Q056",
+      "old": [
+        "FR03-B07",
+        "FR03-B01",
+        "FR03-A07",
+        "FR03-B05",
+        "FR03-B06",
+        "FR03-A01",
+        "FR03-B09",
+        "FR03-B02",
+        "FR03-B08",
+        "FR03-A08"
+      ],
+      "shared_normalized": [
+        "FR03-B07",
+        "FR03-B01",
+        "FR03-A07",
+        "FR03-B05",
+        "FR03-B06",
+        "FR03-A01",
+        "FR03-B09",
+        "FR03-B02",
+        "FR03-B08",
+        "FR03-A08"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    },
+    {
+      "id": "Q050",
+      "old": [
+        "FR13-B08",
+        "FR13-A02",
+        "FR13-A08",
+        "FR13-B10",
+        "FR13-A04",
+        "FR13-B09",
+        "FR13-B04",
+        "FR13-A09",
+        "FR13-B05",
+        "FR13-B01"
+      ],
+      "shared_normalized": [
+        "FR13-A08",
+        "FR13-A09",
+        "FR13-A07",
+        "FR13-A10",
+        "FR13-A06",
+        "FR13-B08",
+        "FR13-A02",
+        "FR13-B10",
+        "FR13-A04",
+        "FR13-B09"
+      ],
+      "added": [
+        "FR13-A06",
+        "FR13-A07",
+        "FR13-A10"
+      ],
+      "removed": [
+        "FR13-B01",
+        "FR13-B04",
+        "FR13-B05"
+      ],
+      "dates": [
+        {
+          "span": "1 月 3 日",
+          "value": "01-03"
+        }
+      ],
+      "coverage": [
+        {
+          "date": "01-03",
+          "total": 5,
+          "old": 2,
+          "new": 5
+        }
+      ]
+    },
+    {
+      "id": "Q062",
+      "old": [
+        "FR20-A05",
+        "FR20-B05",
+        "FR20-A06",
+        "FR20-B04",
+        "FR20-B06",
+        "FR20-A10",
+        "FR20-A02",
+        "FR20-A09",
+        "FR20-A04",
+        "FR20-B10"
+      ],
+      "shared_normalized": [
+        "FR20-A05",
+        "FR20-B05",
+        "FR20-A06",
+        "FR20-B04",
+        "FR20-B06",
+        "FR20-A10",
+        "FR20-A02",
+        "FR20-A09",
+        "FR20-A04",
+        "FR20-B10"
+      ],
+      "added": [],
+      "removed": [],
+      "dates": [],
+      "coverage": []
+    }
+  ],
+  "interface_size": {
+    "B": {
+      "prompt_chars": 997,
+      "schema_chars": 1590
+    },
+    "F": {
+      "prompt_chars": 2541,
+      "schema_chars": 3994
+    },
+    "C": {
+      "prompt_chars": 1881,
+      "schema_chars": 3805
+    }
+  },
+  "new_api_calls": 0,
+  "C_live_tested": false
+}

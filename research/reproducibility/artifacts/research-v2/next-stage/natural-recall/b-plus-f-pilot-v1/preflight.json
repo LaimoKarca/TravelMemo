@@ -1,0 +1,136 @@
+{
+  "jobs": [
+    {
+      "key": "sol60/DEV006-C4",
+      "stratum": "F_unique"
+    },
+    {
+      "key": "luna-B60/Q033",
+      "stratum": "F_unique"
+    },
+    {
+      "key": "sol60/DEV006-C1",
+      "stratum": "F_unique"
+    },
+    {
+      "key": "luna-B20/Q008",
+      "stratum": "F_unique"
+    },
+    {
+      "key": "luna-B20/Q082",
+      "stratum": "F_unique"
+    },
+    {
+      "key": "luna-B60/Q091",
+      "stratum": "F_unique"
+    },
+    {
+      "key": "luna-B60/Q085",
+      "stratum": "C_advantage"
+    },
+    {
+      "key": "luna-B60/Q098",
+      "stratum": "C_advantage"
+    },
+    {
+      "key": "luna-B20/Q033",
+      "stratum": "C_advantage"
+    },
+    {
+      "key": "luna-B60/Q021",
+      "stratum": "C_advantage"
+    },
+    {
+      "key": "luna-B20/Q095",
+      "stratum": "C_advantage"
+    },
+    {
+      "key": "luna-B20/Q031",
+      "stratum": "C_advantage"
+    },
+    {
+      "key": "luna-B60/Q064",
+      "stratum": "B_unsupported"
+    },
+    {
+      "key": "luna-B20/Q011",
+      "stratum": "B_unsupported"
+    },
+    {
+      "key": "luna-B20/Q048",
+      "stratum": "B_unsupported"
+    },
+    {
+      "key": "luna-B60/Q048",
+      "stratum": "B_unsupported"
+    },
+    {
+      "key": "luna-B20/Q014",
+      "stratum": "B_unsupported"
+    },
+    {
+      "key": "independent/N025",
+      "stratum": "B_success_control"
+    },
+    {
+      "key": "luna-B60/Q044",
+      "stratum": "B_success_control"
+    },
+    {
+      "key": "sol60/DEV003-C1",
+      "stratum": "B_success_control"
+    },
+    {
+      "key": "sol60/DEV004-C1",
+      "stratum": "B_success_control"
+    },
+    {
+      "key": "luna-B60/Q047",
+      "stratum": "B_success_control"
+    },
+    {
+      "key": "luna-B20/Q093",
+      "stratum": "B_success_control"
+    }
+  ],
+  "excluded": [
+    "luna-B60/Q063"
+  ],
+  "exclusion_reason": "repeated provider safety flag; no further API requests for this case",
+  "prior": {
+    "ceiling_usd": "0.50",
+    "committed_usd": "0.05910059",
+    "measured_usd": "0.04369063",
+    "requests": 65,
+    "requests_without_verified_usage": 2,
+    "input_tokens": 261307,
+    "output_tokens": 12923,
+    "continuation": {
+      "ceiling_usd": "0.44860439",
+      "committed_usd": "0.00770498",
+      "measured_usd": "0",
+      "pending_usd": "0E-8",
+      "requests": 1,
+      "requests_without_verified_usage": 1,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "halt_reason": "unverified_provider_usage"
+    },
+    "original_halt_preserved": true
+  },
+  "remaining": "0.44089941",
+  "remaining_requests": 151,
+  "orig": "f1845de46acf5a82b07647eeee90fde5743b94a384130705630e9f6efd20c7ce",
+  "recovery": "9c97ef3861a015647a70516009eb6564ed01744d1c89ffe777b45e8662606f75",
+  "code": "b15a41befa70dba756cf61eff7019c26fcf809d9e5280b9fc9a8d834a0775f4e",
+  "prompts": {
+    "B": "88782c7bec0d3b6f412065aff79af7fe25a0c2f408db4bb1e8476378548bc52c",
+    "BC": "c0e6eeca1ae06f61cff17d8614ffbc4a635c4a498b8aef6ddcd98635f7730a8c",
+    "BCF": "bd428188b8006b1a0df2b5b7f99240c802634d7de728156f523e1f53e0c5e27c"
+  },
+  "judge_prompts": [
+    "33fda1376b0bf937dde4a41cf7c60840fcf90e361ab522a2fc26cc7904aac35e",
+    "34f64aede49b7fd3f683892830cde6b4409824b184bc047fe31a072015dd43d9"
+  ],
+  "schema_sha": "39638a46d05f58c3948aa08258283ff76b54e934ff550d2ddfaba458dd278a92"
+}

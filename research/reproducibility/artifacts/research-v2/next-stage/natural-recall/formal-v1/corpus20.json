@@ -1,0 +1,7851 @@
+{
+  "version": "recall-v3-formal-v1",
+  "synthetic": true,
+  "trips": [
+    {
+      "id": "FR01-A",
+      "owner_id": "FR01",
+      "name": "海邊散步與鹽港",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-01-02",
+      "end_date": "2024-01-03"
+    },
+    {
+      "id": "FR01-B",
+      "owner_id": "FR01",
+      "name": "海邊散步與鹽港",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-01-16",
+      "end_date": "2024-01-17"
+    },
+    {
+      "id": "FR02-A",
+      "owner_id": "FR02",
+      "name": "把舊城走慢一點",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-02-02",
+      "end_date": "2024-02-03"
+    },
+    {
+      "id": "FR02-B",
+      "owner_id": "FR02",
+      "name": "市場邊的舊書日常",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-02-16",
+      "end_date": "2024-02-17"
+    },
+    {
+      "id": "FR03-A",
+      "owner_id": "FR03",
+      "name": "巷口的香火與老街日常",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-03-02",
+      "end_date": "2024-03-03"
+    },
+    {
+      "id": "FR03-B",
+      "owner_id": "FR03",
+      "name": "廟埕旁的街巷慢行",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-03-16",
+      "end_date": "2024-03-17"
+    },
+    {
+      "id": "FR04-A",
+      "owner_id": "FR04",
+      "name": "森林步道與手作店：雨後散步記",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-04-02",
+      "end_date": "2024-04-03"
+    },
+    {
+      "id": "FR04-B",
+      "owner_id": "FR04",
+      "name": "森林步道與手作店：山城慢行",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-04-16",
+      "end_date": "2024-04-17"
+    },
+    {
+      "id": "FR05-A",
+      "owner_id": "FR05",
+      "name": "沿著河風看一場戲",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-05-02",
+      "end_date": "2024-05-03"
+    },
+    {
+      "id": "FR05-B",
+      "owner_id": "FR05",
+      "name": "南方踩風與舞台餘韻",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-05-16",
+      "end_date": "2024-05-17"
+    },
+    {
+      "id": "FR06-A",
+      "owner_id": "FR06",
+      "name": "海風裡的科學小旅行",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-06-02",
+      "end_date": "2024-06-03"
+    },
+    {
+      "id": "FR06-B",
+      "owner_id": "FR06",
+      "name": "山城裡的親子科學日常",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-06-16",
+      "end_date": "2024-06-17"
+    },
+    {
+      "id": "FR07-A",
+      "owner_id": "FR07",
+      "name": "湖邊散步與午後陣雨",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-07-02",
+      "end_date": "2024-07-03"
+    },
+    {
+      "id": "FR07-B",
+      "owner_id": "FR07",
+      "name": "湖邊散步與午後陣雨",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-07-16",
+      "end_date": "2024-07-17"
+    },
+    {
+      "id": "FR08-A",
+      "owner_id": "FR08",
+      "name": "山城慢行與鐵道點心",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-08-02",
+      "end_date": "2024-08-03"
+    },
+    {
+      "id": "FR08-B",
+      "owner_id": "FR08",
+      "name": "竹東鐵道與街角小吃",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-08-16",
+      "end_date": "2024-08-17"
+    },
+    {
+      "id": "FR09-A",
+      "owner_id": "FR09",
+      "name": "海岸公路與咖啡店：六日慢旅",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-09-02",
+      "end_date": "2024-09-03"
+    },
+    {
+      "id": "FR09-B",
+      "owner_id": "FR09",
+      "name": "海岸公路與咖啡店：山海回聲",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-09-16",
+      "end_date": "2024-09-17"
+    },
+    {
+      "id": "FR10-A",
+      "owner_id": "FR10",
+      "name": "山城採茶與展覽・林澄的六日手記",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-10-02",
+      "end_date": "2024-10-03"
+    },
+    {
+      "id": "FR10-B",
+      "owner_id": "FR10",
+      "name": "山城採茶與展覽・周禾的六日手記",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-10-16",
+      "end_date": "2024-10-17"
+    },
+    {
+      "id": "FR11-A",
+      "owner_id": "FR11",
+      "name": "河畔與戶外演出：慢走六日",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-11-02",
+      "end_date": "2024-11-03"
+    },
+    {
+      "id": "FR11-B",
+      "owner_id": "FR11",
+      "name": "河畔與戶外演出：城市慢行",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-11-16",
+      "end_date": "2024-11-17"
+    },
+    {
+      "id": "FR12-A",
+      "owner_id": "FR12",
+      "name": "夜燈下的老城散步",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-12-02",
+      "end_date": "2024-12-03"
+    },
+    {
+      "id": "FR12-B",
+      "owner_id": "FR12",
+      "name": "燈火與廟埕之間",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2024-12-16",
+      "end_date": "2024-12-17"
+    },
+    {
+      "id": "FR13-A",
+      "owner_id": "FR13",
+      "name": "潮汐之間的六日",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-01-02",
+      "end_date": "2025-01-03"
+    },
+    {
+      "id": "FR13-B",
+      "owner_id": "FR13",
+      "name": "水鳥與船影的六日",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-01-16",
+      "end_date": "2025-01-17"
+    },
+    {
+      "id": "FR14-A",
+      "owner_id": "FR14",
+      "name": "城市看球與麵食",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-02-02",
+      "end_date": "2025-02-03"
+    },
+    {
+      "id": "FR14-B",
+      "owner_id": "FR14",
+      "name": "城市看球與麵食",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-02-16",
+      "end_date": "2025-02-17"
+    },
+    {
+      "id": "FR15-A",
+      "owner_id": "FR15",
+      "name": "巷弄與陶土的六日慢旅",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-03-02",
+      "end_date": "2025-03-03"
+    },
+    {
+      "id": "FR15-B",
+      "owner_id": "FR15",
+      "name": "眷村舊窗與手作陶器",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-03-16",
+      "end_date": "2025-03-17"
+    },
+    {
+      "id": "FR16-A",
+      "owner_id": "FR16",
+      "name": "山邊溫泉與雜貨店・台北六日",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-04-02",
+      "end_date": "2025-04-03"
+    },
+    {
+      "id": "FR16-B",
+      "owner_id": "FR16",
+      "name": "山邊溫泉與雜貨店・台中六日",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-04-16",
+      "end_date": "2025-04-17"
+    },
+    {
+      "id": "FR17-A",
+      "owner_id": "FR17",
+      "name": "平原花田與地方舞台",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-05-02",
+      "end_date": "2025-05-03"
+    },
+    {
+      "id": "FR17-B",
+      "owner_id": "FR17",
+      "name": "平原花田與地方舞台",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-05-16",
+      "end_date": "2025-05-17"
+    },
+    {
+      "id": "FR18-A",
+      "owner_id": "FR18",
+      "name": "海鳥與漁港的六日慢行",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-06-02",
+      "end_date": "2025-06-03"
+    },
+    {
+      "id": "FR18-B",
+      "owner_id": "FR18",
+      "name": "沿著海岸聽鳥聲",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-06-16",
+      "end_date": "2025-06-17"
+    },
+    {
+      "id": "FR19-A",
+      "owner_id": "FR19",
+      "name": "橋風與唱片聲",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-07-02",
+      "end_date": "2025-07-03"
+    },
+    {
+      "id": "FR19-B",
+      "owner_id": "FR19",
+      "name": "溪橋與黑膠午後",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-07-16",
+      "end_date": "2025-07-17"
+    },
+    {
+      "id": "FR20-A",
+      "owner_id": "FR20",
+      "name": "溪邊慢行六日記",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-08-02",
+      "end_date": "2025-08-03"
+    },
+    {
+      "id": "FR20-B",
+      "owner_id": "FR20",
+      "name": "溪岸與早市的六日",
+      "version": 1,
+      "description": "",
+      "timezone": "Asia/Taipei",
+      "start_date": "2025-08-16",
+      "end_date": "2025-08-17"
+    }
+  ],
+  "events": [
+    {
+      "id": "FR01-A01",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 0,
+      "date": "2024-01-02",
+      "time": "08:00",
+      "place_name": "鹽埕埔站",
+      "city": "高雄",
+      "category": "交通",
+      "notes": "我從鹽埕埔站出發，先確認今天的步行路線與天氣。車站人潮不多，心情輕鬆，想沿著港邊慢慢認識這座城市。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A01"
+    },
+    {
+      "id": "FR01-A02",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 1,
+      "date": "2024-01-02",
+      "time": "09:00",
+      "place_name": "駁二藝術特區蓬萊倉庫群",
+      "city": "高雄",
+      "category": "文化",
+      "notes": "我在蓬萊倉庫群看舊倉庫改成的展覽空間，挑幾件作品細看。海風從門口吹進來，讓我覺得旅行不必急著趕行程。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A02"
+    },
+    {
+      "id": "FR01-A03",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 2,
+      "date": "2024-01-02",
+      "time": "10:00",
+      "place_name": "大港橋",
+      "city": "高雄",
+      "category": "景點",
+      "notes": "我走到大港橋上看船隻進出，停在欄邊拍下港灣景色。橋面開闊，陽光照在水面上，這段散步讓早晨顯得格外清爽。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A03"
+    },
+    {
+      "id": "FR01-A04",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 3,
+      "date": "2024-01-02",
+      "time": "11:00",
+      "place_name": "港邊小窗咖啡",
+      "city": "高雄",
+      "category": "咖啡",
+      "notes": "我在港邊小窗咖啡坐下，點一杯冰美式，整理剛才拍的照片。店裡安靜，窗外仍看得到碼頭，短暫歇腳後再繼續走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A04"
+    },
+    {
+      "id": "FR01-A05",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 4,
+      "date": "2024-01-02",
+      "time": "12:30",
+      "place_name": "鹽埕老街麵攤",
+      "city": "高雄",
+      "category": "餐飲",
+      "notes": "我在鹽埕老街麵攤吃一碗乾麵和餛飩湯，共花一百二十元。湯頭清淡，剛好補足步行的體力，吃完沿街慢慢散步。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A05"
+    },
+    {
+      "id": "FR01-A06",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 5,
+      "date": "2024-01-03",
+      "time": "14:00",
+      "place_name": "高雄市立歷史博物館",
+      "city": "高雄",
+      "category": "文化",
+      "notes": "我進高雄市立歷史博物館看城市發展展覽，特別停留在港口相關的老照片前。冷氣讓人舒服，展覽也替上午看到的港景補上故事。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A06"
+    },
+    {
+      "id": "FR01-A07",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 6,
+      "date": "2024-01-03",
+      "time": "15:30",
+      "place_name": "愛河之心",
+      "city": "高雄",
+      "category": "景點",
+      "notes": "我沿著愛河之心的步道走一圈，在橋邊看水鳥停留。午後光線柔和，周圍居民自在散步，我也跟著放慢腳步，感受城市日常。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A07"
+    },
+    {
+      "id": "FR01-A08",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 7,
+      "date": "2024-01-03",
+      "time": "17:00",
+      "place_name": "新樂街郵局",
+      "city": "高雄",
+      "category": "其他",
+      "notes": "我到新樂街郵局寄出明信片，寫下今天看見的船和倉庫。寄件窗口很快辦妥，這件小事讓旅程多了分享心情的踏實感。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A08"
+    },
+    {
+      "id": "FR01-A09",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 8,
+      "date": "2024-01-03",
+      "time": "18:30",
+      "place_name": "鹽埕埔站周邊",
+      "city": "高雄",
+      "category": "餐飲",
+      "notes": "我在鹽埕埔站附近找晚餐，吃了滷肉飯、燙青菜和一碗魚丸湯，花一百五十元。口味家常，走了一天後覺得特別滿足。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A09"
+    },
+    {
+      "id": "FR01-A10",
+      "trip_id": "FR01-A",
+      "owner_id": "FR01",
+      "position": 9,
+      "date": "2024-01-03",
+      "time": "20:00",
+      "place_name": "愛河河畔步道",
+      "city": "高雄",
+      "category": "景點",
+      "notes": "我回到愛河河畔步道看夜色與橋燈，沿水邊走一小段便折返。晚風比白天涼，今天的行程充實卻不匆忙，心裡很安定。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-A10"
+    },
+    {
+      "id": "FR01-B01",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 0,
+      "date": "2024-01-16",
+      "time": "08:00",
+      "place_name": "鹽埕埔站",
+      "city": "高雄",
+      "category": "交通",
+      "notes": "我從鹽埕埔站出發，先確認步行方向和隨身物品。早上的車站不算擁擠，想到今天能沿港區慢慢走，心情輕鬆，也不急著把每個地方都看完。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B01"
+    },
+    {
+      "id": "FR01-B02",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 1,
+      "date": "2024-01-16",
+      "time": "09:00",
+      "place_name": "駁二藝術特區蓬萊倉庫群",
+      "city": "高雄",
+      "category": "文化",
+      "notes": "我在蓬萊倉庫群參觀展覽，留意老倉庫的樑柱和窗戶。幾件作品讓我停下來看了好一會兒，覺得舊建築保留原貌很有味道。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B02"
+    },
+    {
+      "id": "FR01-B03",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 2,
+      "date": "2024-01-16",
+      "time": "10:00",
+      "place_name": "大港橋",
+      "city": "高雄",
+      "category": "景點",
+      "notes": "我走上大港橋望向港灣，看到船身緩緩移動，便靠欄杆停留。海風吹來有點涼，拍完幾張照片後，我沿橋慢慢走回岸邊。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B03"
+    },
+    {
+      "id": "FR01-B04",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 3,
+      "date": "2024-01-16",
+      "time": "11:00",
+      "place_name": "港邊小窗咖啡",
+      "city": "高雄",
+      "category": "咖啡",
+      "notes": "我到港邊小窗咖啡點冰美式，坐在窗旁休息並整理照片。店裡放著輕柔音樂，窗外的碼頭景色不斷變化，讓這段停留格外自在。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B04"
+    },
+    {
+      "id": "FR01-B05",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 4,
+      "date": "2024-01-16",
+      "time": "12:30",
+      "place_name": "鹽埕老街麵攤",
+      "city": "高雄",
+      "category": "餐飲",
+      "notes": "我在鹽埕老街麵攤吃乾麵和餛飩湯，共花一百二十元。乾麵香氣簡單，湯也暖胃，吃飽後在附近街巷散步消化。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B05"
+    },
+    {
+      "id": "FR01-B06",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 5,
+      "date": "2024-01-17",
+      "time": "14:00",
+      "place_name": "高雄市立歷史博物館",
+      "city": "高雄",
+      "category": "文化",
+      "notes": "我進高雄市立歷史博物館看城市史展覽，花時間讀港口老照片旁的說明。室內涼爽安靜，讓上午的景色多了背景，也適合中午過後休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B06"
+    },
+    {
+      "id": "FR01-B07",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 6,
+      "date": "2024-01-17",
+      "time": "15:30",
+      "place_name": "愛河之心",
+      "city": "高雄",
+      "category": "景點",
+      "notes": "我在愛河之心沿步道走一圈，停下來看水鳥和往來的行人。午後不太曬，居民自在散步的樣子讓我也慢下來，感覺像加入城市日常。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B07"
+    },
+    {
+      "id": "FR01-B08",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 7,
+      "date": "2024-01-17",
+      "time": "17:00",
+      "place_name": "新樂街郵局",
+      "city": "高雄",
+      "category": "其他",
+      "notes": "我到新樂街郵局寄一張明信片，寫下港邊倉庫和海風的印象。辦事很快，離開時心裡有種把旅行片段寄給遠方的愉快。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B08"
+    },
+    {
+      "id": "FR01-B09",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 8,
+      "date": "2024-01-17",
+      "time": "18:30",
+      "place_name": "鹽埕埔站周邊",
+      "city": "高雄",
+      "category": "餐飲",
+      "notes": "我在鹽埕埔站周邊吃滷肉飯、燙青菜和魚丸湯，花一百五十元。味道家常又踏實，走了一整天後坐下來吃飯，覺得身體終於鬆開。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B09"
+    },
+    {
+      "id": "FR01-B10",
+      "trip_id": "FR01-B",
+      "owner_id": "FR01",
+      "position": 9,
+      "date": "2024-01-17",
+      "time": "20:00",
+      "place_name": "愛河河畔步道",
+      "city": "高雄",
+      "category": "景點",
+      "notes": "我晚飯後回愛河河畔步道散步，看橋燈映在水面上。夜風舒服，我沿著河邊走一段就折返，替第一天留下安靜而滿足的結尾。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR01-B10"
+    },
+    {
+      "id": "FR02-A01",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 0,
+      "date": "2024-02-02",
+      "time": "08:10",
+      "place_name": "臺南市南門路・榕影巷口",
+      "city": "臺南市",
+      "category": "交通",
+      "notes": "我從公車站沿著有樹影的街道慢慢走，晨光落在老牆上，今天想把步伐放慢，先熟悉這一帶的街巷。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A01"
+    },
+    {
+      "id": "FR02-A02",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 1,
+      "date": "2024-02-02",
+      "time": "09:00",
+      "place_name": "臺南市西市場",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我在西市場看攤商整理菜籃與布料，老屋裡的聲音此起彼落，木柱和斑駁招牌讓我覺得城市仍保留著生活的厚度。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A02"
+    },
+    {
+      "id": "FR02-A03",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 2,
+      "date": "2024-02-02",
+      "time": "10:20",
+      "place_name": "臺南市友愛街・紙窗咖啡",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我點了一杯熱拿鐵，坐在臨街窗邊看人來人往，剛才市場的熱鬧還留在耳邊，這裡的安靜讓我重新找回自己的節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A03"
+    },
+    {
+      "id": "FR02-A04",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 3,
+      "date": "2024-02-02",
+      "time": "12:05",
+      "place_name": "臺南市國華街・阿霞魚丸湯",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我吃了魚丸湯和一碗肉燥飯，湯頭清爽，份量剛好；用餐時把上午記下來，覺得走進市場比只看景點更能認識一座城。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A04"
+    },
+    {
+      "id": "FR02-A05",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 4,
+      "date": "2024-02-02",
+      "time": "14:10",
+      "place_name": "臺南市南門路・青瓦二手書房",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我在窄窄的書架間翻了幾本舊書，買下一本封面褪色的散文集，店裡有紙張與木頭的氣味，讓我捨不得太快離開。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A05"
+    },
+    {
+      "id": "FR02-A06",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 5,
+      "date": "2024-02-03",
+      "time": "15:40",
+      "place_name": "臺南市府前路・小巷洗衣店",
+      "city": "臺南市",
+      "category": "其他",
+      "notes": "我把幾件衣服送進自助洗衣店，坐在塑膠椅上讀剛買的書，滾筒轉動的聲音很規律，像是旅途中意外得到的一段休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A06"
+    },
+    {
+      "id": "FR02-A07",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 6,
+      "date": "2024-02-03",
+      "time": "17:20",
+      "place_name": "臺南市西市場",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我又繞回西市場，看午後的光穿過屋頂縫隙，早上忙碌的攤位已少了些人聲；熟悉的地方再次出現，讓一天有了安穩的收尾。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A07"
+    },
+    {
+      "id": "FR02-A08",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 7,
+      "date": "2024-02-03",
+      "time": "18:40",
+      "place_name": "臺南市保安路・炭香小灶",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我點了烤雞腿飯，外皮帶著炭香，配菜簡單卻合胃口；吃完沿著街燈往住宿處走，心裡還惦記著市場裡看見的老物件。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A08"
+    },
+    {
+      "id": "FR02-A09",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 8,
+      "date": "2024-02-03",
+      "time": "20:15",
+      "place_name": "臺南市中西區・月台公車亭",
+      "city": "臺南市",
+      "category": "交通",
+      "notes": "我在公車亭等車時整理照片，把西市場的木梁和舊招牌挑出來備份；夜風有點涼，今天走了不少路，卻沒有覺得疲倦。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A09"
+    },
+    {
+      "id": "FR02-A10",
+      "trip_id": "FR02-A",
+      "owner_id": "FR02",
+      "position": 9,
+      "date": "2024-02-03",
+      "time": "21:30",
+      "place_name": "臺南市南門路・榕影巷口",
+      "city": "臺南市",
+      "category": "其他",
+      "notes": "我回到早上經過的巷口，街上已安靜下來，抬頭看見樹葉間的燈光，替明天留下一點期待，也提醒自己不要把行程排得太滿。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-A10"
+    },
+    {
+      "id": "FR02-B01",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 0,
+      "date": "2024-02-16",
+      "time": "08:05",
+      "place_name": "高雄市鹽埕區・堀江街口",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我從堀江街口步行進入舊街區，先看幾間還沒開門的店面，晨風帶著港邊的鹹味；今天想從市場開始，沿途不刻意趕時間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B01"
+    },
+    {
+      "id": "FR02-B02",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 1,
+      "date": "2024-02-16",
+      "time": "09:00",
+      "place_name": "高雄市鹽埕第一公有市場",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我在市場裡看熟食攤備料，窄巷裡有招呼聲和蒸氣，老招牌的顏色很醒目；我喜歡這種仍在運作的空間，比單純展示更有生命。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B02"
+    },
+    {
+      "id": "FR02-B03",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 2,
+      "date": "2024-02-16",
+      "time": "10:25",
+      "place_name": "高雄市大勇路・白磚咖啡角",
+      "city": "高雄市",
+      "category": "咖啡",
+      "notes": "我點了一杯熱卡布奇諾，坐在靠牆的座位看行人經過，市場裡的熱鬧慢慢沉澱下來；咖啡帶著可可香，讓我重新整理今天的方向。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B03"
+    },
+    {
+      "id": "FR02-B04",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 3,
+      "date": "2024-02-16",
+      "time": "12:10",
+      "place_name": "高雄市瀨南街・阿芬鴨肉飯",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我點了鴨肉飯和一碗下水湯，飯上醬汁不多，肉片很嫩；吃完覺得飽足又不沉重，適合接著去附近的舊書店慢慢翻找。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B04"
+    },
+    {
+      "id": "FR02-B05",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 4,
+      "date": "2024-02-16",
+      "time": "14:00",
+      "place_name": "高雄市新樂街・港邊舊頁書屋",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我在二樓書架間找到一本舊港區照片集，頁角有輕微折痕，翻看時像在認識另一個年代的街道；店內安靜得讓人自然放低聲音。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B05"
+    },
+    {
+      "id": "FR02-B06",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 5,
+      "date": "2024-02-17",
+      "time": "15:35",
+      "place_name": "高雄市鹽埕區・街尾修鞋攤",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我坐在修鞋攤旁等鞋底黏合，師傅手腳俐落，偶爾和路過的人打招呼；這段停留不在原本安排裡，卻讓我更貼近街區的日常。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B06"
+    },
+    {
+      "id": "FR02-B07",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 6,
+      "date": "2024-02-17",
+      "time": "17:15",
+      "place_name": "高雄市鹽埕第一公有市場",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我傍晚又走進市場，幾個攤位已開始收拾，燈光映在金屬檯面上；早晚兩次觀看很不一樣，我把這份變化記在旅記裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B07"
+    },
+    {
+      "id": "FR02-B08",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 7,
+      "date": "2024-02-17",
+      "time": "18:40",
+      "place_name": "高雄市七賢三路・老灶虱目魚",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我吃了煎魚肚配白飯，魚皮香脆，旁邊的薑絲很提味；晚餐後沿街散步，感覺一天的吵雜逐漸變成溫柔的背景聲。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B08"
+    },
+    {
+      "id": "FR02-B09",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 8,
+      "date": "2024-02-17",
+      "time": "20:05",
+      "place_name": "高雄市五福四路・公車轉乘亭",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我在轉乘亭確認回住宿處的方向，順便把照片分類，市場的蒸氣和書店的安靜在畫面裡形成對照；等車時心情很放鬆。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B09"
+    },
+    {
+      "id": "FR02-B10",
+      "trip_id": "FR02-B",
+      "owner_id": "FR02",
+      "position": 9,
+      "date": "2024-02-17",
+      "time": "21:25",
+      "place_name": "高雄市鹽埕區・堀江街口",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我回到早上經過的街口，店家多已關門，招牌在路燈下顯得格外清楚；走了一整天仍覺得精神很好，想把這種慢步調留到明天。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR02-B10"
+    },
+    {
+      "id": "FR03-A01",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 0,
+      "date": "2024-03-02",
+      "time": "08:00",
+      "place_name": "安平開臺天后宮",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我走進安平開臺天后宮，聽廟埕的鐘聲與香客低語；晨光映在屋脊，心情安定，也開始留意老街生活。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A01"
+    },
+    {
+      "id": "FR03-A02",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 1,
+      "date": "2024-03-02",
+      "time": "09:20",
+      "place_name": "安平樹屋",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我沿著樹屋步道慢慢走，看榕根纏上舊牆，潮濕氣味混著海風；這種新舊交錯讓我忍不住多拍幾張。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A02"
+    },
+    {
+      "id": "FR03-A03",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 2,
+      "date": "2024-03-02",
+      "time": "10:35",
+      "place_name": "永豐茶棧",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我在永豐茶棧點一壺烏龍茶，花費一百二十元；坐在木窗邊休息，聽街上的腳步聲，覺得旅程忽然慢了下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A03"
+    },
+    {
+      "id": "FR03-A04",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 3,
+      "date": "2024-03-02",
+      "time": "12:10",
+      "place_name": "安平老街阿霞蝦餅舖",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我在安平老街阿霞蝦餅舖買蝦餅和魚丸湯當午餐，酥香帶著海味，坐下來吃完才繼續逛巷弄。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A04"
+    },
+    {
+      "id": "FR03-A05",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 4,
+      "date": "2024-03-02",
+      "time": "14:00",
+      "place_name": "安平蚵灰窯文化館",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我在安平蚵灰窯文化館看舊窯具與修屋材料，展間不大，卻讓我理解街屋如何沿用地方留下的工法。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A05"
+    },
+    {
+      "id": "FR03-A06",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 5,
+      "date": "2024-03-03",
+      "time": "08:00",
+      "place_name": "安平運河觀景平台",
+      "city": "臺南市",
+      "category": "其他",
+      "notes": "我在安平運河觀景平台坐了一會兒，看船影緩慢掠過水面；風把午後的悶熱吹散，今天走得多卻不覺得累。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A06"
+    },
+    {
+      "id": "FR03-A07",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 6,
+      "date": "2024-03-03",
+      "time": "10:00",
+      "place_name": "祀典大天后宮",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我早上到祀典大天后宮看殿內雕刻與祭桌，香煙很淡，木梁的細節倒很清楚；安靜站著時，覺得城市醒得很慢。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A07"
+    },
+    {
+      "id": "FR03-A08",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 7,
+      "date": "2024-03-03",
+      "time": "12:00",
+      "place_name": "赤崁樓",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我沿赤崁樓庭院走一圈，讀石碑上的舊事，也看池邊的樹影；歷史不再只是課本，像是藏在日常街景裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A08"
+    },
+    {
+      "id": "FR03-A09",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 8,
+      "date": "2024-03-03",
+      "time": "14:00",
+      "place_name": "府城拾光書房",
+      "city": "臺南市",
+      "category": "其他",
+      "notes": "我在府城拾光書房翻地方史小冊，買了一張巷弄明信片；店裡安靜得只聽見翻頁聲，讓我整理剛才看到的故事。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A09"
+    },
+    {
+      "id": "FR03-A10",
+      "trip_id": "FR03-A",
+      "owner_id": "FR03",
+      "position": 9,
+      "date": "2024-03-03",
+      "time": "16:00",
+      "place_name": "永樂市場阿松割包",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我在永樂市場阿松割包吃割包和四神湯，午間人聲很熱鬧；肥瘦肉與花生粉的香氣濃，吃完才去附近慢逛。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-A10"
+    },
+    {
+      "id": "FR03-B01",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 0,
+      "date": "2024-03-16",
+      "time": "08:10",
+      "place_name": "彰化南瑤宮",
+      "city": "彰化縣彰化市",
+      "category": "文化",
+      "notes": "我早上到彰化南瑤宮看廟埕與殿前香爐，附近店家正準備開門；香火氣息混著早餐味，讓我覺得信仰就在日常生活旁邊。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B01"
+    },
+    {
+      "id": "FR03-B02",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 1,
+      "date": "2024-03-16",
+      "time": "09:25",
+      "place_name": "彰化扇形車庫",
+      "city": "彰化縣彰化市",
+      "category": "景點",
+      "notes": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；鋼鐵結構帶著時間感，和廟宇的沉靜形成對照。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B02"
+    },
+    {
+      "id": "FR03-B03",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 2,
+      "date": "2024-03-16",
+      "time": "10:40",
+      "place_name": "車站巷口木窗茶屋",
+      "city": "彰化縣彰化市",
+      "category": "咖啡",
+      "notes": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B03"
+    },
+    {
+      "id": "FR03-B04",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 3,
+      "date": "2024-03-16",
+      "time": "12:10",
+      "place_name": "永樂街阿振肉包",
+      "city": "彰化縣彰化市",
+      "category": "餐飲",
+      "notes": "我在永樂街阿振肉包買肉包和豆漿當午餐，包子熱氣很足，肉餡鹹香；站在騎樓吃完，便繼續看老屋門面。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B04"
+    },
+    {
+      "id": "FR03-B05",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 4,
+      "date": "2024-03-16",
+      "time": "14:05",
+      "place_name": "彰化孔子廟",
+      "city": "彰化縣彰化市",
+      "category": "文化",
+      "notes": "我在彰化孔子廟庭院繞行，看石階、木門與古樹的影子；遊客不多，周圍安靜得能聽見風聲，讓我想多坐一會兒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B05"
+    },
+    {
+      "id": "FR03-B06",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 5,
+      "date": "2024-03-17",
+      "time": "08:00",
+      "place_name": "八卦山牌樓休憩區",
+      "city": "彰化縣彰化市",
+      "category": "其他",
+      "notes": "我在八卦山牌樓休憩區喝水休息，遠望市區屋頂漸漸亮燈；白天看過的廟與街巷浮上心頭，今天的步行很充實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B06"
+    },
+    {
+      "id": "FR03-B07",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 6,
+      "date": "2024-03-17",
+      "time": "10:00",
+      "place_name": "彰化慶安宮",
+      "city": "彰化縣彰化市",
+      "category": "文化",
+      "notes": "我走進彰化慶安宮看供桌與門上的剪黏裝飾，早晨光線落在紅柱旁；廟裡清靜，我站了一會兒，感覺心緒也慢慢安穩。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B07"
+    },
+    {
+      "id": "FR03-B08",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 7,
+      "date": "2024-03-17",
+      "time": "12:00",
+      "place_name": "鹿港龍山寺",
+      "city": "彰化縣彰化市",
+      "category": "文化",
+      "notes": "我到鹿港龍山寺沿著廊道看木雕與藻井，抬頭時發現屋簷的線條很精細；香客輕聲走動，整座寺廟顯得沉靜而有秩序。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B08"
+    },
+    {
+      "id": "FR03-B09",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 8,
+      "date": "2024-03-17",
+      "time": "14:00",
+      "place_name": "鹿港巷內日和茶房",
+      "city": "彰化縣彰化市",
+      "category": "咖啡",
+      "notes": "我在鹿港巷內日和茶房喝桂花烏龍，花費一百元；小庭院有幾盆植物，坐著聽鳥聲，讓剛才的廟宇印象慢慢沉澱。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B09"
+    },
+    {
+      "id": "FR03-B10",
+      "trip_id": "FR03-B",
+      "owner_id": "FR03",
+      "position": 9,
+      "date": "2024-03-17",
+      "time": "16:00",
+      "place_name": "鹿港老街老龍師肉包",
+      "city": "彰化縣彰化市",
+      "category": "餐飲",
+      "notes": "我在鹿港老街老龍師肉包吃肉包和麵茶，麵茶香氣溫暖；街上人多但不顯得急促，我邊吃邊看店家忙著招呼熟客。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR03-B10"
+    },
+    {
+      "id": "FR04-A01",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 0,
+      "date": "2024-04-02",
+      "time": "07:10",
+      "place_name": "柳川木窗旅舍",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我在柳川木窗旅舍醒來，窗外還有昨夜的雨聲；整理背包時心情安靜，想把今天走得慢一些。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A01"
+    },
+    {
+      "id": "FR04-A02",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 1,
+      "date": "2024-04-02",
+      "time": "08:00",
+      "place_name": "第二市場清晨麵攤",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我在第二市場清晨麵攤吃一碗乾麵和滷蛋，麵香簡單踏實；付了九十元，出發前覺得精神正好。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A02"
+    },
+    {
+      "id": "FR04-A03",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 2,
+      "date": "2024-04-02",
+      "time": "09:20",
+      "place_name": "大坑九號步道",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我走上大坑九號步道，木階濕滑，沿途樹葉滴水；停下來聽鳥叫時，城市聲音像被留在山腳。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A03"
+    },
+    {
+      "id": "FR04-A04",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 3,
+      "date": "2024-04-02",
+      "time": "11:00",
+      "place_name": "青苔石亭",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我在青苔石亭坐著擦汗，喝完水瓶裡的茶；林間風很涼，鞋底沾泥，卻讓我覺得這段路走得值得。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A04"
+    },
+    {
+      "id": "FR04-A05",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 4,
+      "date": "2024-04-02",
+      "time": "12:20",
+      "place_name": "山腳竹籬小館",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我到山腳竹籬小館吃麻油雞麵線，湯頭暖而不膩；窗邊看得到山路，疲累慢慢散掉，身體也回了力氣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A05"
+    },
+    {
+      "id": "FR04-A06",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 5,
+      "date": "2024-04-03",
+      "time": "14:00",
+      "place_name": "霧峰木刻工房",
+      "city": "台中市",
+      "category": "文化",
+      "notes": "我在霧峰木刻工房看師傅刻出細密葉脈，木屑帶著淡淡香氣；試握刻刀後手心微緊，對慢工多了敬意。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A06"
+    },
+    {
+      "id": "FR04-A07",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 6,
+      "date": "2024-04-03",
+      "time": "15:30",
+      "place_name": "霧峰巷口茶攤",
+      "city": "台中市",
+      "category": "咖啡",
+      "notes": "我在霧峰巷口茶攤點了冷泡烏龍，坐在矮凳上看行人經過；茶味清爽，下午的步調忽然變得很鬆。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A07"
+    },
+    {
+      "id": "FR04-A08",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 7,
+      "date": "2024-04-03",
+      "time": "17:10",
+      "place_name": "審計新村手作巷",
+      "city": "台中市",
+      "category": "購物",
+      "notes": "我在審計新村手作巷挑了一枚木葉胸針，攤主說明打磨方式；帶著小物離開時，覺得旅行也能留住手作溫度。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A08"
+    },
+    {
+      "id": "FR04-A09",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 8,
+      "date": "2024-04-03",
+      "time": "18:40",
+      "place_name": "草悟道晚餐食堂",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我在草悟道晚餐食堂吃香煎豆腐飯，配一碟燙青菜共一百五十元；坐久一點看暮色落下，心情安穩。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A09"
+    },
+    {
+      "id": "FR04-A10",
+      "trip_id": "FR04-A",
+      "owner_id": "FR04",
+      "position": 9,
+      "date": "2024-04-03",
+      "time": "20:15",
+      "place_name": "柳川木窗旅舍",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我回到柳川木窗旅舍洗去汗與泥，將木葉胸針放在桌上；今天沒有趕行程，睡前回想步道的潮濕氣味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-A10"
+    },
+    {
+      "id": "FR04-B01",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 0,
+      "date": "2024-04-16",
+      "time": "07:05",
+      "place_name": "新店溪窗旅寓",
+      "city": "新北市",
+      "category": "其他",
+      "notes": "我在新店溪窗旅寓醒來，窗外河面泛著灰藍色；整理背包時心情平穩，想先走進山林，再用手作與街區散步收尾。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B01"
+    },
+    {
+      "id": "FR04-B02",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 1,
+      "date": "2024-04-16",
+      "time": "07:55",
+      "place_name": "碧潭晨光豆漿站",
+      "city": "新北市",
+      "category": "餐飲",
+      "notes": "我在碧潭晨光豆漿站吃飯糰和熱豆漿，花了八十元；米飯帶著微微鹹香，坐在門邊看早晨人流很舒服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B02"
+    },
+    {
+      "id": "FR04-B03",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 2,
+      "date": "2024-04-16",
+      "time": "09:15",
+      "place_name": "和美山第一觀景徑",
+      "city": "新北市",
+      "category": "景點",
+      "notes": "我走上和美山第一觀景徑，路旁樹葉留著露水；爬到能看見河灣的地方停下來，覺得城市和山林靠得很近。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B03"
+    },
+    {
+      "id": "FR04-B04",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 3,
+      "date": "2024-04-16",
+      "time": "10:55",
+      "place_name": "藤蔓休息亭",
+      "city": "新北市",
+      "category": "其他",
+      "notes": "我在藤蔓休息亭擦汗，吃幾顆隨身帶的葡萄；亭子裡有淡淡木頭味，坐一會兒後，腳步又回到輕快狀態。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B04"
+    },
+    {
+      "id": "FR04-B05",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 4,
+      "date": "2024-04-16",
+      "time": "12:15",
+      "place_name": "新店溪畔灶腳",
+      "city": "新北市",
+      "category": "餐飲",
+      "notes": "我在新店溪畔灶腳吃滷雞腿飯和燙青菜，付了一百四十元；河風從半開的窗吹進來，午餐吃得格外踏實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B05"
+    },
+    {
+      "id": "FR04-B06",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 5,
+      "date": "2024-04-17",
+      "time": "14:00",
+      "place_name": "直潭石版工坊",
+      "city": "新北市",
+      "category": "文化",
+      "notes": "我在直潭石版工坊看師傅把山形刻進石版，細小敲擊聲很清楚；試著描線後手腕有些酸，卻對這份專注很佩服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B06"
+    },
+    {
+      "id": "FR04-B07",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 6,
+      "date": "2024-04-17",
+      "time": "15:30",
+      "place_name": "新店公所巷咖啡窗",
+      "city": "新北市",
+      "category": "咖啡",
+      "notes": "我在新店公所巷咖啡窗點一杯冰美式，坐著看雨雲從山邊移開；咖啡味偏厚，讓午後的疲倦漸漸消失。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B07"
+    },
+    {
+      "id": "FR04-B08",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 7,
+      "date": "2024-04-17",
+      "time": "17:05",
+      "place_name": "新店溪小巷手作棚",
+      "city": "新北市",
+      "category": "購物",
+      "notes": "我在新店溪小巷手作棚挑了一個棉麻杯墊，攤主介紹縫線做法；拿在手上不大，卻像把今天的山色一起帶走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B08"
+    },
+    {
+      "id": "FR04-B09",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 8,
+      "date": "2024-04-17",
+      "time": "18:35",
+      "place_name": "北新路家常飯桌",
+      "city": "新北市",
+      "category": "餐飲",
+      "notes": "我在北新路家常飯桌吃麻油豬肉和炒空心菜，共一百九十元；店裡說話聲很熱鬧，我反而覺得旅途中多了生活氣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B09"
+    },
+    {
+      "id": "FR04-B10",
+      "trip_id": "FR04-B",
+      "owner_id": "FR04",
+      "position": 9,
+      "date": "2024-04-17",
+      "time": "20:10",
+      "place_name": "新店溪窗旅寓",
+      "city": "新北市",
+      "category": "其他",
+      "notes": "我回新店溪窗旅寓沖澡休息，把杯墊放在窗邊晾著；今天的山路不算長，但河灣景色一直留在腦海裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR04-B10"
+    },
+    {
+      "id": "FR05-A01",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 0,
+      "date": "2024-05-02",
+      "time": "08:10",
+      "place_name": "青禾單車租借亭",
+      "city": "臺北市",
+      "category": "交通",
+      "notes": "我在青禾租了單車和安全帽，先沿河道慢慢騎，清早的風帶著水氣，讓我覺得今天可以不趕行程。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A01"
+    },
+    {
+      "id": "FR05-A02",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 1,
+      "date": "2024-05-02",
+      "time": "09:20",
+      "place_name": "大稻埕河岸自行車道",
+      "city": "臺北市",
+      "category": "景點",
+      "notes": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動；車輪聲和河面反光，讓平常的通勤節奏暫時消失。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A02"
+    },
+    {
+      "id": "FR05-A03",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 2,
+      "date": "2024-05-02",
+      "time": "10:35",
+      "place_name": "榕影補水站",
+      "city": "臺北市",
+      "category": "其他",
+      "notes": "我停在榕影補水站裝水，也把外套綁在車籃上。旁邊幾位騎士互相點頭，簡單的停留讓腿腳重新有了力氣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A03"
+    },
+    {
+      "id": "FR05-A04",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 3,
+      "date": "2024-05-02",
+      "time": "12:05",
+      "place_name": "河埠米食堂",
+      "city": "臺北市",
+      "category": "餐飲",
+      "notes": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元。坐在窗邊看單車經過，我吃得慢，也把下午留給散步。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A04"
+    },
+    {
+      "id": "FR05-A05",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 4,
+      "date": "2024-05-02",
+      "time": "14:10",
+      "place_name": "北門小戲院",
+      "city": "臺北市",
+      "category": "文化",
+      "notes": "我走進北門小戲院看一齣新編小戲，舞台只用木椅和一盞燈，演員的停頓卻很有力量，散場後我仍記得那段沉默。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A05"
+    },
+    {
+      "id": "FR05-A06",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 5,
+      "date": "2024-05-03",
+      "time": "08:00",
+      "place_name": "青禾單車租借亭",
+      "city": "臺北市",
+      "category": "交通",
+      "notes": "我再到青禾租車，熟悉的店員替我調好座椅。出發前我確認煞車，覺得重走熟悉路線也能慢慢發現不同的細節。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A06"
+    },
+    {
+      "id": "FR05-A07",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 6,
+      "date": "2024-05-03",
+      "time": "09:15",
+      "place_name": "延平河岸自行車道",
+      "city": "臺北市",
+      "category": "景點",
+      "notes": "我沿延平河岸自行車道騎行，途中看見練習划船的人整齊轉向。今天雲層較厚，河面顏色沉靜，我不自覺放慢了速度。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A07"
+    },
+    {
+      "id": "FR05-A08",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 7,
+      "date": "2024-05-03",
+      "time": "10:25",
+      "place_name": "白榕車友休息棚",
+      "city": "臺北市",
+      "category": "其他",
+      "notes": "我在白榕車友休息棚擦汗，補了水，也翻看地圖找回程方向。棚下有人整理車鏈，大家各忙各的，卻有種同行的安穩。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A08"
+    },
+    {
+      "id": "FR05-A09",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 8,
+      "date": "2024-05-03",
+      "time": "12:00",
+      "place_name": "巷口粥鋪",
+      "city": "臺北市",
+      "category": "餐飲",
+      "notes": "我在巷口粥鋪點魚片粥和一小碟醃蘿蔔，熱粥讓騎車後的胃舒服不少。沒有特別安排的午餐，反而吃出旅行日常的踏實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A09"
+    },
+    {
+      "id": "FR05-A10",
+      "trip_id": "FR05-A",
+      "owner_id": "FR05",
+      "position": 9,
+      "date": "2024-05-03",
+      "time": "14:20",
+      "place_name": "北門小戲院",
+      "city": "臺北市",
+      "category": "文化",
+      "notes": "我回到北門小戲院看下午場的讀劇，演員坐著念台詞，簡單的聲音變化仍讓我投入。散場時我帶著幾句台詞，慢慢走回河邊。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-A10"
+    },
+    {
+      "id": "FR05-B01",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 0,
+      "date": "2024-05-16",
+      "time": "08:00",
+      "place_name": "港灣綠輪租車亭",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我在港灣綠輪租好單車，檢查煞車並把水壺放進車籃。海風比想像中強，我先用輕鬆速度出發，想把這趟旅行過成舒服的日常。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B01"
+    },
+    {
+      "id": "FR05-B02",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 1,
+      "date": "2024-05-16",
+      "time": "09:15",
+      "place_name": "愛河西岸自行車道",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我沿愛河西岸自行車道騎行，橋影映在水面上，早起划船的人從身旁經過。路線不長，卻讓我在城市開始忙碌前，先找到自己的節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B02"
+    },
+    {
+      "id": "FR05-B03",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 2,
+      "date": "2024-05-16",
+      "time": "10:30",
+      "place_name": "榕港騎士棚",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我在榕港騎士棚停下來喝水，順便擦掉車把上的水珠。棚外的樹影晃動得很慢，我坐了一會兒才重新上路，覺得心情也跟著安靜。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B03"
+    },
+    {
+      "id": "FR05-B04",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 3,
+      "date": "2024-05-16",
+      "time": "12:00",
+      "place_name": "鹽埕小碗食堂",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我點了虱目魚粥、燙青菜和一杯冬瓜茶，花費一百九十五元。午餐清爽又有飽足感，吃完我沿著街區散步，讓雙腿從騎車狀態緩下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B04"
+    },
+    {
+      "id": "FR05-B05",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 4,
+      "date": "2024-05-16",
+      "time": "14:20",
+      "place_name": "棧庫小劇場",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我在棧庫小劇場看一齣短篇舞台劇，演員用幾只木箱搭出港口場景。劇情簡單卻有溫度，燈亮後我仍坐著聽完觀眾的掌聲。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B05"
+    },
+    {
+      "id": "FR05-B06",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 5,
+      "date": "2024-05-17",
+      "time": "08:10",
+      "place_name": "港灣綠輪租車亭",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我再次到港灣綠輪租車，店員認出我昨天騎過來，提醒我沿河有一處路面施工。收到提醒後我調整路線，覺得熟悉的準備也多了安心。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B06"
+    },
+    {
+      "id": "FR05-B07",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 6,
+      "date": "2024-05-17",
+      "time": "09:25",
+      "place_name": "前鎮河岸自行車道",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。工業景色和水面並排，少了觀光明信片的整齊，反而讓我感到城市真實而有力量。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B07"
+    },
+    {
+      "id": "FR05-B08",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 7,
+      "date": "2024-05-17",
+      "time": "10:40",
+      "place_name": "堤岸白椅休息處",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。那聲音和海風混在一起，我沒有覺得吵，只覺得自己正經過一座持續工作的城市。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B08"
+    },
+    {
+      "id": "FR05-B09",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 8,
+      "date": "2024-05-17",
+      "time": "12:15",
+      "place_name": "南風魚丸麵攤",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我在南風魚丸麵攤點魚丸湯麵和滷豆腐，總共一百四十五元。湯麵很快就上桌，我吃完後把沿途看到的船影記在手機備忘錄裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B09"
+    },
+    {
+      "id": "FR05-B10",
+      "trip_id": "FR05-B",
+      "owner_id": "FR05",
+      "position": 9,
+      "date": "2024-05-17",
+      "time": "14:30",
+      "place_name": "棧庫小劇場",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我回棧庫小劇場看一場讀劇，演員坐在台前輪流說出一封家書。沒有複雜佈景，聲音卻讓我想起遠行時與家人分享日常的習慣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR05-B10"
+    },
+    {
+      "id": "FR06-A01",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 0,
+      "date": "2024-06-02",
+      "time": "08:10",
+      "place_name": "高雄車站",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我和家人從高雄車站出發，先確認六天行程與車票；孩子一路猜今天會遇見什麼新奇的科學裝置。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A01"
+    },
+    {
+      "id": "FR06-A02",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 1,
+      "date": "2024-06-02",
+      "time": "09:00",
+      "place_name": "港灣光影科學館",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我陪孩子看光影展區的鏡面與彩色透鏡，他反覆追著牆上移動的光點跑，玩得很投入。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A02"
+    },
+    {
+      "id": "FR06-A03",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 2,
+      "date": "2024-06-02",
+      "time": "11:10",
+      "place_name": "鹽埕小潮咖啡",
+      "city": "高雄市",
+      "category": "咖啡",
+      "notes": "我們在鹽埕小潮咖啡停下來休息，點了兩杯牛奶和一份鬆餅，孩子還在談剛才的影子實驗。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A03"
+    },
+    {
+      "id": "FR06-A04",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 3,
+      "date": "2024-06-02",
+      "time": "12:20",
+      "place_name": "駁二蓬萊倉庫群",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我帶孩子沿著駁二蓬萊倉庫群慢慢散步，看舊倉庫外的裝置作品；海風很舒服，拍了幾張合照。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A04"
+    },
+    {
+      "id": "FR06-A05",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 4,
+      "date": "2024-06-02",
+      "time": "13:10",
+      "place_name": "海鹽灶腳食堂",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我們在海鹽灶腳食堂吃午餐，我點了虱目魚粥，孩子選煎蛋飯；份量剛好，吃完就回旅館午休。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A05"
+    },
+    {
+      "id": "FR06-A06",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 5,
+      "date": "2024-06-03",
+      "time": "15:30",
+      "place_name": "哈瑪星鐵道文化園區",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我陪孩子看園區裡的舊鐵道與車廂，他把車輪想成會轉動的機械課題，沿路問了好多問題。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A06"
+    },
+    {
+      "id": "FR06-A07",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 6,
+      "date": "2024-06-03",
+      "time": "17:10",
+      "place_name": "鹽埕小潮咖啡",
+      "city": "高雄市",
+      "category": "咖啡",
+      "notes": "我們回鹽埕小潮咖啡坐一會兒，孩子畫下上午看到的光影裝置，我喝了熱拿鐵，讓腳步慢下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A07"
+    },
+    {
+      "id": "FR06-A08",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 7,
+      "date": "2024-06-03",
+      "time": "18:20",
+      "place_name": "港邊圓桌麵店",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我和家人在港邊圓桌麵店吃晚餐，點了乾麵、餛飩湯和燙青菜；孩子說今天最喜歡會變色的光。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A08"
+    },
+    {
+      "id": "FR06-A09",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 8,
+      "date": "2024-06-03",
+      "time": "19:40",
+      "place_name": "愛河步道",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我牽著孩子沿愛河步道散步，夜裡水面映著燈光，他安靜看了很久；我覺得不趕行程很自在。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A09"
+    },
+    {
+      "id": "FR06-A10",
+      "trip_id": "FR06-A",
+      "owner_id": "FR06",
+      "position": 9,
+      "date": "2024-06-03",
+      "time": "20:30",
+      "place_name": "港灣親子旅店",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我們回港灣親子旅店洗澡整理背包，孩子把門票收進小冊子，我們約好明早再去看科學展。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-A10"
+    },
+    {
+      "id": "FR06-B01",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 0,
+      "date": "2024-06-16",
+      "time": "08:00",
+      "place_name": "臺南車站",
+      "city": "臺南市",
+      "category": "交通",
+      "notes": "我和孩子從臺南車站出發，先核對公車資訊與景點開放時間；他帶著小筆記本，說要把每個新發現都畫下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B01"
+    },
+    {
+      "id": "FR06-B02",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 1,
+      "date": "2024-06-16",
+      "time": "09:00",
+      "place_name": "府城微光科學館",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我陪孩子在府城微光科學館看光學展，他轉動彩色透鏡觀察牆上的變化，幾次發現新的顏色都興奮地叫我看。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B02"
+    },
+    {
+      "id": "FR06-B03",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 2,
+      "date": "2024-06-16",
+      "time": "11:10",
+      "place_name": "中西區窗邊咖啡",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我們在中西區窗邊咖啡點了牛奶和可頌，坐著休息一會兒；孩子畫下剛才的光線，我覺得他的觀察很細。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B03"
+    },
+    {
+      "id": "FR06-B04",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 3,
+      "date": "2024-06-16",
+      "time": "12:20",
+      "place_name": "藍曬老街巷",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我和孩子沿藍曬老街巷散步，看老屋牆面與巷口的小店；他找出幾處不同材質，摸摸看後說觸感也有差別。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B04"
+    },
+    {
+      "id": "FR06-B05",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 4,
+      "date": "2024-06-16",
+      "time": "13:10",
+      "place_name": "古城飯桌",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我們在古城飯桌吃午餐，我點了魚丸湯和肉燥飯，孩子選虱目魚粥；他吃完還記得稱讚湯頭很香。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B05"
+    },
+    {
+      "id": "FR06-B06",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 5,
+      "date": "2024-06-17",
+      "time": "15:20",
+      "place_name": "安平樹屋",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我陪孩子走看安平樹屋的樹根與磚牆，他把樹枝想成自然界的網路，沿著步道一路找新的形狀。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B06"
+    },
+    {
+      "id": "FR06-B07",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 6,
+      "date": "2024-06-17",
+      "time": "17:00",
+      "place_name": "中西區窗邊咖啡",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我們回中西區窗邊咖啡坐一下，孩子補畫上午看到的透鏡，我喝了一杯熱咖啡；熟悉的窗景讓人放鬆。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B07"
+    },
+    {
+      "id": "FR06-B08",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 7,
+      "date": "2024-06-17",
+      "time": "18:10",
+      "place_name": "巷口小灶",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我和孩子在巷口小灶吃晚餐，點了炒青菜、煎蛋和一碗肉燥飯；店裡安靜，我們慢慢聊今天的奇妙形狀。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B08"
+    },
+    {
+      "id": "FR06-B09",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 8,
+      "date": "2024-06-17",
+      "time": "19:30",
+      "place_name": "運河邊散步道",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我牽著孩子沿運河邊散步道走一段，水面映著路燈，他說像把白天的光學展搬到戶外，我聽了很開心。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B09"
+    },
+    {
+      "id": "FR06-B10",
+      "trip_id": "FR06-B",
+      "owner_id": "FR06",
+      "position": 9,
+      "date": "2024-06-17",
+      "time": "20:20",
+      "place_name": "赤崁家庭旅宿",
+      "city": "臺南市",
+      "category": "其他",
+      "notes": "我們回赤崁家庭旅宿洗澡整理東西，孩子把門票收進筆記本；我確認隔天行程後，陪他讀了一小段故事。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR06-B10"
+    },
+    {
+      "id": "FR07-A01",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 0,
+      "date": "2024-07-02",
+      "time": "07:10",
+      "place_name": "水社月台",
+      "city": "日月潭",
+      "category": "交通",
+      "notes": "我從台中搭客運抵達水社，車窗一路由市區轉成山影；下車時湖面很安靜，肩上的背包卻被雨氣沾得微濕。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A01"
+    },
+    {
+      "id": "FR07-A02",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 1,
+      "date": "2024-07-02",
+      "time": "08:00",
+      "place_name": "潭畔晨光民宿",
+      "city": "日月潭",
+      "category": "其他",
+      "notes": "我先寄放行李，和櫃檯確認回程車班，再把薄外套塞進側袋；房間尚未整理好，便決定先沿湖邊走走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A02"
+    },
+    {
+      "id": "FR07-A03",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 2,
+      "date": "2024-07-02",
+      "time": "08:45",
+      "place_name": "水社親水步道",
+      "city": "日月潭",
+      "category": "景點",
+      "notes": "我沿木棧道慢慢散步，看霧從對岸的山腰散開，偶爾停下來聽水聲；早晨人不多，走路的節奏也跟著慢下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A03"
+    },
+    {
+      "id": "FR07-A04",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 3,
+      "date": "2024-07-02",
+      "time": "10:05",
+      "place_name": "水社茶亭",
+      "city": "日月潭",
+      "category": "咖啡",
+      "notes": "我在步道旁點一杯熱紅茶，坐在靠窗的位置看雲影移動；沒有急著查下一站，只把手掌貼著溫熱的杯子休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A04"
+    },
+    {
+      "id": "FR07-A05",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 4,
+      "date": "2024-07-02",
+      "time": "11:40",
+      "place_name": "湖岸小灶",
+      "city": "日月潭",
+      "category": "餐飲",
+      "notes": "我點了香煎鱒魚飯和一碗味噌湯，共三百二十元；魚皮煎得酥脆，窗外湖色忽明忽暗，讓這頓午餐吃得格外悠閒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A05"
+    },
+    {
+      "id": "FR07-A06",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 5,
+      "date": "2024-07-03",
+      "time": "13:05",
+      "place_name": "潭畔月台候車亭",
+      "city": "日月潭",
+      "category": "交通",
+      "notes": "我在候車亭躲過一陣短雨，查看往向山的班車時刻；雨點落在屋簷前，旅人們把濕傘靠在牆邊，空氣帶著草木味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A06"
+    },
+    {
+      "id": "FR07-A07",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 6,
+      "date": "2024-07-03",
+      "time": "14:20",
+      "place_name": "向山遊客中心",
+      "city": "日月潭",
+      "category": "文化",
+      "notes": "我走進展區看湖區地圖與生態介紹，挑了一張步道摺頁收進包裡；外頭雨勢漸弱，大片玻璃映出灰藍色的山水。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A07"
+    },
+    {
+      "id": "FR07-A08",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 7,
+      "date": "2024-07-03",
+      "time": "16:10",
+      "place_name": "向山環湖步道",
+      "city": "日月潭",
+      "category": "景點",
+      "notes": "我沿著湖岸走到視野開闊處，雨後的樹葉亮得像剛洗過；風一吹，水面泛起細小波紋，我忍不住多站了一會兒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A08"
+    },
+    {
+      "id": "FR07-A09",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 8,
+      "date": "2024-07-03",
+      "time": "17:35",
+      "place_name": "水社老街雜貨鋪",
+      "city": "日月潭",
+      "category": "購物",
+      "notes": "我買了一包紅茶茶包和兩顆梅子糖，準備留作回程點心；店裡木架略顯擁擠，老闆提醒我晚上山邊會比較涼。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A09"
+    },
+    {
+      "id": "FR07-A10",
+      "trip_id": "FR07-A",
+      "owner_id": "FR07",
+      "position": 9,
+      "date": "2024-07-03",
+      "time": "19:00",
+      "place_name": "山霧麵館",
+      "city": "日月潭",
+      "category": "餐飲",
+      "notes": "我吃了乾拌麵、燙青菜和一碗貢丸湯，花費一百八十元；白天走得不少，簡單熱食下肚後，整個人終於鬆了下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-A10"
+    },
+    {
+      "id": "FR07-B01",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 0,
+      "date": "2024-07-16",
+      "time": "07:10",
+      "place_name": "水社月台",
+      "city": "南投縣",
+      "category": "交通",
+      "notes": "我從台中搭客運抵達水社，車窗一路由市區轉成山影；下車時湖面很安靜，肩上的背包卻被雨氣沾得微濕。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B01"
+    },
+    {
+      "id": "FR07-B02",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 1,
+      "date": "2024-07-16",
+      "time": "08:00",
+      "place_name": "潭畔晨光民宿",
+      "city": "南投縣",
+      "category": "其他",
+      "notes": "我先寄放行李，和櫃檯確認回程車班，再把薄外套塞進側袋；房間尚未整理好，便決定先沿湖邊走走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B02"
+    },
+    {
+      "id": "FR07-B03",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 2,
+      "date": "2024-07-16",
+      "time": "08:45",
+      "place_name": "水社親水步道",
+      "city": "南投縣",
+      "category": "景點",
+      "notes": "我沿木棧道慢慢散步，看霧從對岸的山腰散開，偶爾停下來聽水聲；早晨人不多，走路的節奏也跟著慢下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B03"
+    },
+    {
+      "id": "FR07-B04",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 3,
+      "date": "2024-07-16",
+      "time": "10:05",
+      "place_name": "水社茶亭",
+      "city": "南投縣",
+      "category": "咖啡",
+      "notes": "我在步道旁點一杯熱紅茶，坐在靠窗的位置看雲影移動；沒有急著查下一站，只把手掌貼著溫熱的杯子休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B04"
+    },
+    {
+      "id": "FR07-B05",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 4,
+      "date": "2024-07-16",
+      "time": "11:40",
+      "place_name": "湖岸小灶",
+      "city": "南投縣",
+      "category": "餐飲",
+      "notes": "我點了香煎鱒魚飯和一碗味噌湯，共三百二十元；魚皮煎得酥脆，窗外湖色忽明忽暗，讓這頓午餐吃得格外悠閒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B05"
+    },
+    {
+      "id": "FR07-B06",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 5,
+      "date": "2024-07-17",
+      "time": "13:05",
+      "place_name": "潭畔月台候車亭",
+      "city": "南投縣",
+      "category": "交通",
+      "notes": "我在候車亭躲過一陣短雨，查看往向山的班車時刻；雨點落在屋簷前，旅人們把濕傘靠在牆邊，空氣帶著草木味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B06"
+    },
+    {
+      "id": "FR07-B07",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 6,
+      "date": "2024-07-17",
+      "time": "14:20",
+      "place_name": "向山遊客中心",
+      "city": "南投縣",
+      "category": "文化",
+      "notes": "我走進展區看湖區地圖與生態介紹，挑了一張步道摺頁收進包裡；外頭雨勢漸弱，大片玻璃映出灰藍色的山水。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B07"
+    },
+    {
+      "id": "FR07-B08",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 7,
+      "date": "2024-07-17",
+      "time": "16:10",
+      "place_name": "向山環湖步道",
+      "city": "南投縣",
+      "category": "景點",
+      "notes": "我沿著湖岸走到視野開闊處，雨後的樹葉亮得像剛洗過；風一吹，水面泛起細小波紋，我忍不住多站了一會兒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B08"
+    },
+    {
+      "id": "FR07-B09",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 8,
+      "date": "2024-07-17",
+      "time": "17:35",
+      "place_name": "水社老街雜貨鋪",
+      "city": "南投縣",
+      "category": "購物",
+      "notes": "我買了一包紅茶茶包和兩顆梅子糖，準備留作回程點心；店裡木架略顯擁擠，老闆提醒我晚上山邊會比較涼。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B09"
+    },
+    {
+      "id": "FR07-B10",
+      "trip_id": "FR07-B",
+      "owner_id": "FR07",
+      "position": 9,
+      "date": "2024-07-17",
+      "time": "19:00",
+      "place_name": "山霧麵館",
+      "city": "南投縣",
+      "category": "餐飲",
+      "notes": "我吃了乾拌麵、燙青菜和一碗貢丸湯，花費一百八十元；白天走得不少，簡單熱食下肚後，整個人終於鬆了下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR07-B10"
+    },
+    {
+      "id": "FR08-A01",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 0,
+      "date": "2024-08-02",
+      "time": "08:00",
+      "place_name": "新竹車站",
+      "city": "新竹市",
+      "category": "交通",
+      "notes": "我從新竹車站開始今天的慢旅行，先確認月台和車次，再把水壺放進背包側袋。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A01"
+    },
+    {
+      "id": "FR08-A02",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 1,
+      "date": "2024-08-02",
+      "time": "09:00",
+      "place_name": "北門街巷",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我沿北門街巷散步，看老屋窗框與騎樓光影，街上還安靜，走起來有種剛醒來的從容。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A02"
+    },
+    {
+      "id": "FR08-A03",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 2,
+      "date": "2024-08-02",
+      "time": "10:00",
+      "place_name": "石坊茶亭",
+      "city": "新竹市",
+      "category": "咖啡",
+      "notes": "我在石坊茶亭停下喝熱茶，窗邊能望見屋瓦，順手記下轉角的路名，讓腳步稍微歇一歇。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A03"
+    },
+    {
+      "id": "FR08-A04",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 3,
+      "date": "2024-08-02",
+      "time": "11:00",
+      "place_name": "新竹州圖書館",
+      "city": "新竹市",
+      "category": "文化",
+      "notes": "我進新竹州圖書館看展覽與建築細節，木窗透進柔和日光，待了一會兒才慢慢走出來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A04"
+    },
+    {
+      "id": "FR08-A05",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 4,
+      "date": "2024-08-02",
+      "time": "12:00",
+      "place_name": "城隍廟口粄條攤",
+      "city": "新竹市",
+      "category": "餐飲",
+      "notes": "我在城隍廟口粄條攤吃一碗乾粄條和貢丸湯，共一百二十元，熱湯讓上午的散步更踏實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A05"
+    },
+    {
+      "id": "FR08-A06",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 5,
+      "date": "2024-08-03",
+      "time": "13:00",
+      "place_name": "東門市場",
+      "city": "新竹市",
+      "category": "其他",
+      "notes": "我繞進東門市場看攤販整理午間生意，沒有特別買東西，只挑幾處熟悉的香氣慢慢記住。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A06"
+    },
+    {
+      "id": "FR08-A07",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 6,
+      "date": "2024-08-03",
+      "time": "14:00",
+      "place_name": "新竹公園",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我在新竹公園樹蔭下坐了一陣，聽見小孩跑過步道，身體放鬆後才繼續往車站方向走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A07"
+    },
+    {
+      "id": "FR08-A08",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 7,
+      "date": "2024-08-03",
+      "time": "15:00",
+      "place_name": "玻璃工藝館",
+      "city": "新竹市",
+      "category": "文化",
+      "notes": "我到玻璃工藝館看透明器皿映著色彩，展品不算多，卻讓我想起旅行時常被光線留住的片刻。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A08"
+    },
+    {
+      "id": "FR08-A09",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 8,
+      "date": "2024-08-03",
+      "time": "16:00",
+      "place_name": "風城豆花屋",
+      "city": "新竹市",
+      "category": "餐飲",
+      "notes": "我在風城豆花屋點花生豆花，糖水不會太甜，坐著整理照片，也把明天想走的街區寫進筆記。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A09"
+    },
+    {
+      "id": "FR08-A10",
+      "trip_id": "FR08-A",
+      "owner_id": "FR08",
+      "position": 9,
+      "date": "2024-08-03",
+      "time": "17:00",
+      "place_name": "新竹車站",
+      "city": "新竹市",
+      "category": "交通",
+      "notes": "我回到新竹車站附近慢慢等晚間車流，確認住處方向和明早出發時間，第一天就這樣安穩收尾。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-A10"
+    },
+    {
+      "id": "FR08-B01",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 0,
+      "date": "2024-08-16",
+      "time": "08:00",
+      "place_name": "新竹車站",
+      "city": "新竹市",
+      "category": "交通",
+      "notes": "我在新竹車站買好往竹東的車票，先看清楚月台再找位置坐下，期待用不趕路的方式認識小鎮。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B01"
+    },
+    {
+      "id": "FR08-B02",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 1,
+      "date": "2024-08-16",
+      "time": "09:00",
+      "place_name": "竹東車站",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我從竹東車站出來沿站前街走，老招牌和低矮屋簷讓人想多看幾眼，早晨空氣帶著一點涼意。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B02"
+    },
+    {
+      "id": "FR08-B03",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 2,
+      "date": "2024-08-16",
+      "time": "10:00",
+      "place_name": "林間小站咖啡",
+      "city": "新竹市",
+      "category": "咖啡",
+      "notes": "我在林間小站咖啡喝拿鐵，坐窗邊看街上慢慢熱鬧起來，休息片刻後再往附近的老建築散步。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B03"
+    },
+    {
+      "id": "FR08-B04",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 3,
+      "date": "2024-08-16",
+      "time": "11:00",
+      "place_name": "竹東林業展示館",
+      "city": "新竹市",
+      "category": "文化",
+      "notes": "我走進竹東林業展示館看舊工具與林業照片，展場安靜明亮，讀完說明後對小鎮的過去更有感覺。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B04"
+    },
+    {
+      "id": "FR08-B05",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 4,
+      "date": "2024-08-16",
+      "time": "12:00",
+      "place_name": "中央市場客家麵店",
+      "city": "新竹市",
+      "category": "餐飲",
+      "notes": "我點了客家湯麵和一份燙青菜，共一百五十元，湯麵熱而不膩，吃完覺得下午還有力氣慢慢走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B05"
+    },
+    {
+      "id": "FR08-B06",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 5,
+      "date": "2024-08-17",
+      "time": "13:00",
+      "place_name": "竹東中央市場",
+      "city": "新竹市",
+      "category": "其他",
+      "notes": "我在竹東中央市場繞著攤位走，聽見買菜的人互相招呼，沒有買太多，只把這種日常熱鬧記在心裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B06"
+    },
+    {
+      "id": "FR08-B07",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 6,
+      "date": "2024-08-17",
+      "time": "14:00",
+      "place_name": "軟橋彩繪村",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我沿軟橋彩繪村的小路看牆畫與周邊田地，幾處轉角很適合停下拍照，走得慢反而看見更多生活細節。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B07"
+    },
+    {
+      "id": "FR08-B08",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 7,
+      "date": "2024-08-17",
+      "time": "15:00",
+      "place_name": "山邊青草茶舖",
+      "city": "新竹市",
+      "category": "其他",
+      "notes": "我在山邊青草茶舖點青草茶，坐在門口吹風聽人閒聊，沒有急著離開，讓午後的疲累慢慢退下去。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B08"
+    },
+    {
+      "id": "FR08-B09",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 8,
+      "date": "2024-08-17",
+      "time": "16:00",
+      "place_name": "竹東河濱步道",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我沿竹東河濱步道走到較安靜的一段，看水光和樹影交錯，覺得小鎮散步最舒服的地方常不必刻意尋找。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B09"
+    },
+    {
+      "id": "FR08-B10",
+      "trip_id": "FR08-B",
+      "owner_id": "FR08",
+      "position": 9,
+      "date": "2024-08-17",
+      "time": "17:00",
+      "place_name": "竹東車站",
+      "city": "新竹市",
+      "category": "交通",
+      "notes": "我回到竹東車站等車，翻看一天拍的街景與展館照片，挑幾張傳到自己的旅途紀錄裡再返程。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR08-B10"
+    },
+    {
+      "id": "FR09-A01",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 0,
+      "date": "2024-09-02",
+      "time": "08:00",
+      "place_name": "花蓮車站",
+      "city": "花蓮",
+      "category": "交通",
+      "notes": "我從花蓮車站取車，先把行李放進後車廂；清晨空氣微涼，想到今天要沿海岸慢慢往南，心情很輕鬆。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A01"
+    },
+    {
+      "id": "FR09-A02",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 1,
+      "date": "2024-09-02",
+      "time": "09:00",
+      "place_name": "七星潭石岸步道",
+      "city": "花蓮",
+      "category": "景點",
+      "notes": "我沿七星潭石岸步道走了一段，浪聲近得像貼在耳邊；挑了幾顆圓石看紋路，沒有帶走，只記住海風的鹹味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A02"
+    },
+    {
+      "id": "FR09-A03",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 2,
+      "date": "2024-09-02",
+      "time": "10:30",
+      "place_name": "海風轉角咖啡",
+      "city": "花蓮",
+      "category": "咖啡",
+      "notes": "我在海風轉角咖啡點一杯冰美式，坐窗邊看雲影掠過海面；店裡安靜，喝到最後才發現自己一直不想看手機。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A03"
+    },
+    {
+      "id": "FR09-A04",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 3,
+      "date": "2024-09-02",
+      "time": "12:00",
+      "place_name": "港邊魚湯小館",
+      "city": "花蓮",
+      "category": "餐飲",
+      "notes": "我在港邊魚湯小館吃午餐，點了鮮魚湯和白飯，共二百四十元；湯頭清爽，暖意剛好把早上的海風留在門外。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A04"
+    },
+    {
+      "id": "FR09-A05",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 4,
+      "date": "2024-09-02",
+      "time": "14:00",
+      "place_name": "南濱公園木棧道",
+      "city": "花蓮",
+      "category": "其他",
+      "notes": "我在南濱公園木棧道停下來整理照片，順便看幾位居民散步；不特別趕路的午後，讓我覺得旅行也可以很像日常。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A05"
+    },
+    {
+      "id": "FR09-A06",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 5,
+      "date": "2024-09-03",
+      "time": "08:00",
+      "place_name": "花蓮港景旅宿",
+      "city": "花蓮",
+      "category": "其他",
+      "notes": "我在旅宿慢慢吃完早餐，檢查水壺和防曬乳，再把窗戶關好出門；第二天不打算排滿行程，想留些空白給偶遇。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A06"
+    },
+    {
+      "id": "FR09-A07",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 6,
+      "date": "2024-09-03",
+      "time": "09:00",
+      "place_name": "松園別館",
+      "city": "花蓮",
+      "category": "文化",
+      "notes": "我走進松園別館看老樹與木造屋舍，窗外能望見一小片海；在樹影裡停了很久，覺得城市的安靜也有自己的節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A07"
+    },
+    {
+      "id": "FR09-A08",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 7,
+      "date": "2024-09-03",
+      "time": "10:30",
+      "place_name": "巷口日光咖啡室",
+      "city": "花蓮",
+      "category": "咖啡",
+      "notes": "我到巷口日光咖啡室點熱拿鐵，靠著窗讀幾頁旅遊筆記；奶泡很細，店裡播著輕音樂，讓上午變得柔軟。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A08"
+    },
+    {
+      "id": "FR09-A09",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 8,
+      "date": "2024-09-03",
+      "time": "12:00",
+      "place_name": "公正街扁食店",
+      "city": "花蓮",
+      "category": "餐飲",
+      "notes": "我在公正街扁食店吃一碗扁食，另外加點燙青菜；湯很清，餃皮薄而有彈性，吃完正好恢復走路的精神。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A09"
+    },
+    {
+      "id": "FR09-A10",
+      "trip_id": "FR09-A",
+      "owner_id": "FR09",
+      "position": 9,
+      "date": "2024-09-03",
+      "time": "14:00",
+      "place_name": "花蓮文化創意產業園區",
+      "city": "花蓮",
+      "category": "文化",
+      "notes": "我在花蓮文化創意產業園區逛舊倉庫改成的展間，停下來看手作陶器；沒有買東西，仍覺得午後被色彩和材料填得很飽滿。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-A10"
+    },
+    {
+      "id": "FR09-B01",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 0,
+      "date": "2024-09-16",
+      "time": "08:00",
+      "place_name": "台東車站",
+      "city": "台東",
+      "category": "交通",
+      "notes": "我從台東車站取車，先把背包固定好並查看海線路況；清晨的風有些涼，想到接下來幾天都能看海，心情很期待。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B01"
+    },
+    {
+      "id": "FR09-B02",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 1,
+      "date": "2024-09-16",
+      "time": "09:00",
+      "place_name": "加路蘭海岸草地",
+      "city": "台東",
+      "category": "景點",
+      "notes": "我在加路蘭海岸草地走到大型漂流木裝置旁，望著浪線延伸；草地帶著露水，海風把睡意吹散，也讓我慢慢進入旅行節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B02"
+    },
+    {
+      "id": "FR09-B03",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 2,
+      "date": "2024-09-16",
+      "time": "10:30",
+      "place_name": "浪角木窗咖啡",
+      "city": "台東",
+      "category": "咖啡",
+      "notes": "我在浪角木窗咖啡點一杯熱美式，坐在窗邊聽杯盤輕響；海面被雲遮得淡淡的，反而讓我願意多坐一會兒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B03"
+    },
+    {
+      "id": "FR09-B04",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 3,
+      "date": "2024-09-16",
+      "time": "12:00",
+      "place_name": "富岡漁港家常館",
+      "city": "台東",
+      "category": "餐飲",
+      "notes": "我在富岡漁港家常館吃午餐，點了旗魚湯和炒青菜，共三百元；湯裡魚肉鮮嫩，吃完再走到港邊吹風很舒服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B04"
+    },
+    {
+      "id": "FR09-B05",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 4,
+      "date": "2024-09-16",
+      "time": "14:00",
+      "place_name": "小野柳環狀步道入口",
+      "city": "台東",
+      "category": "景點",
+      "notes": "我沿小野柳環狀步道入口附近的石岸慢走，看風化岩石的紋理；不需要走完整圈，也能感覺海水和時間一起刻出的形狀。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B05"
+    },
+    {
+      "id": "FR09-B06",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 5,
+      "date": "2024-09-17",
+      "time": "08:00",
+      "place_name": "杉原灣路旁觀景凳",
+      "city": "台東",
+      "category": "其他",
+      "notes": "我在杉原灣路旁觀景凳休息，喝掉剩下的水並整理相機背帶；這段路的海色很亮，坐著幾分鐘就讓駕車的緊繃鬆開。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B06"
+    },
+    {
+      "id": "FR09-B07",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 6,
+      "date": "2024-09-17",
+      "time": "10:00",
+      "place_name": "台東觀光夜市",
+      "city": "台東",
+      "category": "餐飲",
+      "notes": "我在台東觀光夜市買了烤地瓜和一碗米苔目，找邊角位置慢慢吃；人聲熱鬧卻不吵，炭火香讓晚上變得很有活力。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B07"
+    },
+    {
+      "id": "FR09-B08",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 7,
+      "date": "2024-09-17",
+      "time": "12:00",
+      "place_name": "鐵花巷旅宿",
+      "city": "台東",
+      "category": "其他",
+      "notes": "我回鐵花巷旅宿洗澡後把外套晾在椅背，檢查明天的雨具；城市燈光從窗縫透進來，讓第一天有種剛剛好的充實感。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B08"
+    },
+    {
+      "id": "FR09-B09",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 8,
+      "date": "2024-09-17",
+      "time": "14:00",
+      "place_name": "鐵花巷旅宿",
+      "city": "台東",
+      "category": "其他",
+      "notes": "我在旅宿吃早餐時把行程縮減成幾個停留點，帶上水壺再出門；不想一路追時間，今天想把注意力留給街道和海風。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B09"
+    },
+    {
+      "id": "FR09-B10",
+      "trip_id": "FR09-B",
+      "owner_id": "FR09",
+      "position": 9,
+      "date": "2024-09-17",
+      "time": "16:00",
+      "place_name": "鐵花村音樂聚落",
+      "city": "台東",
+      "category": "文化",
+      "notes": "我到鐵花村音樂聚落看小型展演空間與彩繪燈籠，早上人不多；幾段旋律從遠處傳來，讓我感覺城市也有柔軟的呼吸。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR09-B10"
+    },
+    {
+      "id": "FR10-A01",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 0,
+      "date": "2024-10-02",
+      "time": "08:10",
+      "place_name": "埔里晨光客運站",
+      "city": "南投縣埔里鎮",
+      "category": "交通",
+      "notes": "我在埔里晨光客運站下車，山風帶著潮濕草木味；把背包寄放後，先沿著街道慢慢走，讓自己從車程裡醒過來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A01"
+    },
+    {
+      "id": "FR10-A02",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 1,
+      "date": "2024-10-02",
+      "time": "09:00",
+      "place_name": "埔里紙脈工藝館",
+      "city": "南投縣埔里鎮",
+      "category": "文化",
+      "notes": "我看紙脈工藝館裡的手工紙展，摸到纖維交錯的紙樣，想到旅行也該留些空白，於是挑了一本薄薄的空白手帳。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A02"
+    },
+    {
+      "id": "FR10-A03",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 2,
+      "date": "2024-10-02",
+      "time": "10:25",
+      "place_name": "巷尾青瓷茶屋",
+      "city": "南投縣埔里鎮",
+      "category": "咖啡",
+      "notes": "我在巷尾青瓷茶屋點熱烏龍，茶香清亮，坐窗邊看雨絲停在屋簷；這段安靜停留讓早上的展覽慢慢沉澱。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A03"
+    },
+    {
+      "id": "FR10-A04",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 3,
+      "date": "2024-10-02",
+      "time": "12:05",
+      "place_name": "山禾灶腳",
+      "city": "南投縣埔里鎮",
+      "category": "餐飲",
+      "notes": "我在山禾灶腳吃筍香飯和一碗味噌湯，共一百八十元；米飯帶著竹筍甜味，份量不大，剛好留出午後散步的精神。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A04"
+    },
+    {
+      "id": "FR10-A05",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 4,
+      "date": "2024-10-02",
+      "time": "13:40",
+      "place_name": "虎頭山雲階步道",
+      "city": "南投縣埔里鎮",
+      "category": "景點",
+      "notes": "我沿虎頭山雲階步道走到觀景平台，遠處田野被薄霧切成深淺綠色；停下來聽風，覺得山城步調比預想更柔和。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A05"
+    },
+    {
+      "id": "FR10-A06",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 5,
+      "date": "2024-10-03",
+      "time": "15:10",
+      "place_name": "埔里溪岸小市集",
+      "city": "南投縣埔里鎮",
+      "category": "購物",
+      "notes": "我在溪岸小市集買了兩顆當季百香果，攤販替我裝進紙袋；午後人潮不多，我邊走邊聞到果皮清新的酸香。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A06"
+    },
+    {
+      "id": "FR10-A07",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 6,
+      "date": "2024-10-03",
+      "time": "16:25",
+      "place_name": "埔里紙脈工藝館",
+      "city": "南投縣埔里鎮",
+      "category": "文化",
+      "notes": "我又回紙脈工藝館看尚未讀完的展板，補上早先略過的紙藝故事；熟悉的展廳再次安靜下來，像替一天收好線頭。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A07"
+    },
+    {
+      "id": "FR10-A08",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 7,
+      "date": "2024-10-03",
+      "time": "18:00",
+      "place_name": "暮色客棧",
+      "city": "南投縣埔里鎮",
+      "category": "其他",
+      "notes": "我在暮色客棧辦理入住，把濕外套掛在窗邊晾著；房間簡單而明亮，整理相機照片時，才發現今天拍了不少屋簷與樹影。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A08"
+    },
+    {
+      "id": "FR10-A09",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 8,
+      "date": "2024-10-03",
+      "time": "19:10",
+      "place_name": "埔里米香食堂",
+      "city": "南投縣埔里鎮",
+      "category": "餐飲",
+      "notes": "我在埔里米香食堂吃香菇雞湯麵，湯頭溫和，麵條吸進不少香氣；晚餐後沒有再排活動，只想沿街走回住處。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A09"
+    },
+    {
+      "id": "FR10-A10",
+      "trip_id": "FR10-A",
+      "owner_id": "FR10",
+      "position": 9,
+      "date": "2024-10-03",
+      "time": "20:25",
+      "place_name": "暮色客棧",
+      "city": "南投縣埔里鎮",
+      "category": "其他",
+      "notes": "我回客棧把手帳寫到今日最後一頁，窗外偶爾傳來機車聲；山城夜色比市區暗得多，讓我很快就感到睏意。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-A10"
+    },
+    {
+      "id": "FR10-B01",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 0,
+      "date": "2024-10-16",
+      "time": "08:05",
+      "place_name": "埔里晨光客運站",
+      "city": "南投縣埔里鎮",
+      "category": "交通",
+      "notes": "我抵達埔里晨光客運站時天色微陰，先把行李寄放，再沿著附近街道熟悉方向；山城的空氣清涼，讓長途搭車的疲憊淡了一些。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B01"
+    },
+    {
+      "id": "FR10-B02",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 1,
+      "date": "2024-10-16",
+      "time": "08:55",
+      "place_name": "埔里紙脈工藝館",
+      "city": "南投縣埔里鎮",
+      "category": "文化",
+      "notes": "我在埔里紙脈工藝館看紙藝展，最喜歡一面層層疊色的作品；展場安靜，讓我暫時忘記行程表，只想慢慢讀完每段說明。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B02"
+    },
+    {
+      "id": "FR10-B03",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 2,
+      "date": "2024-10-16",
+      "time": "10:20",
+      "place_name": "巷尾青瓷茶屋",
+      "city": "南投縣埔里鎮",
+      "category": "咖啡",
+      "notes": "我在巷尾青瓷茶屋喝一杯桂花茶，甜香很淡；窗外有人騎車經過，我把剛才記下的展覽印象寫在便條紙上，心情平穩。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B03"
+    },
+    {
+      "id": "FR10-B04",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 3,
+      "date": "2024-10-16",
+      "time": "12:00",
+      "place_name": "山禾灶腳",
+      "city": "南投縣埔里鎮",
+      "category": "餐飲",
+      "notes": "我在山禾灶腳點香菇肉燥飯和燙青菜，花了一百九十元；肉燥不油膩，配菜保留清脆口感，讓我吃得舒服又不覺得沉重。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B04"
+    },
+    {
+      "id": "FR10-B05",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 4,
+      "date": "2024-10-16",
+      "time": "13:35",
+      "place_name": "虎頭山雲階步道",
+      "city": "南投縣埔里鎮",
+      "category": "景點",
+      "notes": "我走上虎頭山雲階步道，在觀景平台停留片刻；雲層遮住遠處山稜又慢慢散開，眼前景色變化不急，正合我今天的步調。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B05"
+    },
+    {
+      "id": "FR10-B06",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 5,
+      "date": "2024-10-17",
+      "time": "15:00",
+      "place_name": "埔里溪岸小市集",
+      "city": "南投縣埔里鎮",
+      "category": "購物",
+      "notes": "我在埔里溪岸小市集買一小袋酸梅，攤主用紙包好交給我；逛攤位不需要特別計畫，光是看看地方人買菜就很有意思。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B06"
+    },
+    {
+      "id": "FR10-B07",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 6,
+      "date": "2024-10-17",
+      "time": "16:15",
+      "place_name": "埔里紙脈工藝館",
+      "city": "南投縣埔里鎮",
+      "category": "文化",
+      "notes": "我回埔里紙脈工藝館補看一件角落裡的紙雕作品，這次才發現細節像山脈起伏；熟悉的展間讓我願意多花一點時間停留。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B07"
+    },
+    {
+      "id": "FR10-B08",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 7,
+      "date": "2024-10-17",
+      "time": "17:50",
+      "place_name": "暮色客棧",
+      "city": "南投縣埔里鎮",
+      "category": "其他",
+      "notes": "我在暮色客棧放下背包，房間窗戶對著一排老樹；先把外套掛起來，再整理相機裡的照片，感覺旅程終於正式開始。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B08"
+    },
+    {
+      "id": "FR10-B09",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 8,
+      "date": "2024-10-17",
+      "time": "19:00",
+      "place_name": "埔里米香食堂",
+      "city": "南投縣埔里鎮",
+      "category": "餐飲",
+      "notes": "我在埔里米香食堂點一碗麻油雞麵線，湯香濃而不膩；晚餐後沿著亮燈的街道慢慢走，沒有急著回房間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B09"
+    },
+    {
+      "id": "FR10-B10",
+      "trip_id": "FR10-B",
+      "owner_id": "FR10",
+      "position": 9,
+      "date": "2024-10-17",
+      "time": "20:15",
+      "place_name": "暮色客棧",
+      "city": "南投縣埔里鎮",
+      "category": "其他",
+      "notes": "我回客棧洗去一身旅途灰塵，把明天要用的帽子放在桌邊；窗外夜風掠過樹葉，聽著細碎聲音很快就想休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR10-B10"
+    },
+    {
+      "id": "FR11-A01",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 0,
+      "date": "2024-11-02",
+      "time": "08:10",
+      "place_name": "赤崁樓",
+      "city": "台南市",
+      "category": "文化",
+      "notes": "我一早走進院落，看紅牆被晨光照亮，先沿著石階慢慢繞一圈。人還不多，風穿過樹梢，我覺得旅程終於從容開始。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A01"
+    },
+    {
+      "id": "FR11-A02",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 1,
+      "date": "2024-11-02",
+      "time": "09:35",
+      "place_name": "府城雨豆樹茶屋",
+      "city": "台南市",
+      "category": "咖啡",
+      "notes": "我在老屋窗邊喝一杯冰美式，點了檸檬磅蛋糕，坐著整理剛才拍的照片。街上的腳步聲很輕，讓我不急著往下一站趕。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A02"
+    },
+    {
+      "id": "FR11-A03",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 2,
+      "date": "2024-11-02",
+      "time": "11:20",
+      "place_name": "永樂市場",
+      "city": "台南市",
+      "category": "其他",
+      "notes": "我沿著攤位慢慢看，聽老闆招呼熟客，也看見幾種叫不出名字的乾貨。沒有特別買東西，只記下市場裡熱鬧又熟悉的氣味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A03"
+    },
+    {
+      "id": "FR11-A04",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 3,
+      "date": "2024-11-02",
+      "time": "12:40",
+      "place_name": "阿霞飯店",
+      "city": "台南市",
+      "category": "餐飲",
+      "notes": "我點了半份蝦仁肉圓和一碗魚皮湯，湯頭清爽，肉圓外皮帶點脆。午餐吃得剛好，坐在窗邊看人群來來去去，心情也安定下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A04"
+    },
+    {
+      "id": "FR11-A05",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 4,
+      "date": "2024-11-02",
+      "time": "14:15",
+      "place_name": "河樂廣場",
+      "city": "台南市",
+      "category": "景點",
+      "notes": "我沿著水池邊散步，看孩子追著水花跑，自己找陰影坐了一會兒。午後光線落在水面上，城市聲音像退遠了，適合把步調放慢。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A05"
+    },
+    {
+      "id": "FR11-A06",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 5,
+      "date": "2024-11-03",
+      "time": "16:10",
+      "place_name": "林百貨",
+      "city": "台南市",
+      "category": "購物",
+      "notes": "我上樓看老建築的窗框與小展區，最後買了一張印著台南街景的明信片。沒有逛得很久，卻喜歡在高處望向熟悉屋頂的感覺。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A06"
+    },
+    {
+      "id": "FR11-A07",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 6,
+      "date": "2024-11-03",
+      "time": "18:00",
+      "place_name": "藍晒圖文創園區",
+      "city": "台南市",
+      "category": "文化",
+      "notes": "我在園區裡繞看壁畫和舊倉庫，遇到幾位拿著相機的旅人。黃昏光線柔和，牆面顏色比白天沉靜，我就多停留了一陣子。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A07"
+    },
+    {
+      "id": "FR11-A08",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 7,
+      "date": "2024-11-03",
+      "time": "19:20",
+      "place_name": "阿明豬心冬粉",
+      "city": "台南市",
+      "category": "餐飲",
+      "notes": "我點了一碗豬心冬粉和燙青菜，湯裡有薑香，吃完身體暖起來。店裡忙碌但不慌亂，我把今天走過的路在心裡重新排了一遍。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A08"
+    },
+    {
+      "id": "FR11-A09",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 8,
+      "date": "2024-11-03",
+      "time": "20:45",
+      "place_name": "中西區友愛街步道",
+      "city": "台南市",
+      "category": "其他",
+      "notes": "我沿著街區散步回住處，經過幾間仍亮著燈的小店，聽見遠處機車聲。沒有特別找目的地，只讓夜風陪我把一天收尾。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A09"
+    },
+    {
+      "id": "FR11-A10",
+      "trip_id": "FR11-A",
+      "owner_id": "FR11",
+      "position": 9,
+      "date": "2024-11-03",
+      "time": "21:30",
+      "place_name": "府城慢行旅店",
+      "city": "台南市",
+      "category": "其他",
+      "notes": "我回房把相機電池接上充電，挑出幾張喜歡的照片。窗外仍有零星人聲，今天從老城走到水邊的節奏，讓我睡前仍覺得輕鬆。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-A10"
+    },
+    {
+      "id": "FR11-B01",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 0,
+      "date": "2024-11-16",
+      "time": "08:00",
+      "place_name": "鹽埕埔舊街屋群",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我從街角慢慢走進舊街屋之間，看鐵窗和磨石子地板留下的年代感。晨間店家剛開門，空氣裡有淡淡咖啡香，我開始熟悉這座港都的步調。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B01"
+    },
+    {
+      "id": "FR11-B02",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 1,
+      "date": "2024-11-16",
+      "time": "09:25",
+      "place_name": "駁二小港口咖啡屋",
+      "city": "高雄市",
+      "category": "咖啡",
+      "notes": "我點一杯冰美式和一片柚香蛋糕，坐在窗邊看運河方向的光線變亮。咖啡帶點果酸，讓我精神清楚，也替今天的散步留出緩慢開場。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B02"
+    },
+    {
+      "id": "FR11-B03",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 2,
+      "date": "2024-11-16",
+      "time": "11:00",
+      "place_name": "高雄市立歷史博物館",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我在展廳看港口城市的舊照片與生活物件，挑幾段說明慢慢讀完。館內比街道涼爽，我坐下休息一會兒，想像不同年代的人如何走過這裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B03"
+    },
+    {
+      "id": "FR11-B04",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 3,
+      "date": "2024-11-16",
+      "time": "12:30",
+      "place_name": "鴨肉珍",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我點了一碗鴨肉飯和一碗下水湯，湯裡有薑絲，飯量剛好。午餐花了二百四十元，吃完走回街上時，覺得鹹香味很適合港邊午後。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B04"
+    },
+    {
+      "id": "FR11-B05",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 4,
+      "date": "2024-11-16",
+      "time": "14:00",
+      "place_name": "愛河中正橋河岸",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我沿著河岸步道走到橋下，看水面反射兩側樓影，也看見船慢慢靠岸。午後風不算大，我在欄杆旁停留，讓眼睛從展廳裡的文字休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B05"
+    },
+    {
+      "id": "FR11-B06",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 5,
+      "date": "2024-11-17",
+      "time": "15:35",
+      "place_name": "高雄市電影館",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我進館看了一段關於南方城市的影像短片，畫面裡的街景有些熟悉又陌生。散場後我沒有立刻離開，在入口附近翻了幾張活動海報。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B06"
+    },
+    {
+      "id": "FR11-B07",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 6,
+      "date": "2024-11-17",
+      "time": "17:10",
+      "place_name": "鹽埕第一公有市場",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我沿著市場走道看攤位收拾晚市，也聞到剛出爐的餅香。沒有買太多東西，只挑一小包花生糖帶著，覺得這種日常場景比景點更親切。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B07"
+    },
+    {
+      "id": "FR11-B08",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 7,
+      "date": "2024-11-17",
+      "time": "18:35",
+      "place_name": "堀江商場",
+      "city": "高雄市",
+      "category": "購物",
+      "notes": "我在老商場裡慢慢逛幾間小店，看復古衣物和手作飾品，最後買了一枚簡單的金屬書籤。店員沒有催促，我逛得自在，黃昏也因此過得很快。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B08"
+    },
+    {
+      "id": "FR11-B09",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 8,
+      "date": "2024-11-17",
+      "time": "20:00",
+      "place_name": "鹽埕老屋麵攤",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我點一碗乾麵和滷豆腐，醬汁不重，旁邊附的清湯剛好暖胃。店裡座位不多，我和陌生旅人並肩吃飯，短暫分享了安靜的晚餐時間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B09"
+    },
+    {
+      "id": "FR11-B10",
+      "trip_id": "FR11-B",
+      "owner_id": "FR11",
+      "position": 9,
+      "date": "2024-11-17",
+      "time": "21:20",
+      "place_name": "愛河中正橋河岸",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我夜裡又走回河岸，沿著燈光映出的水線慢慢散步。橋上車聲連續傳來，河面卻很平靜，我把白天的路程想了一遍才回住處。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR11-B10"
+    },
+    {
+      "id": "FR12-A01",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 0,
+      "date": "2024-12-02",
+      "time": "08:10",
+      "place_name": "安平樹屋",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我沿著榕根盤繞的舊倉庫慢慢走，抬頭看枝葉從磚縫探出來，清晨的陰影讓老牆顯得安靜而神祕。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A01"
+    },
+    {
+      "id": "FR12-A02",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 1,
+      "date": "2024-12-02",
+      "time": "09:35",
+      "place_name": "安平豆花巷口攤",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我在巷口坐下吃一碗豆花，加了粉圓和少許糖水；甜味不重，正好讓剛走過樹屋的腳步緩下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A02"
+    },
+    {
+      "id": "FR12-A03",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 2,
+      "date": "2024-12-02",
+      "time": "11:20",
+      "place_name": "延平老街石埕",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我沿著石板路看老店門楣與窄巷，偶爾停下讀牆上的舊照片說明，覺得這座城把往事留得很近。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A03"
+    },
+    {
+      "id": "FR12-A04",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 3,
+      "date": "2024-12-02",
+      "time": "12:45",
+      "place_name": "海風鹹粥舖",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我點虱目魚鹹粥和一份煎魚腸，共花新臺幣一百八十元；熱粥帶著胡椒香，吃完身子也暖了。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A04"
+    },
+    {
+      "id": "FR12-A05",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 4,
+      "date": "2024-12-02",
+      "time": "15:10",
+      "place_name": "安平古堡",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我登上瞭望台望向港邊，紅磚牆在午後陽光下很亮，耳邊的風聲讓白天的老街記憶慢慢沉澱。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A05"
+    },
+    {
+      "id": "FR12-A06",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 5,
+      "date": "2024-12-03",
+      "time": "08:25",
+      "place_name": "臺南孔廟",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我從朱紅大門進入庭院，沿著樹蔭看碑刻與屋瓦，清晨遊人不多，走路時心情也跟著安定下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A06"
+    },
+    {
+      "id": "FR12-A07",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 6,
+      "date": "2024-12-03",
+      "time": "09:50",
+      "place_name": "府中街木窗茶屋",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我坐在靠窗的位置喝一杯烏龍茶，窗外有人慢慢經過，茶香清爽，像替古蹟散步留了一段空白。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A07"
+    },
+    {
+      "id": "FR12-A08",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 7,
+      "date": "2024-12-03",
+      "time": "11:30",
+      "place_name": "莉莉水果店",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我點木瓜牛奶和一小碗綜合水果，水果冰涼多汁，坐著看店裡忙碌的節奏，覺得南方午後來得很早。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A08"
+    },
+    {
+      "id": "FR12-A09",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 8,
+      "date": "2024-12-03",
+      "time": "13:20",
+      "place_name": "臺南美術館二館",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我在展廳裡挑幾件作品細看，也留意白色屋頂灑下的光影；不急著看完，反而感到參觀更自在。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A09"
+    },
+    {
+      "id": "FR12-A10",
+      "trip_id": "FR12-A",
+      "owner_id": "FR12",
+      "position": 9,
+      "date": "2024-12-03",
+      "time": "16:15",
+      "place_name": "南門路公車站",
+      "city": "臺南市",
+      "category": "交通",
+      "notes": "我搭公車回旅宿附近，車窗映著街景與行道樹，短短一段路讓雙腿休息，也看見日常的臺南。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-A10"
+    },
+    {
+      "id": "FR12-B01",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 0,
+      "date": "2024-12-16",
+      "time": "08:05",
+      "place_name": "赤崁樓",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我趁早進入樓閣與碑亭，沿著石階細看磚牆紋理；街聲還未完全湧來，眼前的古蹟顯得格外沉靜。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B01"
+    },
+    {
+      "id": "FR12-B02",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 1,
+      "date": "2024-12-16",
+      "time": "09:30",
+      "place_name": "赤崁樓前青草茶攤",
+      "city": "臺南市",
+      "category": "其他",
+      "notes": "我點一杯微苦的青草茶，在遮陽棚下慢慢喝；看著街口車流變密，短暫坐下讓早晨的步行不顯匆忙。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B02"
+    },
+    {
+      "id": "FR12-B03",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 2,
+      "date": "2024-12-16",
+      "time": "11:15",
+      "place_name": "永樂牛肉湯",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我吃一碗牛肉湯配肉燥飯，湯裡有清甜的薑香，店內忙碌卻不凌亂；這頓熱食讓我重新有了精神。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B03"
+    },
+    {
+      "id": "FR12-B04",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 3,
+      "date": "2024-12-16",
+      "time": "13:05",
+      "place_name": "祀典武廟",
+      "city": "臺南市",
+      "category": "文化",
+      "notes": "我在廟埕仰望雕飾繁複的屋脊，聞到淡淡香火味；沒有久留，只在樹蔭下靜靜看了一會兒。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B04"
+    },
+    {
+      "id": "FR12-B05",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 4,
+      "date": "2024-12-16",
+      "time": "16:00",
+      "place_name": "成功路公車站",
+      "city": "臺南市",
+      "category": "交通",
+      "notes": "我搭公車回住宿附近，路上看見老街屋與新店面並排；車窗外的日常景色讓古蹟散步自然接回城市節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B05"
+    },
+    {
+      "id": "FR12-B06",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 5,
+      "date": "2024-12-17",
+      "time": "08:20",
+      "place_name": "安平古堡",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我沿著紅磚步道繞過舊牆，登高時望見遠處港邊；風從上方吹來，讓我對這座海港城有了更清晰的印象。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B06"
+    },
+    {
+      "id": "FR12-B07",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 6,
+      "date": "2024-12-17",
+      "time": "09:55",
+      "place_name": "安平巷口老窗咖啡",
+      "city": "臺南市",
+      "category": "咖啡",
+      "notes": "我點一杯冰美式坐在木窗旁，咖啡偏酸，喝來清醒；窗外有人騎車經過，古堡的安靜還留在心裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B07"
+    },
+    {
+      "id": "FR12-B08",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 7,
+      "date": "2024-12-17",
+      "time": "11:40",
+      "place_name": "周氏蝦捲",
+      "city": "臺南市",
+      "category": "餐飲",
+      "notes": "我點蝦捲和魚丸湯，共花新臺幣一百五十元；外皮酥脆、內餡鮮香，份量剛好讓下午仍能繼續走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B08"
+    },
+    {
+      "id": "FR12-B09",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 8,
+      "date": "2024-12-17",
+      "time": "13:30",
+      "place_name": "安平老街巷弄",
+      "city": "臺南市",
+      "category": "購物",
+      "notes": "我沿著巷子看木門、招牌和小店，買了一包蝦餅當伴手禮；店家說明口味時很親切，讓我感到旅人也被照顧。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B09"
+    },
+    {
+      "id": "FR12-B10",
+      "trip_id": "FR12-B",
+      "owner_id": "FR12",
+      "position": 9,
+      "date": "2024-12-17",
+      "time": "17:10",
+      "place_name": "安平樹屋",
+      "city": "臺南市",
+      "category": "景點",
+      "notes": "我在榕根纏繞的舊倉庫步道間慢慢走，夕陽從葉縫落下來；熟悉的磚牆和樹影讓心情安靜得很自然。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR12-B10"
+    },
+    {
+      "id": "FR13-A01",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 0,
+      "date": "2025-01-02",
+      "time": "08:10",
+      "place_name": "安平海風旅店",
+      "city": "台南市",
+      "category": "其他",
+      "notes": "我在窗邊整理背包，聽見港口傳來低低的船聲，今天打算慢慢走，也提醒自己留些空白給臨時發現。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A01"
+    },
+    {
+      "id": "FR13-A02",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 1,
+      "date": "2025-01-02",
+      "time": "09:00",
+      "place_name": "安平古堡",
+      "city": "台南市",
+      "category": "文化",
+      "notes": "我沿著老牆和榕蔭繞行，風裡有淡淡海味；看著磚色被日光照亮，心情也從趕路變得安定。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A02"
+    },
+    {
+      "id": "FR13-A03",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 2,
+      "date": "2025-01-02",
+      "time": "10:20",
+      "place_name": "安平樹屋",
+      "city": "台南市",
+      "category": "景點",
+      "notes": "我穿過盤根錯節的老屋，看藤蔓把牆面包住，停下來聽樹葉摩擦的聲音，覺得這裡像一座緩慢呼吸的島。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A03"
+    },
+    {
+      "id": "FR13-A04",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 3,
+      "date": "2025-01-02",
+      "time": "11:15",
+      "place_name": "樹影茶房",
+      "city": "台南市",
+      "category": "咖啡",
+      "notes": "我點一杯冬瓜檸檬，坐在窗旁看路人經過，酸甜滋味很清爽；沒有急著查下一站，只把涼意留在舌尖。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A04"
+    },
+    {
+      "id": "FR13-A05",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 4,
+      "date": "2025-01-02",
+      "time": "12:30",
+      "place_name": "同記安平豆花",
+      "city": "台南市",
+      "category": "餐飲",
+      "notes": "我吃了豆花加珍珠，口感柔軟又帶些嚼勁，甜度剛好；午餐簡單收尾後，我沿著舊街往港邊散步。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A05"
+    },
+    {
+      "id": "FR13-A06",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 5,
+      "date": "2025-01-03",
+      "time": "14:00",
+      "place_name": "安平港渡船碼頭",
+      "city": "台南市",
+      "category": "交通",
+      "notes": "我買票搭船看港灣水色，船身離岸時微微晃動，吹來的風帶著鹹味；短短航程讓我感覺旅程真正開始了。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A06"
+    },
+    {
+      "id": "FR13-A07",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 6,
+      "date": "2025-01-03",
+      "time": "15:30",
+      "place_name": "林默娘公園",
+      "city": "台南市",
+      "category": "景點",
+      "notes": "我在草地邊看船影掠過水面，找了長椅坐一會兒，腳底的疲倦慢慢散開，也記下潮聲忽近忽遠的節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A07"
+    },
+    {
+      "id": "FR13-A08",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 7,
+      "date": "2025-01-03",
+      "time": "17:10",
+      "place_name": "安平老街",
+      "city": "台南市",
+      "category": "購物",
+      "notes": "我沿街逛了幾間小店，買一包蝦餅帶回旅店；人聲熱鬧卻不擁擠，讓我想起小時候跟家人出遊的午後。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A08"
+    },
+    {
+      "id": "FR13-A09",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 8,
+      "date": "2025-01-03",
+      "time": "18:40",
+      "place_name": "周氏蝦捲",
+      "city": "台南市",
+      "category": "餐飲",
+      "notes": "我點蝦捲和魚丸湯，外皮酥脆、湯頭清淡，結帳共二百四十元；吃完後沿海邊慢慢走回住宿處。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A09"
+    },
+    {
+      "id": "FR13-A10",
+      "trip_id": "FR13-A",
+      "owner_id": "FR13",
+      "position": 9,
+      "date": "2025-01-03",
+      "time": "20:15",
+      "place_name": "安平海風旅店",
+      "city": "台南市",
+      "category": "其他",
+      "notes": "我把今天買的蝦餅收好，寫下船離岸時的晃動感，窗外偶爾傳來機車聲；整理完明日用品便早早休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-A10"
+    },
+    {
+      "id": "FR13-B01",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 0,
+      "date": "2025-01-16",
+      "time": "08:00",
+      "place_name": "旗津潮聲民宿",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我把行李放好，先在窗邊確認渡船時間，港口的聲音比想像中柔和；今天先熟悉海岸附近，再循著水氣找景點。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B01"
+    },
+    {
+      "id": "FR13-B02",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 1,
+      "date": "2025-01-16",
+      "time": "08:50",
+      "place_name": "旗津渡船站",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我排隊搭船前往旗津老街，短短航程看見貨輪停在遠處，海風把睡意吹散；靠岸後我沿著人潮慢慢往前走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B02"
+    },
+    {
+      "id": "FR13-B03",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 2,
+      "date": "2025-01-16",
+      "time": "09:40",
+      "place_name": "旗津天后宮",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我在廟前看木雕和香爐，屋簷下有涼意，香火氣息讓周圍顯得安靜；走出巷口時，心情比剛下船時沉穩許多。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B03"
+    },
+    {
+      "id": "FR13-B04",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 3,
+      "date": "2025-01-16",
+      "time": "10:50",
+      "place_name": "海線豆漿小屋",
+      "city": "高雄市",
+      "category": "咖啡",
+      "notes": "我點熱豆漿和一份蛋餅，坐著看窗外腳踏車經過；早餐後不急著出發，讓肩膀放鬆，也把接下來的路線想清楚。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B04"
+    },
+    {
+      "id": "FR13-B05",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 4,
+      "date": "2025-01-16",
+      "time": "12:10",
+      "place_name": "旗津海鮮粥舖",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我吃海鮮粥加一盤燙青菜，粥裡有魚片和蛤蜊，花了二百一十元；吃完沿海岸步道散步，吹掉一身室內熱氣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B05"
+    },
+    {
+      "id": "FR13-B06",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 5,
+      "date": "2025-01-17",
+      "time": "13:40",
+      "place_name": "旗津海岸公園",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我沿著木棧道走到看海平台，浪花在礁石間散開，鞋底沾了細沙；坐下休息時聽見孩子笑聲，覺得午後很輕快。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B06"
+    },
+    {
+      "id": "FR13-B07",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 6,
+      "date": "2025-01-17",
+      "time": "15:00",
+      "place_name": "旗津貝殼館",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我看不同形狀的貝殼標本和海岸照片，展間涼爽安靜；有些名稱記不住，但顏色和紋路讓我想起剛才的海邊。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B07"
+    },
+    {
+      "id": "FR13-B08",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 7,
+      "date": "2025-01-17",
+      "time": "16:30",
+      "place_name": "旗津老街",
+      "city": "高雄市",
+      "category": "購物",
+      "notes": "我買了一小袋烤魷魚，沿街看攤位和漁具店；香氣很濃，卻沒有多買東西，打算把晚餐留給附近的海產店。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B08"
+    },
+    {
+      "id": "FR13-B09",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 8,
+      "date": "2025-01-17",
+      "time": "18:00",
+      "place_name": "阿芬海味餐館",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我點烤魚、炒海瓜子和白飯，魚皮帶炭香，結帳四百八十元；用餐後搭船回旗津潮聲民宿，路上海面已染成深藍。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B09"
+    },
+    {
+      "id": "FR13-B10",
+      "trip_id": "FR13-B",
+      "owner_id": "FR13",
+      "position": 9,
+      "date": "2025-01-17",
+      "time": "20:00",
+      "place_name": "旗津潮聲民宿",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我把烤魷魚收進紙袋，洗去身上的海風鹽味，坐在床邊整理照片；今天走了不少路，雙腿疲倦但心情很開闊。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR13-B10"
+    },
+    {
+      "id": "FR14-A01",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 0,
+      "date": "2025-02-02",
+      "time": "08:10",
+      "place_name": "台北車站",
+      "city": "台北市",
+      "category": "交通",
+      "notes": "我從台北車站出發，背著輕便背包搭捷運進城。早晨月台人潮不多，心情很放鬆。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A01"
+    },
+    {
+      "id": "FR14-A02",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 1,
+      "date": "2025-02-02",
+      "time": "09:00",
+      "place_name": "松菸小徑",
+      "city": "台北市",
+      "category": "文化",
+      "notes": "我沿松菸小徑慢慢散步，看老廠房與樹影交錯。早上的光線很柔和，適合用步行認識這座城市。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A02"
+    },
+    {
+      "id": "FR14-A03",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 2,
+      "date": "2025-02-02",
+      "time": "10:15",
+      "place_name": "青禾咖啡室",
+      "city": "台北市",
+      "category": "咖啡",
+      "notes": "我在青禾咖啡室點一杯冰美式，坐窗邊整理球賽資訊。咖啡味道清爽，讓我開始期待晚上的比賽。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A03"
+    },
+    {
+      "id": "FR14-A04",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 3,
+      "date": "2025-02-02",
+      "time": "12:00",
+      "place_name": "永康牛肉麵館",
+      "city": "台北市",
+      "category": "餐飲",
+      "notes": "我在永康牛肉麵館吃紅燒牛肉麵，花了新台幣二百六十元。湯頭濃而不膩，吃完走路也覺得暖和。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A04"
+    },
+    {
+      "id": "FR14-A05",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 4,
+      "date": "2025-02-02",
+      "time": "13:30",
+      "place_name": "台北大巨蛋",
+      "city": "台北市",
+      "category": "景點",
+      "notes": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線。即使還沒開賽，球迷聚集的氣氛已經很熱鬧。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A05"
+    },
+    {
+      "id": "FR14-A06",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 5,
+      "date": "2025-02-03",
+      "time": "15:00",
+      "place_name": "大巨蛋球迷商店",
+      "city": "台北市",
+      "category": "購物",
+      "notes": "我在大巨蛋球迷商店挑了一條主場毛巾，花費四百元。店裡播放應援歌曲，讓我忍不住跟著哼了幾句。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A06"
+    },
+    {
+      "id": "FR14-A07",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 6,
+      "date": "2025-02-03",
+      "time": "16:10",
+      "place_name": "禾風茶屋",
+      "city": "台北市",
+      "category": "其他",
+      "notes": "我在禾風茶屋休息片刻，喝水並確認球票和手機電量。坐著聽周圍球迷聊天，心裡的期待逐漸變得踏實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A07"
+    },
+    {
+      "id": "FR14-A08",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 7,
+      "date": "2025-02-03",
+      "time": "17:20",
+      "place_name": "大巨蛋麵攤",
+      "city": "台北市",
+      "category": "餐飲",
+      "notes": "我在場館旁的大巨蛋麵攤吃一碗乾拌麵，簡單補足體力。攤位出餐很快，我也因此有時間提早進場。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A08"
+    },
+    {
+      "id": "FR14-A09",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 8,
+      "date": "2025-02-03",
+      "time": "18:30",
+      "place_name": "台北大巨蛋",
+      "city": "台北市",
+      "category": "景點",
+      "notes": "我進場觀看職棒賽事，跟著全場拍手和喊聲。每次打者上場都讓我屏息，身邊球迷的熱情也感染了我。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A09"
+    },
+    {
+      "id": "FR14-A10",
+      "trip_id": "FR14-A",
+      "owner_id": "FR14",
+      "position": 9,
+      "date": "2025-02-03",
+      "time": "21:45",
+      "place_name": "忠孝東路公車站",
+      "city": "台北市",
+      "category": "交通",
+      "notes": "我搭公車離開球場附近，沿路回想幾次精彩守備。散場人多但秩序良好，今天的城市夜晚很有活力。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-A10"
+    },
+    {
+      "id": "FR14-B01",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 0,
+      "date": "2025-02-16",
+      "time": "08:00",
+      "place_name": "高雄車站",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我從高雄車站搭捷運進市區，窗外的早晨看起來明亮。背包裡只放水和相機，今天想用舒服的速度逛街看球。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B01"
+    },
+    {
+      "id": "FR14-B02",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 1,
+      "date": "2025-02-16",
+      "time": "08:50",
+      "place_name": "駁二倉庫步道",
+      "city": "高雄市",
+      "category": "文化",
+      "notes": "我沿駁二倉庫步道散步，看看老倉庫外牆和港邊裝置。海風帶著鹹味，讓我很快進入旅行的放鬆狀態。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B02"
+    },
+    {
+      "id": "FR14-B03",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 2,
+      "date": "2025-02-16",
+      "time": "10:10",
+      "place_name": "港灣日光咖啡",
+      "city": "高雄市",
+      "category": "咖啡",
+      "notes": "我在港灣日光咖啡點一杯冰拿鐵，坐在窗邊看船影移動。咖啡順口，悠閒的景色讓我暫時忘了時間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B03"
+    },
+    {
+      "id": "FR14-B04",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 3,
+      "date": "2025-02-16",
+      "time": "12:00",
+      "place_name": "鹽埕牛肉麵房",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元。湯汁帶點辛香，份量充足，午後不用再找點心。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B04"
+    },
+    {
+      "id": "FR14-B05",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 4,
+      "date": "2025-02-16",
+      "time": "13:30",
+      "place_name": "高雄巨蛋",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我先到高雄巨蛋外圍熟悉入口和廣場位置，順便看球迷陸續到場。場館氣勢比想像中大，讓我更期待晚上的比賽。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B05"
+    },
+    {
+      "id": "FR14-B06",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 5,
+      "date": "2025-02-17",
+      "time": "15:00",
+      "place_name": "巨蛋應援用品屋",
+      "city": "高雄市",
+      "category": "購物",
+      "notes": "我在巨蛋應援用品屋買了一面小旗子，花費三百五十元。店裡的顏色很鮮明，我挑選時已經開始想像進場應援。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B06"
+    },
+    {
+      "id": "FR14-B07",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 6,
+      "date": "2025-02-17",
+      "time": "16:10",
+      "place_name": "晴棚休息亭",
+      "city": "高雄市",
+      "category": "其他",
+      "notes": "我在晴棚休息亭坐著整理票券，喝水並確認回程交通。旁邊幾位球迷討論先發名單，讓等待時間過得很快。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B07"
+    },
+    {
+      "id": "FR14-B08",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 7,
+      "date": "2025-02-17",
+      "time": "17:20",
+      "place_name": "巨蛋旁麵攤",
+      "city": "高雄市",
+      "category": "餐飲",
+      "notes": "我在巨蛋旁麵攤吃一碗肉燥乾麵，另外點燙青菜。餐點簡單又很快上桌，吃完還能從容地走去排隊。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B08"
+    },
+    {
+      "id": "FR14-B09",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 8,
+      "date": "2025-02-17",
+      "time": "18:30",
+      "place_name": "高雄巨蛋",
+      "city": "高雄市",
+      "category": "景點",
+      "notes": "我進場看職棒，跟著觀眾一起為好球歡呼。球賽節奏緊湊，場內燈光亮起時，我感覺整個晚上都熱鬧起來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B09"
+    },
+    {
+      "id": "FR14-B10",
+      "trip_id": "FR14-B",
+      "owner_id": "FR14",
+      "position": 9,
+      "date": "2025-02-17",
+      "time": "21:40",
+      "place_name": "漢神巨蛋公車站",
+      "city": "高雄市",
+      "category": "交通",
+      "notes": "我搭公車離開球場，車上仍聽得到乘客討論比賽。回程沿途街燈明亮，我帶著滿足感慢慢回到住宿處。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR14-B10"
+    },
+    {
+      "id": "FR15-A01",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 0,
+      "date": "2025-03-02",
+      "time": "08:10",
+      "place_name": "新竹車站",
+      "city": "新竹市",
+      "category": "交通",
+      "notes": "我從車站慢慢走出來，先確認街道方向，也把外套收進背包；清晨的風讓我期待今天的巷弄散步。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A01"
+    },
+    {
+      "id": "FR15-A02",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 1,
+      "date": "2025-03-02",
+      "time": "09:00",
+      "place_name": "東門市場",
+      "city": "新竹市",
+      "category": "餐飲",
+      "notes": "我在市場買了一碗米粉和貢丸湯，花了九十元。熱湯暖了手，坐在熟悉的喧鬧裡，旅行的節奏也慢了下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A02"
+    },
+    {
+      "id": "FR15-A03",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 2,
+      "date": "2025-03-02",
+      "time": "10:30",
+      "place_name": "新竹眷村博物館",
+      "city": "新竹市",
+      "category": "文化",
+      "notes": "我沿著展間看老家具與家書，停在一張褪色的餐桌前想像一家人的日常；房子不大，留下的生活痕跡卻很深。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A03"
+    },
+    {
+      "id": "FR15-A04",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 3,
+      "date": "2025-03-02",
+      "time": "12:00",
+      "place_name": "新竹公園",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我在樹蔭下坐了一會兒，看人牽狗經過，也聽見遠處孩子嬉鬧。沒有急著趕路，午後的光把步道照得很柔和。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A04"
+    },
+    {
+      "id": "FR15-A05",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 4,
+      "date": "2025-03-02",
+      "time": "13:10",
+      "place_name": "北門街阿婆麵店",
+      "city": "新竹市",
+      "category": "餐飲",
+      "notes": "我點了乾麵和一碟滷豆腐，麵條帶著淡淡油香。店裡的說話聲很親切，讓我覺得像是短暫借住在城市的一天。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A05"
+    },
+    {
+      "id": "FR15-A06",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 5,
+      "date": "2025-03-03",
+      "time": "15:00",
+      "place_name": "新竹州圖書館",
+      "city": "新竹市",
+      "category": "文化",
+      "notes": "我在舊建築外繞了一圈，留意窗框和牆面的細節，沒有進去久坐。站在騎樓下看街景，覺得老城的時間走得格外慢。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A06"
+    },
+    {
+      "id": "FR15-A07",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 6,
+      "date": "2025-03-03",
+      "time": "16:30",
+      "place_name": "護城河親水公園",
+      "city": "新竹市",
+      "category": "景點",
+      "notes": "我沿河走到橋邊，看水面映著晚些時候的天色；腳步累了便停下來休息，心裡仍惦記明天要摸到陶土的觸感。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A07"
+    },
+    {
+      "id": "FR15-A08",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 7,
+      "date": "2025-03-03",
+      "time": "18:00",
+      "place_name": "中央路小食堂",
+      "city": "新竹市",
+      "category": "餐飲",
+      "notes": "我吃了一份滷肉飯和燙青菜，結帳一百二十元。晚餐簡單又飽足，回程經過店家門口時，已聞到隔壁烘焙店的香氣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A08"
+    },
+    {
+      "id": "FR15-A09",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 8,
+      "date": "2025-03-03",
+      "time": "19:30",
+      "place_name": "新竹城隍廟",
+      "city": "新竹市",
+      "category": "文化",
+      "notes": "我在廟埕慢慢看燈火和香煙，沒有久留，只把熱鬧的聲音記在心裡；走回住宿處時，夜風讓白天的疲倦散去一些。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A09"
+    },
+    {
+      "id": "FR15-A10",
+      "trip_id": "FR15-A",
+      "owner_id": "FR15",
+      "position": 9,
+      "date": "2025-03-03",
+      "time": "21:00",
+      "place_name": "東區旅宿",
+      "city": "新竹市",
+      "category": "其他",
+      "notes": "我整理今天拍的街角照片，也把步行路線畫在小本子上。窗外車聲逐漸稀疏，明早想早點出門，替散步留足時間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-A10"
+    },
+    {
+      "id": "FR15-B01",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 0,
+      "date": "2025-03-16",
+      "time": "08:15",
+      "place_name": "桃園車站",
+      "city": "桃園市",
+      "category": "交通",
+      "notes": "我走出車站後先辨認公車站牌，再沿街慢慢往住宿處方向走。城市早晨比我想像中安靜，今天打算從一頓熱早餐開始熟悉巷弄。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B01"
+    },
+    {
+      "id": "FR15-B02",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 1,
+      "date": "2025-03-16",
+      "time": "09:05",
+      "place_name": "中壢新明市場",
+      "city": "桃園市",
+      "category": "餐飲",
+      "notes": "我在市場吃了米干和一顆滷蛋，花了九十五元。湯汁熱騰騰的，旁桌聊天聲此起彼落，讓我一下就感受到這裡的生活節奏。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B02"
+    },
+    {
+      "id": "FR15-B03",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 2,
+      "date": "2025-03-16",
+      "time": "10:30",
+      "place_name": "馬祖新村眷村文創園區",
+      "city": "桃園市",
+      "category": "文化",
+      "notes": "我沿著矮牆看老宿舍的門窗和院落，停在一間保留舊家具的房間。牆面有歲月痕跡，讓我想像一家人曾在這裡迎來送往。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B03"
+    },
+    {
+      "id": "FR15-B04",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 3,
+      "date": "2025-03-16",
+      "time": "12:00",
+      "place_name": "中壢藝術館前廣場",
+      "city": "桃園市",
+      "category": "景點",
+      "notes": "我在廣場邊坐下喝水，看行人穿過樹蔭。走了一上午後稍微停步，心情從初來的陌生轉為好奇，也想再多看幾條街。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B04"
+    },
+    {
+      "id": "FR15-B05",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 4,
+      "date": "2025-03-16",
+      "time": "13:10",
+      "place_name": "中壢中原路麵館",
+      "city": "桃園市",
+      "category": "餐飲",
+      "notes": "我點了餛飩麵和燙青菜，花費一百三十五元。湯頭清淡，店內有人看報紙也有人談家常，我吃得很慢，享受不趕時間的午後。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B05"
+    },
+    {
+      "id": "FR15-B06",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 5,
+      "date": "2025-03-17",
+      "time": "15:00",
+      "place_name": "桃園市土地公文化館",
+      "city": "桃園市",
+      "category": "文化",
+      "notes": "我在館內看信仰器物與地方故事，停留在一張舊街區地圖前辨認方向。展品讓生活細節變得具體，走出館時覺得城市不再只是路名。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B06"
+    },
+    {
+      "id": "FR15-B07",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 6,
+      "date": "2025-03-17",
+      "time": "16:30",
+      "place_name": "中壢老街溪河川教育中心",
+      "city": "桃園市",
+      "category": "景點",
+      "notes": "我沿著河岸步道走一段，找了座椅坐下休息。水流聲蓋過車聲後，肩膀也鬆了些；晚餐前留白一會兒，正好整理今天的印象。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B07"
+    },
+    {
+      "id": "FR15-B08",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 7,
+      "date": "2025-03-17",
+      "time": "18:00",
+      "place_name": "新明市場旁滷味攤",
+      "city": "桃園市",
+      "category": "餐飲",
+      "notes": "我挑了豆干、海帶和青菜，花一百零五元，坐在攤邊吃完。味道不複雜，熱鬧市場逐漸收攤的景象倒讓我看得很入神。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B08"
+    },
+    {
+      "id": "FR15-B09",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 8,
+      "date": "2025-03-17",
+      "time": "19:30",
+      "place_name": "中壢仁海宮",
+      "city": "桃園市",
+      "category": "文化",
+      "notes": "我在廟埕看燈籠和雕刻，聽香客低聲交談，沒有久留。離開時街燈已亮起，走回住宿的路上，我覺得第一天比預想中安定。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B09"
+    },
+    {
+      "id": "FR15-B10",
+      "trip_id": "FR15-B",
+      "owner_id": "FR15",
+      "position": 9,
+      "date": "2025-03-17",
+      "time": "21:00",
+      "place_name": "中壢旅宿",
+      "city": "桃園市",
+      "category": "其他",
+      "notes": "我把今天的路線記在手機備忘錄，也將市場收據放進筆記本。窗外偶爾有機車經過，明早要去做陶，得讓自己睡得早一些。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR15-B10"
+    },
+    {
+      "id": "FR16-A01",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 0,
+      "date": "2025-04-02",
+      "time": "08:00",
+      "place_name": "青瓦旅店",
+      "city": "台北市",
+      "category": "其他",
+      "notes": "我從台北車站附近的青瓦旅店出發，背著小包沿街慢走，先熟悉巷口和公車站的位置。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A01"
+    },
+    {
+      "id": "FR16-A02",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 1,
+      "date": "2025-04-02",
+      "time": "09:10",
+      "place_name": "石階小徑",
+      "city": "台北市",
+      "category": "景點",
+      "notes": "我沿石階小徑往山腰走，晨霧貼著樹梢，腳步放慢後，才聽見溪水在路旁斷續響起。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A02"
+    },
+    {
+      "id": "FR16-A03",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 2,
+      "date": "2025-04-02",
+      "time": "10:40",
+      "place_name": "松影茶屋",
+      "city": "台北市",
+      "category": "咖啡",
+      "notes": "我在松影茶屋點一杯熱拿鐵和檸檬磅蛋糕，坐窗邊看霧散開，花了新台幣二百三十元。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A03"
+    },
+    {
+      "id": "FR16-A04",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 3,
+      "date": "2025-04-02",
+      "time": "12:10",
+      "place_name": "溪畔雜貨舖",
+      "city": "台北市",
+      "category": "購物",
+      "notes": "我進溪畔雜貨舖買水和一小包梅子，店主提醒午後可能下雨，我把輕便雨衣放到背包最上層。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A04"
+    },
+    {
+      "id": "FR16-A05",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 4,
+      "date": "2025-04-02",
+      "time": "13:00",
+      "place_name": "暖石湯屋",
+      "city": "台北市",
+      "category": "景點",
+      "notes": "我在暖石湯屋泡了半小時溫泉，肩膀慢慢鬆下來，出來時山風微涼，便坐在木廊休息片刻。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A05"
+    },
+    {
+      "id": "FR16-A06",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 5,
+      "date": "2025-04-03",
+      "time": "15:20",
+      "place_name": "山腰公車亭",
+      "city": "台北市",
+      "category": "交通",
+      "notes": "我搭公車回到山腰公車亭，車窗掠過濕亮的樹葉，途中沒有急著看手機，只記下轉乘方向。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A06"
+    },
+    {
+      "id": "FR16-A07",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 6,
+      "date": "2025-04-03",
+      "time": "17:00",
+      "place_name": "北巷米粉攤",
+      "city": "台北市",
+      "category": "餐飲",
+      "notes": "我在北巷米粉攤吃一碗肉燥米粉和燙青菜，湯頭清爽，天色轉暗後才慢慢走回旅店。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A07"
+    },
+    {
+      "id": "FR16-A08",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 7,
+      "date": "2025-04-03",
+      "time": "19:10",
+      "place_name": "青瓦旅店",
+      "city": "台北市",
+      "category": "其他",
+      "notes": "我回青瓦旅店整理濕掉的雨衣，翻看白天寫的路線，覺得行程留白比趕著收集景點更舒服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A08"
+    },
+    {
+      "id": "FR16-A09",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 8,
+      "date": "2025-04-03",
+      "time": "20:30",
+      "place_name": "街角郵筒",
+      "city": "台北市",
+      "category": "其他",
+      "notes": "我到街角郵筒旁散步一小圈，夜裡店面逐漸安靜，買了瓶水帶回房間，早早收拾隔日小包。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A09"
+    },
+    {
+      "id": "FR16-A10",
+      "trip_id": "FR16-A",
+      "owner_id": "FR16",
+      "position": 9,
+      "date": "2025-04-03",
+      "time": "21:40",
+      "place_name": "青瓦旅店",
+      "city": "台北市",
+      "category": "其他",
+      "notes": "我在房裡把今天的車程和步行時間記下來，窗外偶爾傳來機車聲，心情平穩，準備休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-A10"
+    },
+    {
+      "id": "FR16-B01",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 0,
+      "date": "2025-04-16",
+      "time": "08:10",
+      "place_name": "禾木小旅舍",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我從禾木小旅舍出發，先在附近巷弄認路，街道比想像中安靜，便不急著搭車，沿著店家招牌慢慢走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B01"
+    },
+    {
+      "id": "FR16-B02",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 1,
+      "date": "2025-04-16",
+      "time": "09:20",
+      "place_name": "杉影山徑",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我走上杉影山徑，坡度不陡，晨間的葉子還帶著水珠，偶爾停步聽鳥聲，感覺一天才剛開始。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B02"
+    },
+    {
+      "id": "FR16-B03",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 2,
+      "date": "2025-04-16",
+      "time": "10:50",
+      "place_name": "石窗咖啡室",
+      "city": "台中市",
+      "category": "咖啡",
+      "notes": "我在石窗咖啡室點手沖咖啡和一塊蜂蜜蛋糕，靠窗的位置能看見山線，花了新台幣二百六十元。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B03"
+    },
+    {
+      "id": "FR16-B04",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 3,
+      "date": "2025-04-16",
+      "time": "12:10",
+      "place_name": "竹籬日用舖",
+      "city": "台中市",
+      "category": "購物",
+      "notes": "我到竹籬日用舖買水、面紙和一包鹽糖，店內擺設簡單，補好隨身用品後就往溫泉方向走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B04"
+    },
+    {
+      "id": "FR16-B05",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 4,
+      "date": "2025-04-16",
+      "time": "13:00",
+      "place_name": "石泉小浴場",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我在石泉小浴場泡溫泉，水溫適中，泡完坐在外側長椅吹風，覺得緊繃的背部終於放鬆下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B05"
+    },
+    {
+      "id": "FR16-B06",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 5,
+      "date": "2025-04-17",
+      "time": "15:20",
+      "place_name": "杉腳公車站",
+      "city": "台中市",
+      "category": "交通",
+      "notes": "我搭公車到杉腳公車站，車程中看見山色逐漸退遠，下車後先確認回程時刻，再沿街往市區走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B06"
+    },
+    {
+      "id": "FR16-B07",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 6,
+      "date": "2025-04-17",
+      "time": "17:00",
+      "place_name": "坡下麵攤",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我在坡下麵攤吃一碗乾麵和貢丸湯，簡單卻很合胃口，晚風變涼後才慢慢散步回旅舍。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B07"
+    },
+    {
+      "id": "FR16-B08",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 7,
+      "date": "2025-04-17",
+      "time": "19:10",
+      "place_name": "禾木小旅舍",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我回禾木小旅舍擦乾鞋底，整理口袋裡的車票和收據，發現今天行程不多，反而記得每段路的轉折。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B08"
+    },
+    {
+      "id": "FR16-B09",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 8,
+      "date": "2025-04-17",
+      "time": "20:30",
+      "place_name": "榕樹街口",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我走到榕樹街口買一瓶水，店家準備打烊，街燈下的路面有些潮濕，我就直接回旅舍休息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B09"
+    },
+    {
+      "id": "FR16-B10",
+      "trip_id": "FR16-B",
+      "owner_id": "FR16",
+      "position": 9,
+      "date": "2025-04-17",
+      "time": "21:40",
+      "place_name": "禾木小旅舍",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我在房裡把山徑和泡湯的感受寫下來，窗外偶爾有車經過，明早想先去市場，再找一間小店坐坐。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR16-B10"
+    },
+    {
+      "id": "FR17-A01",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 0,
+      "date": "2025-05-02",
+      "time": "08:10",
+      "place_name": "嘉義火車站",
+      "city": "嘉義市",
+      "category": "交通",
+      "notes": "我從嘉義火車站出站，先把背包寄在置物櫃，站前晨光明亮，決定用步行與公車慢慢熟悉這座城。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A01"
+    },
+    {
+      "id": "FR17-A02",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 1,
+      "date": "2025-05-02",
+      "time": "09:00",
+      "place_name": "檜意森活村",
+      "city": "嘉義市",
+      "category": "文化",
+      "notes": "我沿著檜木屋舍散步，聞到淡淡木香，在展間看地方工藝，覺得老建築保存得安靜而親切，適合慢慢看。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A02"
+    },
+    {
+      "id": "FR17-A03",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 2,
+      "date": "2025-05-02",
+      "time": "10:25",
+      "place_name": "木窗小院咖啡",
+      "city": "嘉義市",
+      "category": "咖啡",
+      "notes": "我在木窗小院咖啡點一杯手沖咖啡，坐窗邊整理剛拍的屋瓦照片，短暫休息後再往下一站走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A03"
+    },
+    {
+      "id": "FR17-A04",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 3,
+      "date": "2025-05-02",
+      "time": "11:40",
+      "place_name": "中央噴水圓環",
+      "city": "嘉義市",
+      "category": "景點",
+      "notes": "我繞著中央噴水圓環看街景與行人，街道比想像中熱鬧，停在騎樓下感受城市日常，沒有急著拍照離開。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A04"
+    },
+    {
+      "id": "FR17-A05",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 4,
+      "date": "2025-05-02",
+      "time": "12:30",
+      "place_name": "禾埕雞肉飯",
+      "city": "嘉義市",
+      "category": "餐飲",
+      "notes": "我在禾埕雞肉飯吃一碗雞肉飯和一份滷豆腐，共花一百二十元，醬香濃而不膩，午餐後精神回來不少。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A05"
+    },
+    {
+      "id": "FR17-A06",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 5,
+      "date": "2025-05-03",
+      "time": "14:00",
+      "place_name": "嘉義市立博物館",
+      "city": "嘉義市",
+      "category": "文化",
+      "notes": "我走進嘉義市立博物館看城市與自然展區，從林業資料讀到地方生活，冷氣裡坐著休息片刻，心情沉靜下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A06"
+    },
+    {
+      "id": "FR17-A07",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 6,
+      "date": "2025-05-03",
+      "time": "15:35",
+      "place_name": "文化公園長椅",
+      "city": "嘉義市",
+      "category": "其他",
+      "notes": "我在文化公園長椅旁喝水，觀察樹影慢慢移動，也把上午買的小點心吃完；這種沒有安排的空白讓旅程更舒服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A07"
+    },
+    {
+      "id": "FR17-A08",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 7,
+      "date": "2025-05-03",
+      "time": "17:10",
+      "place_name": "嘉義文化創意產業園區",
+      "city": "嘉義市",
+      "category": "文化",
+      "notes": "我到嘉義文化創意產業園區看舊倉庫裡的展覽，展品不多但空間很有味道，夕陽透過高窗時特別好看。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A08"
+    },
+    {
+      "id": "FR17-A09",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 8,
+      "date": "2025-05-03",
+      "time": "18:30",
+      "place_name": "巷口鹽酥雞",
+      "city": "嘉義市",
+      "category": "餐飲",
+      "notes": "我在巷口鹽酥雞買地瓜和杏鮑菇，帶到附近座位慢慢吃，晚風涼爽，覺得簡單晚餐也能讓人滿足。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A09"
+    },
+    {
+      "id": "FR17-A10",
+      "trip_id": "FR17-A",
+      "owner_id": "FR17",
+      "position": 9,
+      "date": "2025-05-03",
+      "time": "20:00",
+      "place_name": "嘉義火車站前站",
+      "city": "嘉義市",
+      "category": "交通",
+      "notes": "我回嘉義火車站前站取回背包，確認明天的公車班次與步行路線，今天走了不少路，腳有些累卻很踏實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-A10"
+    },
+    {
+      "id": "FR17-B01",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 0,
+      "date": "2025-05-16",
+      "time": "08:10",
+      "place_name": "嘉義火車站",
+      "city": "嘉義市",
+      "category": "交通",
+      "notes": "我從嘉義火車站出站，先把背包寄在置物櫃，站前晨光明亮，決定用步行與公車慢慢熟悉這座城。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B01"
+    },
+    {
+      "id": "FR17-B02",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 1,
+      "date": "2025-05-16",
+      "time": "09:00",
+      "place_name": "檜意森活村",
+      "city": "嘉義市",
+      "category": "文化",
+      "notes": "我沿著檜木屋舍散步，聞到淡淡木香，在展間看地方工藝，覺得老建築保存得安靜而親切，適合慢慢看。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B02"
+    },
+    {
+      "id": "FR17-B03",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 2,
+      "date": "2025-05-16",
+      "time": "10:25",
+      "place_name": "木窗小院咖啡",
+      "city": "嘉義市",
+      "category": "咖啡",
+      "notes": "我在木窗小院咖啡點一杯手沖咖啡，坐窗邊整理剛拍的屋瓦照片，短暫休息後再往下一站走。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B03"
+    },
+    {
+      "id": "FR17-B04",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 3,
+      "date": "2025-05-16",
+      "time": "11:40",
+      "place_name": "中央噴水圓環",
+      "city": "嘉義市",
+      "category": "景點",
+      "notes": "我繞著中央噴水圓環看街景與行人，街道比想像中熱鬧，停在騎樓下感受城市日常，沒有急著拍照離開。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B04"
+    },
+    {
+      "id": "FR17-B05",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 4,
+      "date": "2025-05-16",
+      "time": "12:30",
+      "place_name": "禾埕雞肉飯",
+      "city": "嘉義市",
+      "category": "餐飲",
+      "notes": "我在禾埕雞肉飯吃一碗雞肉飯和一份滷豆腐，共花一百二十元，醬香濃而不膩，午餐後精神回來不少。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B05"
+    },
+    {
+      "id": "FR17-B06",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 5,
+      "date": "2025-05-17",
+      "time": "14:00",
+      "place_name": "嘉義市立博物館",
+      "city": "嘉義市",
+      "category": "文化",
+      "notes": "我走進嘉義市立博物館看城市與自然展區，從林業資料讀到地方生活，冷氣裡坐著休息片刻，心情沉靜下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B06"
+    },
+    {
+      "id": "FR17-B07",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 6,
+      "date": "2025-05-17",
+      "time": "15:35",
+      "place_name": "文化公園長椅",
+      "city": "嘉義市",
+      "category": "其他",
+      "notes": "我在文化公園長椅旁喝水，觀察樹影慢慢移動，也把上午買的小點心吃完；這種沒有安排的空白讓旅程更舒服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B07"
+    },
+    {
+      "id": "FR17-B08",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 7,
+      "date": "2025-05-17",
+      "time": "17:10",
+      "place_name": "嘉義文化創意產業園區",
+      "city": "嘉義市",
+      "category": "文化",
+      "notes": "我到嘉義文化創意產業園區看舊倉庫裡的展覽，展品不多但空間很有味道，夕陽透過高窗時特別好看。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B08"
+    },
+    {
+      "id": "FR17-B09",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 8,
+      "date": "2025-05-17",
+      "time": "18:30",
+      "place_name": "巷口鹽酥雞",
+      "city": "嘉義市",
+      "category": "餐飲",
+      "notes": "我在巷口鹽酥雞買地瓜和杏鮑菇，帶到附近座位慢慢吃，晚風涼爽，覺得簡單晚餐也能讓人滿足。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B09"
+    },
+    {
+      "id": "FR17-B10",
+      "trip_id": "FR17-B",
+      "owner_id": "FR17",
+      "position": 9,
+      "date": "2025-05-17",
+      "time": "20:00",
+      "place_name": "嘉義火車站前站",
+      "city": "嘉義市",
+      "category": "交通",
+      "notes": "我回嘉義火車站前站取回背包，確認明天的公車班次與步行路線，今天走了不少路，腳有些累卻很踏實。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR17-B10"
+    },
+    {
+      "id": "FR18-A01",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 0,
+      "date": "2025-06-02",
+      "time": "07:30",
+      "place_name": "基隆火車站",
+      "city": "基隆市",
+      "category": "交通",
+      "notes": "我搭區間車抵達基隆，先把背包寄放在置物櫃，站前海風帶著鹹味，讓我立刻期待接下來的沿岸散步。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A01"
+    },
+    {
+      "id": "FR18-A02",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 1,
+      "date": "2025-06-02",
+      "time": "08:30",
+      "place_name": "望岬濕地木棧道",
+      "city": "基隆市",
+      "category": "景點",
+      "notes": "我沿木棧道慢慢走，看到幾隻白鷺在潮間帶停留，抬頭時還有海鳥掠過，安靜看著牠們讓心情沉了下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A02"
+    },
+    {
+      "id": "FR18-A03",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 2,
+      "date": "2025-06-02",
+      "time": "10:00",
+      "place_name": "潮汐書屋",
+      "city": "基隆市",
+      "category": "其他",
+      "notes": "我在靠窗座位翻看港灣地圖，點一杯熱茶休息，窗外的雲影移得很快，坐著不趕行程也覺得很舒服。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A03"
+    },
+    {
+      "id": "FR18-A04",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 3,
+      "date": "2025-06-02",
+      "time": "12:00",
+      "place_name": "漁火小灶",
+      "city": "基隆市",
+      "category": "餐飲",
+      "notes": "我點了清蒸小卷、炒高麗菜和一碗魚湯，共花三百二十元；湯裡有淡淡薑香，吃完後身體暖了不少。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A04"
+    },
+    {
+      "id": "FR18-A05",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 4,
+      "date": "2025-06-02",
+      "time": "14:00",
+      "place_name": "白礁漁港",
+      "city": "基隆市",
+      "category": "景點",
+      "notes": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A05"
+    },
+    {
+      "id": "FR18-A06",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 5,
+      "date": "2025-06-03",
+      "time": "07:20",
+      "place_name": "白礁漁港",
+      "city": "基隆市",
+      "category": "景點",
+      "notes": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；同一處景色比昨天安靜，讓我想多看一會。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A06"
+    },
+    {
+      "id": "FR18-A07",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 6,
+      "date": "2025-06-03",
+      "time": "09:00",
+      "place_name": "港灣慢車站",
+      "city": "基隆市",
+      "category": "交通",
+      "notes": "我搭公車往山側的小村移動，車窗一路掠過防風林和低矮屋舍，熟悉的海味仍跟著我，路程比想像中平穩。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A07"
+    },
+    {
+      "id": "FR18-A08",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 7,
+      "date": "2025-06-03",
+      "time": "10:30",
+      "place_name": "青岬觀鳥亭",
+      "city": "基隆市",
+      "category": "景點",
+      "notes": "我在觀鳥亭借望遠鏡看礁岩，幾隻黑尾鷗停在浪線外，牠們忽然一起飛起時，我也忍不住跟著笑了。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A08"
+    },
+    {
+      "id": "FR18-A09",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 8,
+      "date": "2025-06-03",
+      "time": "12:30",
+      "place_name": "石階魚粥舖",
+      "city": "基隆市",
+      "category": "餐飲",
+      "notes": "我點一碗虱目魚粥和燙青菜，粥煮得綿密，店裡只聽得到碗筷聲；簡單的一餐讓上午的海風疲倦散去。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A09"
+    },
+    {
+      "id": "FR18-A10",
+      "trip_id": "FR18-A",
+      "owner_id": "FR18",
+      "position": 9,
+      "date": "2025-06-03",
+      "time": "15:00",
+      "place_name": "青岬老街",
+      "city": "基隆市",
+      "category": "其他",
+      "notes": "我沿著老街看木窗與舊招牌，買了一包海鹽餅乾帶回旅店，街道不長，慢慢走完反而覺得很有日常氣息。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-A10"
+    },
+    {
+      "id": "FR18-B01",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 0,
+      "date": "2025-06-16",
+      "time": "07:40",
+      "place_name": "蘇澳新站",
+      "city": "宜蘭縣",
+      "category": "交通",
+      "notes": "我搭火車抵達蘇澳，先在站外整理帽子和水壺，空氣有海鹽與潮濕草木的味道，讓我想把第一天走得慢一些。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B01"
+    },
+    {
+      "id": "FR18-B02",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 1,
+      "date": "2025-06-16",
+      "time": "09:00",
+      "place_name": "南岸潮池步道",
+      "city": "宜蘭縣",
+      "category": "景點",
+      "notes": "我沿著潮池步道看小魚游過石縫，遠處海鳥在浪尖低飛；停在木欄邊聽海聲，心裡的旅途雜念逐漸安靜。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B02"
+    },
+    {
+      "id": "FR18-B03",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 2,
+      "date": "2025-06-16",
+      "time": "10:30",
+      "place_name": "鹽霧茶亭",
+      "city": "宜蘭縣",
+      "category": "咖啡",
+      "notes": "我點一杯烏龍茶坐在半開放座位，風把茶香吹得很淡，窗外有人牽狗經過；這段短暫停留讓我重新有精神。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B03"
+    },
+    {
+      "id": "FR18-B04",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 3,
+      "date": "2025-06-16",
+      "time": "12:20",
+      "place_name": "港邊魚灶",
+      "city": "宜蘭縣",
+      "category": "餐飲",
+      "notes": "我點了烤鯖魚、炒海菜和白飯，花了三百元；魚肉帶著炭香，海菜微鹹，吃完後我沿街散步消磨午後時間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B04"
+    },
+    {
+      "id": "FR18-B05",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 4,
+      "date": "2025-06-16",
+      "time": "14:30",
+      "place_name": "豆腐岬觀景台",
+      "city": "宜蘭縣",
+      "category": "景點",
+      "notes": "我在觀景台看漁船穿過灣口，幾隻海鳥追著船尾飛，海面被午後陽光照得閃亮，讓我忍不住多停留一陣。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B05"
+    },
+    {
+      "id": "FR18-B06",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 5,
+      "date": "2025-06-17",
+      "time": "07:20",
+      "place_name": "豆腐岬觀景台",
+      "city": "宜蘭縣",
+      "category": "景點",
+      "notes": "我趁早再次到觀景台，山影還留在水面上，鳥群在礁石附近覓食；比昨天清靜的景色讓我覺得今天會很順利。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B06"
+    },
+    {
+      "id": "FR18-B07",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 6,
+      "date": "2025-06-17",
+      "time": "09:10",
+      "place_name": "海線公車轉運點",
+      "city": "宜蘭縣",
+      "category": "交通",
+      "notes": "我搭公車往小漁村去，路邊的防風林一段段掠過，車上乘客安靜看著窗外；熟悉的海岸氣味一路陪著我。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B07"
+    },
+    {
+      "id": "FR18-B08",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 7,
+      "date": "2025-06-17",
+      "time": "10:40",
+      "place_name": "白浪觀鳥屋",
+      "city": "宜蘭縣",
+      "category": "景點",
+      "notes": "我在觀鳥屋借了簡單望遠鏡，看見黑鳶盤旋後落在遠處樹梢；等待牠再次飛起的空檔，我覺得時間過得很從容。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B08"
+    },
+    {
+      "id": "FR18-B09",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 8,
+      "date": "2025-06-17",
+      "time": "12:30",
+      "place_name": "舊港米苔目",
+      "city": "宜蘭縣",
+      "category": "餐飲",
+      "notes": "我點了一碗米苔目湯和滷蛋，湯裡撒了芹菜末，份量剛好；小店冷氣不強，反而讓我更想慢慢吃完。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B09"
+    },
+    {
+      "id": "FR18-B10",
+      "trip_id": "FR18-B",
+      "owner_id": "FR18",
+      "position": 9,
+      "date": "2025-06-17",
+      "time": "15:00",
+      "place_name": "南安漁村巷道",
+      "city": "宜蘭縣",
+      "category": "其他",
+      "notes": "我沿巷道看漁網曬在屋簷下，幾隻貓在門口躲陰影；沒有急著拍照，只把居民平常生活的節奏留在心裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR18-B10"
+    },
+    {
+      "id": "FR19-A01",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 0,
+      "date": "2025-07-02",
+      "time": "07:10",
+      "place_name": "台中車站",
+      "city": "台中市",
+      "category": "交通",
+      "notes": "我從車站搭車出發，窗外的街景慢慢展開；今天想把吊橋的風聲和老唱片的沙沙聲收進記憶裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A01"
+    },
+    {
+      "id": "FR19-A02",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 1,
+      "date": "2025-07-02",
+      "time": "08:20",
+      "place_name": "霧峰溪谷吊橋",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我走上橋面，看溪水在下方轉彎，橋身輕晃讓腳步自然放慢；遠處山稜被晨霧遮住一角，格外安靜。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A02"
+    },
+    {
+      "id": "FR19-A03",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 2,
+      "date": "2025-07-02",
+      "time": "09:35",
+      "place_name": "溪畔木亭",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我在木亭坐了一會兒，喝保溫瓶裡的水，聽風穿過欄杆；剛才的緊張消退後，剩下清爽的踏實感。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A03"
+    },
+    {
+      "id": "FR19-A04",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 3,
+      "date": "2025-07-02",
+      "time": "11:10",
+      "place_name": "霧峰市場阿秀麵攤",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我點一碗乾麵和貢丸湯，共一百元。麵香簡單耐吃，讓我想起以前旅行時總會找一間在地小店。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A04"
+    },
+    {
+      "id": "FR19-A05",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 4,
+      "date": "2025-07-02",
+      "time": "13:00",
+      "place_name": "霧峰民生故事館",
+      "city": "台中市",
+      "category": "文化",
+      "notes": "我慢慢看老照片與街區器物，看到熟悉的招牌樣式時停下來多看幾眼；展間不大，卻讓午後變得很有厚度。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A05"
+    },
+    {
+      "id": "FR19-A06",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 5,
+      "date": "2025-07-03",
+      "time": "15:20",
+      "place_name": "霧峰溪谷吊橋",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我回到橋上看午後光線落在水面，這次不急著拍照，只把風的方向和水聲記在心裡，覺得重訪很值得。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A06"
+    },
+    {
+      "id": "FR19-A07",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 6,
+      "date": "2025-07-03",
+      "time": "16:45",
+      "place_name": "山腳雜貨舖",
+      "city": "台中市",
+      "category": "購物",
+      "notes": "我買了瓶茶和一包米果，坐在門邊長椅休息；店裡收音機播著熟悉旋律，讓我想起老唱片的溫潤聲音。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A07"
+    },
+    {
+      "id": "FR19-A08",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 7,
+      "date": "2025-07-03",
+      "time": "18:30",
+      "place_name": "台中車站",
+      "city": "台中市",
+      "category": "交通",
+      "notes": "我搭車回市區，手上還有米果的淡淡鹹香；一天走得不算趕，心裡留著橋面晃動和溪水的回音。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A08"
+    },
+    {
+      "id": "FR19-A09",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 8,
+      "date": "2025-07-03",
+      "time": "20:00",
+      "place_name": "柳川小巷牛肉麵",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我吃了番茄牛肉麵，湯頭酸甜而不厚重。坐在靠窗的位置看行人經過，疲倦慢慢散去，像替今天收好尾聲。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A09"
+    },
+    {
+      "id": "FR19-A10",
+      "trip_id": "FR19-A",
+      "owner_id": "FR19",
+      "position": 9,
+      "date": "2025-07-03",
+      "time": "21:15",
+      "place_name": "旅店書桌旁",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我把車票和小收據收進筆記本，寫下橋上的風比照片更清楚；明天想繼續找老物件，也留些時間給街角停留。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-A10"
+    },
+    {
+      "id": "FR19-B01",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 0,
+      "date": "2025-07-16",
+      "time": "07:05",
+      "place_name": "台中車站",
+      "city": "台中市",
+      "category": "交通",
+      "notes": "我提早到車站搭車往霧峰，背包只帶水和筆記本；旅行習慣先看一處景，再找地方坐下，最後慢慢吃午餐。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B01"
+    },
+    {
+      "id": "FR19-B02",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 1,
+      "date": "2025-07-16",
+      "time": "08:15",
+      "place_name": "霧峰溪谷吊橋",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我走到橋中央感受輕微搖晃，溪谷的水聲在腳下延伸；晨光落在欄杆上，讓原本有些緊繃的心情鬆開。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B02"
+    },
+    {
+      "id": "FR19-B03",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 2,
+      "date": "2025-07-16",
+      "time": "09:30",
+      "place_name": "溪畔木亭",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我在木亭吹風休息，喝水時看見遠處樹影移動；不必立刻拍完所有景色，慢慢待著反而更記得這段早晨。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B03"
+    },
+    {
+      "id": "FR19-B04",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 3,
+      "date": "2025-07-16",
+      "time": "11:00",
+      "place_name": "霧峰市場阿秀麵攤",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我點乾麵和滷蛋，花了八十五元。醬汁鹹香、份量剛好，隔壁桌的聊天聲讓這頓飯有種熟悉的日常感。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B04"
+    },
+    {
+      "id": "FR19-B05",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 4,
+      "date": "2025-07-16",
+      "time": "12:50",
+      "place_name": "霧峰林家宮保第園區",
+      "city": "台中市",
+      "category": "文化",
+      "notes": "我沿著老宅廊道看木窗與庭院，光線穿過屋簷落在地磚上；空間沉靜得讓人不自覺放輕腳步，心裡很安穩。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B05"
+    },
+    {
+      "id": "FR19-B06",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 5,
+      "date": "2025-07-17",
+      "time": "15:05",
+      "place_name": "霧峰溪谷吊橋",
+      "city": "台中市",
+      "category": "景點",
+      "notes": "我回到橋邊再次看水流，午後風比早上暖一些；同一座橋看第二次仍有細節可找，讓我覺得慢旅行很適合自己。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B06"
+    },
+    {
+      "id": "FR19-B07",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 6,
+      "date": "2025-07-17",
+      "time": "16:25",
+      "place_name": "山腳雜貨舖",
+      "city": "台中市",
+      "category": "購物",
+      "notes": "我買了一瓶麥茶和小包花生，坐在店外矮凳休息；老闆放的音樂帶點沙沙聲，我突然想起想找一張老唱片。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B07"
+    },
+    {
+      "id": "FR19-B08",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 7,
+      "date": "2025-07-17",
+      "time": "18:10",
+      "place_name": "台中車站",
+      "city": "台中市",
+      "category": "交通",
+      "notes": "我搭車回市區，車窗外的田地漸漸變成店家招牌；手上的花生袋沙沙作響，和白天聽到的溪聲有些相似。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B08"
+    },
+    {
+      "id": "FR19-B09",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 8,
+      "date": "2025-07-17",
+      "time": "19:35",
+      "place_name": "中區巷口滷肉飯",
+      "city": "台中市",
+      "category": "餐飲",
+      "notes": "我點滷肉飯、燙青菜和湯，總共九十五元；簡單吃完便散步回旅店，覺得一天安排得剛好，不會太滿。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B09"
+    },
+    {
+      "id": "FR19-B10",
+      "trip_id": "FR19-B",
+      "owner_id": "FR19",
+      "position": 9,
+      "date": "2025-07-17",
+      "time": "20:50",
+      "place_name": "旅店窗邊",
+      "city": "台中市",
+      "category": "其他",
+      "notes": "我把今天的收據夾在筆記本裡，寫下橋上風向和老宅的木窗；明天打算找唱片，也想繼續留些時間給無所事事。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR19-B10"
+    },
+    {
+      "id": "FR20-A01",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 0,
+      "date": "2025-08-02",
+      "time": "08:00",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "景點",
+      "notes": "我在溪聲旁收好睡袋，晨霧還黏著草尖，先煮一壺熱水暖手。今晚不急著趕路，聽水流讓心慢慢安靜下來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A01"
+    },
+    {
+      "id": "FR20-A02",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 1,
+      "date": "2025-08-02",
+      "time": "09:20",
+      "place_name": "吉安禾香市場",
+      "city": "花蓮市",
+      "category": "餐飲",
+      "notes": "我到市場買韭菜包和豆漿，包子熱氣透過紙袋冒出來。坐在騎樓吃完，覺得露營的早晨也能有熟悉的家常味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A02"
+    },
+    {
+      "id": "FR20-A03",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 2,
+      "date": "2025-08-02",
+      "time": "10:40",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "其他",
+      "notes": "我回營地把濕帳篷攤開晾曬，順手整理昨晚留下的炊具。陽光穿過樹葉落在地布上，收拾也成了悠閒的一部分。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A03"
+    },
+    {
+      "id": "FR20-A04",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 3,
+      "date": "2025-08-02",
+      "time": "12:15",
+      "place_name": "花蓮南濱海岸步道",
+      "city": "花蓮市",
+      "category": "景點",
+      "notes": "我沿著南濱步道走到堤岸邊，看浪花一層層推向黑色礫石。海風比溪邊強，吹散睡意，也讓午後的天空顯得格外寬。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A04"
+    },
+    {
+      "id": "FR20-A05",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 4,
+      "date": "2025-08-02",
+      "time": "13:30",
+      "place_name": "港口豆花小屋",
+      "city": "花蓮市",
+      "category": "餐飲",
+      "notes": "我點一碗花生豆花，糖水不太甜，坐在窗邊慢慢吃完。剛走過海岸後，這份冰涼甜味像替午後按下短暫的休息鍵。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A05"
+    },
+    {
+      "id": "FR20-A06",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 5,
+      "date": "2025-08-03",
+      "time": "15:10",
+      "place_name": "花蓮舊站木窗書房",
+      "city": "花蓮市",
+      "category": "文化",
+      "notes": "我在舊站旁的木窗書房翻看地方攝影集，紙頁裡有熟悉的海岸線。沒有特別安排購買，只坐著讀到窗外光線轉柔。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A06"
+    },
+    {
+      "id": "FR20-A07",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 6,
+      "date": "2025-08-03",
+      "time": "17:00",
+      "place_name": "吉安禾香市場",
+      "city": "花蓮市",
+      "category": "購物",
+      "notes": "我再走進禾香市場買香蕉和一小袋花生，攤販收攤前還留著幾盞暖燈。白天看過的攤位此刻安靜不少，適合慢慢挑。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A07"
+    },
+    {
+      "id": "FR20-A08",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 7,
+      "date": "2025-08-03",
+      "time": "18:30",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "餐飲",
+      "notes": "我用小鍋煮市場買的蔬菜麵，添一顆蛋當晚餐，材料共花一百二十元。溪水聲一直在旁邊陪著，簡單的一餐也很滿足。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A08"
+    },
+    {
+      "id": "FR20-A09",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 8,
+      "date": "2025-08-03",
+      "time": "20:10",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "其他",
+      "notes": "我把餐具洗好掛到帳篷邊，坐在折疊椅上看天色完全暗下來。今晚不開音樂，只聽蟲鳴和溪水，覺得獨處剛剛好。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A09"
+    },
+    {
+      "id": "FR20-A10",
+      "trip_id": "FR20-A",
+      "owner_id": "FR20",
+      "position": 9,
+      "date": "2025-08-03",
+      "time": "21:30",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "其他",
+      "notes": "我鑽進睡袋前記下明早想去市場的念頭，手指還帶著晚風的涼意。溪聲比鬧鐘更規律，讓我放心把一天交給睡眠。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-A10"
+    },
+    {
+      "id": "FR20-B01",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 0,
+      "date": "2025-08-16",
+      "time": "08:10",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "景點",
+      "notes": "我把帳篷搭在樹影間，溪水聲蓋過遠處車聲，先坐著喝水看霧散。旅行第一天不想排滿行程，這片安靜的岸邊正好讓心情落地。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B01"
+    },
+    {
+      "id": "FR20-B02",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 1,
+      "date": "2025-08-16",
+      "time": "09:30",
+      "place_name": "吉安禾香市場",
+      "city": "花蓮市",
+      "category": "餐飲",
+      "notes": "我買一份蔥油餅和溫豆漿，站在騎樓邊吃，餅皮煎得酥脆。市場裡的叫賣聲很有精神，讓露營後的早晨一下子熱鬧起來。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B02"
+    },
+    {
+      "id": "FR20-B03",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 2,
+      "date": "2025-08-16",
+      "time": "10:50",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "其他",
+      "notes": "我把背包裡的衣物分類收好，晾起有些潮的毛巾，順手補滿水壺。營地裡陽光移動得很慢，我也跟著放慢整理速度。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B03"
+    },
+    {
+      "id": "FR20-B04",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 3,
+      "date": "2025-08-16",
+      "time": "12:20",
+      "place_name": "花蓮南濱海岸步道",
+      "city": "花蓮市",
+      "category": "景點",
+      "notes": "我走到南濱海岸看浪打上礫石，風把頭髮吹得亂七八糟。沿著堤岸散步不用特別找景點，海面開闊就足以讓人忘記時間。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B04"
+    },
+    {
+      "id": "FR20-B05",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 4,
+      "date": "2025-08-16",
+      "time": "13:40",
+      "place_name": "港口豆花小屋",
+      "city": "花蓮市",
+      "category": "餐飲",
+      "notes": "我點了粉圓豆花，坐在門邊的木椅上慢慢吃。海風還留在衣服上，甜湯入口後心情安定下來，下午便不急著趕下一站。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B05"
+    },
+    {
+      "id": "FR20-B06",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 5,
+      "date": "2025-08-17",
+      "time": "15:20",
+      "place_name": "花蓮舊站木窗書房",
+      "city": "花蓮市",
+      "category": "文化",
+      "notes": "我在木窗書房看花蓮老照片，翻到一張舊街景時停留很久。屋裡安靜得只聽見翻頁聲，適合讓剛才海邊的喧鬧慢慢退遠。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B06"
+    },
+    {
+      "id": "FR20-B07",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 6,
+      "date": "2025-08-17",
+      "time": "17:10",
+      "place_name": "吉安禾香市場",
+      "city": "花蓮市",
+      "category": "購物",
+      "notes": "我在禾香市場挑了兩顆橘子和一袋小番茄，準備帶回營地當點心。攤販快收攤了，燈光照著整齊的菜籃，讓傍晚顯得很有人情味。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B07"
+    },
+    {
+      "id": "FR20-B08",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 7,
+      "date": "2025-08-17",
+      "time": "18:40",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "餐飲",
+      "notes": "我煮一鍋番茄蛋麵，麵條吸進湯汁後特別暖胃，材料花了一百零五元。坐在溪邊吃飯時，覺得簡單準備也能換來很踏實的滿足。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B08"
+    },
+    {
+      "id": "FR20-B09",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 8,
+      "date": "2025-08-17",
+      "time": "20:15",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "其他",
+      "notes": "我把鍋子洗乾淨放進收納箱，接著沿著營地小路走到溪邊聽水聲。夜色裡看不清遠處，但潮濕草木的氣味讓我記得這裡。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B09"
+    },
+    {
+      "id": "FR20-B10",
+      "trip_id": "FR20-B",
+      "owner_id": "FR20",
+      "position": 9,
+      "date": "2025-08-17",
+      "time": "21:40",
+      "place_name": "松雨溪畔營地",
+      "city": "花蓮市",
+      "category": "其他",
+      "notes": "我躺在帳篷裡聽雨點偶爾落到外帳，確認門簾拉緊後才關掉燈。今天走得不多，身體卻很放鬆，明早想再去市場吃早餐。",
+      "address": "",
+      "version": 1,
+      "place_id": "FR20-B10"
+    }
+  ],
+  "edges": [
+    {
+      "from_id": "FR01-A01",
+      "to_id": "FR01-A02"
+    },
+    {
+      "from_id": "FR01-A02",
+      "to_id": "FR01-A03"
+    },
+    {
+      "from_id": "FR01-A03",
+      "to_id": "FR01-A04"
+    },
+    {
+      "from_id": "FR01-A04",
+      "to_id": "FR01-A05"
+    },
+    {
+      "from_id": "FR01-A05",
+      "to_id": "FR01-A06"
+    },
+    {
+      "from_id": "FR01-A06",
+      "to_id": "FR01-A07"
+    },
+    {
+      "from_id": "FR01-A07",
+      "to_id": "FR01-A08"
+    },
+    {
+      "from_id": "FR01-A08",
+      "to_id": "FR01-A09"
+    },
+    {
+      "from_id": "FR01-A09",
+      "to_id": "FR01-A10"
+    },
+    {
+      "from_id": "FR01-B01",
+      "to_id": "FR01-B02"
+    },
+    {
+      "from_id": "FR01-B02",
+      "to_id": "FR01-B03"
+    },
+    {
+      "from_id": "FR01-B03",
+      "to_id": "FR01-B04"
+    },
+    {
+      "from_id": "FR01-B04",
+      "to_id": "FR01-B05"
+    },
+    {
+      "from_id": "FR01-B05",
+      "to_id": "FR01-B06"
+    },
+    {
+      "from_id": "FR01-B06",
+      "to_id": "FR01-B07"
+    },
+    {
+      "from_id": "FR01-B07",
+      "to_id": "FR01-B08"
+    },
+    {
+      "from_id": "FR01-B08",
+      "to_id": "FR01-B09"
+    },
+    {
+      "from_id": "FR01-B09",
+      "to_id": "FR01-B10"
+    },
+    {
+      "from_id": "FR02-A01",
+      "to_id": "FR02-A02"
+    },
+    {
+      "from_id": "FR02-A02",
+      "to_id": "FR02-A03"
+    },
+    {
+      "from_id": "FR02-A03",
+      "to_id": "FR02-A04"
+    },
+    {
+      "from_id": "FR02-A04",
+      "to_id": "FR02-A05"
+    },
+    {
+      "from_id": "FR02-A05",
+      "to_id": "FR02-A06"
+    },
+    {
+      "from_id": "FR02-A06",
+      "to_id": "FR02-A07"
+    },
+    {
+      "from_id": "FR02-A07",
+      "to_id": "FR02-A08"
+    },
+    {
+      "from_id": "FR02-A08",
+      "to_id": "FR02-A09"
+    },
+    {
+      "from_id": "FR02-A09",
+      "to_id": "FR02-A10"
+    },
+    {
+      "from_id": "FR02-B01",
+      "to_id": "FR02-B02"
+    },
+    {
+      "from_id": "FR02-B02",
+      "to_id": "FR02-B03"
+    },
+    {
+      "from_id": "FR02-B03",
+      "to_id": "FR02-B04"
+    },
+    {
+      "from_id": "FR02-B04",
+      "to_id": "FR02-B05"
+    },
+    {
+      "from_id": "FR02-B05",
+      "to_id": "FR02-B06"
+    },
+    {
+      "from_id": "FR02-B06",
+      "to_id": "FR02-B07"
+    },
+    {
+      "from_id": "FR02-B07",
+      "to_id": "FR02-B08"
+    },
+    {
+      "from_id": "FR02-B08",
+      "to_id": "FR02-B09"
+    },
+    {
+      "from_id": "FR02-B09",
+      "to_id": "FR02-B10"
+    },
+    {
+      "from_id": "FR03-A01",
+      "to_id": "FR03-A02"
+    },
+    {
+      "from_id": "FR03-A02",
+      "to_id": "FR03-A03"
+    },
+    {
+      "from_id": "FR03-A03",
+      "to_id": "FR03-A04"
+    },
+    {
+      "from_id": "FR03-A04",
+      "to_id": "FR03-A05"
+    },
+    {
+      "from_id": "FR03-A05",
+      "to_id": "FR03-A06"
+    },
+    {
+      "from_id": "FR03-A06",
+      "to_id": "FR03-A07"
+    },
+    {
+      "from_id": "FR03-A07",
+      "to_id": "FR03-A08"
+    },
+    {
+      "from_id": "FR03-A08",
+      "to_id": "FR03-A09"
+    },
+    {
+      "from_id": "FR03-A09",
+      "to_id": "FR03-A10"
+    },
+    {
+      "from_id": "FR03-B01",
+      "to_id": "FR03-B02"
+    },
+    {
+      "from_id": "FR03-B02",
+      "to_id": "FR03-B03"
+    },
+    {
+      "from_id": "FR03-B03",
+      "to_id": "FR03-B04"
+    },
+    {
+      "from_id": "FR03-B04",
+      "to_id": "FR03-B05"
+    },
+    {
+      "from_id": "FR03-B05",
+      "to_id": "FR03-B06"
+    },
+    {
+      "from_id": "FR03-B06",
+      "to_id": "FR03-B07"
+    },
+    {
+      "from_id": "FR03-B07",
+      "to_id": "FR03-B08"
+    },
+    {
+      "from_id": "FR03-B08",
+      "to_id": "FR03-B09"
+    },
+    {
+      "from_id": "FR03-B09",
+      "to_id": "FR03-B10"
+    },
+    {
+      "from_id": "FR04-A01",
+      "to_id": "FR04-A02"
+    },
+    {
+      "from_id": "FR04-A02",
+      "to_id": "FR04-A03"
+    },
+    {
+      "from_id": "FR04-A03",
+      "to_id": "FR04-A04"
+    },
+    {
+      "from_id": "FR04-A04",
+      "to_id": "FR04-A05"
+    },
+    {
+      "from_id": "FR04-A05",
+      "to_id": "FR04-A06"
+    },
+    {
+      "from_id": "FR04-A06",
+      "to_id": "FR04-A07"
+    },
+    {
+      "from_id": "FR04-A07",
+      "to_id": "FR04-A08"
+    },
+    {
+      "from_id": "FR04-A08",
+      "to_id": "FR04-A09"
+    },
+    {
+      "from_id": "FR04-A09",
+      "to_id": "FR04-A10"
+    },
+    {
+      "from_id": "FR04-B01",
+      "to_id": "FR04-B02"
+    },
+    {
+      "from_id": "FR04-B02",
+      "to_id": "FR04-B03"
+    },
+    {
+      "from_id": "FR04-B03",
+      "to_id": "FR04-B04"
+    },
+    {
+      "from_id": "FR04-B04",
+      "to_id": "FR04-B05"
+    },
+    {
+      "from_id": "FR04-B05",
+      "to_id": "FR04-B06"
+    },
+    {
+      "from_id": "FR04-B06",
+      "to_id": "FR04-B07"
+    },
+    {
+      "from_id": "FR04-B07",
+      "to_id": "FR04-B08"
+    },
+    {
+      "from_id": "FR04-B08",
+      "to_id": "FR04-B09"
+    },
+    {
+      "from_id": "FR04-B09",
+      "to_id": "FR04-B10"
+    },
+    {
+      "from_id": "FR05-A01",
+      "to_id": "FR05-A02"
+    },
+    {
+      "from_id": "FR05-A02",
+      "to_id": "FR05-A03"
+    },
+    {
+      "from_id": "FR05-A03",
+      "to_id": "FR05-A04"
+    },
+    {
+      "from_id": "FR05-A04",
+      "to_id": "FR05-A05"
+    },
+    {
+      "from_id": "FR05-A05",
+      "to_id": "FR05-A06"
+    },
+    {
+      "from_id": "FR05-A06",
+      "to_id": "FR05-A07"
+    },
+    {
+      "from_id": "FR05-A07",
+      "to_id": "FR05-A08"
+    },
+    {
+      "from_id": "FR05-A08",
+      "to_id": "FR05-A09"
+    },
+    {
+      "from_id": "FR05-A09",
+      "to_id": "FR05-A10"
+    },
+    {
+      "from_id": "FR05-B01",
+      "to_id": "FR05-B02"
+    },
+    {
+      "from_id": "FR05-B02",
+      "to_id": "FR05-B03"
+    },
+    {
+      "from_id": "FR05-B03",
+      "to_id": "FR05-B04"
+    },
+    {
+      "from_id": "FR05-B04",
+      "to_id": "FR05-B05"
+    },
+    {
+      "from_id": "FR05-B05",
+      "to_id": "FR05-B06"
+    },
+    {
+      "from_id": "FR05-B06",
+      "to_id": "FR05-B07"
+    },
+    {
+      "from_id": "FR05-B07",
+      "to_id": "FR05-B08"
+    },
+    {
+      "from_id": "FR05-B08",
+      "to_id": "FR05-B09"
+    },
+    {
+      "from_id": "FR05-B09",
+      "to_id": "FR05-B10"
+    },
+    {
+      "from_id": "FR06-A01",
+      "to_id": "FR06-A02"
+    },
+    {
+      "from_id": "FR06-A02",
+      "to_id": "FR06-A03"
+    },
+    {
+      "from_id": "FR06-A03",
+      "to_id": "FR06-A04"
+    },
+    {
+      "from_id": "FR06-A04",
+      "to_id": "FR06-A05"
+    },
+    {
+      "from_id": "FR06-A05",
+      "to_id": "FR06-A06"
+    },
+    {
+      "from_id": "FR06-A06",
+      "to_id": "FR06-A07"
+    },
+    {
+      "from_id": "FR06-A07",
+      "to_id": "FR06-A08"
+    },
+    {
+      "from_id": "FR06-A08",
+      "to_id": "FR06-A09"
+    },
+    {
+      "from_id": "FR06-A09",
+      "to_id": "FR06-A10"
+    },
+    {
+      "from_id": "FR06-B01",
+      "to_id": "FR06-B02"
+    },
+    {
+      "from_id": "FR06-B02",
+      "to_id": "FR06-B03"
+    },
+    {
+      "from_id": "FR06-B03",
+      "to_id": "FR06-B04"
+    },
+    {
+      "from_id": "FR06-B04",
+      "to_id": "FR06-B05"
+    },
+    {
+      "from_id": "FR06-B05",
+      "to_id": "FR06-B06"
+    },
+    {
+      "from_id": "FR06-B06",
+      "to_id": "FR06-B07"
+    },
+    {
+      "from_id": "FR06-B07",
+      "to_id": "FR06-B08"
+    },
+    {
+      "from_id": "FR06-B08",
+      "to_id": "FR06-B09"
+    },
+    {
+      "from_id": "FR06-B09",
+      "to_id": "FR06-B10"
+    },
+    {
+      "from_id": "FR07-A01",
+      "to_id": "FR07-A02"
+    },
+    {
+      "from_id": "FR07-A02",
+      "to_id": "FR07-A03"
+    },
+    {
+      "from_id": "FR07-A03",
+      "to_id": "FR07-A04"
+    },
+    {
+      "from_id": "FR07-A04",
+      "to_id": "FR07-A05"
+    },
+    {
+      "from_id": "FR07-A05",
+      "to_id": "FR07-A06"
+    },
+    {
+      "from_id": "FR07-A06",
+      "to_id": "FR07-A07"
+    },
+    {
+      "from_id": "FR07-A07",
+      "to_id": "FR07-A08"
+    },
+    {
+      "from_id": "FR07-A08",
+      "to_id": "FR07-A09"
+    },
+    {
+      "from_id": "FR07-A09",
+      "to_id": "FR07-A10"
+    },
+    {
+      "from_id": "FR07-B01",
+      "to_id": "FR07-B02"
+    },
+    {
+      "from_id": "FR07-B02",
+      "to_id": "FR07-B03"
+    },
+    {
+      "from_id": "FR07-B03",
+      "to_id": "FR07-B04"
+    },
+    {
+      "from_id": "FR07-B04",
+      "to_id": "FR07-B05"
+    },
+    {
+      "from_id": "FR07-B05",
+      "to_id": "FR07-B06"
+    },
+    {
+      "from_id": "FR07-B06",
+      "to_id": "FR07-B07"
+    },
+    {
+      "from_id": "FR07-B07",
+      "to_id": "FR07-B08"
+    },
+    {
+      "from_id": "FR07-B08",
+      "to_id": "FR07-B09"
+    },
+    {
+      "from_id": "FR07-B09",
+      "to_id": "FR07-B10"
+    },
+    {
+      "from_id": "FR08-A01",
+      "to_id": "FR08-A02"
+    },
+    {
+      "from_id": "FR08-A02",
+      "to_id": "FR08-A03"
+    },
+    {
+      "from_id": "FR08-A03",
+      "to_id": "FR08-A04"
+    },
+    {
+      "from_id": "FR08-A04",
+      "to_id": "FR08-A05"
+    },
+    {
+      "from_id": "FR08-A05",
+      "to_id": "FR08-A06"
+    },
+    {
+      "from_id": "FR08-A06",
+      "to_id": "FR08-A07"
+    },
+    {
+      "from_id": "FR08-A07",
+      "to_id": "FR08-A08"
+    },
+    {
+      "from_id": "FR08-A08",
+      "to_id": "FR08-A09"
+    },
+    {
+      "from_id": "FR08-A09",
+      "to_id": "FR08-A10"
+    },
+    {
+      "from_id": "FR08-B01",
+      "to_id": "FR08-B02"
+    },
+    {
+      "from_id": "FR08-B02",
+      "to_id": "FR08-B03"
+    },
+    {
+      "from_id": "FR08-B03",
+      "to_id": "FR08-B04"
+    },
+    {
+      "from_id": "FR08-B04",
+      "to_id": "FR08-B05"
+    },
+    {
+      "from_id": "FR08-B05",
+      "to_id": "FR08-B06"
+    },
+    {
+      "from_id": "FR08-B06",
+      "to_id": "FR08-B07"
+    },
+    {
+      "from_id": "FR08-B07",
+      "to_id": "FR08-B08"
+    },
+    {
+      "from_id": "FR08-B08",
+      "to_id": "FR08-B09"
+    },
+    {
+      "from_id": "FR08-B09",
+      "to_id": "FR08-B10"
+    },
+    {
+      "from_id": "FR09-A01",
+      "to_id": "FR09-A02"
+    },
+    {
+      "from_id": "FR09-A02",
+      "to_id": "FR09-A03"
+    },
+    {
+      "from_id": "FR09-A03",
+      "to_id": "FR09-A04"
+    },
+    {
+      "from_id": "FR09-A04",
+      "to_id": "FR09-A05"
+    },
+    {
+      "from_id": "FR09-A05",
+      "to_id": "FR09-A06"
+    },
+    {
+      "from_id": "FR09-A06",
+      "to_id": "FR09-A07"
+    },
+    {
+      "from_id": "FR09-A07",
+      "to_id": "FR09-A08"
+    },
+    {
+      "from_id": "FR09-A08",
+      "to_id": "FR09-A09"
+    },
+    {
+      "from_id": "FR09-A09",
+      "to_id": "FR09-A10"
+    },
+    {
+      "from_id": "FR09-B01",
+      "to_id": "FR09-B02"
+    },
+    {
+      "from_id": "FR09-B02",
+      "to_id": "FR09-B03"
+    },
+    {
+      "from_id": "FR09-B03",
+      "to_id": "FR09-B04"
+    },
+    {
+      "from_id": "FR09-B04",
+      "to_id": "FR09-B05"
+    },
+    {
+      "from_id": "FR09-B05",
+      "to_id": "FR09-B06"
+    },
+    {
+      "from_id": "FR09-B06",
+      "to_id": "FR09-B07"
+    },
+    {
+      "from_id": "FR09-B07",
+      "to_id": "FR09-B08"
+    },
+    {
+      "from_id": "FR09-B08",
+      "to_id": "FR09-B09"
+    },
+    {
+      "from_id": "FR09-B09",
+      "to_id": "FR09-B10"
+    },
+    {
+      "from_id": "FR10-A01",
+      "to_id": "FR10-A02"
+    },
+    {
+      "from_id": "FR10-A02",
+      "to_id": "FR10-A03"
+    },
+    {
+      "from_id": "FR10-A03",
+      "to_id": "FR10-A04"
+    },
+    {
+      "from_id": "FR10-A04",
+      "to_id": "FR10-A05"
+    },
+    {
+      "from_id": "FR10-A05",
+      "to_id": "FR10-A06"
+    },
+    {
+      "from_id": "FR10-A06",
+      "to_id": "FR10-A07"
+    },
+    {
+      "from_id": "FR10-A07",
+      "to_id": "FR10-A08"
+    },
+    {
+      "from_id": "FR10-A08",
+      "to_id": "FR10-A09"
+    },
+    {
+      "from_id": "FR10-A09",
+      "to_id": "FR10-A10"
+    },
+    {
+      "from_id": "FR10-B01",
+      "to_id": "FR10-B02"
+    },
+    {
+      "from_id": "FR10-B02",
+      "to_id": "FR10-B03"
+    },
+    {
+      "from_id": "FR10-B03",
+      "to_id": "FR10-B04"
+    },
+    {
+      "from_id": "FR10-B04",
+      "to_id": "FR10-B05"
+    },
+    {
+      "from_id": "FR10-B05",
+      "to_id": "FR10-B06"
+    },
+    {
+      "from_id": "FR10-B06",
+      "to_id": "FR10-B07"
+    },
+    {
+      "from_id": "FR10-B07",
+      "to_id": "FR10-B08"
+    },
+    {
+      "from_id": "FR10-B08",
+      "to_id": "FR10-B09"
+    },
+    {
+      "from_id": "FR10-B09",
+      "to_id": "FR10-B10"
+    },
+    {
+      "from_id": "FR11-A01",
+      "to_id": "FR11-A02"
+    },
+    {
+      "from_id": "FR11-A02",
+      "to_id": "FR11-A03"
+    },
+    {
+      "from_id": "FR11-A03",
+      "to_id": "FR11-A04"
+    },
+    {
+      "from_id": "FR11-A04",
+      "to_id": "FR11-A05"
+    },
+    {
+      "from_id": "FR11-A05",
+      "to_id": "FR11-A06"
+    },
+    {
+      "from_id": "FR11-A06",
+      "to_id": "FR11-A07"
+    },
+    {
+      "from_id": "FR11-A07",
+      "to_id": "FR11-A08"
+    },
+    {
+      "from_id": "FR11-A08",
+      "to_id": "FR11-A09"
+    },
+    {
+      "from_id": "FR11-A09",
+      "to_id": "FR11-A10"
+    },
+    {
+      "from_id": "FR11-B01",
+      "to_id": "FR11-B02"
+    },
+    {
+      "from_id": "FR11-B02",
+      "to_id": "FR11-B03"
+    },
+    {
+      "from_id": "FR11-B03",
+      "to_id": "FR11-B04"
+    },
+    {
+      "from_id": "FR11-B04",
+      "to_id": "FR11-B05"
+    },
+    {
+      "from_id": "FR11-B05",
+      "to_id": "FR11-B06"
+    },
+    {
+      "from_id": "FR11-B06",
+      "to_id": "FR11-B07"
+    },
+    {
+      "from_id": "FR11-B07",
+      "to_id": "FR11-B08"
+    },
+    {
+      "from_id": "FR11-B08",
+      "to_id": "FR11-B09"
+    },
+    {
+      "from_id": "FR11-B09",
+      "to_id": "FR11-B10"
+    },
+    {
+      "from_id": "FR12-A01",
+      "to_id": "FR12-A02"
+    },
+    {
+      "from_id": "FR12-A02",
+      "to_id": "FR12-A03"
+    },
+    {
+      "from_id": "FR12-A03",
+      "to_id": "FR12-A04"
+    },
+    {
+      "from_id": "FR12-A04",
+      "to_id": "FR12-A05"
+    },
+    {
+      "from_id": "FR12-A05",
+      "to_id": "FR12-A06"
+    },
+    {
+      "from_id": "FR12-A06",
+      "to_id": "FR12-A07"
+    },
+    {
+      "from_id": "FR12-A07",
+      "to_id": "FR12-A08"
+    },
+    {
+      "from_id": "FR12-A08",
+      "to_id": "FR12-A09"
+    },
+    {
+      "from_id": "FR12-A09",
+      "to_id": "FR12-A10"
+    },
+    {
+      "from_id": "FR12-B01",
+      "to_id": "FR12-B02"
+    },
+    {
+      "from_id": "FR12-B02",
+      "to_id": "FR12-B03"
+    },
+    {
+      "from_id": "FR12-B03",
+      "to_id": "FR12-B04"
+    },
+    {
+      "from_id": "FR12-B04",
+      "to_id": "FR12-B05"
+    },
+    {
+      "from_id": "FR12-B05",
+      "to_id": "FR12-B06"
+    },
+    {
+      "from_id": "FR12-B06",
+      "to_id": "FR12-B07"
+    },
+    {
+      "from_id": "FR12-B07",
+      "to_id": "FR12-B08"
+    },
+    {
+      "from_id": "FR12-B08",
+      "to_id": "FR12-B09"
+    },
+    {
+      "from_id": "FR12-B09",
+      "to_id": "FR12-B10"
+    },
+    {
+      "from_id": "FR13-A01",
+      "to_id": "FR13-A02"
+    },
+    {
+      "from_id": "FR13-A02",
+      "to_id": "FR13-A03"
+    },
+    {
+      "from_id": "FR13-A03",
+      "to_id": "FR13-A04"
+    },
+    {
+      "from_id": "FR13-A04",
+      "to_id": "FR13-A05"
+    },
+    {
+      "from_id": "FR13-A05",
+      "to_id": "FR13-A06"
+    },
+    {
+      "from_id": "FR13-A06",
+      "to_id": "FR13-A07"
+    },
+    {
+      "from_id": "FR13-A07",
+      "to_id": "FR13-A08"
+    },
+    {
+      "from_id": "FR13-A08",
+      "to_id": "FR13-A09"
+    },
+    {
+      "from_id": "FR13-A09",
+      "to_id": "FR13-A10"
+    },
+    {
+      "from_id": "FR13-B01",
+      "to_id": "FR13-B02"
+    },
+    {
+      "from_id": "FR13-B02",
+      "to_id": "FR13-B03"
+    },
+    {
+      "from_id": "FR13-B03",
+      "to_id": "FR13-B04"
+    },
+    {
+      "from_id": "FR13-B04",
+      "to_id": "FR13-B05"
+    },
+    {
+      "from_id": "FR13-B05",
+      "to_id": "FR13-B06"
+    },
+    {
+      "from_id": "FR13-B06",
+      "to_id": "FR13-B07"
+    },
+    {
+      "from_id": "FR13-B07",
+      "to_id": "FR13-B08"
+    },
+    {
+      "from_id": "FR13-B08",
+      "to_id": "FR13-B09"
+    },
+    {
+      "from_id": "FR13-B09",
+      "to_id": "FR13-B10"
+    },
+    {
+      "from_id": "FR14-A01",
+      "to_id": "FR14-A02"
+    },
+    {
+      "from_id": "FR14-A02",
+      "to_id": "FR14-A03"
+    },
+    {
+      "from_id": "FR14-A03",
+      "to_id": "FR14-A04"
+    },
+    {
+      "from_id": "FR14-A04",
+      "to_id": "FR14-A05"
+    },
+    {
+      "from_id": "FR14-A05",
+      "to_id": "FR14-A06"
+    },
+    {
+      "from_id": "FR14-A06",
+      "to_id": "FR14-A07"
+    },
+    {
+      "from_id": "FR14-A07",
+      "to_id": "FR14-A08"
+    },
+    {
+      "from_id": "FR14-A08",
+      "to_id": "FR14-A09"
+    },
+    {
+      "from_id": "FR14-A09",
+      "to_id": "FR14-A10"
+    },
+    {
+      "from_id": "FR14-B01",
+      "to_id": "FR14-B02"
+    },
+    {
+      "from_id": "FR14-B02",
+      "to_id": "FR14-B03"
+    },
+    {
+      "from_id": "FR14-B03",
+      "to_id": "FR14-B04"
+    },
+    {
+      "from_id": "FR14-B04",
+      "to_id": "FR14-B05"
+    },
+    {
+      "from_id": "FR14-B05",
+      "to_id": "FR14-B06"
+    },
+    {
+      "from_id": "FR14-B06",
+      "to_id": "FR14-B07"
+    },
+    {
+      "from_id": "FR14-B07",
+      "to_id": "FR14-B08"
+    },
+    {
+      "from_id": "FR14-B08",
+      "to_id": "FR14-B09"
+    },
+    {
+      "from_id": "FR14-B09",
+      "to_id": "FR14-B10"
+    },
+    {
+      "from_id": "FR15-A01",
+      "to_id": "FR15-A02"
+    },
+    {
+      "from_id": "FR15-A02",
+      "to_id": "FR15-A03"
+    },
+    {
+      "from_id": "FR15-A03",
+      "to_id": "FR15-A04"
+    },
+    {
+      "from_id": "FR15-A04",
+      "to_id": "FR15-A05"
+    },
+    {
+      "from_id": "FR15-A05",
+      "to_id": "FR15-A06"
+    },
+    {
+      "from_id": "FR15-A06",
+      "to_id": "FR15-A07"
+    },
+    {
+      "from_id": "FR15-A07",
+      "to_id": "FR15-A08"
+    },
+    {
+      "from_id": "FR15-A08",
+      "to_id": "FR15-A09"
+    },
+    {
+      "from_id": "FR15-A09",
+      "to_id": "FR15-A10"
+    },
+    {
+      "from_id": "FR15-B01",
+      "to_id": "FR15-B02"
+    },
+    {
+      "from_id": "FR15-B02",
+      "to_id": "FR15-B03"
+    },
+    {
+      "from_id": "FR15-B03",
+      "to_id": "FR15-B04"
+    },
+    {
+      "from_id": "FR15-B04",
+      "to_id": "FR15-B05"
+    },
+    {
+      "from_id": "FR15-B05",
+      "to_id": "FR15-B06"
+    },
+    {
+      "from_id": "FR15-B06",
+      "to_id": "FR15-B07"
+    },
+    {
+      "from_id": "FR15-B07",
+      "to_id": "FR15-B08"
+    },
+    {
+      "from_id": "FR15-B08",
+      "to_id": "FR15-B09"
+    },
+    {
+      "from_id": "FR15-B09",
+      "to_id": "FR15-B10"
+    },
+    {
+      "from_id": "FR16-A01",
+      "to_id": "FR16-A02"
+    },
+    {
+      "from_id": "FR16-A02",
+      "to_id": "FR16-A03"
+    },
+    {
+      "from_id": "FR16-A03",
+      "to_id": "FR16-A04"
+    },
+    {
+      "from_id": "FR16-A04",
+      "to_id": "FR16-A05"
+    },
+    {
+      "from_id": "FR16-A05",
+      "to_id": "FR16-A06"
+    },
+    {
+      "from_id": "FR16-A06",
+      "to_id": "FR16-A07"
+    },
+    {
+      "from_id": "FR16-A07",
+      "to_id": "FR16-A08"
+    },
+    {
+      "from_id": "FR16-A08",
+      "to_id": "FR16-A09"
+    },
+    {
+      "from_id": "FR16-A09",
+      "to_id": "FR16-A10"
+    },
+    {
+      "from_id": "FR16-B01",
+      "to_id": "FR16-B02"
+    },
+    {
+      "from_id": "FR16-B02",
+      "to_id": "FR16-B03"
+    },
+    {
+      "from_id": "FR16-B03",
+      "to_id": "FR16-B04"
+    },
+    {
+      "from_id": "FR16-B04",
+      "to_id": "FR16-B05"
+    },
+    {
+      "from_id": "FR16-B05",
+      "to_id": "FR16-B06"
+    },
+    {
+      "from_id": "FR16-B06",
+      "to_id": "FR16-B07"
+    },
+    {
+      "from_id": "FR16-B07",
+      "to_id": "FR16-B08"
+    },
+    {
+      "from_id": "FR16-B08",
+      "to_id": "FR16-B09"
+    },
+    {
+      "from_id": "FR16-B09",
+      "to_id": "FR16-B10"
+    },
+    {
+      "from_id": "FR17-A01",
+      "to_id": "FR17-A02"
+    },
+    {
+      "from_id": "FR17-A02",
+      "to_id": "FR17-A03"
+    },
+    {
+      "from_id": "FR17-A03",
+      "to_id": "FR17-A04"
+    },
+    {
+      "from_id": "FR17-A04",
+      "to_id": "FR17-A05"
+    },
+    {
+      "from_id": "FR17-A05",
+      "to_id": "FR17-A06"
+    },
+    {
+      "from_id": "FR17-A06",
+      "to_id": "FR17-A07"
+    },
+    {
+      "from_id": "FR17-A07",
+      "to_id": "FR17-A08"
+    },
+    {
+      "from_id": "FR17-A08",
+      "to_id": "FR17-A09"
+    },
+    {
+      "from_id": "FR17-A09",
+      "to_id": "FR17-A10"
+    },
+    {
+      "from_id": "FR17-B01",
+      "to_id": "FR17-B02"
+    },
+    {
+      "from_id": "FR17-B02",
+      "to_id": "FR17-B03"
+    },
+    {
+      "from_id": "FR17-B03",
+      "to_id": "FR17-B04"
+    },
+    {
+      "from_id": "FR17-B04",
+      "to_id": "FR17-B05"
+    },
+    {
+      "from_id": "FR17-B05",
+      "to_id": "FR17-B06"
+    },
+    {
+      "from_id": "FR17-B06",
+      "to_id": "FR17-B07"
+    },
+    {
+      "from_id": "FR17-B07",
+      "to_id": "FR17-B08"
+    },
+    {
+      "from_id": "FR17-B08",
+      "to_id": "FR17-B09"
+    },
+    {
+      "from_id": "FR17-B09",
+      "to_id": "FR17-B10"
+    },
+    {
+      "from_id": "FR18-A01",
+      "to_id": "FR18-A02"
+    },
+    {
+      "from_id": "FR18-A02",
+      "to_id": "FR18-A03"
+    },
+    {
+      "from_id": "FR18-A03",
+      "to_id": "FR18-A04"
+    },
+    {
+      "from_id": "FR18-A04",
+      "to_id": "FR18-A05"
+    },
+    {
+      "from_id": "FR18-A05",
+      "to_id": "FR18-A06"
+    },
+    {
+      "from_id": "FR18-A06",
+      "to_id": "FR18-A07"
+    },
+    {
+      "from_id": "FR18-A07",
+      "to_id": "FR18-A08"
+    },
+    {
+      "from_id": "FR18-A08",
+      "to_id": "FR18-A09"
+    },
+    {
+      "from_id": "FR18-A09",
+      "to_id": "FR18-A10"
+    },
+    {
+      "from_id": "FR18-B01",
+      "to_id": "FR18-B02"
+    },
+    {
+      "from_id": "FR18-B02",
+      "to_id": "FR18-B03"
+    },
+    {
+      "from_id": "FR18-B03",
+      "to_id": "FR18-B04"
+    },
+    {
+      "from_id": "FR18-B04",
+      "to_id": "FR18-B05"
+    },
+    {
+      "from_id": "FR18-B05",
+      "to_id": "FR18-B06"
+    },
+    {
+      "from_id": "FR18-B06",
+      "to_id": "FR18-B07"
+    },
+    {
+      "from_id": "FR18-B07",
+      "to_id": "FR18-B08"
+    },
+    {
+      "from_id": "FR18-B08",
+      "to_id": "FR18-B09"
+    },
+    {
+      "from_id": "FR18-B09",
+      "to_id": "FR18-B10"
+    },
+    {
+      "from_id": "FR19-A01",
+      "to_id": "FR19-A02"
+    },
+    {
+      "from_id": "FR19-A02",
+      "to_id": "FR19-A03"
+    },
+    {
+      "from_id": "FR19-A03",
+      "to_id": "FR19-A04"
+    },
+    {
+      "from_id": "FR19-A04",
+      "to_id": "FR19-A05"
+    },
+    {
+      "from_id": "FR19-A05",
+      "to_id": "FR19-A06"
+    },
+    {
+      "from_id": "FR19-A06",
+      "to_id": "FR19-A07"
+    },
+    {
+      "from_id": "FR19-A07",
+      "to_id": "FR19-A08"
+    },
+    {
+      "from_id": "FR19-A08",
+      "to_id": "FR19-A09"
+    },
+    {
+      "from_id": "FR19-A09",
+      "to_id": "FR19-A10"
+    },
+    {
+      "from_id": "FR19-B01",
+      "to_id": "FR19-B02"
+    },
+    {
+      "from_id": "FR19-B02",
+      "to_id": "FR19-B03"
+    },
+    {
+      "from_id": "FR19-B03",
+      "to_id": "FR19-B04"
+    },
+    {
+      "from_id": "FR19-B04",
+      "to_id": "FR19-B05"
+    },
+    {
+      "from_id": "FR19-B05",
+      "to_id": "FR19-B06"
+    },
+    {
+      "from_id": "FR19-B06",
+      "to_id": "FR19-B07"
+    },
+    {
+      "from_id": "FR19-B07",
+      "to_id": "FR19-B08"
+    },
+    {
+      "from_id": "FR19-B08",
+      "to_id": "FR19-B09"
+    },
+    {
+      "from_id": "FR19-B09",
+      "to_id": "FR19-B10"
+    },
+    {
+      "from_id": "FR20-A01",
+      "to_id": "FR20-A02"
+    },
+    {
+      "from_id": "FR20-A02",
+      "to_id": "FR20-A03"
+    },
+    {
+      "from_id": "FR20-A03",
+      "to_id": "FR20-A04"
+    },
+    {
+      "from_id": "FR20-A04",
+      "to_id": "FR20-A05"
+    },
+    {
+      "from_id": "FR20-A05",
+      "to_id": "FR20-A06"
+    },
+    {
+      "from_id": "FR20-A06",
+      "to_id": "FR20-A07"
+    },
+    {
+      "from_id": "FR20-A07",
+      "to_id": "FR20-A08"
+    },
+    {
+      "from_id": "FR20-A08",
+      "to_id": "FR20-A09"
+    },
+    {
+      "from_id": "FR20-A09",
+      "to_id": "FR20-A10"
+    },
+    {
+      "from_id": "FR20-B01",
+      "to_id": "FR20-B02"
+    },
+    {
+      "from_id": "FR20-B02",
+      "to_id": "FR20-B03"
+    },
+    {
+      "from_id": "FR20-B03",
+      "to_id": "FR20-B04"
+    },
+    {
+      "from_id": "FR20-B04",
+      "to_id": "FR20-B05"
+    },
+    {
+      "from_id": "FR20-B05",
+      "to_id": "FR20-B06"
+    },
+    {
+      "from_id": "FR20-B06",
+      "to_id": "FR20-B07"
+    },
+    {
+      "from_id": "FR20-B07",
+      "to_id": "FR20-B08"
+    },
+    {
+      "from_id": "FR20-B08",
+      "to_id": "FR20-B09"
+    },
+    {
+      "from_id": "FR20-B09",
+      "to_id": "FR20-B10"
+    }
+  ],
+  "density": 20
+}

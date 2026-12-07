@@ -1,0 +1,46 @@
+{
+  "methods": {
+    "SR": {
+      "n": 5,
+      "hits": 1,
+      "wrong": 0,
+      "statuses": {
+        "invalid_evidence": 3,
+        "supported_proposal": 1,
+        "needs_clarification": 1
+      }
+    },
+    "SG": {
+      "n": 5,
+      "hits": 3,
+      "wrong": 0,
+      "statuses": {
+        "supported_proposal": 3,
+        "needs_clarification": 1,
+        "invalid_evidence": 1
+      }
+    },
+    "TG": {
+      "n": 5,
+      "hits": 1,
+      "wrong": 0,
+      "statuses": {
+        "supported_proposal": 1,
+        "needs_clarification": 4
+      }
+    }
+  },
+  "usage": {
+    "ceiling_usd": "0.50",
+    "committed_usd": "0.01007783",
+    "measured_usd": "0.01007783",
+    "pending_usd": "0E-8",
+    "requests": 20,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 51992,
+    "output_tokens": 5089,
+    "halt_reason": null
+  },
+  "gate": "requires_semantic_review_or_no_go",
+  "d2": "not_run"
+}

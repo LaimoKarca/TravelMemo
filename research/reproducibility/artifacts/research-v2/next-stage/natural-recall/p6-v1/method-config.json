@@ -1,0 +1,46 @@
+{
+  "anchors": 10,
+  "bootstrap": 2000,
+  "diagnostic_task_mapping": {
+    "adjacent": "adjacent",
+    "associative": "associative",
+    "attribute_query": "attribute_query",
+    "clarify": "clarify",
+    "comparison": "comparison",
+    "conditional_after": "temporal_match",
+    "direct": "direct",
+    "exact_hop": "exact_hop",
+    "first_matching": "first_matching",
+    "premise": "premise",
+    "temporal_match": "temporal_match",
+    "temporal_range": "temporal_range"
+  },
+  "direction_denominator": "gold next/prev only; unresolved parse is not correct",
+  "hops": 8,
+  "index": "event_only",
+  "low_overlap_anchor_first_max": 0.065535,
+  "methods": [
+    "bm25",
+    "e5",
+    "rrf",
+    "rrf_time",
+    "legacy_next",
+    "scan",
+    "graph",
+    "rerank"
+  ],
+  "paths": "same-owner, same-trip",
+  "primary": "independent / B / low-overlap answerable nonadjacent / scan minus rrf / target_set_at_size",
+  "query_inputs": [
+    "query_text",
+    "owner_id",
+    "filters",
+    "context"
+  ],
+  "rank": 50,
+  "references": "P5 preflight score, P6 stage attribution",
+  "rrf_k": 60,
+  "seed": 92017,
+  "selection": "same semantic and structural gate frozen before generation; quota is a target",
+  "sensitivity": "rrf_time_k10"
+}

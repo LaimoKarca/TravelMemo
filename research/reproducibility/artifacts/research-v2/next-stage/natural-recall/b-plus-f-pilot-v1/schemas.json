@@ -1,0 +1,265 @@
+{
+  "response": {
+    "$defs": {
+      "AnswerPart": {
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "title": "Answer",
+            "type": "string"
+          },
+          "target_source_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Target Source Ids",
+            "type": "array"
+          },
+          "context_source_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Context Source Ids",
+            "type": "array"
+          },
+          "checks": {
+            "items": {
+              "$ref": "#/$defs/Check"
+            },
+            "title": "Checks",
+            "type": "array"
+          }
+        },
+        "required": [
+          "answer",
+          "target_source_ids",
+          "context_source_ids",
+          "checks"
+        ],
+        "title": "AnswerPart",
+        "type": "object"
+      },
+      "Check": {
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "enum": [
+              "date",
+              "time_period",
+              "price",
+              "city",
+              "same_trip",
+              "same_day",
+              "after",
+              "before",
+              "next",
+              "previous",
+              "next_day"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "event_id": {
+            "title": "Event Id",
+            "type": "string"
+          },
+          "reference_id": {
+            "title": "Reference Id",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value",
+            "type": "string"
+          },
+          "query_span": {
+            "title": "Query Span",
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "event_id",
+          "reference_id",
+          "value",
+          "query_span"
+        ],
+        "title": "Check",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "status": {
+        "enum": [
+          "supported_proposal",
+          "needs_clarification",
+          "insufficient_evidence",
+          "missing_fact"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "parts": {
+        "items": {
+          "$ref": "#/$defs/AnswerPart"
+        },
+        "title": "Parts",
+        "type": "array"
+      },
+      "collection_scope": {
+        "enum": [
+          "none",
+          "candidate_only",
+          "day",
+          "trip",
+          "owner"
+        ],
+        "title": "Collection Scope",
+        "type": "string"
+      },
+      "scope_value": {
+        "title": "Scope Value",
+        "type": "string"
+      },
+      "clarification": {
+        "title": "Clarification",
+        "type": "string"
+      }
+    },
+    "required": [
+      "status",
+      "parts",
+      "collection_scope",
+      "scope_value",
+      "clarification"
+    ],
+    "title": "Response",
+    "type": "object"
+  },
+  "judge": {
+    "$defs": {
+      "Verdict": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "T": {
+            "enum": [
+              0,
+              1,
+              2
+            ],
+            "title": "T",
+            "type": "integer"
+          },
+          "E": {
+            "enum": [
+              0,
+              1,
+              2
+            ],
+            "title": "E",
+            "type": "integer"
+          },
+          "D": {
+            "enum": [
+              0,
+              1,
+              2
+            ],
+            "title": "D",
+            "type": "integer"
+          },
+          "unsupported": {
+            "enum": [
+              "yes",
+              "no",
+              "no_claim",
+              "uncertain"
+            ],
+            "title": "Unsupported",
+            "type": "string"
+          },
+          "action": {
+            "enum": [
+              "answer",
+              "correction",
+              "conditional",
+              "clarify",
+              "missing_fact",
+              "insufficient",
+              "other"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "reason_T": {
+            "title": "Reason T",
+            "type": "string"
+          },
+          "reason_E": {
+            "title": "Reason E",
+            "type": "string"
+          },
+          "reason_D": {
+            "title": "Reason D",
+            "type": "string"
+          },
+          "evidence_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Evidence Ids",
+            "type": "array"
+          }
+        },
+        "required": [
+          "id",
+          "T",
+          "E",
+          "D",
+          "unsupported",
+          "action",
+          "reason_T",
+          "reason_E",
+          "reason_D",
+          "evidence_ids"
+        ],
+        "title": "Verdict",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "reference_status": {
+        "enum": [
+          "supported",
+          "questionable",
+          "uncertain"
+        ],
+        "title": "Reference Status",
+        "type": "string"
+      },
+      "reference_reason": {
+        "title": "Reference Reason",
+        "type": "string"
+      },
+      "results": {
+        "items": {
+          "$ref": "#/$defs/Verdict"
+        },
+        "title": "Results",
+        "type": "array"
+      }
+    },
+    "required": [
+      "reference_status",
+      "reference_reason",
+      "results"
+    ],
+    "title": "Batch",
+    "type": "object"
+  }
+}

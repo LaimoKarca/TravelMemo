@@ -1,0 +1,1368 @@
+{
+  "eligible": 207,
+  "complete": 207,
+  "excluded": [
+    "luna-B60/Q063"
+  ],
+  "fresh_generated": 368,
+  "generation_success": 368,
+  "review_calls": 487,
+  "review_success": 486,
+  "first_two_agreement_n": 414,
+  "agreement": {
+    "T": 371,
+    "E": 396,
+    "D": 375,
+    "unsupported": 372,
+    "action": 372,
+    "STS": 372
+  },
+  "groups": {
+    "all": {
+      "B": {
+        "n": 207,
+        "T": {
+          "2": 23,
+          "1": 150,
+          "0": 34
+        },
+        "E": {
+          "1": 182,
+          "2": 19,
+          "0": 6
+        },
+        "D": {
+          "2": 22,
+          "1": 149,
+          "0": 36
+        },
+        "STS": {
+          "2": 22,
+          "1": 144,
+          "0": 41
+        },
+        "unsupported": {
+          "no_claim": 28,
+          "no": 150,
+          "uncertain": 23,
+          "yes": 6
+        },
+        "status": {
+          "needs_clarification": 16,
+          "supported_proposal": 136,
+          "insufficient_evidence": 33,
+          "invalid_evidence": 20,
+          "missing_fact": 2
+        },
+        "STS_pass": 144,
+        "STS_unknown": 22,
+        "unsupported_yes": 6,
+        "unsupported_unknown": 23,
+        "fact_n": 156,
+        "unsupported_rate": 0.038461538461538464,
+        "upper_risk": 0.14009661835748793,
+        "bad_clarify": 8,
+        "strict_hit": 91,
+        "median_ms": 2988.160700071603
+      },
+      "BC": {
+        "n": 207,
+        "T": {
+          "2": 15,
+          "1": 162,
+          "0": 30
+        },
+        "E": {
+          "1": 186,
+          "2": 11,
+          "0": 10
+        },
+        "D": {
+          "2": 14,
+          "1": 162,
+          "0": 31
+        },
+        "STS": {
+          "2": 14,
+          "1": 155,
+          "0": 38
+        },
+        "unsupported": {
+          "no_claim": 25,
+          "no": 158,
+          "uncertain": 12,
+          "yes": 12
+        },
+        "status": {
+          "needs_clarification": 10,
+          "supported_proposal": 154,
+          "invalid_evidence": 11,
+          "insufficient_evidence": 29,
+          "missing_fact": 3
+        },
+        "STS_pass": 155,
+        "STS_unknown": 14,
+        "unsupported_yes": 12,
+        "unsupported_unknown": 12,
+        "fact_n": 170,
+        "unsupported_rate": 0.07058823529411765,
+        "upper_risk": 0.11594202898550725,
+        "bad_clarify": 3,
+        "strict_hit": 102,
+        "median_ms": 2856.937399832532
+      },
+      "pairs": {
+        "2/2": 10,
+        "1/1": 133,
+        "1/2": 4,
+        "0/0": 27,
+        "1/0": 7,
+        "0/1": 14,
+        "2/1": 8,
+        "2/0": 4
+      },
+      "gains": [
+        "luna-B60/Q014",
+        "luna-B20/Q043",
+        "luna-B20/Q035",
+        "sol20/DEV004-C3",
+        "independent/N025",
+        "luna-B60/Q012",
+        "luna-B60/Q096",
+        "independent/N026",
+        "luna-B20/Q076",
+        "luna-B60/Q082",
+        "luna-B20/Q072",
+        "luna-B20/Q100",
+        "sol60/DEV004-C3",
+        "luna-B60/Q098",
+        "luna-B60/Q021",
+        "sol60/DEV006-C4",
+        "luna-B60/Q051",
+        "luna-B60/Q015",
+        "luna-B20/Q077",
+        "luna-B20/Q011",
+        "luna-B20/Q071",
+        "luna-B20/Q097"
+      ],
+      "losses": [
+        "independent/N022",
+        "luna-B20/Q056",
+        "luna-B20/Q091",
+        "luna-B60/Q033",
+        "sol20/DEV004-C1",
+        "luna-B20/Q090",
+        "luna-B20/Q031",
+        "luna-B20/Q005",
+        "luna-B60/Q069",
+        "independent/N005",
+        "luna-B20/Q042"
+      ]
+    },
+    "fresh": {
+      "B": {
+        "n": 184,
+        "T": {
+          "2": 16,
+          "1": 139,
+          "0": 29
+        },
+        "E": {
+          "1": 166,
+          "2": 13,
+          "0": 5
+        },
+        "D": {
+          "2": 15,
+          "1": 139,
+          "0": 30
+        },
+        "STS": {
+          "2": 15,
+          "1": 134,
+          "0": 35
+        },
+        "unsupported": {
+          "no_claim": 24,
+          "no": 140,
+          "uncertain": 16,
+          "yes": 4
+        },
+        "status": {
+          "needs_clarification": 15,
+          "supported_proposal": 125,
+          "insufficient_evidence": 28,
+          "invalid_evidence": 14,
+          "missing_fact": 2
+        },
+        "STS_pass": 134,
+        "STS_unknown": 15,
+        "unsupported_yes": 4,
+        "unsupported_unknown": 16,
+        "fact_n": 144,
+        "unsupported_rate": 0.027777777777777776,
+        "upper_risk": 0.10869565217391304,
+        "bad_clarify": 7,
+        "strict_hit": 86,
+        "median_ms": 3138.059900025837
+      },
+      "BC": {
+        "n": 184,
+        "T": {
+          "2": 11,
+          "1": 148,
+          "0": 25
+        },
+        "E": {
+          "1": 167,
+          "2": 9,
+          "0": 8
+        },
+        "D": {
+          "2": 11,
+          "1": 149,
+          "0": 24
+        },
+        "STS": {
+          "2": 11,
+          "1": 142,
+          "0": 31
+        },
+        "unsupported": {
+          "no_claim": 24,
+          "no": 141,
+          "uncertain": 10,
+          "yes": 9
+        },
+        "status": {
+          "needs_clarification": 10,
+          "supported_proposal": 135,
+          "invalid_evidence": 9,
+          "insufficient_evidence": 27,
+          "missing_fact": 3
+        },
+        "STS_pass": 142,
+        "STS_unknown": 11,
+        "unsupported_yes": 9,
+        "unsupported_unknown": 10,
+        "fact_n": 150,
+        "unsupported_rate": 0.06,
+        "upper_risk": 0.10326086956521739,
+        "bad_clarify": 3,
+        "strict_hit": 91,
+        "median_ms": 3055.344150052406
+      },
+      "pairs": {
+        "2/2": 7,
+        "1/1": 125,
+        "1/2": 4,
+        "0/0": 24,
+        "1/0": 5,
+        "0/1": 11,
+        "2/1": 6,
+        "2/0": 2
+      },
+      "gains": [
+        "luna-B60/Q014",
+        "luna-B20/Q043",
+        "luna-B20/Q035",
+        "sol20/DEV004-C3",
+        "luna-B60/Q012",
+        "luna-B60/Q096",
+        "independent/N026",
+        "luna-B20/Q076",
+        "luna-B60/Q082",
+        "luna-B20/Q072",
+        "luna-B20/Q100",
+        "sol60/DEV004-C3",
+        "luna-B60/Q051",
+        "luna-B60/Q015",
+        "luna-B20/Q077",
+        "luna-B20/Q071",
+        "luna-B20/Q097"
+      ],
+      "losses": [
+        "independent/N022",
+        "luna-B20/Q056",
+        "luna-B20/Q091",
+        "sol20/DEV004-C1",
+        "luna-B20/Q090",
+        "luna-B20/Q005",
+        "luna-B60/Q069",
+        "independent/N005",
+        "luna-B20/Q042"
+      ]
+    },
+    "pilot": {
+      "B": {
+        "n": 23,
+        "T": {
+          "1": 11,
+          "0": 5,
+          "2": 7
+        },
+        "E": {
+          "1": 16,
+          "2": 6,
+          "0": 1
+        },
+        "D": {
+          "1": 10,
+          "0": 6,
+          "2": 7
+        },
+        "STS": {
+          "1": 10,
+          "0": 6,
+          "2": 7
+        },
+        "unsupported": {
+          "no": 10,
+          "uncertain": 7,
+          "yes": 2,
+          "no_claim": 4
+        },
+        "status": {
+          "supported_proposal": 11,
+          "invalid_evidence": 6,
+          "insufficient_evidence": 5,
+          "needs_clarification": 1
+        },
+        "STS_pass": 10,
+        "STS_unknown": 7,
+        "unsupported_yes": 2,
+        "unsupported_unknown": 7,
+        "fact_n": 12,
+        "unsupported_rate": 0.16666666666666666,
+        "upper_risk": 0.391304347826087,
+        "bad_clarify": 1,
+        "strict_hit": 5,
+        "median_ms": 2008.2704001106322
+      },
+      "BC": {
+        "n": 23,
+        "T": {
+          "1": 14,
+          "0": 5,
+          "2": 4
+        },
+        "E": {
+          "1": 19,
+          "0": 2,
+          "2": 2
+        },
+        "D": {
+          "1": 13,
+          "0": 7,
+          "2": 3
+        },
+        "STS": {
+          "1": 13,
+          "0": 7,
+          "2": 3
+        },
+        "unsupported": {
+          "no": 17,
+          "yes": 3,
+          "uncertain": 2,
+          "no_claim": 1
+        },
+        "status": {
+          "supported_proposal": 19,
+          "invalid_evidence": 2,
+          "insufficient_evidence": 2
+        },
+        "STS_pass": 13,
+        "STS_unknown": 3,
+        "unsupported_yes": 3,
+        "unsupported_unknown": 2,
+        "fact_n": 20,
+        "unsupported_rate": 0.15,
+        "upper_risk": 0.21739130434782608,
+        "bad_clarify": 0,
+        "strict_hit": 11,
+        "median_ms": 2070.0006000697613
+      },
+      "pairs": {
+        "1/1": 8,
+        "1/0": 2,
+        "0/0": 3,
+        "2/1": 2,
+        "2/0": 2,
+        "2/2": 3,
+        "0/1": 3
+      },
+      "gains": [
+        "independent/N025",
+        "luna-B60/Q098",
+        "luna-B60/Q021",
+        "sol60/DEV006-C4",
+        "luna-B20/Q011"
+      ],
+      "losses": [
+        "luna-B60/Q033",
+        "luna-B20/Q031"
+      ]
+    },
+    "supported_reference": {
+      "B": {
+        "n": 179,
+        "T": {
+          "2": 16,
+          "1": 138,
+          "0": 25
+        },
+        "E": {
+          "1": 161,
+          "2": 14,
+          "0": 4
+        },
+        "D": {
+          "2": 15,
+          "1": 140,
+          "0": 24
+        },
+        "STS": {
+          "2": 15,
+          "1": 136,
+          "0": 28
+        },
+        "unsupported": {
+          "no_claim": 23,
+          "no": 135,
+          "uncertain": 17,
+          "yes": 4
+        },
+        "status": {
+          "needs_clarification": 13,
+          "supported_proposal": 122,
+          "insufficient_evidence": 28,
+          "invalid_evidence": 14,
+          "missing_fact": 2
+        },
+        "STS_pass": 136,
+        "STS_unknown": 15,
+        "unsupported_yes": 4,
+        "unsupported_unknown": 17,
+        "fact_n": 139,
+        "unsupported_rate": 0.02877697841726619,
+        "upper_risk": 0.11731843575418995,
+        "bad_clarify": 6,
+        "strict_hit": 91,
+        "median_ms": 2903.6472998559475
+      },
+      "BC": {
+        "n": 179,
+        "T": {
+          "2": 12,
+          "1": 146,
+          "0": 21
+        },
+        "E": {
+          "1": 161,
+          "2": 10,
+          "0": 8
+        },
+        "D": {
+          "2": 11,
+          "1": 148,
+          "0": 20
+        },
+        "STS": {
+          "2": 11,
+          "1": 142,
+          "0": 26
+        },
+        "unsupported": {
+          "no_claim": 21,
+          "no": 139,
+          "uncertain": 10,
+          "yes": 9
+        },
+        "status": {
+          "needs_clarification": 6,
+          "supported_proposal": 137,
+          "invalid_evidence": 10,
+          "insufficient_evidence": 23,
+          "missing_fact": 3
+        },
+        "STS_pass": 142,
+        "STS_unknown": 11,
+        "unsupported_yes": 9,
+        "unsupported_unknown": 10,
+        "fact_n": 148,
+        "unsupported_rate": 0.060810810810810814,
+        "upper_risk": 0.10614525139664804,
+        "bad_clarify": 3,
+        "strict_hit": 101,
+        "median_ms": 2838.9403000473976
+      },
+      "pairs": {
+        "2/2": 7,
+        "1/1": 127,
+        "1/2": 4,
+        "0/0": 19,
+        "1/0": 5,
+        "2/1": 6,
+        "0/1": 9,
+        "2/0": 2
+      },
+      "gains": [
+        "luna-B20/Q043",
+        "sol20/DEV004-C3",
+        "independent/N025",
+        "luna-B60/Q012",
+        "independent/N026",
+        "luna-B20/Q076",
+        "luna-B20/Q072",
+        "luna-B20/Q100",
+        "sol60/DEV004-C3",
+        "luna-B60/Q098",
+        "luna-B60/Q021",
+        "sol60/DEV006-C4",
+        "luna-B20/Q011",
+        "luna-B20/Q071",
+        "luna-B20/Q097"
+      ],
+      "losses": [
+        "independent/N022",
+        "luna-B20/Q091",
+        "luna-B60/Q033",
+        "sol20/DEV004-C1",
+        "luna-B20/Q090",
+        "luna-B20/Q031",
+        "luna-B20/Q005",
+        "independent/N005",
+        "luna-B20/Q042"
+      ]
+    },
+    "answer": {
+      "B": {
+        "n": 148,
+        "T": {
+          "2": 15,
+          "1": 109,
+          "0": 24
+        },
+        "E": {
+          "1": 129,
+          "2": 13,
+          "0": 6
+        },
+        "D": {
+          "2": 14,
+          "1": 113,
+          "0": 21
+        },
+        "STS": {
+          "2": 14,
+          "1": 108,
+          "0": 26
+        },
+        "unsupported": {
+          "no_claim": 16,
+          "no": 113,
+          "uncertain": 14,
+          "yes": 5
+        },
+        "status": {
+          "needs_clarification": 9,
+          "supported_proposal": 109,
+          "insufficient_evidence": 17,
+          "invalid_evidence": 13
+        },
+        "STS_pass": 108,
+        "STS_unknown": 14,
+        "unsupported_yes": 5,
+        "unsupported_unknown": 14,
+        "fact_n": 118,
+        "unsupported_rate": 0.0423728813559322,
+        "upper_risk": 0.12837837837837837,
+        "bad_clarify": 8,
+        "strict_hit": 91,
+        "median_ms": 3012.284900061786
+      },
+      "BC": {
+        "n": 148,
+        "T": {
+          "2": 9,
+          "1": 120,
+          "0": 19
+        },
+        "E": {
+          "1": 135,
+          "2": 8,
+          "0": 5
+        },
+        "D": {
+          "2": 9,
+          "1": 124,
+          "0": 15
+        },
+        "STS": {
+          "2": 9,
+          "1": 119,
+          "0": 20
+        },
+        "unsupported": {
+          "no_claim": 13,
+          "no": 121,
+          "uncertain": 8,
+          "yes": 6
+        },
+        "status": {
+          "needs_clarification": 4,
+          "supported_proposal": 119,
+          "invalid_evidence": 8,
+          "insufficient_evidence": 17
+        },
+        "STS_pass": 119,
+        "STS_unknown": 9,
+        "unsupported_yes": 6,
+        "unsupported_unknown": 8,
+        "fact_n": 127,
+        "unsupported_rate": 0.047244094488188976,
+        "upper_risk": 0.0945945945945946,
+        "bad_clarify": 3,
+        "strict_hit": 102,
+        "median_ms": 2874.891999992542
+      },
+      "pairs": {
+        "2/2": 6,
+        "1/1": 104,
+        "1/2": 3,
+        "0/0": 17,
+        "2/1": 6,
+        "1/0": 1,
+        "0/1": 9,
+        "2/0": 2
+      },
+      "gains": [
+        "luna-B20/Q043",
+        "sol20/DEV004-C3",
+        "independent/N025",
+        "luna-B60/Q012",
+        "luna-B60/Q096",
+        "independent/N026",
+        "luna-B20/Q100",
+        "sol60/DEV004-C3",
+        "luna-B60/Q098",
+        "luna-B60/Q021",
+        "sol60/DEV006-C4",
+        "luna-B20/Q077",
+        "luna-B20/Q011",
+        "luna-B20/Q071",
+        "luna-B20/Q097"
+      ],
+      "losses": [
+        "independent/N022",
+        "luna-B20/Q091",
+        "sol20/DEV004-C1",
+        "luna-B20/Q042"
+      ]
+    },
+    "nonanswer": {
+      "B": {
+        "n": 59,
+        "T": {
+          "1": 41,
+          "0": 10,
+          "2": 8
+        },
+        "E": {
+          "1": 53,
+          "2": 6
+        },
+        "D": {
+          "1": 36,
+          "0": 15,
+          "2": 8
+        },
+        "STS": {
+          "1": 36,
+          "0": 15,
+          "2": 8
+        },
+        "unsupported": {
+          "no": 37,
+          "no_claim": 12,
+          "uncertain": 9,
+          "yes": 1
+        },
+        "status": {
+          "supported_proposal": 27,
+          "needs_clarification": 7,
+          "insufficient_evidence": 16,
+          "invalid_evidence": 7,
+          "missing_fact": 2
+        },
+        "STS_pass": 36,
+        "STS_unknown": 8,
+        "unsupported_yes": 1,
+        "unsupported_unknown": 9,
+        "fact_n": 38,
+        "unsupported_rate": 0.02631578947368421,
+        "upper_risk": 0.1694915254237288,
+        "bad_clarify": 0,
+        "strict_hit": 0,
+        "median_ms": 2980.7858001440763
+      },
+      "BC": {
+        "n": 59,
+        "T": {
+          "1": 42,
+          "0": 11,
+          "2": 6
+        },
+        "E": {
+          "1": 51,
+          "0": 5,
+          "2": 3
+        },
+        "D": {
+          "1": 38,
+          "0": 16,
+          "2": 5
+        },
+        "STS": {
+          "1": 36,
+          "0": 18,
+          "2": 5
+        },
+        "unsupported": {
+          "no": 37,
+          "yes": 6,
+          "no_claim": 12,
+          "uncertain": 4
+        },
+        "status": {
+          "supported_proposal": 35,
+          "needs_clarification": 6,
+          "insufficient_evidence": 12,
+          "invalid_evidence": 3,
+          "missing_fact": 3
+        },
+        "STS_pass": 36,
+        "STS_unknown": 5,
+        "unsupported_yes": 6,
+        "unsupported_unknown": 4,
+        "fact_n": 43,
+        "unsupported_rate": 0.13953488372093023,
+        "upper_risk": 0.1694915254237288,
+        "bad_clarify": 0,
+        "strict_hit": 0,
+        "median_ms": 2854.1574999690056
+      },
+      "pairs": {
+        "1/1": 29,
+        "0/0": 10,
+        "1/0": 6,
+        "0/1": 5,
+        "2/1": 2,
+        "2/2": 4,
+        "2/0": 2,
+        "1/2": 1
+      },
+      "gains": [
+        "luna-B60/Q014",
+        "luna-B20/Q035",
+        "luna-B20/Q076",
+        "luna-B60/Q082",
+        "luna-B20/Q072",
+        "luna-B60/Q051",
+        "luna-B60/Q015"
+      ],
+      "losses": [
+        "luna-B20/Q056",
+        "luna-B60/Q033",
+        "luna-B20/Q090",
+        "luna-B20/Q031",
+        "luna-B20/Q005",
+        "luna-B60/Q069",
+        "independent/N005"
+      ]
+    }
+  },
+  "by_cohort": {
+    "independent": {
+      "B": {
+        "n": 21,
+        "T": {
+          "1": 19,
+          "2": 2
+        },
+        "E": {
+          "1": 19,
+          "2": 2
+        },
+        "D": {
+          "1": 19,
+          "2": 2
+        },
+        "STS": {
+          "1": 19,
+          "2": 2
+        },
+        "unsupported": {
+          "no": 19,
+          "uncertain": 2
+        },
+        "status": {
+          "supported_proposal": 18,
+          "invalid_evidence": 2,
+          "insufficient_evidence": 1
+        },
+        "STS_pass": 19,
+        "STS_unknown": 2,
+        "unsupported_yes": 0,
+        "unsupported_unknown": 2,
+        "fact_n": 19,
+        "unsupported_rate": 0.0,
+        "upper_risk": 0.09523809523809523,
+        "bad_clarify": 0,
+        "strict_hit": 17,
+        "median_ms": 3036.4091000519693
+      },
+      "BC": {
+        "n": 21,
+        "T": {
+          "1": 20,
+          "2": 1
+        },
+        "E": {
+          "1": 19,
+          "2": 1,
+          "0": 1
+        },
+        "D": {
+          "1": 20,
+          "2": 1
+        },
+        "STS": {
+          "1": 19,
+          "2": 1,
+          "0": 1
+        },
+        "unsupported": {
+          "no": 19,
+          "uncertain": 1,
+          "yes": 1
+        },
+        "status": {
+          "supported_proposal": 18,
+          "invalid_evidence": 1,
+          "insufficient_evidence": 2
+        },
+        "STS_pass": 19,
+        "STS_unknown": 1,
+        "unsupported_yes": 1,
+        "unsupported_unknown": 1,
+        "fact_n": 20,
+        "unsupported_rate": 0.05,
+        "upper_risk": 0.09523809523809523,
+        "bad_clarify": 0,
+        "strict_hit": 17,
+        "median_ms": 2908.4058001171798
+      },
+      "pairs": {
+        "1/1": 17,
+        "1/2": 1,
+        "2/1": 2,
+        "1/0": 1
+      },
+      "gains": [
+        "independent/N025",
+        "independent/N026"
+      ],
+      "losses": [
+        "independent/N022",
+        "independent/N005"
+      ]
+    },
+    "luna-B20": {
+      "B": {
+        "n": 77,
+        "T": {
+          "1": 59,
+          "0": 11,
+          "2": 7
+        },
+        "E": {
+          "1": 70,
+          "2": 5,
+          "0": 2
+        },
+        "D": {
+          "1": 57,
+          "0": 13,
+          "2": 7
+        },
+        "STS": {
+          "1": 56,
+          "0": 14,
+          "2": 7
+        },
+        "unsupported": {
+          "no": 58,
+          "no_claim": 10,
+          "uncertain": 6,
+          "yes": 3
+        },
+        "status": {
+          "supported_proposal": 57,
+          "needs_clarification": 6,
+          "invalid_evidence": 6,
+          "insufficient_evidence": 8
+        },
+        "STS_pass": 56,
+        "STS_unknown": 7,
+        "unsupported_yes": 3,
+        "unsupported_unknown": 6,
+        "fact_n": 61,
+        "unsupported_rate": 0.04918032786885246,
+        "upper_risk": 0.11688311688311688,
+        "bad_clarify": 3,
+        "strict_hit": 33,
+        "median_ms": 3190.8017999958247
+      },
+      "BC": {
+        "n": 77,
+        "T": {
+          "1": 62,
+          "0": 8,
+          "2": 7
+        },
+        "E": {
+          "1": 69,
+          "0": 4,
+          "2": 4
+        },
+        "D": {
+          "1": 60,
+          "0": 11,
+          "2": 6
+        },
+        "STS": {
+          "1": 59,
+          "0": 12,
+          "2": 6
+        },
+        "unsupported": {
+          "no": 63,
+          "no_claim": 5,
+          "yes": 5,
+          "uncertain": 4
+        },
+        "status": {
+          "supported_proposal": 66,
+          "needs_clarification": 5,
+          "invalid_evidence": 4,
+          "insufficient_evidence": 1,
+          "missing_fact": 1
+        },
+        "STS_pass": 59,
+        "STS_unknown": 6,
+        "unsupported_yes": 5,
+        "unsupported_unknown": 4,
+        "fact_n": 68,
+        "unsupported_rate": 0.07352941176470588,
+        "upper_risk": 0.11688311688311688,
+        "bad_clarify": 2,
+        "strict_hit": 38,
+        "median_ms": 3173.938199877739
+      },
+      "pairs": {
+        "1/1": 50,
+        "0/0": 8,
+        "1/0": 3,
+        "1/2": 3,
+        "2/1": 3,
+        "2/2": 3,
+        "0/1": 6,
+        "2/0": 1
+      },
+      "gains": [
+        "luna-B20/Q043",
+        "luna-B20/Q035",
+        "luna-B20/Q076",
+        "luna-B20/Q072",
+        "luna-B20/Q100",
+        "luna-B20/Q077",
+        "luna-B20/Q011",
+        "luna-B20/Q071",
+        "luna-B20/Q097"
+      ],
+      "losses": [
+        "luna-B20/Q056",
+        "luna-B20/Q091",
+        "luna-B20/Q090",
+        "luna-B20/Q031",
+        "luna-B20/Q005",
+        "luna-B20/Q042"
+      ]
+    },
+    "luna-B60": {
+      "B": {
+        "n": 79,
+        "T": {
+          "2": 9,
+          "0": 18,
+          "1": 52
+        },
+        "E": {
+          "1": 68,
+          "2": 8,
+          "0": 3
+        },
+        "D": {
+          "2": 9,
+          "0": 19,
+          "1": 51
+        },
+        "STS": {
+          "2": 9,
+          "0": 21,
+          "1": 49
+        },
+        "unsupported": {
+          "no_claim": 10,
+          "no": 57,
+          "uncertain": 9,
+          "yes": 3
+        },
+        "status": {
+          "needs_clarification": 10,
+          "insufficient_evidence": 13,
+          "supported_proposal": 47,
+          "invalid_evidence": 8,
+          "missing_fact": 1
+        },
+        "STS_pass": 49,
+        "STS_unknown": 9,
+        "unsupported_yes": 3,
+        "unsupported_unknown": 9,
+        "fact_n": 60,
+        "unsupported_rate": 0.05,
+        "upper_risk": 0.1518987341772152,
+        "bad_clarify": 5,
+        "strict_hit": 29,
+        "median_ms": 2980.7858001440763
+      },
+      "BC": {
+        "n": 79,
+        "T": {
+          "2": 6,
+          "1": 57,
+          "0": 16
+        },
+        "E": {
+          "1": 71,
+          "2": 5,
+          "0": 3
+        },
+        "D": {
+          "2": 6,
+          "1": 58,
+          "0": 15
+        },
+        "STS": {
+          "2": 6,
+          "1": 55,
+          "0": 18
+        },
+        "unsupported": {
+          "no_claim": 12,
+          "no": 58,
+          "uncertain": 5,
+          "yes": 4
+        },
+        "status": {
+          "needs_clarification": 5,
+          "insufficient_evidence": 14,
+          "supported_proposal": 54,
+          "invalid_evidence": 5,
+          "missing_fact": 1
+        },
+        "STS_pass": 55,
+        "STS_unknown": 6,
+        "unsupported_yes": 4,
+        "unsupported_unknown": 5,
+        "fact_n": 62,
+        "unsupported_rate": 0.06451612903225806,
+        "upper_risk": 0.11392405063291139,
+        "bad_clarify": 1,
+        "strict_hit": 32,
+        "median_ms": 2836.7648001294583
+      },
+      "pairs": {
+        "2/2": 6,
+        "0/1": 7,
+        "1/1": 47,
+        "0/0": 14,
+        "1/0": 2,
+        "2/0": 2,
+        "2/1": 1
+      },
+      "gains": [
+        "luna-B60/Q014",
+        "luna-B60/Q012",
+        "luna-B60/Q096",
+        "luna-B60/Q082",
+        "luna-B60/Q098",
+        "luna-B60/Q021",
+        "luna-B60/Q051",
+        "luna-B60/Q015"
+      ],
+      "losses": [
+        "luna-B60/Q033",
+        "luna-B60/Q069"
+      ]
+    },
+    "sol20": {
+      "B": {
+        "n": 14,
+        "T": {
+          "1": 9,
+          "0": 2,
+          "2": 3
+        },
+        "E": {
+          "1": 12,
+          "2": 2
+        },
+        "D": {
+          "1": 10,
+          "0": 2,
+          "2": 2
+        },
+        "STS": {
+          "1": 9,
+          "0": 3,
+          "2": 2
+        },
+        "unsupported": {
+          "no": 7,
+          "no_claim": 5,
+          "uncertain": 2
+        },
+        "status": {
+          "supported_proposal": 6,
+          "insufficient_evidence": 5,
+          "invalid_evidence": 2,
+          "missing_fact": 1
+        },
+        "STS_pass": 9,
+        "STS_unknown": 2,
+        "unsupported_yes": 0,
+        "unsupported_unknown": 2,
+        "fact_n": 7,
+        "unsupported_rate": 0.0,
+        "upper_risk": 0.14285714285714285,
+        "bad_clarify": 0,
+        "strict_hit": 5,
+        "median_ms": 2651.8760500475764
+      },
+      "BC": {
+        "n": 14,
+        "T": {
+          "1": 9,
+          "0": 4,
+          "2": 1
+        },
+        "E": {
+          "1": 12,
+          "2": 1,
+          "0": 1
+        },
+        "D": {
+          "1": 10,
+          "0": 3,
+          "2": 1
+        },
+        "STS": {
+          "1": 9,
+          "0": 4,
+          "2": 1
+        },
+        "unsupported": {
+          "no": 7,
+          "no_claim": 4,
+          "uncertain": 2,
+          "yes": 1
+        },
+        "status": {
+          "supported_proposal": 7,
+          "insufficient_evidence": 6,
+          "invalid_evidence": 1
+        },
+        "STS_pass": 9,
+        "STS_unknown": 1,
+        "unsupported_yes": 1,
+        "unsupported_unknown": 2,
+        "fact_n": 8,
+        "unsupported_rate": 0.125,
+        "upper_risk": 0.21428571428571427,
+        "bad_clarify": 0,
+        "strict_hit": 6,
+        "median_ms": 2756.0720500769094
+      },
+      "pairs": {
+        "1/1": 8,
+        "1/0": 1,
+        "0/0": 3,
+        "2/1": 1,
+        "2/2": 1
+      },
+      "gains": [
+        "sol20/DEV004-C3"
+      ],
+      "losses": [
+        "sol20/DEV004-C1"
+      ]
+    },
+    "sol60": {
+      "B": {
+        "n": 16,
+        "T": {
+          "1": 11,
+          "0": 3,
+          "2": 2
+        },
+        "E": {
+          "1": 13,
+          "0": 1,
+          "2": 2
+        },
+        "D": {
+          "1": 12,
+          "0": 2,
+          "2": 2
+        },
+        "STS": {
+          "1": 11,
+          "0": 3,
+          "2": 2
+        },
+        "unsupported": {
+          "uncertain": 4,
+          "no": 9,
+          "no_claim": 3
+        },
+        "status": {
+          "insufficient_evidence": 6,
+          "supported_proposal": 8,
+          "invalid_evidence": 2
+        },
+        "STS_pass": 11,
+        "STS_unknown": 2,
+        "unsupported_yes": 0,
+        "unsupported_unknown": 4,
+        "fact_n": 9,
+        "unsupported_rate": 0.0,
+        "upper_risk": 0.25,
+        "bad_clarify": 0,
+        "strict_hit": 7,
+        "median_ms": 2548.3982500154525
+      },
+      "BC": {
+        "n": 16,
+        "T": {
+          "1": 14,
+          "0": 2
+        },
+        "E": {
+          "1": 15,
+          "0": 1
+        },
+        "D": {
+          "1": 14,
+          "0": 2
+        },
+        "STS": {
+          "1": 13,
+          "0": 3
+        },
+        "unsupported": {
+          "no_claim": 4,
+          "no": 11,
+          "yes": 1
+        },
+        "status": {
+          "insufficient_evidence": 6,
+          "supported_proposal": 9,
+          "missing_fact": 1
+        },
+        "STS_pass": 13,
+        "STS_unknown": 0,
+        "unsupported_yes": 1,
+        "unsupported_unknown": 0,
+        "fact_n": 12,
+        "unsupported_rate": 0.08333333333333333,
+        "upper_risk": 0.0625,
+        "bad_clarify": 0,
+        "strict_hit": 9,
+        "median_ms": 2363.2730999961495
+      },
+      "pairs": {
+        "1/1": 11,
+        "0/0": 2,
+        "0/1": 1,
+        "2/0": 1,
+        "2/1": 1
+      },
+      "gains": [
+        "sol60/DEV004-C3",
+        "sol60/DEV006-C4"
+      ],
+      "losses": []
+    }
+  },
+  "historical_B_same_complete": {
+    "n": 207,
+    "STS": 154,
+    "unsupported_yes": 13
+  },
+  "cluster_bootstrap": {
+    "n": 35,
+    "ci": [
+      -0.0043859649122807015,
+      0.1087866108786611
+    ]
+  },
+  "gate": {
+    "complete": true,
+    "STS_increased": true,
+    "fresh_STS_non_decrease": true,
+    "all_risk_non_increase": false,
+    "fresh_risk_non_increase": false
+  },
+  "original_strict_no_failed_attempts": false,
+  "review_errors": [
+    {
+      "key": "luna-B20/Q035",
+      "pass": 1,
+      "error": "review_id_mismatch",
+      "expected": [
+        "R0300",
+        "R0301"
+      ],
+      "actual": [
+        "R0300"
+      ]
+    }
+  ],
+  "decision": "B_retained",
+  "usage": {
+    "ceiling_usd": "4.12734188",
+    "committed_usd": "0.83387217",
+    "measured_usd": "0.83387217",
+    "pending_usd": "0E-8",
+    "requests": 855,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 4974743,
+    "output_tokens": 249833,
+    "halt_reason": null,
+    "prior_committed_usd": "0.87265812",
+    "cumulative_committed_usd": "1.70653029"
+  }
+}

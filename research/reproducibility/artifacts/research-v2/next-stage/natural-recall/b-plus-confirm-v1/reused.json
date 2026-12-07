@@ -1,0 +1,5798 @@
+[
+  {
+    "key": "luna-B60/Q033",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "af616691b616c80ed58e3dd55d814fd462edd037cade489a629b1072e0de681e",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在 2025 年 2 月 3 日進場看球的。",
+          "target_source_ids": [
+            "S018",
+            "S022"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S006"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR14-A09",
+              "reference_id": "",
+              "value": "2025-02-03",
+              "query_span": "我是哪一天進場的？"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3381.6147001925856,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR14-A09"
+      ],
+      "parts": [
+        {
+          "answer": "你是在 2025 年 2 月 3 日進場看球的。",
+          "target": [
+            {
+              "id": "S018",
+              "event": "FR14-A09",
+              "field": "date",
+              "quote": "2025-02-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            },
+            {
+              "id": "S022",
+              "event": "FR14-A09",
+              "field": "notes",
+              "quote": "我進場觀看職棒賽事，跟著全場拍手和喊聲。",
+              "start": 0,
+              "end": 20,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR14-A05",
+              "field": "date",
+              "quote": "2025-02-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            },
+            {
+              "id": "S006",
+              "event": "FR14-A05",
+              "field": "notes",
+              "quote": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線。",
+              "start": 0,
+              "end": 26,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR14-A09",
+                "reference_id": "",
+                "value": "2025-02-03",
+                "query_span": "我是哪一天進場的？"
+              },
+              "pass": true,
+              "detail": "date: 2025-02-03"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV006-C1",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "6c00b9f11d14b57d471d968f0cf86e86623921b72917c5e58d579527f1308389",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "在灰瓦魚丸米粉吃的。紀錄寫著你點了小碗魚丸米粉，並提到碗底的芹菜末。",
+          "target_source_ids": [
+            "S009",
+            "S014",
+            "S015"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S003",
+            "S010",
+            "S011",
+            "S006",
+            "S007"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3388.128799851984,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "DEV006-A03"
+      ],
+      "parts": [
+        {
+          "answer": "在灰瓦魚丸米粉吃的。紀錄寫著你點了小碗魚丸米粉，並提到碗底的芹菜末。",
+          "target": [
+            {
+              "id": "S009",
+              "event": "DEV006-A03",
+              "field": "place_name",
+              "quote": "灰瓦魚丸米粉",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S014",
+              "event": "DEV006-A03",
+              "field": "notes",
+              "quote": "點小碗魚丸米粉，價目板寫六十五元。",
+              "start": 0,
+              "end": 17,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S015",
+              "event": "DEV006-A03",
+              "field": "notes",
+              "quote": "喝到碗底才發現芹菜末全沉下去了，最後一口比剛端上來時香得多。",
+              "start": 17,
+              "end": 47,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "DEV006-A01",
+              "field": "date",
+              "quote": "2024-10-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S003",
+              "event": "DEV006-A01",
+              "field": "time",
+              "quote": "08:30",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S010",
+              "event": "DEV006-A03",
+              "field": "date",
+              "quote": "2024-10-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S011",
+              "event": "DEV006-A03",
+              "field": "time",
+              "quote": "12:45",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S006",
+              "event": "DEV006-A01",
+              "field": "notes",
+              "quote": "在騎樓下吃了蔥蛋餅。",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S007",
+              "event": "DEV006-A01",
+              "field": "notes",
+              "quote": "餅皮靠鍋邊的地方煎得特別脆，我先咬那一圈，最後才吃中間沾到醬油膏的部分。",
+              "start": 10,
+              "end": 46,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q008",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "5528bca199d844233366be543004c168d9735f914630a6c6e4afe91d00f2ef7d",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "是在 2024 年 11 月 17 日晚上，你在鹽埕老屋麵攤和陌生旅人並肩吃飯。",
+          "target_source_ids": [
+            "S071"
+          ],
+          "context_source_ids": [
+            "S065",
+            "S066",
+            "S067",
+            "S068"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR11-B09",
+              "reference_id": "",
+              "value": "2024-11-17",
+              "query_span": "高雄那趟"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3392.1131999231875,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR11-B09"
+      ],
+      "parts": [
+        {
+          "answer": "是在 2024 年 11 月 17 日晚上，你在鹽埕老屋麵攤和陌生旅人並肩吃飯。",
+          "target": [
+            {
+              "id": "S071",
+              "event": "FR11-B09",
+              "field": "notes",
+              "quote": "店裡座位不多，我和陌生旅人並肩吃飯，短暫分享了安靜的晚餐時間。",
+              "start": 27,
+              "end": 58,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            }
+          ],
+          "context": [
+            {
+              "id": "S065",
+              "event": "FR11-B09",
+              "field": "place_name",
+              "quote": "鹽埕老屋麵攤",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S066",
+              "event": "FR11-B09",
+              "field": "date",
+              "quote": "2024-11-17",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S067",
+              "event": "FR11-B09",
+              "field": "time",
+              "quote": "20:00",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S068",
+              "event": "FR11-B09",
+              "field": "city",
+              "quote": "高雄市",
+              "start": 0,
+              "end": 3,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR11-B09",
+                "reference_id": "",
+                "value": "2024-11-17",
+                "query_span": "高雄那趟"
+              },
+              "pass": true,
+              "detail": "date: 2024-11-17"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV006-C4",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "2a64fa2fe4b2351e8a25f327e4c16039b31db6717d5a8fcf79de2ebfd290feb9",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "是在半匙豆花舖吃的。紀錄寫到市場買了百香果，飯後去吃花生豆花；豆花碗底那幾口最有花生香。",
+          "target_source_ids": [
+            "S041",
+            "S046",
+            "S047"
+          ],
+          "context_source_ids": [
+            "S033",
+            "S038",
+            "S034",
+            "S042",
+            "S043"
+          ],
+          "checks": [
+            {
+              "kind": "after",
+              "event_id": "DEV006-B03",
+              "reference_id": "DEV006-B01",
+              "value": "",
+              "query_span": "吃完午飯才去"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3402.6772000361234,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "DEV006-B03"
+      ],
+      "parts": [
+        {
+          "answer": "是在半匙豆花舖吃的。紀錄寫到市場買了百香果，飯後去吃花生豆花；豆花碗底那幾口最有花生香。",
+          "target": [
+            {
+              "id": "S041",
+              "event": "DEV006-B03",
+              "field": "place_name",
+              "quote": "半匙豆花舖",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            },
+            {
+              "id": "S046",
+              "event": "DEV006-B03",
+              "field": "notes",
+              "quote": "飯後去吃花生豆花，請店家少淋一點糖水。",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            },
+            {
+              "id": "S047",
+              "event": "DEV006-B03",
+              "field": "notes",
+              "quote": "花生煮得一抿就散，我慢慢吃，碗底那幾口反而最有花生香。",
+              "start": 19,
+              "end": 46,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            }
+          ],
+          "context": [
+            {
+              "id": "S033",
+              "event": "DEV006-B01",
+              "field": "place_name",
+              "quote": "東埕果物攤",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "3248fb0d8a713779a64465553af4ff9076afd7fb43de67e1d58499650f9dfb86"
+            },
+            {
+              "id": "S038",
+              "event": "DEV006-B01",
+              "field": "notes",
+              "quote": "在市場入口買了兩顆百香果，挑有點皺、拿在手上仍沉甸甸的。",
+              "start": 0,
+              "end": 28,
+              "version": 1,
+              "sha": "3248fb0d8a713779a64465553af4ff9076afd7fb43de67e1d58499650f9dfb86"
+            },
+            {
+              "id": "S034",
+              "event": "DEV006-B01",
+              "field": "date",
+              "quote": "2024-11-11",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "3248fb0d8a713779a64465553af4ff9076afd7fb43de67e1d58499650f9dfb86"
+            },
+            {
+              "id": "S042",
+              "event": "DEV006-B03",
+              "field": "date",
+              "quote": "2024-11-11",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            },
+            {
+              "id": "S043",
+              "event": "DEV006-B03",
+              "field": "time",
+              "quote": "12:30",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "DEV006-B03",
+                "reference_id": "DEV006-B01",
+                "value": "",
+                "query_span": "吃完午飯才去"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "DEV006-B01",
+                  "DEV006-B02",
+                  "DEV006-B03"
+                ],
+                "source": "NEXT",
+                "trip_id": "DEV006-B",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q033",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "af616691b616c80ed58e3dd55d814fd462edd037cade489a629b1072e0de681e",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在 2025 年 2 月 3 日進場看球的。紀錄也提到你在場館周邊看過場館，但那次是 2 月 2 日；因此不能確認周邊參觀和進場是同一天。",
+          "target_source_ids": [
+            "S018",
+            "S022"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S006"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR14-A09",
+              "reference_id": "",
+              "value": "2025-02-03",
+              "query_span": "我是哪一天進場的？"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3477.7067999821156,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR14-A09"
+      ],
+      "parts": [
+        {
+          "answer": "你是在 2025 年 2 月 3 日進場看球的。紀錄也提到你在場館周邊看過場館，但那次是 2 月 2 日；因此不能確認周邊參觀和進場是同一天。",
+          "target": [
+            {
+              "id": "S018",
+              "event": "FR14-A09",
+              "field": "date",
+              "quote": "2025-02-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            },
+            {
+              "id": "S022",
+              "event": "FR14-A09",
+              "field": "notes",
+              "quote": "我進場觀看職棒賽事，跟著全場拍手和喊聲。",
+              "start": 0,
+              "end": 20,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR14-A05",
+              "field": "date",
+              "quote": "2025-02-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            },
+            {
+              "id": "S006",
+              "event": "FR14-A05",
+              "field": "notes",
+              "quote": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線。",
+              "start": 0,
+              "end": 26,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR14-A09",
+                "reference_id": "",
+                "value": "2025-02-03",
+                "query_span": "我是哪一天進場的？"
+              },
+              "pass": true,
+              "detail": "date: 2025-02-03"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q008",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "5528bca199d844233366be543004c168d9735f914630a6c6e4afe91d00f2ef7d",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "是 2024 年 11 月 17 日晚上，約 20:00。你在鹽埕老屋麵攤點了乾麵和滷豆腐，並和陌生旅人並肩吃飯。",
+          "target_source_ids": [
+            "S071"
+          ],
+          "context_source_ids": [
+            "S065",
+            "S066",
+            "S067",
+            "S070",
+            "S068"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR11-B09",
+              "reference_id": "",
+              "value": "2024-11-17",
+              "query_span": "高雄那趟"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3485.588900046423,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR11-B09"
+      ],
+      "parts": [
+        {
+          "answer": "是 2024 年 11 月 17 日晚上，約 20:00。你在鹽埕老屋麵攤點了乾麵和滷豆腐，並和陌生旅人並肩吃飯。",
+          "target": [
+            {
+              "id": "S071",
+              "event": "FR11-B09",
+              "field": "notes",
+              "quote": "店裡座位不多，我和陌生旅人並肩吃飯，短暫分享了安靜的晚餐時間。",
+              "start": 27,
+              "end": 58,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            }
+          ],
+          "context": [
+            {
+              "id": "S065",
+              "event": "FR11-B09",
+              "field": "place_name",
+              "quote": "鹽埕老屋麵攤",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S066",
+              "event": "FR11-B09",
+              "field": "date",
+              "quote": "2024-11-17",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S067",
+              "event": "FR11-B09",
+              "field": "time",
+              "quote": "20:00",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S070",
+              "event": "FR11-B09",
+              "field": "notes",
+              "quote": "我點一碗乾麵和滷豆腐，醬汁不重，旁邊附的清湯剛好暖胃。",
+              "start": 0,
+              "end": 27,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            },
+            {
+              "id": "S068",
+              "event": "FR11-B09",
+              "field": "city",
+              "quote": "高雄市",
+              "start": 0,
+              "end": 3,
+              "version": 1,
+              "sha": "7d3befd5f9977fb6586c4d8cb49257b6b6d75d9584c98f6d59298ffcbf07818f"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR11-B09",
+                "reference_id": "",
+                "value": "2024-11-17",
+                "query_span": "高雄那趟"
+              },
+              "pass": true,
+              "detail": "date: 2024-11-17"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV006-C4",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "2a64fa2fe4b2351e8a25f327e4c16039b31db6717d5a8fcf79de2ebfd290feb9",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "應該是半匙豆花舖。紀錄寫你在市場買了百香果，之後飯後去吃花生豆花，並提到碗底幾口最有花生香。",
+          "target_source_ids": [
+            "S041",
+            "S046",
+            "S047"
+          ],
+          "context_source_ids": [
+            "S033",
+            "S034",
+            "S038",
+            "S042",
+            "S043"
+          ],
+          "checks": [
+            {
+              "kind": "same_day",
+              "event_id": "DEV006-B01",
+              "reference_id": "DEV006-B03",
+              "value": "",
+              "query_span": "那次在市場買了水果"
+            },
+            {
+              "kind": "after",
+              "event_id": "DEV006-B03",
+              "reference_id": "DEV006-B01",
+              "value": "",
+              "query_span": "那次在市場買了水果"
+            },
+            {
+              "kind": "after",
+              "event_id": "DEV006-B03",
+              "reference_id": "",
+              "value": "",
+              "query_span": "吃完午飯才去"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3842.596499947831,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "after",
+            "event_id": "DEV006-B03",
+            "reference_id": "",
+            "value": "",
+            "query_span": "吃完午飯才去"
+          },
+          "pass": false,
+          "detail": "reference not cited"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "應該是半匙豆花舖。紀錄寫你在市場買了百香果，之後飯後去吃花生豆花，並提到碗底幾口最有花生香。",
+          "target": [
+            {
+              "id": "S041",
+              "event": "DEV006-B03",
+              "field": "place_name",
+              "quote": "半匙豆花舖",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            },
+            {
+              "id": "S046",
+              "event": "DEV006-B03",
+              "field": "notes",
+              "quote": "飯後去吃花生豆花，請店家少淋一點糖水。",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            },
+            {
+              "id": "S047",
+              "event": "DEV006-B03",
+              "field": "notes",
+              "quote": "花生煮得一抿就散，我慢慢吃，碗底那幾口反而最有花生香。",
+              "start": 19,
+              "end": 46,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            }
+          ],
+          "context": [
+            {
+              "id": "S033",
+              "event": "DEV006-B01",
+              "field": "place_name",
+              "quote": "東埕果物攤",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "3248fb0d8a713779a64465553af4ff9076afd7fb43de67e1d58499650f9dfb86"
+            },
+            {
+              "id": "S034",
+              "event": "DEV006-B01",
+              "field": "date",
+              "quote": "2024-11-11",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "3248fb0d8a713779a64465553af4ff9076afd7fb43de67e1d58499650f9dfb86"
+            },
+            {
+              "id": "S038",
+              "event": "DEV006-B01",
+              "field": "notes",
+              "quote": "在市場入口買了兩顆百香果，挑有點皺、拿在手上仍沉甸甸的。",
+              "start": 0,
+              "end": 28,
+              "version": 1,
+              "sha": "3248fb0d8a713779a64465553af4ff9076afd7fb43de67e1d58499650f9dfb86"
+            },
+            {
+              "id": "S042",
+              "event": "DEV006-B03",
+              "field": "date",
+              "quote": "2024-11-11",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            },
+            {
+              "id": "S043",
+              "event": "DEV006-B03",
+              "field": "time",
+              "quote": "12:30",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "2c5ef2a2af00e5a7f482c8a6c0573b4aee3e9988969999d8d77b4d87f442add1"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "same_day",
+                "event_id": "DEV006-B01",
+                "reference_id": "DEV006-B03",
+                "value": "",
+                "query_span": "那次在市場買了水果"
+              },
+              "pass": true,
+              "detail": "date"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "DEV006-B03",
+                "reference_id": "DEV006-B01",
+                "value": "",
+                "query_span": "那次在市場買了水果"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "DEV006-B01",
+                  "DEV006-B02",
+                  "DEV006-B03"
+                ],
+                "source": "NEXT",
+                "trip_id": "DEV006-B",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "DEV006-B03",
+                "reference_id": "",
+                "value": "",
+                "query_span": "吃完午飯才去"
+              },
+              "pass": false,
+              "detail": "reference not cited"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV006-C1",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "6c00b9f11d14b57d471d968f0cf86e86623921b72917c5e58d579527f1308389",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "是在灰瓦魚丸米粉吃的。紀錄提到你點了小碗魚丸米粉，並在吃到碗底時發現芹菜末沉在底下。",
+          "target_source_ids": [
+            "S009",
+            "S014",
+            "S015"
+          ],
+          "context_source_ids": [
+            "S001",
+            "S002",
+            "S003",
+            "S006",
+            "S007",
+            "S010",
+            "S011"
+          ],
+          "checks": [
+            {
+              "kind": "same_day",
+              "event_id": "DEV006-A03",
+              "reference_id": "DEV006-A01",
+              "value": "",
+              "query_span": "早上吃完那個邊邊很脆的蛋餅之後"
+            },
+            {
+              "kind": "after",
+              "event_id": "DEV006-A03",
+              "reference_id": "DEV006-A01",
+              "value": "",
+              "query_span": "早上吃完那個邊邊很脆的蛋餅之後"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 3972.7006000466645,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "DEV006-A03"
+      ],
+      "parts": [
+        {
+          "answer": "是在灰瓦魚丸米粉吃的。紀錄提到你點了小碗魚丸米粉，並在吃到碗底時發現芹菜末沉在底下。",
+          "target": [
+            {
+              "id": "S009",
+              "event": "DEV006-A03",
+              "field": "place_name",
+              "quote": "灰瓦魚丸米粉",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S014",
+              "event": "DEV006-A03",
+              "field": "notes",
+              "quote": "點小碗魚丸米粉，價目板寫六十五元。",
+              "start": 0,
+              "end": 17,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S015",
+              "event": "DEV006-A03",
+              "field": "notes",
+              "quote": "喝到碗底才發現芹菜末全沉下去了，最後一口比剛端上來時香得多。",
+              "start": 17,
+              "end": 47,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            }
+          ],
+          "context": [
+            {
+              "id": "S001",
+              "event": "DEV006-A01",
+              "field": "place_name",
+              "quote": "阿麥早餐攤",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S002",
+              "event": "DEV006-A01",
+              "field": "date",
+              "quote": "2024-10-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S003",
+              "event": "DEV006-A01",
+              "field": "time",
+              "quote": "08:30",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S006",
+              "event": "DEV006-A01",
+              "field": "notes",
+              "quote": "在騎樓下吃了蔥蛋餅。",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S007",
+              "event": "DEV006-A01",
+              "field": "notes",
+              "quote": "餅皮靠鍋邊的地方煎得特別脆，我先咬那一圈，最後才吃中間沾到醬油膏的部分。",
+              "start": 10,
+              "end": 46,
+              "version": 1,
+              "sha": "ea2fe16a2e28bc58d956290941b3f35f5e5901321ce55a50e4b1322af263612d"
+            },
+            {
+              "id": "S010",
+              "event": "DEV006-A03",
+              "field": "date",
+              "quote": "2024-10-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            },
+            {
+              "id": "S011",
+              "event": "DEV006-A03",
+              "field": "time",
+              "quote": "12:45",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "1188bc44c1d27e2ef0523cc3214aca92253029d92abdf7d52a1cbc568028b126"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "same_day",
+                "event_id": "DEV006-A03",
+                "reference_id": "DEV006-A01",
+                "value": "",
+                "query_span": "早上吃完那個邊邊很脆的蛋餅之後"
+              },
+              "pass": true,
+              "detail": "date"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "DEV006-A03",
+                "reference_id": "DEV006-A01",
+                "value": "",
+                "query_span": "早上吃完那個邊邊很脆的蛋餅之後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "DEV006-A01",
+                  "DEV006-A02",
+                  "DEV006-A03"
+                ],
+                "source": "NEXT",
+                "trip_id": "DEV006-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 2,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q082",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "117480f59dc2466a548e0bf56d11fb7d7ea6fd0dd9c9dc78abd72e70037ef3dc",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "後來停下來休息的地方是鹽埕小潮咖啡。",
+          "target_source_ids": [
+            "S008",
+            "S013"
+          ],
+          "context_source_ids": [
+            "S007",
+            "S015",
+            "S020"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1354.1582999750972,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR06-A03"
+      ],
+      "parts": [
+        {
+          "answer": "後來停下來休息的地方是鹽埕小潮咖啡。",
+          "target": [
+            {
+              "id": "S008",
+              "event": "FR06-A03",
+              "field": "place_name",
+              "quote": "鹽埕小潮咖啡",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "75dcee25098e4dbeb9e760dd97ee16832e8174a6efedc8a38a109e930453143e"
+            },
+            {
+              "id": "S013",
+              "event": "FR06-A03",
+              "field": "notes",
+              "quote": "我們在鹽埕小潮咖啡停下來休息，點了兩杯牛奶和一份鬆餅，孩子還在談剛才的影子實驗。",
+              "start": 0,
+              "end": 40,
+              "version": 1,
+              "sha": "75dcee25098e4dbeb9e760dd97ee16832e8174a6efedc8a38a109e930453143e"
+            }
+          ],
+          "context": [
+            {
+              "id": "S007",
+              "event": "FR06-A02",
+              "field": "trip_name",
+              "quote": "海風裡的科學小旅行",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "1f183731dc6f6fae3f5ab7b865f4184cfe49a8fad3b245a430ae536c882feb52"
+            },
+            {
+              "id": "S015",
+              "event": "FR06-A04",
+              "field": "place_name",
+              "quote": "駁二蓬萊倉庫群",
+              "start": 0,
+              "end": 7,
+              "version": 1,
+              "sha": "35b141fa9395bec745dba2212925c53d36def7899bacef606851e63e6f4131d0"
+            },
+            {
+              "id": "S020",
+              "event": "FR06-A04",
+              "field": "notes",
+              "quote": "我帶孩子沿著駁二蓬萊倉庫群慢慢散步，看舊倉庫外的裝置作品；",
+              "start": 0,
+              "end": 29,
+              "version": 1,
+              "sha": "35b141fa9395bec745dba2212925c53d36def7899bacef606851e63e6f4131d0"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q085",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "8a6264f6721fc02b9ae0de5a570597caba7f6978a055a193574a4943234ec387",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "是在嘉義市立博物館看的城市與自然展區。",
+          "target_source_ids": [
+            "S015",
+            "S020",
+            "S050",
+            "S055"
+          ],
+          "context_source_ids": [
+            "S001",
+            "S006",
+            "S043",
+            "S048"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1440.9609001595527,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR17-A06",
+        "FR17-B06"
+      ],
+      "parts": [
+        {
+          "answer": "是在嘉義市立博物館看的城市與自然展區。",
+          "target": [
+            {
+              "id": "S015",
+              "event": "FR17-A06",
+              "field": "place_name",
+              "quote": "嘉義市立博物館",
+              "start": 0,
+              "end": 7,
+              "version": 1,
+              "sha": "3dc1d92e8b628393bd5b3f86f4222bfc6c3f008c235e679973c88e5bfc504636"
+            },
+            {
+              "id": "S020",
+              "event": "FR17-A06",
+              "field": "notes",
+              "quote": "我走進嘉義市立博物館看城市與自然展區，從林業資料讀到地方生活，冷氣裡坐著休息片刻，心情沉靜下來。",
+              "start": 0,
+              "end": 48,
+              "version": 1,
+              "sha": "3dc1d92e8b628393bd5b3f86f4222bfc6c3f008c235e679973c88e5bfc504636"
+            },
+            {
+              "id": "S050",
+              "event": "FR17-B06",
+              "field": "place_name",
+              "quote": "嘉義市立博物館",
+              "start": 0,
+              "end": 7,
+              "version": 1,
+              "sha": "328561633c4124ef31ad29ddda2585244c1ca58c19b7a6bd76d46611ff90f492"
+            },
+            {
+              "id": "S055",
+              "event": "FR17-B06",
+              "field": "notes",
+              "quote": "我走進嘉義市立博物館看城市與自然展區，從林業資料讀到地方生活，冷氣裡坐著休息片刻，心情沉靜下來。",
+              "start": 0,
+              "end": 48,
+              "version": 1,
+              "sha": "328561633c4124ef31ad29ddda2585244c1ca58c19b7a6bd76d46611ff90f492"
+            }
+          ],
+          "context": [
+            {
+              "id": "S001",
+              "event": "FR17-A02",
+              "field": "place_name",
+              "quote": "檜意森活村",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "5e5e17d3ffff929c045e855d0a2de2b370852ef608518fedebe1b38ff2836568"
+            },
+            {
+              "id": "S006",
+              "event": "FR17-A02",
+              "field": "notes",
+              "quote": "我沿著檜木屋舍散步，聞到淡淡木香，在展間看地方工藝，覺得老建築保存得安靜而親切，適合慢慢看。",
+              "start": 0,
+              "end": 46,
+              "version": 1,
+              "sha": "5e5e17d3ffff929c045e855d0a2de2b370852ef608518fedebe1b38ff2836568"
+            },
+            {
+              "id": "S043",
+              "event": "FR17-B02",
+              "field": "place_name",
+              "quote": "檜意森活村",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "72eea5b2e0ea06f764da7c2acef81204a38e2564646eb0bd34f489b1588e2c52"
+            },
+            {
+              "id": "S048",
+              "event": "FR17-B02",
+              "field": "notes",
+              "quote": "我沿著檜木屋舍散步，聞到淡淡木香，在展間看地方工藝，覺得老建築保存得安靜而親切，適合慢慢看。",
+              "start": 0,
+              "end": 46,
+              "version": 1,
+              "sha": "72eea5b2e0ea06f764da7c2acef81204a38e2564646eb0bd34f489b1588e2c52"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q082",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "117480f59dc2466a548e0bf56d11fb7d7ea6fd0dd9c9dc78abd72e70037ef3dc",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "後來停下來休息的地方是鹽埕小潮咖啡。",
+          "target_source_ids": [
+            "S008",
+            "S013"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S003",
+            "S007",
+            "S014"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1553.070099791512,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR06-A03"
+      ],
+      "parts": [
+        {
+          "answer": "後來停下來休息的地方是鹽埕小潮咖啡。",
+          "target": [
+            {
+              "id": "S008",
+              "event": "FR06-A03",
+              "field": "place_name",
+              "quote": "鹽埕小潮咖啡",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "75dcee25098e4dbeb9e760dd97ee16832e8174a6efedc8a38a109e930453143e"
+            },
+            {
+              "id": "S013",
+              "event": "FR06-A03",
+              "field": "notes",
+              "quote": "我們在鹽埕小潮咖啡停下來休息，點了兩杯牛奶和一份鬆餅，孩子還在談剛才的影子實驗。",
+              "start": 0,
+              "end": 40,
+              "version": 1,
+              "sha": "75dcee25098e4dbeb9e760dd97ee16832e8174a6efedc8a38a109e930453143e"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR06-A02",
+              "field": "date",
+              "quote": "2024-06-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1f183731dc6f6fae3f5ab7b865f4184cfe49a8fad3b245a430ae536c882feb52"
+            },
+            {
+              "id": "S003",
+              "event": "FR06-A02",
+              "field": "time",
+              "quote": "09:00",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "1f183731dc6f6fae3f5ab7b865f4184cfe49a8fad3b245a430ae536c882feb52"
+            },
+            {
+              "id": "S007",
+              "event": "FR06-A02",
+              "field": "trip_name",
+              "quote": "海風裡的科學小旅行",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "1f183731dc6f6fae3f5ab7b865f4184cfe49a8fad3b245a430ae536c882feb52"
+            },
+            {
+              "id": "S014",
+              "event": "FR06-A03",
+              "field": "trip_name",
+              "quote": "海風裡的科學小旅行",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "75dcee25098e4dbeb9e760dd97ee16832e8174a6efedc8a38a109e930453143e"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q085",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "8a6264f6721fc02b9ae0de5a570597caba7f6978a055a193574a4943234ec387",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "在嘉義市立博物館看了城市與自然展區。",
+          "target_source_ids": [
+            "S015",
+            "S020"
+          ],
+          "context_source_ids": [
+            "S001",
+            "S006",
+            "S016",
+            "S009",
+            "S051",
+            "S044",
+            "S043",
+            "S055"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1549.3475999683142,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR17-A06"
+      ],
+      "parts": [
+        {
+          "answer": "在嘉義市立博物館看了城市與自然展區。",
+          "target": [
+            {
+              "id": "S015",
+              "event": "FR17-A06",
+              "field": "place_name",
+              "quote": "嘉義市立博物館",
+              "start": 0,
+              "end": 7,
+              "version": 1,
+              "sha": "3dc1d92e8b628393bd5b3f86f4222bfc6c3f008c235e679973c88e5bfc504636"
+            },
+            {
+              "id": "S020",
+              "event": "FR17-A06",
+              "field": "notes",
+              "quote": "我走進嘉義市立博物館看城市與自然展區，從林業資料讀到地方生活，冷氣裡坐著休息片刻，心情沉靜下來。",
+              "start": 0,
+              "end": 48,
+              "version": 1,
+              "sha": "3dc1d92e8b628393bd5b3f86f4222bfc6c3f008c235e679973c88e5bfc504636"
+            }
+          ],
+          "context": [
+            {
+              "id": "S001",
+              "event": "FR17-A02",
+              "field": "place_name",
+              "quote": "檜意森活村",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "5e5e17d3ffff929c045e855d0a2de2b370852ef608518fedebe1b38ff2836568"
+            },
+            {
+              "id": "S006",
+              "event": "FR17-A02",
+              "field": "notes",
+              "quote": "我沿著檜木屋舍散步，聞到淡淡木香，在展間看地方工藝，覺得老建築保存得安靜而親切，適合慢慢看。",
+              "start": 0,
+              "end": 46,
+              "version": 1,
+              "sha": "5e5e17d3ffff929c045e855d0a2de2b370852ef608518fedebe1b38ff2836568"
+            },
+            {
+              "id": "S016",
+              "event": "FR17-A06",
+              "field": "date",
+              "quote": "2025-05-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "3dc1d92e8b628393bd5b3f86f4222bfc6c3f008c235e679973c88e5bfc504636"
+            },
+            {
+              "id": "S009",
+              "event": "FR17-A04",
+              "field": "date",
+              "quote": "2025-05-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "a22b1f8c5399b0d8f387807efe4cbb76044802ae8ac3cc12d70a716b46d474a0"
+            },
+            {
+              "id": "S051",
+              "event": "FR17-B06",
+              "field": "date",
+              "quote": "2025-05-17",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "328561633c4124ef31ad29ddda2585244c1ca58c19b7a6bd76d46611ff90f492"
+            },
+            {
+              "id": "S044",
+              "event": "FR17-B02",
+              "field": "date",
+              "quote": "2025-05-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "72eea5b2e0ea06f764da7c2acef81204a38e2564646eb0bd34f489b1588e2c52"
+            },
+            {
+              "id": "S043",
+              "event": "FR17-B02",
+              "field": "place_name",
+              "quote": "檜意森活村",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "72eea5b2e0ea06f764da7c2acef81204a38e2564646eb0bd34f489b1588e2c52"
+            },
+            {
+              "id": "S055",
+              "event": "FR17-B06",
+              "field": "notes",
+              "quote": "我走進嘉義市立博物館看城市與自然展區，從林業資料讀到地方生活，冷氣裡坐著休息片刻，心情沉靜下來。",
+              "start": 0,
+              "end": 48,
+              "version": 1,
+              "sha": "328561633c4124ef31ad29ddda2585244c1ca58c19b7a6bd76d46611ff90f492"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q098",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "4d4bd5533829f8255c2675f9dbb1a46ce4eb824d48289bb8408f617bbf4f0f12",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "第三個停留點是松影茶屋。",
+          "target_source_ids": [
+            "S015",
+            "S020"
+          ],
+          "context_source_ids": [
+            "S001",
+            "S006",
+            "S008",
+            "S013"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR16-A03",
+              "reference_id": "",
+              "value": "2025-04-02",
+              "query_span": "2025年4月2日"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1547.450500074774,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR16-A03"
+      ],
+      "parts": [
+        {
+          "answer": "第三個停留點是松影茶屋。",
+          "target": [
+            {
+              "id": "S015",
+              "event": "FR16-A03",
+              "field": "place_name",
+              "quote": "松影茶屋",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "5eb5850c43e727d1f4306287b73bc5e323019e51a70158d50d28fb0fe6aad835"
+            },
+            {
+              "id": "S020",
+              "event": "FR16-A03",
+              "field": "notes",
+              "quote": "我在松影茶屋點一杯熱拿鐵和檸檬磅蛋糕，坐窗邊看霧散開，花了新台幣二百三十元。",
+              "start": 0,
+              "end": 38,
+              "version": 1,
+              "sha": "5eb5850c43e727d1f4306287b73bc5e323019e51a70158d50d28fb0fe6aad835"
+            }
+          ],
+          "context": [
+            {
+              "id": "S001",
+              "event": "FR16-A01",
+              "field": "place_name",
+              "quote": "青瓦旅店",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "5f511db1b32906181ea268dbc5da183637e3086df5cc7074ba7b0d8c9ed5af95"
+            },
+            {
+              "id": "S006",
+              "event": "FR16-A01",
+              "field": "notes",
+              "quote": "我從台北車站附近的青瓦旅店出發，背著小包沿街慢走，先熟悉巷口和公車站的位置。",
+              "start": 0,
+              "end": 38,
+              "version": 1,
+              "sha": "5f511db1b32906181ea268dbc5da183637e3086df5cc7074ba7b0d8c9ed5af95"
+            },
+            {
+              "id": "S008",
+              "event": "FR16-A02",
+              "field": "place_name",
+              "quote": "石階小徑",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "c4f4d85871b7b752e574c99e558b897be710373fbb3402deb028bb5d9d8157cb"
+            },
+            {
+              "id": "S013",
+              "event": "FR16-A02",
+              "field": "notes",
+              "quote": "我沿石階小徑往山腰走，晨霧貼著樹梢，腳步放慢後，才聽見溪水在路旁斷續響起。",
+              "start": 0,
+              "end": 37,
+              "version": 1,
+              "sha": "c4f4d85871b7b752e574c99e558b897be710373fbb3402deb028bb5d9d8157cb"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR16-A03",
+                "reference_id": "",
+                "value": "2025-04-02",
+                "query_span": "2025年4月2日"
+              },
+              "pass": true,
+              "detail": "date: 2025-04-02"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q091",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "7c1b3fdc37fda9cf0f7e5cca02dae5ca2166c620625d4847dd46cef72336272b",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "最早的足跡是從花蓮車站開始：清晨 8 點從那裡取車，並把行李放進後車廂。",
+          "target_source_ids": [
+            "S001",
+            "S003",
+            "S006"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S007"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR09-A01",
+              "reference_id": "",
+              "value": "2024-09-02",
+              "query_span": "2024 年 9 月 2 日"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "FR09-A01",
+              "reference_id": "",
+              "value": "清晨",
+              "query_span": "清晨"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1857.6964000239968,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "time_period",
+            "event_id": "FR09-A01",
+            "reference_id": "",
+            "value": "清晨",
+            "query_span": "清晨"
+          },
+          "pass": false,
+          "detail": "time metadata: 08:00 (conventional period)"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "最早的足跡是從花蓮車站開始：清晨 8 點從那裡取車，並把行李放進後車廂。",
+          "target": [
+            {
+              "id": "S001",
+              "event": "FR09-A01",
+              "field": "place_name",
+              "quote": "花蓮車站",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S003",
+              "event": "FR09-A01",
+              "field": "time",
+              "quote": "08:00",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S006",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "我從花蓮車站取車，先把行李放進後車廂；",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR09-A01",
+              "field": "date",
+              "quote": "2024-09-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S007",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "清晨空氣微涼，想到今天要沿海岸慢慢往南，心情很輕鬆。",
+              "start": 19,
+              "end": 45,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR09-A01",
+                "reference_id": "",
+                "value": "2024-09-02",
+                "query_span": "2024 年 9 月 2 日"
+              },
+              "pass": true,
+              "detail": "date: 2024-09-02"
+            },
+            {
+              "check": {
+                "kind": "time_period",
+                "event_id": "FR09-A01",
+                "reference_id": "",
+                "value": "清晨",
+                "query_span": "清晨"
+              },
+              "pass": false,
+              "detail": "time metadata: 08:00 (conventional period)"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q098",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "4d4bd5533829f8255c2675f9dbb1a46ce4eb824d48289bb8408f617bbf4f0f12",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "從青瓦旅店出發後，第三個停留點是溪畔雜貨舖。",
+          "target_source_ids": [
+            "S022",
+            "S027"
+          ],
+          "context_source_ids": [
+            "S006",
+            "S013",
+            "S020"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR16-A01",
+              "reference_id": "",
+              "value": "2025-04-02",
+              "query_span": "2025年4月2日"
+            },
+            {
+              "kind": "date",
+              "event_id": "FR16-A04",
+              "reference_id": "",
+              "value": "2025-04-02",
+              "query_span": "2025年4月2日"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR16-A04",
+              "reference_id": "FR16-A01",
+              "value": "",
+              "query_span": "從住處出發後"
+            },
+            {
+              "kind": "next",
+              "event_id": "FR16-A04",
+              "reference_id": "FR16-A03",
+              "value": "",
+              "query_span": "第三個停留點"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1850.984999909997,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR16-A04"
+      ],
+      "parts": [
+        {
+          "answer": "從青瓦旅店出發後，第三個停留點是溪畔雜貨舖。",
+          "target": [
+            {
+              "id": "S022",
+              "event": "FR16-A04",
+              "field": "place_name",
+              "quote": "溪畔雜貨舖",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "fd6d88214a0250672bcad71e76383138b11ee713c35cbc7a31513a0ffb30950d"
+            },
+            {
+              "id": "S027",
+              "event": "FR16-A04",
+              "field": "notes",
+              "quote": "我進溪畔雜貨舖買水和一小包梅子，店主提醒午後可能下雨，我把輕便雨衣放到背包最上層。",
+              "start": 0,
+              "end": 41,
+              "version": 1,
+              "sha": "fd6d88214a0250672bcad71e76383138b11ee713c35cbc7a31513a0ffb30950d"
+            }
+          ],
+          "context": [
+            {
+              "id": "S006",
+              "event": "FR16-A01",
+              "field": "notes",
+              "quote": "我從台北車站附近的青瓦旅店出發，背著小包沿街慢走，先熟悉巷口和公車站的位置。",
+              "start": 0,
+              "end": 38,
+              "version": 1,
+              "sha": "5f511db1b32906181ea268dbc5da183637e3086df5cc7074ba7b0d8c9ed5af95"
+            },
+            {
+              "id": "S013",
+              "event": "FR16-A02",
+              "field": "notes",
+              "quote": "我沿石階小徑往山腰走，晨霧貼著樹梢，腳步放慢後，才聽見溪水在路旁斷續響起。",
+              "start": 0,
+              "end": 37,
+              "version": 1,
+              "sha": "c4f4d85871b7b752e574c99e558b897be710373fbb3402deb028bb5d9d8157cb"
+            },
+            {
+              "id": "S020",
+              "event": "FR16-A03",
+              "field": "notes",
+              "quote": "我在松影茶屋點一杯熱拿鐵和檸檬磅蛋糕，坐窗邊看霧散開，花了新台幣二百三十元。",
+              "start": 0,
+              "end": 38,
+              "version": 1,
+              "sha": "5eb5850c43e727d1f4306287b73bc5e323019e51a70158d50d28fb0fe6aad835"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR16-A01",
+                "reference_id": "",
+                "value": "2025-04-02",
+                "query_span": "2025年4月2日"
+              },
+              "pass": true,
+              "detail": "date: 2025-04-02"
+            },
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR16-A04",
+                "reference_id": "",
+                "value": "2025-04-02",
+                "query_span": "2025年4月2日"
+              },
+              "pass": true,
+              "detail": "date: 2025-04-02"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR16-A04",
+                "reference_id": "FR16-A01",
+                "value": "",
+                "query_span": "從住處出發後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR16-A01",
+                  "FR16-A02",
+                  "FR16-A03",
+                  "FR16-A04"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR16-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "next",
+                "event_id": "FR16-A04",
+                "reference_id": "FR16-A03",
+                "value": "",
+                "query_span": "第三個停留點"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR16-A03",
+                  "FR16-A04"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR16-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 4,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q091",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "7c1b3fdc37fda9cf0f7e5cca02dae5ca2166c620625d4847dd46cef72336272b",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "最早的足跡大概從花蓮車站開始：清晨 8 點在那裡取車，先把行李放進後車廂。",
+          "target_source_ids": [
+            "S001",
+            "S003",
+            "S006"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S004",
+            "S007"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR09-A01",
+              "reference_id": "",
+              "value": "2024-09-02",
+              "query_span": "2024 年 9 月 2 日"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "FR09-A01",
+              "reference_id": "",
+              "value": "清晨",
+              "query_span": "清晨取車"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2067.3521999269724,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "time_period",
+            "event_id": "FR09-A01",
+            "reference_id": "",
+            "value": "清晨",
+            "query_span": "清晨取車"
+          },
+          "pass": false,
+          "detail": "time metadata: 08:00 (conventional period)"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "最早的足跡大概從花蓮車站開始：清晨 8 點在那裡取車，先把行李放進後車廂。",
+          "target": [
+            {
+              "id": "S001",
+              "event": "FR09-A01",
+              "field": "place_name",
+              "quote": "花蓮車站",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S003",
+              "event": "FR09-A01",
+              "field": "time",
+              "quote": "08:00",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S006",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "我從花蓮車站取車，先把行李放進後車廂；",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR09-A01",
+              "field": "date",
+              "quote": "2024-09-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S004",
+              "event": "FR09-A01",
+              "field": "city",
+              "quote": "花蓮",
+              "start": 0,
+              "end": 2,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S007",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "清晨空氣微涼，想到今天要沿海岸慢慢往南，心情很輕鬆。",
+              "start": 19,
+              "end": 45,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR09-A01",
+                "reference_id": "",
+                "value": "2024-09-02",
+                "query_span": "2024 年 9 月 2 日"
+              },
+              "pass": true,
+              "detail": "date: 2024-09-02"
+            },
+            {
+              "check": {
+                "kind": "time_period",
+                "event_id": "FR09-A01",
+                "reference_id": "",
+                "value": "清晨",
+                "query_span": "清晨取車"
+              },
+              "pass": false,
+              "detail": "time metadata: 08:00 (conventional period)"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q021",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "988dad36c5f6c66465678670a1d26d46b6378a3d9f6dcc81127d0e5da5531ba1",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "那家店是山邊青草茶舖；紀錄提到你坐在門口吹風，午後的疲累慢慢退下去。",
+          "target_source_ids": [
+            "S036",
+            "S041"
+          ],
+          "context_source_ids": [
+            "S042"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1986.241800012067,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR08-B08"
+      ],
+      "parts": [
+        {
+          "answer": "那家店是山邊青草茶舖；紀錄提到你坐在門口吹風，午後的疲累慢慢退下去。",
+          "target": [
+            {
+              "id": "S036",
+              "event": "FR08-B08",
+              "field": "place_name",
+              "quote": "山邊青草茶舖",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "150cf14a7a330eff562df8b279f424d6693513f098663470d633784e8b0cfaad"
+            },
+            {
+              "id": "S041",
+              "event": "FR08-B08",
+              "field": "notes",
+              "quote": "我在山邊青草茶舖點青草茶，坐在門口吹風聽人閒聊，沒有急著離開，讓午後的疲累慢慢退下去。",
+              "start": 0,
+              "end": 43,
+              "version": 1,
+              "sha": "150cf14a7a330eff562df8b279f424d6693513f098663470d633784e8b0cfaad"
+            }
+          ],
+          "context": [
+            {
+              "id": "S042",
+              "event": "FR08-B08",
+              "field": "trip_name",
+              "quote": "竹東鐵道與街角小吃",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "150cf14a7a330eff562df8b279f424d6693513f098663470d633784e8b0cfaad"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q095",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "cf52a4e0e6c0089d3a435a540a05e516072d2a7dd024787f49563e3496d74150",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "最一開始是從花蓮車站展開的：你在那裡取車、把行李放進後車廂，準備沿海岸往南慢慢走。",
+          "target_source_ids": [
+            "S001",
+            "S006",
+            "S007"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S003",
+            "S008"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1981.8225000053644,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR09-A01"
+      ],
+      "parts": [
+        {
+          "answer": "最一開始是從花蓮車站展開的：你在那裡取車、把行李放進後車廂，準備沿海岸往南慢慢走。",
+          "target": [
+            {
+              "id": "S001",
+              "event": "FR09-A01",
+              "field": "place_name",
+              "quote": "花蓮車站",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S006",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "我從花蓮車站取車，先把行李放進後車廂；",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S007",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "清晨空氣微涼，想到今天要沿海岸慢慢往南，心情很輕鬆。",
+              "start": 19,
+              "end": 45,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR09-A01",
+              "field": "date",
+              "quote": "2024-09-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S003",
+              "event": "FR09-A01",
+              "field": "time",
+              "quote": "08:00",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S008",
+              "event": "FR09-A01",
+              "field": "trip_name",
+              "quote": "海岸公路與咖啡店：六日慢旅",
+              "start": 0,
+              "end": 13,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q095",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "cf52a4e0e6c0089d3a435a540a05e516072d2a7dd024787f49563e3496d74150",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "這趟海岸慢旅最一開始是從花蓮車站展開的：你從那裡取車、把行李放進後車廂，接著打算沿海岸往南。",
+          "target_source_ids": [
+            "S006"
+          ],
+          "context_source_ids": [
+            "S007",
+            "S008"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2004.2045000009239,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR09-A01"
+      ],
+      "parts": [
+        {
+          "answer": "這趟海岸慢旅最一開始是從花蓮車站展開的：你從那裡取車、把行李放進後車廂，接著打算沿海岸往南。",
+          "target": [
+            {
+              "id": "S006",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "我從花蓮車站取車，先把行李放進後車廂；",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "context": [
+            {
+              "id": "S007",
+              "event": "FR09-A01",
+              "field": "notes",
+              "quote": "清晨空氣微涼，想到今天要沿海岸慢慢往南，心情很輕鬆。",
+              "start": 19,
+              "end": 45,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            },
+            {
+              "id": "S008",
+              "event": "FR09-A01",
+              "field": "trip_name",
+              "quote": "海岸公路與咖啡店：六日慢旅",
+              "start": 0,
+              "end": 13,
+              "version": 1,
+              "sha": "6816b6f1b952f98e5ced469310be92c31c1b9be40f0ec1cdeac4135f237d6221"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q031",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "2172ca24af1276f8eb68a34af2b032fddb21a8b81f07376459df8c82c8d881e3",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你記得的應該是高雄市鹽埕第一公有市場：紀錄提到傍晚又走進市場，也明確說早晚兩次觀看很不一樣。",
+          "target_source_ids": [
+            "S053",
+            "S058",
+            "S059"
+          ],
+          "context_source_ids": [
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S052"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2190.5436001252383,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR02-B07"
+      ],
+      "parts": [
+        {
+          "answer": "你記得的應該是高雄市鹽埕第一公有市場：紀錄提到傍晚又走進市場，也明確說早晚兩次觀看很不一樣。",
+          "target": [
+            {
+              "id": "S053",
+              "event": "FR02-B07",
+              "field": "place_name",
+              "quote": "高雄市鹽埕第一公有市場",
+              "start": 0,
+              "end": 11,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            },
+            {
+              "id": "S058",
+              "event": "FR02-B07",
+              "field": "notes",
+              "quote": "我傍晚又走進市場，幾個攤位已開始收拾，燈光映在金屬檯面上；",
+              "start": 0,
+              "end": 29,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            },
+            {
+              "id": "S059",
+              "event": "FR02-B07",
+              "field": "notes",
+              "quote": "早晚兩次觀看很不一樣，我把這份變化記在旅記裡。",
+              "start": 29,
+              "end": 52,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            }
+          ],
+          "context": [
+            {
+              "id": "S054",
+              "event": "FR02-B07",
+              "field": "date",
+              "quote": "2024-02-17",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            },
+            {
+              "id": "S055",
+              "event": "FR02-B07",
+              "field": "time",
+              "quote": "17:15",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            },
+            {
+              "id": "S056",
+              "event": "FR02-B07",
+              "field": "city",
+              "quote": "高雄市",
+              "start": 0,
+              "end": 3,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            },
+            {
+              "id": "S057",
+              "event": "FR02-B07",
+              "field": "category",
+              "quote": "景點",
+              "start": 0,
+              "end": 2,
+              "version": 1,
+              "sha": "869c24902f6acbcb367ada87c3fb7f1c1a8e2784f4d55b834d4b994fc46c78c3"
+            },
+            {
+              "id": "S052",
+              "event": "FR02-B03",
+              "field": "trip_name",
+              "quote": "市場邊的舊書日常",
+              "start": 0,
+              "end": 8,
+              "version": 1,
+              "sha": "ff2bece389a77fcac3a57fd7ad1d016d3062257c0261caca371e964b570a6238"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q033",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "1af2afd0e7e292d62a08da0ea0cd4845879a8eb3d13d88373d2b9475809a3028",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在2025年2月3日進場看球的。",
+          "target_source_ids": [
+            "S026",
+            "S030"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S006"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR14-A09",
+              "reference_id": "",
+              "value": "2025-02-03",
+              "query_span": "我是哪一天進場的？"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2220.109799876809,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR14-A09"
+      ],
+      "parts": [
+        {
+          "answer": "你是在2025年2月3日進場看球的。",
+          "target": [
+            {
+              "id": "S026",
+              "event": "FR14-A09",
+              "field": "date",
+              "quote": "2025-02-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            },
+            {
+              "id": "S030",
+              "event": "FR14-A09",
+              "field": "notes",
+              "quote": "我進場觀看職棒賽事，跟著全場拍手和喊聲。",
+              "start": 0,
+              "end": 20,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR14-A05",
+              "field": "date",
+              "quote": "2025-02-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            },
+            {
+              "id": "S006",
+              "event": "FR14-A05",
+              "field": "notes",
+              "quote": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線。",
+              "start": 0,
+              "end": 26,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR14-A09",
+                "reference_id": "",
+                "value": "2025-02-03",
+                "query_span": "我是哪一天進場的？"
+              },
+              "pass": true,
+              "detail": "date: 2025-02-03"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q021",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "988dad36c5f6c66465678670a1d26d46b6378a3d9f6dcc81127d0e5da5531ba1",
+    "output": {
+      "status": "needs_clarification",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "候選紀錄中有兩次在山邊青草茶舖歇腳：8月5日記載買茶、坐著乘涼；8月17日則明確記載沒有急著離開，午後疲累慢慢退下去。紀錄沒有提到這兩次各自是否發生在散步之後，無法確定你指的是哪一次。"
+    },
+    "ms": 2221.2062999606133,
+    "result": {
+      "status": "needs_clarification",
+      "ids": [],
+      "clarification": "候選紀錄中有兩次在山邊青草茶舖歇腳：8月5日記載買茶、坐著乘涼；8月17日則明確記載沒有急著離開，午後疲累慢慢退下去。紀錄沒有提到這兩次各自是否發生在散步之後，無法確定你指的是哪一次。"
+    }
+  },
+  {
+    "key": "luna-B20/Q031",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "2172ca24af1276f8eb68a34af2b032fddb21a8b81f07376459df8c82c8d881e3",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "紀錄中有兩個可能符合的市場，但都無法完整對上「早上和傍晚都去過」：臺南西市場的紀錄寫到傍晚「又繞回」，並提及早上攤位的景象，卻沒有提供早上到西市場的活動紀錄；高雄鹽埕第一公有市場則明確記載傍晚到訪及早晚景象不同，但沒有早上到訪的活動紀錄。無法據此確定你問的是哪個地方。"
+    },
+    "ms": 2435.7464998029172,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "紀錄中有兩個可能符合的市場，但都無法完整對上「早上和傍晚都去過」：臺南西市場的紀錄寫到傍晚「又繞回」，並提及早上攤位的景象，卻沒有提供早上到西市場的活動紀錄；高雄鹽埕第一公有市場則明確記載傍晚到訪及早晚景象不同，但沒有早上到訪的活動紀錄。無法據此確定你問的是哪個地方。"
+    }
+  },
+  {
+    "key": "luna-B20/Q033",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "1af2afd0e7e292d62a08da0ea0cd4845879a8eb3d13d88373d2b9475809a3028",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你先去場館周邊熟悉環境，之後進場看球的那次，是 2025 年 2 月 3 日。",
+          "target_source_ids": [
+            "S025",
+            "S026",
+            "S030"
+          ],
+          "context_source_ids": [
+            "S001",
+            "S002",
+            "S006",
+            "S023"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR14-A09",
+              "reference_id": "",
+              "value": "2025-02-03",
+              "query_span": "我是哪一天進場的？"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR14-A09",
+              "reference_id": "FR14-A05",
+              "value": "",
+              "query_span": "先去看了場館周邊，後來才進場看球"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2606.2006999272853,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR14-A09"
+      ],
+      "parts": [
+        {
+          "answer": "你先去場館周邊熟悉環境，之後進場看球的那次，是 2025 年 2 月 3 日。",
+          "target": [
+            {
+              "id": "S025",
+              "event": "FR14-A09",
+              "field": "place_name",
+              "quote": "台北大巨蛋",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            },
+            {
+              "id": "S026",
+              "event": "FR14-A09",
+              "field": "date",
+              "quote": "2025-02-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            },
+            {
+              "id": "S030",
+              "event": "FR14-A09",
+              "field": "notes",
+              "quote": "我進場觀看職棒賽事，跟著全場拍手和喊聲。",
+              "start": 0,
+              "end": 20,
+              "version": 1,
+              "sha": "1ab6f403b8bbb80e681790172776d8d9a1e05a59578514d7a9a53188c01a4cdf"
+            }
+          ],
+          "context": [
+            {
+              "id": "S001",
+              "event": "FR14-A05",
+              "field": "place_name",
+              "quote": "台北大巨蛋",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            },
+            {
+              "id": "S002",
+              "event": "FR14-A05",
+              "field": "date",
+              "quote": "2025-02-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            },
+            {
+              "id": "S006",
+              "event": "FR14-A05",
+              "field": "notes",
+              "quote": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線。",
+              "start": 0,
+              "end": 26,
+              "version": 1,
+              "sha": "8ef32e2ed9a6c9de2ba1ba385be4ab447ee2deeb56d7c8c4ddcaaf6078109cef"
+            },
+            {
+              "id": "S023",
+              "event": "FR14-A08",
+              "field": "notes",
+              "quote": "攤位出餐很快，我也因此有時間提早進場。",
+              "start": 25,
+              "end": 44,
+              "version": 1,
+              "sha": "2b42e8a588145beac1cb0b016e357780ab6e367a08dcd1c49ad9700a91c56caa"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR14-A09",
+                "reference_id": "",
+                "value": "2025-02-03",
+                "query_span": "我是哪一天進場的？"
+              },
+              "pass": true,
+              "detail": "date: 2025-02-03"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR14-A09",
+                "reference_id": "FR14-A05",
+                "value": "",
+                "query_span": "先去看了場館周邊，後來才進場看球"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR14-A05",
+                  "FR14-A06",
+                  "FR14-A07",
+                  "FR14-A08",
+                  "FR14-A09"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR14-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 2,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q064",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "aaa96007e314a02ad5df7196e2d459ead71896f02efedd1777e90cc0fd590d00",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "候選紀錄中，符合「整理有些潮的衣物」並補滿水壺的是 FR20-B03（S062），但沒有提供其後接續的戶外行程紀錄。其他候選紀錄不足以證明哪一項是接下來記下的行程。"
+    },
+    "ms": 1692.2299000434577,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "候選紀錄中，符合「整理有些潮的衣物」並補滿水壺的是 FR20-B03（S062），但沒有提供其後接續的戶外行程紀錄。其他候選紀錄不足以證明哪一項是接下來記下的行程。"
+    }
+  },
+  {
+    "key": "luna-B20/Q011",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "946f5bbeacb1670b0a701c1f11d93315658f32261e4338d9ca38284ab3c324eb",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "候選紀錄中，2024 年 7 月 2 日的地點都記為日月潭，沒有記載南投縣；記為南投縣的相關紀錄日期是 2024 年 7 月 16 日。無法確認你問的日期與地點是否對應同一趟行程。"
+    },
+    "ms": 2008.2704001106322,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "候選紀錄中，2024 年 7 月 2 日的地點都記為日月潭，沒有記載南投縣；記為南投縣的相關紀錄日期是 2024 年 7 月 16 日。無法確認你問的日期與地點是否對應同一趟行程。"
+    }
+  },
+  {
+    "key": "luna-B20/Q011",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "946f5bbeacb1670b0a701c1f11d93315658f32261e4338d9ca38284ab3c324eb",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你提到的 2024 年 7 月 2 日，記錄的是抵達水社月台。",
+          "target_source_ids": [
+            "S001",
+            "S006"
+          ],
+          "context_source_ids": [
+            "S002",
+            "S003",
+            "S004"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR07-A01",
+              "reference_id": "",
+              "value": "2024-07-02",
+              "query_span": "2024 年 7 月 2 日"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2057.66769987531,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR07-A01"
+      ],
+      "parts": [
+        {
+          "answer": "你提到的 2024 年 7 月 2 日，記錄的是抵達水社月台。",
+          "target": [
+            {
+              "id": "S001",
+              "event": "FR07-A01",
+              "field": "place_name",
+              "quote": "水社月台",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "1b53d71c35374e1048c2ed90f44a668aeedaed8fe5cc502b3303764ec2ed939f"
+            },
+            {
+              "id": "S006",
+              "event": "FR07-A01",
+              "field": "notes",
+              "quote": "我從台中搭客運抵達水社，車窗一路由市區轉成山影；",
+              "start": 0,
+              "end": 24,
+              "version": 1,
+              "sha": "1b53d71c35374e1048c2ed90f44a668aeedaed8fe5cc502b3303764ec2ed939f"
+            }
+          ],
+          "context": [
+            {
+              "id": "S002",
+              "event": "FR07-A01",
+              "field": "date",
+              "quote": "2024-07-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "1b53d71c35374e1048c2ed90f44a668aeedaed8fe5cc502b3303764ec2ed939f"
+            },
+            {
+              "id": "S003",
+              "event": "FR07-A01",
+              "field": "time",
+              "quote": "07:10",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "1b53d71c35374e1048c2ed90f44a668aeedaed8fe5cc502b3303764ec2ed939f"
+            },
+            {
+              "id": "S004",
+              "event": "FR07-A01",
+              "field": "city",
+              "quote": "日月潭",
+              "start": 0,
+              "end": 3,
+              "version": 1,
+              "sha": "1b53d71c35374e1048c2ed90f44a668aeedaed8fe5cc502b3303764ec2ed939f"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR07-A01",
+                "reference_id": "",
+                "value": "2024-07-02",
+                "query_span": "2024 年 7 月 2 日"
+              },
+              "pass": true,
+              "detail": "date: 2024-07-02"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q064",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "aaa96007e314a02ad5df7196e2d459ead71896f02efedd1777e90cc0fd590d00",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "候選紀錄中有整理潮濕衣物並補滿水壺的活動（FR20-B03），但提供的資料沒有記下接下來的戶外行程。缺少能確認後續活動內容及其與這筆整理活動先後關係的紀錄。"
+    },
+    "ms": 2070.0006000697613,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "候選紀錄中有整理潮濕衣物並補滿水壺的活動（FR20-B03），但提供的資料沒有記下接下來的戶外行程。缺少能確認後續活動內容及其與這筆整理活動先後關係的紀錄。"
+    }
+  },
+  {
+    "key": "luna-B20/Q048",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "e4e6751f596405f7406a94dfb9ba2dc2b4ee3495d3e33b7e4b143ffa70b728d1",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "第二站是榕影補水站；你在那裡裝水休息，之後到河埠米食堂吃午餐。",
+          "target_source_ids": [
+            "S016",
+            "S021"
+          ],
+          "context_source_ids": [
+            "S008",
+            "S013",
+            "S017",
+            "S024",
+            "S025",
+            "S029"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-A03",
+              "reference_id": "",
+              "value": "2024-05-02",
+              "query_span": "2024年5月2日"
+            },
+            {
+              "kind": "before",
+              "event_id": "FR05-A03",
+              "reference_id": "FR05-A04",
+              "value": "",
+              "query_span": "吃午餐前"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2196.8888000119478,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR05-A03"
+      ],
+      "parts": [
+        {
+          "answer": "第二站是榕影補水站；你在那裡裝水休息，之後到河埠米食堂吃午餐。",
+          "target": [
+            {
+              "id": "S016",
+              "event": "FR05-A03",
+              "field": "place_name",
+              "quote": "榕影補水站",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S021",
+              "event": "FR05-A03",
+              "field": "notes",
+              "quote": "我停在榕影補水站裝水，也把外套綁在車籃上。",
+              "start": 0,
+              "end": 21,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            }
+          ],
+          "context": [
+            {
+              "id": "S008",
+              "event": "FR05-A02",
+              "field": "place_name",
+              "quote": "大稻埕河岸自行車道",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S013",
+              "event": "FR05-A02",
+              "field": "notes",
+              "quote": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動；",
+              "start": 0,
+              "end": 28,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S017",
+              "event": "FR05-A03",
+              "field": "date",
+              "quote": "2024-05-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S024",
+              "event": "FR05-A04",
+              "field": "place_name",
+              "quote": "河埠米食堂",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S025",
+              "event": "FR05-A04",
+              "field": "date",
+              "quote": "2024-05-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S029",
+              "event": "FR05-A04",
+              "field": "notes",
+              "quote": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元。",
+              "start": 0,
+              "end": 27,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A03",
+                "reference_id": "",
+                "value": "2024-05-02",
+                "query_span": "2024年5月2日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-02"
+            },
+            {
+              "check": {
+                "kind": "before",
+                "event_id": "FR05-A03",
+                "reference_id": "FR05-A04",
+                "value": "",
+                "query_span": "吃午餐前"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR05-A04",
+                  "FR05-A03"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 2,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q048",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "e4e6751f596405f7406a94dfb9ba2dc2b4ee3495d3e33b7e4b143ffa70b728d1",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "河岸騎行和補水休息之後、午餐之前的第二站是北門小戲院；你在那裡看了一齣新編小戲。",
+          "target_source_ids": [
+            "S032",
+            "S037"
+          ],
+          "context_source_ids": [
+            "S008",
+            "S013",
+            "S016",
+            "S021",
+            "S024",
+            "S029",
+            "S033",
+            "S034",
+            "S025",
+            "S026"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-A02",
+              "reference_id": "",
+              "value": "2024-05-02",
+              "query_span": "2024年5月2日"
+            },
+            {
+              "kind": "date",
+              "event_id": "FR05-A05",
+              "reference_id": "",
+              "value": "2024-05-02",
+              "query_span": "2024年5月2日"
+            },
+            {
+              "kind": "date",
+              "event_id": "FR05-A04",
+              "reference_id": "",
+              "value": "2024-05-02",
+              "query_span": "2024年5月2日"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR05-A05",
+              "reference_id": "FR05-A02",
+              "value": "",
+              "query_span": "從河岸騎行、補水休息之後"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR05-A05",
+              "reference_id": "FR05-A03",
+              "value": "",
+              "query_span": "從河岸騎行、補水休息之後"
+            },
+            {
+              "kind": "before",
+              "event_id": "FR05-A05",
+              "reference_id": "FR05-A04",
+              "value": "",
+              "query_span": "我去吃午餐前"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2965.6518001575023,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "before",
+            "event_id": "FR05-A05",
+            "reference_id": "FR05-A04",
+            "value": "",
+            "query_span": "我去吃午餐前"
+          },
+          "pass": false,
+          "detail": {
+            "ids": [
+              "FR05-A04",
+              "FR05-A05"
+            ],
+            "source": "NEXT",
+            "trip_id": "FR05-A",
+            "trip_version": 1,
+            "versions": [
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "parts": [
+        {
+          "answer": "河岸騎行和補水休息之後、午餐之前的第二站是北門小戲院；你在那裡看了一齣新編小戲。",
+          "target": [
+            {
+              "id": "S032",
+              "event": "FR05-A05",
+              "field": "place_name",
+              "quote": "北門小戲院",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "b1c83d2b3cea6075d2af538efc0a2985926e716e397f4a749afee1553d8fd9f7"
+            },
+            {
+              "id": "S037",
+              "event": "FR05-A05",
+              "field": "notes",
+              "quote": "我走進北門小戲院看一齣新編小戲，舞台只用木椅和一盞燈，演員的停頓卻很有力量，散場後我仍記得那段沉默。",
+              "start": 0,
+              "end": 50,
+              "version": 1,
+              "sha": "b1c83d2b3cea6075d2af538efc0a2985926e716e397f4a749afee1553d8fd9f7"
+            }
+          ],
+          "context": [
+            {
+              "id": "S008",
+              "event": "FR05-A02",
+              "field": "place_name",
+              "quote": "大稻埕河岸自行車道",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S013",
+              "event": "FR05-A02",
+              "field": "notes",
+              "quote": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動；",
+              "start": 0,
+              "end": 28,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S016",
+              "event": "FR05-A03",
+              "field": "place_name",
+              "quote": "榕影補水站",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S021",
+              "event": "FR05-A03",
+              "field": "notes",
+              "quote": "我停在榕影補水站裝水，也把外套綁在車籃上。",
+              "start": 0,
+              "end": 21,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S024",
+              "event": "FR05-A04",
+              "field": "place_name",
+              "quote": "河埠米食堂",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S029",
+              "event": "FR05-A04",
+              "field": "notes",
+              "quote": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元。",
+              "start": 0,
+              "end": 27,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S033",
+              "event": "FR05-A05",
+              "field": "date",
+              "quote": "2024-05-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "b1c83d2b3cea6075d2af538efc0a2985926e716e397f4a749afee1553d8fd9f7"
+            },
+            {
+              "id": "S034",
+              "event": "FR05-A05",
+              "field": "time",
+              "quote": "14:10",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "b1c83d2b3cea6075d2af538efc0a2985926e716e397f4a749afee1553d8fd9f7"
+            },
+            {
+              "id": "S025",
+              "event": "FR05-A04",
+              "field": "date",
+              "quote": "2024-05-02",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S026",
+              "event": "FR05-A04",
+              "field": "time",
+              "quote": "12:05",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A02",
+                "reference_id": "",
+                "value": "2024-05-02",
+                "query_span": "2024年5月2日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-02"
+            },
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A05",
+                "reference_id": "",
+                "value": "2024-05-02",
+                "query_span": "2024年5月2日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-02"
+            },
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A04",
+                "reference_id": "",
+                "value": "2024-05-02",
+                "query_span": "2024年5月2日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-02"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR05-A05",
+                "reference_id": "FR05-A02",
+                "value": "",
+                "query_span": "從河岸騎行、補水休息之後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR05-A02",
+                  "FR05-A03",
+                  "FR05-A04",
+                  "FR05-A05"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR05-A05",
+                "reference_id": "FR05-A03",
+                "value": "",
+                "query_span": "從河岸騎行、補水休息之後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR05-A03",
+                  "FR05-A04",
+                  "FR05-A05"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "before",
+                "event_id": "FR05-A05",
+                "reference_id": "FR05-A04",
+                "value": "",
+                "query_span": "我去吃午餐前"
+              },
+              "pass": false,
+              "detail": {
+                "ids": [
+                  "FR05-A04",
+                  "FR05-A05"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q014",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "dd81d9351d4b41bf57103f5c12ecc79d55e9bc3700356aea1515630c5082dc43",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "紀錄中有看老街門楣、窄巷與舊照片的活動，以及之後吃完熱粥的記載，但沒有提供這兩段行程之間的活動紀錄；因此無法判定中間還記錄了哪些活動。"
+    },
+    "ms": 1659.4866998493671,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "紀錄中有看老街門楣、窄巷與舊照片的活動，以及之後吃完熱粥的記載，但沒有提供這兩段行程之間的活動紀錄；因此無法判定中間還記錄了哪些活動。"
+    }
+  },
+  {
+    "key": "luna-B60/Q044",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "ebb1cb2b573ba348dd1389bb9f62517391dd62422a44dff09398b0df5ba18931",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "那裡氣氛挺安靜的：屋簷下有涼意，空氣裡有香火氣息，讓周圍顯得沉靜；走出巷口時，你也比剛下船時沉穩了許多。",
+          "target_source_ids": [
+            "S054",
+            "S055"
+          ],
+          "context_source_ids": [
+            "S046",
+            "S047"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR13-B03",
+              "reference_id": "",
+              "value": "01-16",
+              "query_span": "1 月 16 日"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1871.8979000113904,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR13-B03"
+      ],
+      "parts": [
+        {
+          "answer": "那裡氣氛挺安靜的：屋簷下有涼意，空氣裡有香火氣息，讓周圍顯得沉靜；走出巷口時，你也比剛下船時沉穩了許多。",
+          "target": [
+            {
+              "id": "S054",
+              "event": "FR13-B03",
+              "field": "notes",
+              "quote": "我在廟前看木雕和香爐，屋簷下有涼意，香火氣息讓周圍顯得安靜；",
+              "start": 0,
+              "end": 30,
+              "version": 1,
+              "sha": "ffd1e1af0645fc5fa936fa1e13a1e41806ee93a3a1869b42d8b28d7fb7679f6a"
+            },
+            {
+              "id": "S055",
+              "event": "FR13-B03",
+              "field": "notes",
+              "quote": "走出巷口時，心情比剛下船時沉穩許多。",
+              "start": 30,
+              "end": 48,
+              "version": 1,
+              "sha": "ffd1e1af0645fc5fa936fa1e13a1e41806ee93a3a1869b42d8b28d7fb7679f6a"
+            }
+          ],
+          "context": [
+            {
+              "id": "S046",
+              "event": "FR13-B02",
+              "field": "notes",
+              "quote": "我排隊搭船前往旗津老街，短短航程看見貨輪停在遠處，海風把睡意吹散；",
+              "start": 0,
+              "end": 33,
+              "version": 1,
+              "sha": "fc9176ba44fac0b3f75c75b264f1646062d5d421948c7335801f39bbed6f70d8"
+            },
+            {
+              "id": "S047",
+              "event": "FR13-B02",
+              "field": "notes",
+              "quote": "靠岸後我沿著人潮慢慢往前走。",
+              "start": 33,
+              "end": 47,
+              "version": 1,
+              "sha": "fc9176ba44fac0b3f75c75b264f1646062d5d421948c7335801f39bbed6f70d8"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR13-B03",
+                "reference_id": "",
+                "value": "01-16",
+                "query_span": "1 月 16 日"
+              },
+              "pass": true,
+              "detail": "date: 2025-01-16"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q048",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "71ece5a042fe62435552c1cb8557badb47c7fdca7439b9fe129406d26905d173",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "補水休息後、午餐前的第二站是河埠米食堂：榕影補水站是第一站，河埠米食堂是第二站。",
+          "target_source_ids": [
+            "S024"
+          ],
+          "context_source_ids": [
+            "S021",
+            "S022",
+            "S029",
+            "S030",
+            "S008",
+            "S013"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-A04",
+              "reference_id": "",
+              "value": "2024-05-02",
+              "query_span": "2024年5月2日"
+            },
+            {
+              "kind": "before",
+              "event_id": "FR05-A04",
+              "reference_id": "FR05-A03",
+              "value": "",
+              "query_span": "補水休息之後"
+            },
+            {
+              "kind": "before",
+              "event_id": "FR05-A04",
+              "reference_id": "FR05-A04",
+              "value": "",
+              "query_span": "我去吃午餐前"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2116.169400047511,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "before",
+            "event_id": "FR05-A04",
+            "reference_id": "FR05-A03",
+            "value": "",
+            "query_span": "補水休息之後"
+          },
+          "pass": false,
+          "detail": {
+            "ids": [
+              "FR05-A03",
+              "FR05-A04"
+            ],
+            "source": "NEXT",
+            "trip_id": "FR05-A",
+            "trip_version": 1,
+            "versions": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "check": {
+            "kind": "before",
+            "event_id": "FR05-A04",
+            "reference_id": "FR05-A04",
+            "value": "",
+            "query_span": "我去吃午餐前"
+          },
+          "pass": false,
+          "detail": "owner or event identity"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "補水休息後、午餐前的第二站是河埠米食堂：榕影補水站是第一站，河埠米食堂是第二站。",
+          "target": [
+            {
+              "id": "S024",
+              "event": "FR05-A04",
+              "field": "place_name",
+              "quote": "河埠米食堂",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            }
+          ],
+          "context": [
+            {
+              "id": "S021",
+              "event": "FR05-A03",
+              "field": "notes",
+              "quote": "我停在榕影補水站裝水，也把外套綁在車籃上。",
+              "start": 0,
+              "end": 21,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S022",
+              "event": "FR05-A03",
+              "field": "notes",
+              "quote": "旁邊幾位騎士互相點頭，簡單的停留讓腿腳重新有了力氣。",
+              "start": 21,
+              "end": 47,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S029",
+              "event": "FR05-A04",
+              "field": "notes",
+              "quote": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元。",
+              "start": 0,
+              "end": 27,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S030",
+              "event": "FR05-A04",
+              "field": "notes",
+              "quote": "坐在窗邊看單車經過，我吃得慢，也把下午留給散步。",
+              "start": 27,
+              "end": 51,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S008",
+              "event": "FR05-A02",
+              "field": "place_name",
+              "quote": "大稻埕河岸自行車道",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S013",
+              "event": "FR05-A02",
+              "field": "notes",
+              "quote": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動；",
+              "start": 0,
+              "end": 28,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A04",
+                "reference_id": "",
+                "value": "2024-05-02",
+                "query_span": "2024年5月2日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-02"
+            },
+            {
+              "check": {
+                "kind": "before",
+                "event_id": "FR05-A04",
+                "reference_id": "FR05-A03",
+                "value": "",
+                "query_span": "補水休息之後"
+              },
+              "pass": false,
+              "detail": {
+                "ids": [
+                  "FR05-A03",
+                  "FR05-A04"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "before",
+                "event_id": "FR05-A04",
+                "reference_id": "FR05-A04",
+                "value": "",
+                "query_span": "我去吃午餐前"
+              },
+              "pass": false,
+              "detail": "owner or event identity"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q014",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "dd81d9351d4b41bf57103f5c12ecc79d55e9bc3700356aea1515630c5082dc43",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "紀錄確實記載了看老街門楣、窄巷與舊照片後吃熱粥的行程（FR12-A03、FR12-A04），但其間沒有提供其他活動紀錄；FR12-A05 是 15:10 的下一筆活動，無法據此確定午餐後到那時之間還做過哪些事。"
+    },
+    "ms": 2136.996600078419,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "紀錄確實記載了看老街門楣、窄巷與舊照片後吃熱粥的行程（FR12-A03、FR12-A04），但其間沒有提供其他活動紀錄；FR12-A05 是 15:10 的下一筆活動，無法據此確定午餐後到那時之間還做過哪些事。"
+    }
+  },
+  {
+    "key": "luna-B60/Q044",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "ebb1cb2b573ba348dd1389bb9f62517391dd62422a44dff09398b0df5ba18931",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "那裡很安靜，屋簷下有涼意，香火氣息讓周圍顯得沉靜；走出巷口時，你的心情也比剛下船時沉穩許多。",
+          "target_source_ids": [
+            "S054",
+            "S055"
+          ],
+          "context_source_ids": [
+            "S046",
+            "S047"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2361.6866001393646,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR13-B03"
+      ],
+      "parts": [
+        {
+          "answer": "那裡很安靜，屋簷下有涼意，香火氣息讓周圍顯得沉靜；走出巷口時，你的心情也比剛下船時沉穩許多。",
+          "target": [
+            {
+              "id": "S054",
+              "event": "FR13-B03",
+              "field": "notes",
+              "quote": "我在廟前看木雕和香爐，屋簷下有涼意，香火氣息讓周圍顯得安靜；",
+              "start": 0,
+              "end": 30,
+              "version": 1,
+              "sha": "ffd1e1af0645fc5fa936fa1e13a1e41806ee93a3a1869b42d8b28d7fb7679f6a"
+            },
+            {
+              "id": "S055",
+              "event": "FR13-B03",
+              "field": "notes",
+              "quote": "走出巷口時，心情比剛下船時沉穩許多。",
+              "start": 30,
+              "end": 48,
+              "version": 1,
+              "sha": "ffd1e1af0645fc5fa936fa1e13a1e41806ee93a3a1869b42d8b28d7fb7679f6a"
+            }
+          ],
+          "context": [
+            {
+              "id": "S046",
+              "event": "FR13-B02",
+              "field": "notes",
+              "quote": "我排隊搭船前往旗津老街，短短航程看見貨輪停在遠處，海風把睡意吹散；",
+              "start": 0,
+              "end": 33,
+              "version": 1,
+              "sha": "fc9176ba44fac0b3f75c75b264f1646062d5d421948c7335801f39bbed6f70d8"
+            },
+            {
+              "id": "S047",
+              "event": "FR13-B02",
+              "field": "notes",
+              "quote": "靠岸後我沿著人潮慢慢往前走。",
+              "start": 33,
+              "end": 47,
+              "version": 1,
+              "sha": "fc9176ba44fac0b3f75c75b264f1646062d5d421948c7335801f39bbed6f70d8"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "independent/N025",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "b282466ea4e2933a92e6b804d4c5a732e51243f2789118c1c63b218d5654a286",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在朴子水道頭文創聚落買明信片、坐在簷下寫地址的；紀錄說你在日式宿舍之間挑了印著老窗格的明信片，汗把地址第一個字沾散了。",
+          "target_source_ids": [
+            "S051",
+            "S056",
+            "S057"
+          ],
+          "context_source_ids": [
+            "S043",
+            "S044",
+            "S049",
+            "S059",
+            "S060",
+            "S065",
+            "S067",
+            "S068",
+            "S072"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "PX07-B05",
+              "reference_id": "",
+              "value": "2026-05-16",
+              "query_span": "那天"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2385.6356001924723,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "PX07-B05"
+      ],
+      "parts": [
+        {
+          "answer": "你是在朴子水道頭文創聚落買明信片、坐在簷下寫地址的；紀錄說你在日式宿舍之間挑了印著老窗格的明信片，汗把地址第一個字沾散了。",
+          "target": [
+            {
+              "id": "S051",
+              "event": "PX07-B05",
+              "field": "place_name",
+              "quote": "朴子水道頭文創聚落",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "0df713f9565369735c74128717d6329e020af83702ab036a7d1f0213415bf108"
+            },
+            {
+              "id": "S056",
+              "event": "PX07-B05",
+              "field": "notes",
+              "quote": "在日式宿舍之間慢慢走，挑了一張印著老窗格的明信片，40 元。",
+              "start": 0,
+              "end": 30,
+              "version": 1,
+              "sha": "0df713f9565369735c74128717d6329e020af83702ab036a7d1f0213415bf108"
+            },
+            {
+              "id": "S057",
+              "event": "PX07-B05",
+              "field": "notes",
+              "quote": "坐在簷下寫了地址，第一個字被汗沾散，只好把整行往下挪。",
+              "start": 30,
+              "end": 57,
+              "version": 1,
+              "sha": "0df713f9565369735c74128717d6329e020af83702ab036a7d1f0213415bf108"
+            }
+          ],
+          "context": [
+            {
+              "id": "S043",
+              "event": "PX07-B03",
+              "field": "place_name",
+              "quote": "朴子第一公有零售市場",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "dc1bbd394dff8fe256ff5147753d7129781aed13f31a959363e65fdfa975fec0"
+            },
+            {
+              "id": "S044",
+              "event": "PX07-B03",
+              "field": "date",
+              "quote": "2026-05-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "dc1bbd394dff8fe256ff5147753d7129781aed13f31a959363e65fdfa975fec0"
+            },
+            {
+              "id": "S049",
+              "event": "PX07-B03",
+              "field": "notes",
+              "quote": "買 60 元的米糕帶回家，攤主另外包了醬，交代我回去蒸熱再淋。",
+              "start": 22,
+              "end": 53,
+              "version": 1,
+              "sha": "dc1bbd394dff8fe256ff5147753d7129781aed13f31a959363e65fdfa975fec0"
+            },
+            {
+              "id": "S059",
+              "event": "PX07-B06",
+              "field": "place_name",
+              "quote": "朴子第二公有零售市場",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "0129413003f08f8c15202d619ab6b7a57bf6d0b4dc1d1a47395c2c79889cee8d"
+            },
+            {
+              "id": "S060",
+              "event": "PX07-B06",
+              "field": "date",
+              "quote": "2026-05-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "0129413003f08f8c15202d619ab6b7a57bf6d0b4dc1d1a47395c2c79889cee8d"
+            },
+            {
+              "id": "S065",
+              "event": "PX07-B06",
+              "field": "notes",
+              "quote": "聽到隔壁桌加點一碗湯，我也差點跟著喊，摸到袋裡還有要帶回家的米糕才作罷。",
+              "start": 33,
+              "end": 69,
+              "version": 1,
+              "sha": "0129413003f08f8c15202d619ab6b7a57bf6d0b4dc1d1a47395c2c79889cee8d"
+            },
+            {
+              "id": "S067",
+              "event": "PX07-B07",
+              "field": "place_name",
+              "quote": "朴子藝術公園",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "7fbd1a4578fc495b7809267cf08e2ce56b03cb57ee9245002e5162fcceea8352"
+            },
+            {
+              "id": "S068",
+              "event": "PX07-B07",
+              "field": "date",
+              "quote": "2026-05-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "7fbd1a4578fc495b7809267cf08e2ce56b03cb57ee9245002e5162fcceea8352"
+            },
+            {
+              "id": "S072",
+              "event": "PX07-B07",
+              "field": "notes",
+              "quote": "找一張背陰的長椅把水喝完。",
+              "start": 0,
+              "end": 13,
+              "version": 1,
+              "sha": "7fbd1a4578fc495b7809267cf08e2ce56b03cb57ee9245002e5162fcceea8352"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "PX07-B05",
+                "reference_id": "",
+                "value": "2026-05-16",
+                "query_span": "那天"
+              },
+              "pass": true,
+              "detail": "date: 2026-05-16"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 1,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q048",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "71ece5a042fe62435552c1cb8557badb47c7fdca7439b9fe129406d26905d173",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "第二站是榕影補水站；你在那裡裝水、稍作停留，之後才去河埠米食堂點午餐。",
+          "target_source_ids": [
+            "S016",
+            "S021"
+          ],
+          "context_source_ids": [
+            "S008",
+            "S013",
+            "S024",
+            "S029"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-A03",
+              "reference_id": "",
+              "value": "2024-05-02",
+              "query_span": "2024年5月2日"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR05-A03",
+              "reference_id": "FR05-A02",
+              "value": "",
+              "query_span": "從河岸騎行、補水休息之後"
+            },
+            {
+              "kind": "before",
+              "event_id": "FR05-A03",
+              "reference_id": "FR05-A04",
+              "value": "",
+              "query_span": "吃午餐前"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2484.900299925357,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR05-A03"
+      ],
+      "parts": [
+        {
+          "answer": "第二站是榕影補水站；你在那裡裝水、稍作停留，之後才去河埠米食堂點午餐。",
+          "target": [
+            {
+              "id": "S016",
+              "event": "FR05-A03",
+              "field": "place_name",
+              "quote": "榕影補水站",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            },
+            {
+              "id": "S021",
+              "event": "FR05-A03",
+              "field": "notes",
+              "quote": "我停在榕影補水站裝水，也把外套綁在車籃上。",
+              "start": 0,
+              "end": 21,
+              "version": 1,
+              "sha": "b98f64f3486343caa51193cf947b913ba930203eff7d10f53597050ce32e15f8"
+            }
+          ],
+          "context": [
+            {
+              "id": "S008",
+              "event": "FR05-A02",
+              "field": "place_name",
+              "quote": "大稻埕河岸自行車道",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S013",
+              "event": "FR05-A02",
+              "field": "notes",
+              "quote": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動；",
+              "start": 0,
+              "end": 28,
+              "version": 1,
+              "sha": "2ea9ca94542671b2307aef09d5af9226f7665f23170ae2f044319dc406fad095"
+            },
+            {
+              "id": "S024",
+              "event": "FR05-A04",
+              "field": "place_name",
+              "quote": "河埠米食堂",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            },
+            {
+              "id": "S029",
+              "event": "FR05-A04",
+              "field": "notes",
+              "quote": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元。",
+              "start": 0,
+              "end": 27,
+              "version": 1,
+              "sha": "e8bed3b2353aefe7a82e90d99668139201e44531b65f64805a38f51e5c8d0467"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A03",
+                "reference_id": "",
+                "value": "2024-05-02",
+                "query_span": "2024年5月2日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-02"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR05-A03",
+                "reference_id": "FR05-A02",
+                "value": "",
+                "query_span": "從河岸騎行、補水休息之後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR05-A02",
+                  "FR05-A03"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "before",
+                "event_id": "FR05-A03",
+                "reference_id": "FR05-A04",
+                "value": "",
+                "query_span": "吃午餐前"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "FR05-A04",
+                  "FR05-A03"
+                ],
+                "source": "NEXT",
+                "trip_id": "FR05-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 3,
+      "links": []
+    }
+  },
+  {
+    "key": "independent/N025",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "b282466ea4e2933a92e6b804d4c5a732e51243f2789118c1c63b218d5654a286",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在朴子水道頭文創聚落買的明信片。紀錄提到你在日式宿舍之間挑了印著老窗格的明信片，之後坐在簷下寫地址，汗把第一個字沾散了。",
+          "target_source_ids": [
+            "S051",
+            "S056",
+            "S057"
+          ],
+          "context_source_ids": [
+            "S059",
+            "S060",
+            "S061",
+            "S067",
+            "S068",
+            "S069"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "PX07-B05",
+              "reference_id": "",
+              "value": "2026-05-16",
+              "query_span": "那天"
+            },
+            {
+              "kind": "same_day",
+              "event_id": "PX07-B05",
+              "reference_id": "PX07-B03",
+              "value": "",
+              "query_span": "那天逛完市場、買了要帶回家的米糕之後"
+            },
+            {
+              "kind": "after",
+              "event_id": "PX07-B05",
+              "reference_id": "PX07-B03",
+              "value": "",
+              "query_span": "那天逛完市場、買了要帶回家的米糕之後"
+            },
+            {
+              "kind": "before",
+              "event_id": "PX07-B05",
+              "reference_id": "PX07-B07",
+              "value": "",
+              "query_span": "去公園找背陰的長椅喝水之前"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 2502.0068001467735,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "same_day",
+            "event_id": "PX07-B05",
+            "reference_id": "PX07-B03",
+            "value": "",
+            "query_span": "那天逛完市場、買了要帶回家的米糕之後"
+          },
+          "pass": false,
+          "detail": "reference not cited"
+        },
+        {
+          "check": {
+            "kind": "after",
+            "event_id": "PX07-B05",
+            "reference_id": "PX07-B03",
+            "value": "",
+            "query_span": "那天逛完市場、買了要帶回家的米糕之後"
+          },
+          "pass": false,
+          "detail": "reference not cited"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "你是在朴子水道頭文創聚落買的明信片。紀錄提到你在日式宿舍之間挑了印著老窗格的明信片，之後坐在簷下寫地址，汗把第一個字沾散了。",
+          "target": [
+            {
+              "id": "S051",
+              "event": "PX07-B05",
+              "field": "place_name",
+              "quote": "朴子水道頭文創聚落",
+              "start": 0,
+              "end": 9,
+              "version": 1,
+              "sha": "0df713f9565369735c74128717d6329e020af83702ab036a7d1f0213415bf108"
+            },
+            {
+              "id": "S056",
+              "event": "PX07-B05",
+              "field": "notes",
+              "quote": "在日式宿舍之間慢慢走，挑了一張印著老窗格的明信片，40 元。",
+              "start": 0,
+              "end": 30,
+              "version": 1,
+              "sha": "0df713f9565369735c74128717d6329e020af83702ab036a7d1f0213415bf108"
+            },
+            {
+              "id": "S057",
+              "event": "PX07-B05",
+              "field": "notes",
+              "quote": "坐在簷下寫了地址，第一個字被汗沾散，只好把整行往下挪。",
+              "start": 30,
+              "end": 57,
+              "version": 1,
+              "sha": "0df713f9565369735c74128717d6329e020af83702ab036a7d1f0213415bf108"
+            }
+          ],
+          "context": [
+            {
+              "id": "S059",
+              "event": "PX07-B06",
+              "field": "place_name",
+              "quote": "朴子第二公有零售市場",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "0129413003f08f8c15202d619ab6b7a57bf6d0b4dc1d1a47395c2c79889cee8d"
+            },
+            {
+              "id": "S060",
+              "event": "PX07-B06",
+              "field": "date",
+              "quote": "2026-05-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "0129413003f08f8c15202d619ab6b7a57bf6d0b4dc1d1a47395c2c79889cee8d"
+            },
+            {
+              "id": "S061",
+              "event": "PX07-B06",
+              "field": "time",
+              "quote": "12:09",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "0129413003f08f8c15202d619ab6b7a57bf6d0b4dc1d1a47395c2c79889cee8d"
+            },
+            {
+              "id": "S067",
+              "event": "PX07-B07",
+              "field": "place_name",
+              "quote": "朴子藝術公園",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "7fbd1a4578fc495b7809267cf08e2ce56b03cb57ee9245002e5162fcceea8352"
+            },
+            {
+              "id": "S068",
+              "event": "PX07-B07",
+              "field": "date",
+              "quote": "2026-05-16",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "7fbd1a4578fc495b7809267cf08e2ce56b03cb57ee9245002e5162fcceea8352"
+            },
+            {
+              "id": "S069",
+              "event": "PX07-B07",
+              "field": "time",
+              "quote": "13:06",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "7fbd1a4578fc495b7809267cf08e2ce56b03cb57ee9245002e5162fcceea8352"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "PX07-B05",
+                "reference_id": "",
+                "value": "2026-05-16",
+                "query_span": "那天"
+              },
+              "pass": true,
+              "detail": "date: 2026-05-16"
+            },
+            {
+              "check": {
+                "kind": "same_day",
+                "event_id": "PX07-B05",
+                "reference_id": "PX07-B03",
+                "value": "",
+                "query_span": "那天逛完市場、買了要帶回家的米糕之後"
+              },
+              "pass": false,
+              "detail": "reference not cited"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "PX07-B05",
+                "reference_id": "PX07-B03",
+                "value": "",
+                "query_span": "那天逛完市場、買了要帶回家的米糕之後"
+              },
+              "pass": false,
+              "detail": "reference not cited"
+            },
+            {
+              "check": {
+                "kind": "before",
+                "event_id": "PX07-B05",
+                "reference_id": "PX07-B07",
+                "value": "",
+                "query_span": "去公園找背陰的長椅喝水之前"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "PX07-B07",
+                  "PX07-B06",
+                  "PX07-B05"
+                ],
+                "source": "NEXT",
+                "trip_id": "PX07-B",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q093",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "502adb25d6cd6265e071ec6ba8f3d8d10a9493a5bd5a22cbead57d287a1c902d",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你們是在杉影山徑散步，途中停下來聽鳥聲。",
+          "target_source_ids": [
+            "S034"
+          ],
+          "context_source_ids": [
+            "S029",
+            "S035"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1512.9831999074668,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR16-B02"
+      ],
+      "parts": [
+        {
+          "answer": "你們是在杉影山徑散步，途中停下來聽鳥聲。",
+          "target": [
+            {
+              "id": "S034",
+              "event": "FR16-B02",
+              "field": "notes",
+              "quote": "我走上杉影山徑，坡度不陡，晨間的葉子還帶著水珠，偶爾停步聽鳥聲，感覺一天才剛開始。",
+              "start": 0,
+              "end": 41,
+              "version": 1,
+              "sha": "20c49d5d0ac8f4af088492ea874038c887da614d77562c1834e5a056b158b127"
+            }
+          ],
+          "context": [
+            {
+              "id": "S029",
+              "event": "FR16-B02",
+              "field": "place_name",
+              "quote": "杉影山徑",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "20c49d5d0ac8f4af088492ea874038c887da614d77562c1834e5a056b158b127"
+            },
+            {
+              "id": "S035",
+              "event": "FR16-B02",
+              "field": "trip_name",
+              "quote": "山邊溫泉與雜貨店・台中六日",
+              "start": 0,
+              "end": 13,
+              "version": 1,
+              "sha": "20c49d5d0ac8f4af088492ea874038c887da614d77562c1834e5a056b158b127"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B20/Q093",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "502adb25d6cd6265e071ec6ba8f3d8d10a9493a5bd5a22cbead57d287a1c902d",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "是在杉影山徑散步；你走上坡時看到葉片還掛著水珠，途中停下來聽鳥聲。",
+          "target_source_ids": [
+            "S034"
+          ],
+          "context_source_ids": [
+            "S029",
+            "S035"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1564.902399899438,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "FR16-B02"
+      ],
+      "parts": [
+        {
+          "answer": "是在杉影山徑散步；你走上坡時看到葉片還掛著水珠，途中停下來聽鳥聲。",
+          "target": [
+            {
+              "id": "S034",
+              "event": "FR16-B02",
+              "field": "notes",
+              "quote": "我走上杉影山徑，坡度不陡，晨間的葉子還帶著水珠，偶爾停步聽鳥聲，感覺一天才剛開始。",
+              "start": 0,
+              "end": 41,
+              "version": 1,
+              "sha": "20c49d5d0ac8f4af088492ea874038c887da614d77562c1834e5a056b158b127"
+            }
+          ],
+          "context": [
+            {
+              "id": "S029",
+              "event": "FR16-B02",
+              "field": "place_name",
+              "quote": "杉影山徑",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "20c49d5d0ac8f4af088492ea874038c887da614d77562c1834e5a056b158b127"
+            },
+            {
+              "id": "S035",
+              "event": "FR16-B02",
+              "field": "trip_name",
+              "quote": "山邊溫泉與雜貨店・台中六日",
+              "start": 0,
+              "end": 13,
+              "version": 1,
+              "sha": "20c49d5d0ac8f4af088492ea874038c887da614d77562c1834e5a056b158b127"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV003-C1",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "c3e3e001e35eb1090a1a1306bf1534f5244634d7a6d235599a7bf28bd6bfd02f",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "在臺中第二市場。",
+          "target_source_ids": [
+            "S009",
+            "S014"
+          ],
+          "context_source_ids": [
+            "S007",
+            "S002",
+            "S010",
+            "S011"
+          ],
+          "checks": [
+            {
+              "kind": "after",
+              "event_id": "DEV003-A03",
+              "reference_id": "DEV003-A01",
+              "value": "",
+              "query_span": "拍完那棟紅磚建築之後"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "DEV003-A03",
+              "reference_id": "",
+              "value": "中午",
+              "query_span": "中午"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1793.941400013864,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "DEV003-A03"
+      ],
+      "parts": [
+        {
+          "answer": "在臺中第二市場。",
+          "target": [
+            {
+              "id": "S009",
+              "event": "DEV003-A03",
+              "field": "place_name",
+              "quote": "臺中第二市場",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            },
+            {
+              "id": "S014",
+              "event": "DEV003-A03",
+              "field": "notes",
+              "quote": "十一點多在市場裡吃蘿蔔糕配糯米腸。",
+              "start": 0,
+              "end": 17,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            }
+          ],
+          "context": [
+            {
+              "id": "S007",
+              "event": "DEV003-A01",
+              "field": "notes",
+              "quote": "紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。",
+              "start": 18,
+              "end": 53,
+              "version": 1,
+              "sha": "05389834c970472005a0112b484e5fb7c0cd885819621bf93913584c0323cc18"
+            },
+            {
+              "id": "S002",
+              "event": "DEV003-A01",
+              "field": "date",
+              "quote": "2024-01-01",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "05389834c970472005a0112b484e5fb7c0cd885819621bf93913584c0323cc18"
+            },
+            {
+              "id": "S010",
+              "event": "DEV003-A03",
+              "field": "date",
+              "quote": "2024-01-01",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            },
+            {
+              "id": "S011",
+              "event": "DEV003-A03",
+              "field": "time",
+              "quote": "11:15",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "DEV003-A03",
+                "reference_id": "DEV003-A01",
+                "value": "",
+                "query_span": "拍完那棟紅磚建築之後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "DEV003-A01",
+                  "DEV003-A02",
+                  "DEV003-A03"
+                ],
+                "source": "NEXT",
+                "trip_id": "DEV003-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "time_period",
+                "event_id": "DEV003-A03",
+                "reference_id": "",
+                "value": "中午",
+                "query_span": "中午"
+              },
+              "pass": true,
+              "detail": "time metadata: 11:15 (conventional period)"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 2,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV003-C1",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "c3e3e001e35eb1090a1a1306bf1534f5244634d7a6d235599a7bf28bd6bfd02f",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你在臺中第二市場吃了蘿蔔糕和糯米腸。紀錄寫你先各吃一口，最後把醬拌進盤底。",
+          "target_source_ids": [
+            "S009",
+            "S014",
+            "S016"
+          ],
+          "context_source_ids": [
+            "S001",
+            "S007",
+            "S002",
+            "S010",
+            "S011"
+          ],
+          "checks": [
+            {
+              "kind": "after",
+              "event_id": "DEV003-A03",
+              "reference_id": "DEV003-A01",
+              "value": "",
+              "query_span": "拍完那棟紅磚建築之後"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "DEV003-A03",
+              "reference_id": "",
+              "value": "中午",
+              "query_span": "中午"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1826.468899846077,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "DEV003-A03"
+      ],
+      "parts": [
+        {
+          "answer": "你在臺中第二市場吃了蘿蔔糕和糯米腸。紀錄寫你先各吃一口，最後把醬拌進盤底。",
+          "target": [
+            {
+              "id": "S009",
+              "event": "DEV003-A03",
+              "field": "place_name",
+              "quote": "臺中第二市場",
+              "start": 0,
+              "end": 6,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            },
+            {
+              "id": "S014",
+              "event": "DEV003-A03",
+              "field": "notes",
+              "quote": "十一點多在市場裡吃蘿蔔糕配糯米腸。",
+              "start": 0,
+              "end": 17,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            },
+            {
+              "id": "S016",
+              "event": "DEV003-A03",
+              "field": "notes",
+              "quote": "我先各吃一口，最後才把盤底的醬拌進去。",
+              "start": 39,
+              "end": 58,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            }
+          ],
+          "context": [
+            {
+              "id": "S001",
+              "event": "DEV003-A01",
+              "field": "place_name",
+              "quote": "舊臺中車站",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "05389834c970472005a0112b484e5fb7c0cd885819621bf93913584c0323cc18"
+            },
+            {
+              "id": "S007",
+              "event": "DEV003-A01",
+              "field": "notes",
+              "quote": "紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。",
+              "start": 18,
+              "end": 53,
+              "version": 1,
+              "sha": "05389834c970472005a0112b484e5fb7c0cd885819621bf93913584c0323cc18"
+            },
+            {
+              "id": "S002",
+              "event": "DEV003-A01",
+              "field": "date",
+              "quote": "2024-01-01",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "05389834c970472005a0112b484e5fb7c0cd885819621bf93913584c0323cc18"
+            },
+            {
+              "id": "S010",
+              "event": "DEV003-A03",
+              "field": "date",
+              "quote": "2024-01-01",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            },
+            {
+              "id": "S011",
+              "event": "DEV003-A03",
+              "field": "time",
+              "quote": "11:15",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "c8122cce873c282e4186b048f0ab922b022b4345f387aebf52ed843d75e1e3ae"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "DEV003-A03",
+                "reference_id": "DEV003-A01",
+                "value": "",
+                "query_span": "拍完那棟紅磚建築之後"
+              },
+              "pass": true,
+              "detail": {
+                "ids": [
+                  "DEV003-A01",
+                  "DEV003-A02",
+                  "DEV003-A03"
+                ],
+                "source": "NEXT",
+                "trip_id": "DEV003-A",
+                "trip_version": 1,
+                "versions": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            {
+              "check": {
+                "kind": "time_period",
+                "event_id": "DEV003-A03",
+                "reference_id": "",
+                "value": "中午",
+                "query_span": "中午"
+              },
+              "pass": true,
+              "detail": "time metadata: 11:15 (conventional period)"
+            }
+          ]
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 2,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV004-C1",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "142628916b2ed08d8a0a0523f87a5327fb043e2fa7922170470604b2810fa4d7",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "買完零嘴後，你回到稻埕小旅取寄放的行李。",
+          "target_source_ids": [
+            "S057",
+            "S062"
+          ],
+          "context_source_ids": [
+            "S049",
+            "S050",
+            "S051",
+            "S054",
+            "S058",
+            "S059"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1825.96779987216,
+    "result": {
+      "status": "supported_proposal",
+      "ids": [
+        "DEV004-A30"
+      ],
+      "parts": [
+        {
+          "answer": "買完零嘴後，你回到稻埕小旅取寄放的行李。",
+          "target": [
+            {
+              "id": "S057",
+              "event": "DEV004-A30",
+              "field": "place_name",
+              "quote": "稻埕小旅",
+              "start": 0,
+              "end": 4,
+              "version": 1,
+              "sha": "3f9b4af724b81c9d2a465e6699f00f58880c81d74ede0fa4c475272f3ca12462"
+            },
+            {
+              "id": "S062",
+              "event": "DEV004-A30",
+              "field": "notes",
+              "quote": "六點一刻回旅宿取行李，把乾貨塞進側袋。",
+              "start": 0,
+              "end": 19,
+              "version": 1,
+              "sha": "3f9b4af724b81c9d2a465e6699f00f58880c81d74ede0fa4c475272f3ca12462"
+            }
+          ],
+          "context": [
+            {
+              "id": "S049",
+              "event": "DEV004-A27",
+              "field": "place_name",
+              "quote": "海風乾貨舖",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "8c0dca77e95c84b21cda44f93bb117b98e48eaa22d4153191d37d55ab989c11f"
+            },
+            {
+              "id": "S050",
+              "event": "DEV004-A27",
+              "field": "date",
+              "quote": "2025-11-05",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "8c0dca77e95c84b21cda44f93bb117b98e48eaa22d4153191d37d55ab989c11f"
+            },
+            {
+              "id": "S051",
+              "event": "DEV004-A27",
+              "field": "time",
+              "quote": "15:15",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "8c0dca77e95c84b21cda44f93bb117b98e48eaa22d4153191d37d55ab989c11f"
+            },
+            {
+              "id": "S054",
+              "event": "DEV004-A27",
+              "field": "notes",
+              "quote": "回到早上試吃的乾貨攤，買了一小包烤魷魚和一包海苔。",
+              "start": 0,
+              "end": 25,
+              "version": 1,
+              "sha": "8c0dca77e95c84b21cda44f93bb117b98e48eaa22d4153191d37d55ab989c11f"
+            },
+            {
+              "id": "S058",
+              "event": "DEV004-A30",
+              "field": "date",
+              "quote": "2025-11-05",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "3f9b4af724b81c9d2a465e6699f00f58880c81d74ede0fa4c475272f3ca12462"
+            },
+            {
+              "id": "S059",
+              "event": "DEV004-A30",
+              "field": "time",
+              "quote": "18:15",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "3f9b4af724b81c9d2a465e6699f00f58880c81d74ede0fa4c475272f3ca12462"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "coverage": null,
+      "model_declared_checks": 0,
+      "links": []
+    }
+  },
+  {
+    "key": "sol60/DEV004-C1",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "142628916b2ed08d8a0a0523f87a5327fb043e2fa7922170470604b2810fa4d7",
+    "output": {
+      "status": "insufficient_evidence",
+      "parts": [],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": "候選紀錄有在海風乾貨舖買零嘴，之後回稻埕小旅取行李的記載，但沒有「回攤上買完零嘴之後」拿行李的直接先後關係證據；而且紀錄只說回旅宿，未明確說那裡就是寄放行李的地點。"
+    },
+    "ms": 1825.2900999505073,
+    "result": {
+      "status": "insufficient_evidence",
+      "ids": [],
+      "clarification": "候選紀錄有在海風乾貨舖買零嘴，之後回稻埕小旅取行李的記載，但沒有「回攤上買完零嘴之後」拿行李的直接先後關係證據；而且紀錄只說回旅宿，未明確說那裡就是寄放行李的地點。"
+    }
+  },
+  {
+    "key": "luna-B60/Q047",
+    "method": "B",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "b8d1f21ae075952e4b76b638bc01e96a0286652333603e7f9fb012f3e08faafa",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在北門小戲院看下午場讀劇，散場後慢慢走回河邊。",
+          "target_source_ids": [
+            "S045"
+          ],
+          "context_source_ids": [
+            "S040",
+            "S041",
+            "S042",
+            "S046"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-A10",
+              "reference_id": "",
+              "value": "05-03",
+              "query_span": "5月3日"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "FR05-A10",
+              "reference_id": "",
+              "value": "下午",
+              "query_span": "下午"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR05-A10",
+              "reference_id": "",
+              "value": "",
+              "query_span": "散場後"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1832.2836000006646,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "after",
+            "event_id": "FR05-A10",
+            "reference_id": "",
+            "value": "",
+            "query_span": "散場後"
+          },
+          "pass": false,
+          "detail": "reference not cited"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "你是在北門小戲院看下午場讀劇，散場後慢慢走回河邊。",
+          "target": [
+            {
+              "id": "S045",
+              "event": "FR05-A10",
+              "field": "notes",
+              "quote": "我回到北門小戲院看下午場的讀劇，演員坐著念台詞，簡單的聲音變化仍讓我投入。",
+              "start": 0,
+              "end": 37,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            }
+          ],
+          "context": [
+            {
+              "id": "S040",
+              "event": "FR05-A10",
+              "field": "place_name",
+              "quote": "北門小戲院",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            },
+            {
+              "id": "S041",
+              "event": "FR05-A10",
+              "field": "date",
+              "quote": "2024-05-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            },
+            {
+              "id": "S042",
+              "event": "FR05-A10",
+              "field": "time",
+              "quote": "14:20",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            },
+            {
+              "id": "S046",
+              "event": "FR05-A10",
+              "field": "notes",
+              "quote": "散場時我帶著幾句台詞，慢慢走回河邊。",
+              "start": 37,
+              "end": 55,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A10",
+                "reference_id": "",
+                "value": "05-03",
+                "query_span": "5月3日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-03"
+            },
+            {
+              "check": {
+                "kind": "time_period",
+                "event_id": "FR05-A10",
+                "reference_id": "",
+                "value": "下午",
+                "query_span": "下午"
+              },
+              "pass": true,
+              "detail": "time metadata: 14:20 (conventional period)"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR05-A10",
+                "reference_id": "",
+                "value": "",
+                "query_span": "散場後"
+              },
+              "pass": false,
+              "detail": "reference not cited"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  },
+  {
+    "key": "luna-B60/Q047",
+    "method": "BC",
+    "status": "success",
+    "model": "gpt-6-luna",
+    "input_sha": "b8d1f21ae075952e4b76b638bc01e96a0286652333603e7f9fb012f3e08faafa",
+    "output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在北門小戲院看下午場讀劇的。",
+          "target_source_ids": [
+            "S040",
+            "S045"
+          ],
+          "context_source_ids": [
+            "S041",
+            "S042",
+            "S046"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-A10",
+              "reference_id": "",
+              "value": "05-03",
+              "query_span": "5月3日"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "FR05-A10",
+              "reference_id": "",
+              "value": "下午",
+              "query_span": "5月3日下午"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR05-A10",
+              "reference_id": "",
+              "value": "",
+              "query_span": "讀劇散場後"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "ms": 1947.4025000818074,
+    "result": {
+      "status": "invalid_evidence",
+      "ids": [],
+      "reason": "deterministic check failed",
+      "checks": [
+        {
+          "check": {
+            "kind": "after",
+            "event_id": "FR05-A10",
+            "reference_id": "",
+            "value": "",
+            "query_span": "讀劇散場後"
+          },
+          "pass": false,
+          "detail": "reference not cited"
+        }
+      ],
+      "parts": [
+        {
+          "answer": "你是在北門小戲院看下午場讀劇的。",
+          "target": [
+            {
+              "id": "S040",
+              "event": "FR05-A10",
+              "field": "place_name",
+              "quote": "北門小戲院",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            },
+            {
+              "id": "S045",
+              "event": "FR05-A10",
+              "field": "notes",
+              "quote": "我回到北門小戲院看下午場的讀劇，演員坐著念台詞，簡單的聲音變化仍讓我投入。",
+              "start": 0,
+              "end": 37,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            }
+          ],
+          "context": [
+            {
+              "id": "S041",
+              "event": "FR05-A10",
+              "field": "date",
+              "quote": "2024-05-03",
+              "start": 0,
+              "end": 10,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            },
+            {
+              "id": "S042",
+              "event": "FR05-A10",
+              "field": "time",
+              "quote": "14:20",
+              "start": 0,
+              "end": 5,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            },
+            {
+              "id": "S046",
+              "event": "FR05-A10",
+              "field": "notes",
+              "quote": "散場時我帶著幾句台詞，慢慢走回河邊。",
+              "start": 37,
+              "end": 55,
+              "version": 1,
+              "sha": "a867234b38d0e8928a24c06afb413ff672c4682cf4f81406ee07e3d6b13c11d0"
+            }
+          ],
+          "checks": [
+            {
+              "check": {
+                "kind": "date",
+                "event_id": "FR05-A10",
+                "reference_id": "",
+                "value": "05-03",
+                "query_span": "5月3日"
+              },
+              "pass": true,
+              "detail": "date: 2024-05-03"
+            },
+            {
+              "check": {
+                "kind": "time_period",
+                "event_id": "FR05-A10",
+                "reference_id": "",
+                "value": "下午",
+                "query_span": "5月3日下午"
+              },
+              "pass": true,
+              "detail": "time metadata: 14:20 (conventional period)"
+            },
+            {
+              "check": {
+                "kind": "after",
+                "event_id": "FR05-A10",
+                "reference_id": "",
+                "value": "",
+                "query_span": "讀劇散場後"
+              },
+              "pass": false,
+              "detail": "reference not cited"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  }
+]

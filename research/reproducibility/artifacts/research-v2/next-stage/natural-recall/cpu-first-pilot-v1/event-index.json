@@ -1,0 +1,2101 @@
+[
+  {
+    "owner": "FR03",
+    "event": "FR03-A01",
+    "version": 1,
+    "source_sha": "825e87c4a658a807a5f52080f988eb3b75d15df2fa16bda9e9323fce767ef918",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 22,
+        "quote": "我走進安平開臺天后宮，聽廟埕的鐘聲與香客低語",
+        "safe": true
+      },
+      {
+        "start": 23,
+        "end": 44,
+        "quote": "晨光映在屋脊，心情安定，也開始留意老街生活",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A02",
+    "version": 1,
+    "source_sha": "efc393712077df3f5f927530a13bdfdfdb3849f3de77946a21136d9c3b4949f1",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我沿著樹屋步道慢慢走，看榕根纏上舊牆，潮濕氣味混著海風",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 43,
+        "quote": "這種新舊交錯讓我忍不住多拍幾張",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A03",
+    "version": 1,
+    "source_sha": "14efcca3aafca36faa481e1b9bf511136e8b9dfdc093c9dad636616b7b3edef1",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 20,
+        "quote": "我在永豐茶棧點一壺烏龍茶，花費一百二十元",
+        "safe": true
+      },
+      {
+        "start": 21,
+        "end": 47,
+        "quote": "坐在木窗邊休息，聽街上的腳步聲，覺得旅程忽然慢了下來",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 120,
+        "quote": "花費一百二十元",
+        "start": 13,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A04",
+    "version": 1,
+    "source_sha": "1d3431026c8ea04a8df7a4d0923310da41f7436938eac6bf6cfdbb28aef20106",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 40,
+        "quote": "我在安平老街阿霞蝦餅舖買蝦餅和魚丸湯當午餐，酥香帶著海味，坐下來吃完才繼續逛巷弄",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A05",
+    "version": 1,
+    "source_sha": "10655c4a4e8a30949a6284b80ec4730daaab15fa0dc4b57f7f30e81f294f9dc9",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 43,
+        "quote": "我在安平蚵灰窯文化館看舊窯具與修屋材料，展間不大，卻讓我理解街屋如何沿用地方留下的工法",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A06",
+    "version": 1,
+    "source_sha": "a26266ef47cedd39dd165812dd68df51c70e77d987d2951169e938c804a3c246",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我在安平運河觀景平台坐了一會兒，看船影緩慢掠過水面",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 46,
+        "quote": "風把午後的悶熱吹散，今天走得多卻不覺得累",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A07",
+    "version": 1,
+    "source_sha": "1daa29dd28bf918476cda8e3e68ff600a4989764bdb0e0c10d5e8078d3142281",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 33,
+        "quote": "我早上到祀典大天后宮看殿內雕刻與祭桌，香煙很淡，木梁的細節倒很清楚",
+        "safe": true
+      },
+      {
+        "start": 34,
+        "end": 48,
+        "quote": "安靜站著時，覺得城市醒得很慢",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A08",
+    "version": 1,
+    "source_sha": "6d7d618215e0f77a3d7a506667e62e7f953f003b41fca02a3ccb820f14500a9a",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我沿赤崁樓庭院走一圈，讀石碑上的舊事，也看池邊的樹影",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 45,
+        "quote": "歷史不再只是課本，像是藏在日常街景裡",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A09",
+    "version": 1,
+    "source_sha": "4671eaa47ca094bd495b796be222ce9dd58aaec470b9fab50e59aaaf138ebe31",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我在府城拾光書房翻地方史小冊，買了一張巷弄明信片",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "quote": "店裡安靜得只聽見翻頁聲，讓我整理剛才看到的故事",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-A10",
+    "version": 1,
+    "source_sha": "012c0ff17a70b0802a990eade6cf07095e71472d32619d6ddef87b857bc86f87",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我在永樂市場阿松割包吃割包和四神湯，午間人聲很熱鬧",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 46,
+        "quote": "肥瘦肉與花生粉的香氣濃，吃完才去附近慢逛",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B01",
+    "version": 1,
+    "source_sha": "0815f9dc6ebfc923dfe11223bf72aa52b4cc5194e3bd0cbaf47b8738a73a828c",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我早上到彰化南瑤宮看廟埕與殿前香爐，附近店家正準備開門",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 52,
+        "quote": "香火氣息混著早餐味，讓我覺得信仰就在日常生活旁邊",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B02",
+    "version": 1,
+    "source_sha": "2d83cc4102d814d2039b99674dc89249e027776b8c9a4259b85552a8bd6a88c5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 30,
+        "quote": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作",
+        "safe": true
+      },
+      {
+        "start": 31,
+        "end": 51,
+        "quote": "鋼鐵結構帶著時間感，和廟宇的沉靜形成對照",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B03",
+    "version": 1,
+    "source_sha": "2c066dbb6df5477810c8de049a7c5c14707e8d887fd21f05c5237a3718ef922c",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 21,
+        "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元",
+        "safe": true
+      },
+      {
+        "start": 22,
+        "end": 48,
+        "quote": "靠窗看上班人潮走過，短暫休息後才沿著老街方向慢慢前進",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 70,
+        "quote": "花費七十元",
+        "start": 16,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B04",
+    "version": 1,
+    "source_sha": "8a7e874d15ce24810ec895a0570b18648d9d2a2fb7535bd2351c92d3417ba7b5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 30,
+        "quote": "我在永樂街阿振肉包買肉包和豆漿當午餐，包子熱氣很足，肉餡鹹香",
+        "safe": true
+      },
+      {
+        "start": 31,
+        "end": 46,
+        "quote": "站在騎樓吃完，便繼續看老屋門面",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B05",
+    "version": 1,
+    "source_sha": "fe6251b3880d487213abacd6321d99eed9cab196d906f3027feb6a10289972f6",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我在彰化孔子廟庭院繞行，看石階、木門與古樹的影子",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 49,
+        "quote": "遊客不多，周圍安靜得能聽見風聲，讓我想多坐一會兒",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B06",
+    "version": 1,
+    "source_sha": "d66a7c090b30d00778e7bc77b645339348b2c27d54852d7e2ebc970d198ec3a9",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我在八卦山牌樓休憩區喝水休息，遠望市區屋頂漸漸亮燈",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 48,
+        "quote": "白天看過的廟與街巷浮上心頭，今天的步行很充實",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B07",
+    "version": 1,
+    "source_sha": "e729286dab61c4c07fcaf3ae48dc3669a427717b67f6ce1e47de8054c9ffbfa8",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 29,
+        "quote": "我走進彰化慶安宮看供桌與門上的剪黏裝飾，早晨光線落在紅柱旁",
+        "safe": true
+      },
+      {
+        "start": 30,
+        "end": 51,
+        "quote": "廟裡清靜，我站了一會兒，感覺心緒也慢慢安穩",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B08",
+    "version": 1,
+    "source_sha": "b31cdfabea8c2b9740e4f8b4ef1398a31cb3162514b2dcfce2d0ebcdbc5f81f1",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 31,
+        "quote": "我到鹿港龍山寺沿著廊道看木雕與藻井，抬頭時發現屋簷的線條很精細",
+        "safe": true
+      },
+      {
+        "start": 32,
+        "end": 51,
+        "quote": "香客輕聲走動，整座寺廟顯得沉靜而有秩序",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B09",
+    "version": 1,
+    "source_sha": "fd023ef01e6cf5228f1142300ef47a39afa4ac512ff1ea816dbdb8bbd1a5f2ea",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 21,
+        "quote": "我在鹿港巷內日和茶房喝桂花烏龍，花費一百元",
+        "safe": true
+      },
+      {
+        "start": 22,
+        "end": 49,
+        "quote": "小庭院有幾盆植物，坐著聽鳥聲，讓剛才的廟宇印象慢慢沉澱",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 100,
+        "quote": "花費一百元",
+        "start": 16,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "owner": "FR03",
+    "event": "FR03-B10",
+    "version": 1,
+    "source_sha": "49a98a5b9c84e755f74a020e7e0a21067e6992377dbc02e455f7cb559055370b",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我在鹿港老街老龍師肉包吃肉包和麵茶，麵茶香氣溫暖",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 49,
+        "quote": "街上人多但不顯得急促，我邊吃邊看店家忙著招呼熟客",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A01",
+    "version": 1,
+    "source_sha": "33927db0fe9cc7cb2dc17453b4b876ced61e3b6743a3576eb718a7da579999ef",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 42,
+        "quote": "我在青禾租了單車和安全帽，先沿河道慢慢騎，清早的風帶著水氣，讓我覺得今天可以不趕行程",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A02",
+    "version": 1,
+    "source_sha": "1cf236fc6eb0a0a374ac0d79c0efae1df25c8656d2fd160bb54a6e743588a83e",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我沿著大稻埕河岸自行車道騎到觀景平台，看貨船在遠處移動",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 49,
+        "quote": "車輪聲和河面反光，讓平常的通勤節奏暫時消失",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A03",
+    "version": 1,
+    "source_sha": "48d731b420a1fe1147a8192aeebb82e39e63d90b2228317c345810e5e89e5619",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 20,
+        "quote": "我停在榕影補水站裝水，也把外套綁在車籃上",
+        "safe": true
+      },
+      {
+        "start": 21,
+        "end": 46,
+        "quote": "旁邊幾位騎士互相點頭，簡單的停留讓腿腳重新有了力氣",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A04",
+    "version": 1,
+    "source_sha": "4de9315d55b75c8d81a310b4c1b8da69d29500b019328c6cc4619b2056584ff4",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我在河埠米食堂點滷肉飯、燙青菜和一碗湯，共一百八十元",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 50,
+        "quote": "坐在窗邊看單車經過，我吃得慢，也把下午留給散步",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A05",
+    "version": 1,
+    "source_sha": "4e054e4942e64dcdb06fa2b97f5216574ae4c1d34e1567e3a552c298a7e19ccc",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 49,
+        "quote": "我走進北門小戲院看一齣新編小戲，舞台只用木椅和一盞燈，演員的停頓卻很有力量，散場後我仍記得那段沉默",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A06",
+    "version": 1,
+    "source_sha": "76691250f71e2efeffee4fd40201d9306db0d300262159f9846a5cc230a1d68e",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 19,
+        "quote": "我再到青禾租車，熟悉的店員替我調好座椅",
+        "safe": true
+      },
+      {
+        "start": 20,
+        "end": 48,
+        "quote": "出發前我確認煞車，覺得重走熟悉路線也能慢慢發現不同的細節",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A07",
+    "version": 1,
+    "source_sha": "a3f5348fbce97696bf426a4e3a5d59240ca7fe77f4f5bb03139f585d2488e5d8",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我沿延平河岸自行車道騎行，途中看見練習划船的人整齊轉向",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 51,
+        "quote": "今天雲層較厚，河面顏色沉靜，我不自覺放慢了速度",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A08",
+    "version": 1,
+    "source_sha": "61b8dbc1195088a39ca84d99461d5fd8505c6419b55d435ea078bb9b3f2e46e1",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我在白榕車友休息棚擦汗，補了水，也翻看地圖找回程方向",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "quote": "棚下有人整理車鏈，大家各忙各的，卻有種同行的安穩",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A09",
+    "version": 1,
+    "source_sha": "9a5015e8881cd341db1cd2f26add6cb0582176884e17fc81714d27bbb8c9fa81",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 30,
+        "quote": "我在巷口粥鋪點魚片粥和一小碟醃蘿蔔，熱粥讓騎車後的胃舒服不少",
+        "safe": true
+      },
+      {
+        "start": 31,
+        "end": 52,
+        "quote": "沒有特別安排的午餐，反而吃出旅行日常的踏實",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-A10",
+    "version": 1,
+    "source_sha": "1fc018b716d374fb272b337a257128b740f96f6d1871a823e75c887f97d5e57e",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 36,
+        "quote": "我回到北門小戲院看下午場的讀劇，演員坐著念台詞，簡單的聲音變化仍讓我投入",
+        "safe": true
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "quote": "散場時我帶著幾句台詞，慢慢走回河邊",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B01",
+    "version": 1,
+    "source_sha": "4aec472c6286d28c8bdddcb9e10040fab182eb395d91020856426c061a64519d",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我在港灣綠輪租好單車，檢查煞車並把水壺放進車籃",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 55,
+        "quote": "海風比想像中強，我先用輕鬆速度出發，想把這趟旅行過成舒服的日常",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B02",
+    "version": 1,
+    "source_sha": "211850cd3d36137fd2200eb9464ab206b43b7540f3901f5a64fcb6c74e15edc9",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 32,
+        "quote": "我沿愛河西岸自行車道騎行，橋影映在水面上，早起划船的人從身旁經過",
+        "safe": true
+      },
+      {
+        "start": 33,
+        "end": 58,
+        "quote": "路線不長，卻讓我在城市開始忙碌前，先找到自己的節奏",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B03",
+    "version": 1,
+    "source_sha": "ad6052507fe6442b273761324040a67cea3f66c3be165312f54f196f90a6e718",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我在榕港騎士棚停下來喝水，順便擦掉車把上的水珠",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 56,
+        "quote": "棚外的樹影晃動得很慢，我坐了一會兒才重新上路，覺得心情也跟著安靜",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B04",
+    "version": 1,
+    "source_sha": "6f57f142ff2412f38cf4bfddb596e7932725b56df514051908bb6b3fff57977f",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我點了虱目魚粥、燙青菜和一杯冬瓜茶，花費一百九十五元",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 58,
+        "quote": "午餐清爽又有飽足感，吃完我沿著街區散步，讓雙腿從騎車狀態緩下來",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 195,
+        "quote": "花費一百九十五元",
+        "start": 18,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B05",
+    "version": 1,
+    "source_sha": "212789c440c2fc292cbdd5473914a53554f86fe825cc9ddd8ec9ba406902ab04",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 29,
+        "quote": "我在棧庫小劇場看一齣短篇舞台劇，演員用幾只木箱搭出港口場景",
+        "safe": true
+      },
+      {
+        "start": 30,
+        "end": 53,
+        "quote": "劇情簡單卻有溫度，燈亮後我仍坐著聽完觀眾的掌聲",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B06",
+    "version": 1,
+    "source_sha": "6930dcb7402c66be70cfa2c511a001e6f9b51ae74882eda0c8af1a63f7ff4fd0",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 34,
+        "quote": "我再次到港灣綠輪租車，店員認出我昨天騎過來，提醒我沿河有一處路面施工",
+        "safe": true
+      },
+      {
+        "start": 35,
+        "end": 58,
+        "quote": "收到提醒後我調整路線，覺得熟悉的準備也多了安心",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B07",
+    "version": 1,
+    "source_sha": "50c35ed7cf3f3264446b315ec8e593a7bc066bfe09844aef0f416269c1004951",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 61,
+        "quote": "工業景色和水面並排，少了觀光明信片的整齊，反而讓我感到城市真實而有力量",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B08",
+    "version": 1,
+    "source_sha": "c53d8f534a63b69688f12237e2f5af9f31ea2c42dcabaaaf25eed1c398b19fa3",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 22,
+        "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲",
+        "safe": true
+      },
+      {
+        "start": 23,
+        "end": 58,
+        "quote": "那聲音和海風混在一起，我沒有覺得吵，只覺得自己正經過一座持續工作的城市",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B09",
+    "version": 1,
+    "source_sha": "bba608eb97f76c2058180a3e6b9682cca566d112c1c1967ca144e19d358c75bb",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我在南風魚丸麵攤點魚丸湯麵和滷豆腐，總共一百四十五元",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 55,
+        "quote": "湯麵很快就上桌，我吃完後把沿途看到的船影記在手機備忘錄裡",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR05",
+    "event": "FR05-B10",
+    "version": 1,
+    "source_sha": "8d28a8de0d6ff028a8199b94ee6adde060dee7580bf4c1d72438598bf54496b1",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我回棧庫小劇場看一場讀劇，演員坐在台前輪流說出一封家書",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 55,
+        "quote": "沒有複雜佈景，聲音卻讓我想起遠行時與家人分享日常的習慣",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A01",
+    "version": 1,
+    "source_sha": "e5fa71c58209fc2d9cdc871737e55ebc5291fb76be2b31c3816a3931daee4e25",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我一早走進院落，看紅牆被晨光照亮，先沿著石階慢慢繞一圈",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 50,
+        "quote": "人還不多，風穿過樹梢，我覺得旅程終於從容開始",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A02",
+    "version": 1,
+    "source_sha": "e76f3b092de335121c294aa52576265ecd3c4085390620d09d89caa07d0edf38",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 31,
+        "quote": "我在老屋窗邊喝一杯冰美式，點了檸檬磅蛋糕，坐著整理剛才拍的照片",
+        "safe": true
+      },
+      {
+        "start": 32,
+        "end": 51,
+        "quote": "街上的腳步聲很輕，讓我不急著往下一站趕",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A03",
+    "version": 1,
+    "source_sha": "2b5d1a2e3c48eb0a95683413e96d92359644baea08b18049b1468c47277d2fb5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 30,
+        "quote": "我沿著攤位慢慢看，聽老闆招呼熟客，也看見幾種叫不出名字的乾貨",
+        "safe": true
+      },
+      {
+        "start": 31,
+        "end": 53,
+        "quote": "沒有特別買東西，只記下市場裡熱鬧又熟悉的氣味",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A04",
+    "version": 1,
+    "source_sha": "d2ff3f8a10b02e11a11cbe515886ad81b0156cd945898754a5e890ea6f2bce53",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我點了半份蝦仁肉圓和一碗魚皮湯，湯頭清爽，肉圓外皮帶點脆",
+        "safe": true
+      },
+      {
+        "start": 29,
+        "end": 55,
+        "quote": "午餐吃得剛好，坐在窗邊看人群來來去去，心情也安定下來",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A05",
+    "version": 1,
+    "source_sha": "6d0938b35ad0841406a203d9f52b4fdbace56a91d026f93f5a1707225da28ed3",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我沿著水池邊散步，看孩子追著水花跑，自己找陰影坐了一會兒",
+        "safe": false
+      },
+      {
+        "start": 29,
+        "end": 55,
+        "quote": "午後光線落在水面上，城市聲音像退遠了，適合把步調放慢",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A06",
+    "version": 1,
+    "source_sha": "2c2fdc061e001d305b8c3a6e85c85195e387eee54e63d34abc34ba5bd087dc53",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 31,
+        "quote": "我上樓看老建築的窗框與小展區，最後買了一張印著台南街景的明信片",
+        "safe": true
+      },
+      {
+        "start": 32,
+        "end": 54,
+        "quote": "沒有逛得很久，卻喜歡在高處望向熟悉屋頂的感覺",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A07",
+    "version": 1,
+    "source_sha": "27bdb8cd620e5324703a85fcef4f368d5df19ce342b908ccfec721e52cd8b0e9",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我在園區裡繞看壁畫和舊倉庫，遇到幾位拿著相機的旅人",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 52,
+        "quote": "黃昏光線柔和，牆面顏色比白天沉靜，我就多停留了一陣子",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A08",
+    "version": 1,
+    "source_sha": "4675ec85d3879152b10c46e283430ff2e28b7f68e5bca988d88e738de868d477",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 27,
+        "quote": "我點了一碗豬心冬粉和燙青菜，湯裡有薑香，吃完身體暖起來",
+        "safe": true
+      },
+      {
+        "start": 28,
+        "end": 54,
+        "quote": "店裡忙碌但不慌亂，我把今天走過的路在心裡重新排了一遍",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A09",
+    "version": 1,
+    "source_sha": "80ff3dcbf86e275c6e62db8fcb6c1e0416a634ab4d63d6d8884ce16eaeb79f01",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 30,
+        "quote": "我沿著街區散步回住處，經過幾間仍亮著燈的小店，聽見遠處機車聲",
+        "safe": true
+      },
+      {
+        "start": 31,
+        "end": 51,
+        "quote": "沒有特別找目的地，只讓夜風陪我把一天收尾",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-A10",
+    "version": 1,
+    "source_sha": "d6b0bb3f1fbc03000e935c98e56e1d5cc8b36e85eaec29d9a3d9496233439417",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 22,
+        "quote": "我回房把相機電池接上充電，挑出幾張喜歡的照片",
+        "safe": true
+      },
+      {
+        "start": 23,
+        "end": 54,
+        "quote": "窗外仍有零星人聲，今天從老城走到水邊的節奏，讓我睡前仍覺得輕鬆",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B01",
+    "version": 1,
+    "source_sha": "e29b10a7e3e792707a334fad92074aa5d5dbbbf85c1d1c2f8f9b002887f0236f",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 29,
+        "quote": "我從街角慢慢走進舊街屋之間，看鐵窗和磨石子地板留下的年代感",
+        "safe": true
+      },
+      {
+        "start": 30,
+        "end": 60,
+        "quote": "晨間店家剛開門，空氣裡有淡淡咖啡香，我開始熟悉這座港都的步調",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B02",
+    "version": 1,
+    "source_sha": "1b4b4f34b6b919c327dfa60b2c9de87f68b4824ac5ef71e76d3647a6e83f7cb2",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 29,
+        "quote": "我點一杯冰美式和一片柚香蛋糕，坐在窗邊看運河方向的光線變亮",
+        "safe": true
+      },
+      {
+        "start": 30,
+        "end": 57,
+        "quote": "咖啡帶點果酸，讓我精神清楚，也替今天的散步留出緩慢開場",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B03",
+    "version": 1,
+    "source_sha": "bd33b9177102e54f8ede656909bbf6847cec202bf8251e09fa1f2168c48ce5ec",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我在展廳看港口城市的舊照片與生活物件，挑幾段說明慢慢讀完",
+        "safe": true
+      },
+      {
+        "start": 29,
+        "end": 60,
+        "quote": "館內比街道涼爽，我坐下休息一會兒，想像不同年代的人如何走過這裡",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B04",
+    "version": 1,
+    "source_sha": "15708b20152c345ffb7ccc260b40980aea08ad4a3d31ebd58e9a726a067e2dcd",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我點了一碗鴨肉飯和一碗下水湯，湯裡有薑絲，飯量剛好",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 56,
+        "quote": "午餐花了二百四十元，吃完走回街上時，覺得鹹香味很適合港邊午後",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 240,
+        "quote": "花了二百四十元",
+        "start": 28,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B05",
+    "version": 1,
+    "source_sha": "3fb92bfab2dc09e3a615f03906e06bd4831d82c4c16df0a8bad6305c94409269",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 30,
+        "quote": "我沿著河岸步道走到橋下，看水面反射兩側樓影，也看見船慢慢靠岸",
+        "safe": true
+      },
+      {
+        "start": 31,
+        "end": 58,
+        "quote": "午後風不算大，我在欄杆旁停留，讓眼睛從展廳裡的文字休息",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B06",
+    "version": 1,
+    "source_sha": "72e532f7b21281176d3fcb5d7fe44de26adcc5e6948852d943299fb2dab32c1e",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 32,
+        "quote": "我進館看了一段關於南方城市的影像短片，畫面裡的街景有些熟悉又陌生",
+        "safe": true
+      },
+      {
+        "start": 33,
+        "end": 57,
+        "quote": "散場後我沒有立刻離開，在入口附近翻了幾張活動海報",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B07",
+    "version": 1,
+    "source_sha": "38c67a9a1ddd9db226f3efef0757c5d0bc520238ba9c48868315d14f855498d8",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我沿著市場走道看攤位收拾晚市，也聞到剛出爐的餅香",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 58,
+        "quote": "沒有買太多東西，只挑一小包花生糖帶著，覺得這種日常場景比景點更親切",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B08",
+    "version": 1,
+    "source_sha": "a84436daa626c8282123a9c159b519e738d2d943e48b590334c0d430fc969cf5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 38,
+        "quote": "我在老商場裡慢慢逛幾間小店，看復古衣物和手作飾品，最後買了一枚簡單的金屬書籤",
+        "safe": true
+      },
+      {
+        "start": 39,
+        "end": 61,
+        "quote": "店員沒有催促，我逛得自在，黃昏也因此過得很快",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B09",
+    "version": 1,
+    "source_sha": "ebc10f8ef4149d92e6f45cda57e051d2259d6e32d852fc546421b99164db94dd",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我點一碗乾麵和滷豆腐，醬汁不重，旁邊附的清湯剛好暖胃",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 57,
+        "quote": "店裡座位不多，我和陌生旅人並肩吃飯，短暫分享了安靜的晚餐時間",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR11",
+    "event": "FR11-B10",
+    "version": 1,
+    "source_sha": "73879052948b397108938a65a256476e579e5011c6b869c8134755cd7da85656",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 22,
+        "quote": "我夜裡又走回河岸，沿著燈光映出的水線慢慢散步",
+        "safe": true
+      },
+      {
+        "start": 23,
+        "end": 54,
+        "quote": "橋上車聲連續傳來，河面卻很平靜，我把白天的路程想了一遍才回住處",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A01",
+    "version": 1,
+    "source_sha": "baadf7f2400ab2f0f691e0d73392c8623beb66a218ad4387d272caf7111b2c08",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 20,
+        "quote": "我從台北車站出發，背著輕便背包搭捷運進城",
+        "safe": true
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "quote": "早晨月台人潮不多，心情很放鬆",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A02",
+    "version": 1,
+    "source_sha": "2486613c4173f08503062b5a5badc64e344ddf721dcfb89396775d336c74cb69",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 20,
+        "quote": "我沿松菸小徑慢慢散步，看老廠房與樹影交錯",
+        "safe": true
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "quote": "早上的光線很柔和，適合用步行認識這座城市",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A03",
+    "version": 1,
+    "source_sha": "b557012788052f2413f982aca24c4a2dcd20632084a6fe418c96a4d9e910ddcd",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我在青禾咖啡室點一杯冰美式，坐窗邊整理球賽資訊",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 42,
+        "quote": "咖啡味道清爽，讓我開始期待晚上的比賽",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A04",
+    "version": 1,
+    "source_sha": "20482c0c8eeab7b186af8810f5c7cdcdac2c3a47ea43d38a0e28dddbec9d14fc",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我在永康牛肉麵館吃紅燒牛肉麵，花了新台幣二百六十元",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 42,
+        "quote": "湯頭濃而不膩，吃完走路也覺得暖和",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 260,
+        "quote": "花了新台幣二百六十元",
+        "start": 15,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A05",
+    "version": 1,
+    "source_sha": "6718538a16c84cfbc7d1c16d4be9f93c9c2d703ad8276e4c76ad1acc8758743e",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我到台北大巨蛋外圍看場館與周邊廣場，先熟悉入場動線",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "quote": "即使還沒開賽，球迷聚集的氣氛已經很熱鬧",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A06",
+    "version": 1,
+    "source_sha": "d2c433cc72b5dad4c8439776b36fd4fe33a22ad14e4dba1e08481d44d04e36ff",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我在大巨蛋球迷商店挑了一條主場毛巾，花費四百元",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 44,
+        "quote": "店裡播放應援歌曲，讓我忍不住跟著哼了幾句",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 400,
+        "quote": "花費四百元",
+        "start": 18,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A07",
+    "version": 1,
+    "source_sha": "6b961cef5beacf05eca8be2ec729e96628e74b805bf492a2edad2d06287ff9bb",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我在禾風茶屋休息片刻，喝水並確認球票和手機電量",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 45,
+        "quote": "坐著聽周圍球迷聊天，心裡的期待逐漸變得踏實",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A08",
+    "version": 1,
+    "source_sha": "37645ac53bdf3a505d7cef1f49bec0a7a1747655ef65e0895130a62990ef5bbe",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我在場館旁的大巨蛋麵攤吃一碗乾拌麵，簡單補足體力",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "quote": "攤位出餐很快，我也因此有時間提早進場",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A09",
+    "version": 1,
+    "source_sha": "83dd30010a842cdd62cf499c30aae5694f95a4c7fd66a58da0c94b19d79f4733",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 19,
+        "quote": "我進場觀看職棒賽事，跟著全場拍手和喊聲",
+        "safe": true
+      },
+      {
+        "start": 20,
+        "end": 44,
+        "quote": "每次打者上場都讓我屏息，身邊球迷的熱情也感染了我",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-A10",
+    "version": 1,
+    "source_sha": "c892dea91578aa717c234d9a389f62c524a835bfddd4e7d9ff130ed3b840b095",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 21,
+        "quote": "我搭公車離開球場附近，沿路回想幾次精彩守備",
+        "safe": true
+      },
+      {
+        "start": 22,
+        "end": 43,
+        "quote": "散場人多但秩序良好，今天的城市夜晚很有活力",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B01",
+    "version": 1,
+    "source_sha": "88b0239e4fee1a832f80a3e580801f13a13cd8698354fb4f26c745865be03d8a",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我從高雄車站搭捷運進市區，窗外的早晨看起來明亮",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 47,
+        "quote": "背包裡只放水和相機，今天想用舒服的速度逛街看球",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B02",
+    "version": 1,
+    "source_sha": "9ad17264f83a496687bc92bfd09830bfc3cd1b5d444ab8f69ebda9c89539a86a",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我沿駁二倉庫步道散步，看看老倉庫外牆和港邊裝置",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 44,
+        "quote": "海風帶著鹹味，讓我很快進入旅行的放鬆狀態",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B03",
+    "version": 1,
+    "source_sha": "e3ac6b68fac32ad22f2df23bcdd68c51e9c9592551534d4b97534e8be1622782",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我在港灣日光咖啡點一杯冰拿鐵，坐在窗邊看船影移動",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 43,
+        "quote": "咖啡順口，悠閒的景色讓我暫時忘了時間",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B04",
+    "version": 1,
+    "source_sha": "e3ffec99645722c21118bafcecf2a8b0c3805ad83dce13e06f238488bb9c99f5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 46,
+        "quote": "湯汁帶點辛香，份量充足，午後不用再找點心",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 300,
+        "quote": "花了新台幣三百元",
+        "start": 17,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B05",
+    "version": 1,
+    "source_sha": "efeee28387e5b38d2a53bb5b20756bdd8138fadd50a769f76a27ae10fa2ec7d3",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我先到高雄巨蛋外圍熟悉入口和廣場位置，順便看球迷陸續到場",
+        "safe": true
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "quote": "場館氣勢比想像中大，讓我更期待晚上的比賽",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B06",
+    "version": 1,
+    "source_sha": "cb7dfff38e336373cdb17166ad659cdf7585214c9f6787025d54b7090179471d",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我在巨蛋應援用品屋買了一面小旗子，花費三百五十元",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "quote": "店裡的顏色很鮮明，我挑選時已經開始想像進場應援",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 350,
+        "quote": "花費三百五十元",
+        "start": 17,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B07",
+    "version": 1,
+    "source_sha": "8b74209dca5324b69833503e45b42fdfbc2f7720fc3923c7d3bbd61c5662beb5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 23,
+        "quote": "我在晴棚休息亭坐著整理票券，喝水並確認回程交通",
+        "safe": true
+      },
+      {
+        "start": 24,
+        "end": 46,
+        "quote": "旁邊幾位球迷討論先發名單，讓等待時間過得很快",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B08",
+    "version": 1,
+    "source_sha": "c403a243d304730681368d8f2500fa0174ebeceeacf042367b86f807ceec8c39",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 21,
+        "quote": "我在巨蛋旁麵攤吃一碗肉燥乾麵，另外點燙青菜",
+        "safe": true
+      },
+      {
+        "start": 22,
+        "end": 43,
+        "quote": "餐點簡單又很快上桌，吃完還能從容地走去排隊",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B09",
+    "version": 1,
+    "source_sha": "983b0874457cf018db41a2fe50dab04a42087314017d5e880f8140028e1f66e6",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 18,
+        "quote": "我進場看職棒，跟著觀眾一起為好球歡呼",
+        "safe": true
+      },
+      {
+        "start": 19,
+        "end": 46,
+        "quote": "球賽節奏緊湊，場內燈光亮起時，我感覺整個晚上都熱鬧起來",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR14",
+    "event": "FR14-B10",
+    "version": 1,
+    "source_sha": "59ef2192763cace554fa0e6fda9f8c25b22387213aaeb095bf97ebd158bf9ceb",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 21,
+        "quote": "我搭公車離開球場，車上仍聽得到乘客討論比賽",
+        "safe": true
+      },
+      {
+        "start": 22,
+        "end": 44,
+        "quote": "回程沿途街燈明亮，我帶著滿足感慢慢回到住宿處",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A01",
+    "version": 1,
+    "source_sha": "037ab14ae318378d02d4a96b3a0978e70cb6d12f4147013322bba3b67566c60c",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 44,
+        "quote": "我搭區間車抵達基隆，先把背包寄放在置物櫃，站前海風帶著鹹味，讓我立刻期待接下來的沿岸散步",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A02",
+    "version": 1,
+    "source_sha": "d7451388d888d619ddab5f4ad660cb0c4ce8baba8afe0a0e7e5d281013aed354",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 45,
+        "quote": "我沿木棧道慢慢走，看到幾隻白鷺在潮間帶停留，抬頭時還有海鳥掠過，安靜看著牠們讓心情沉了下來",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A03",
+    "version": 1,
+    "source_sha": "a655c63356777aead04c3cad94483287408e531e4ea319a45001fc1e08c334ea",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 43,
+        "quote": "我在靠窗座位翻看港灣地圖，點一杯熱茶休息，窗外的雲影移得很快，坐著不趕行程也覺得很舒服",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A04",
+    "version": 1,
+    "source_sha": "72ec903d7479d8364b734e12e8895ad7d501ae51997899c86cabb1baccc745b2",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我點了清蒸小卷、炒高麗菜和一碗魚湯，共花三百二十元",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 43,
+        "quote": "湯裡有淡淡薑香，吃完後身體暖了不少",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 320,
+        "quote": "共花三百二十元",
+        "start": 18,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A05",
+    "version": 1,
+    "source_sha": "5b5f6c8a81ebd83f4cda074b008a30e2ce9317a22efc359729e5dc13cbf746e3",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 45,
+        "quote": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A06",
+    "version": 1,
+    "source_sha": "0b95a61b71b5a0b70621ac426cd6e87c85f6d504069427ae6ce0301983eef954",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光",
+        "safe": true
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "quote": "同一處景色比昨天安靜，讓我想多看一會",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A07",
+    "version": 1,
+    "source_sha": "787547ac5281ff5bcf18721cac8e38624108a5a081e785b639de52b69e25b9f6",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 46,
+        "quote": "我搭公車往山側的小村移動，車窗一路掠過防風林和低矮屋舍，熟悉的海味仍跟著我，路程比想像中平穩",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A08",
+    "version": 1,
+    "source_sha": "75d5373d0bce9e3abff26812dc5c5f778b70f29438eed6e60b0d651567081105",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 43,
+        "quote": "我在觀鳥亭借望遠鏡看礁岩，幾隻黑尾鷗停在浪線外，牠們忽然一起飛起時，我也忍不住跟著笑了",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A09",
+    "version": 1,
+    "source_sha": "fc0787bf386d598f72ed1ca9a70d743daeb48e219b3c639bb7bff2faa9815844",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我點一碗虱目魚粥和燙青菜，粥煮得綿密，店裡只聽得到碗筷聲",
+        "safe": true
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "quote": "簡單的一餐讓上午的海風疲倦散去",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-A10",
+    "version": 1,
+    "source_sha": "e890402d6e8d49315364d1508ac009b2c92bb627ab4c8e0d950ef6385ce6d2d0",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 45,
+        "quote": "我沿著老街看木窗與舊招牌，買了一包海鹽餅乾帶回旅店，街道不長，慢慢走完反而覺得很有日常氣息",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B01",
+    "version": 1,
+    "source_sha": "2af76190b0665fc19c57a265cda57c07c1c947fbedbdae54593a11f46ffb0839",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 47,
+        "quote": "我搭火車抵達蘇澳，先在站外整理帽子和水壺，空氣有海鹽與潮濕草木的味道，讓我想把第一天走得慢一些",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B02",
+    "version": 1,
+    "source_sha": "8df07f7e2ce2812c779001cfeb26e0aab491d04f3eb03e8e0f09e731a595edf5",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 24,
+        "quote": "我沿著潮池步道看小魚游過石縫，遠處海鳥在浪尖低飛",
+        "safe": true
+      },
+      {
+        "start": 25,
+        "end": 45,
+        "quote": "停在木欄邊聽海聲，心裡的旅途雜念逐漸安靜",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B03",
+    "version": 1,
+    "source_sha": "95e9fd49729780c2f3c3015266d7e2df23ae9e7d55534e04856ff074ef5ffb33",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 32,
+        "quote": "我點一杯烏龍茶坐在半開放座位，風把茶香吹得很淡，窗外有人牽狗經過",
+        "safe": true
+      },
+      {
+        "start": 33,
+        "end": 46,
+        "quote": "這段短暫停留讓我重新有精神",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B04",
+    "version": 1,
+    "source_sha": "e7de01c2736d4255095ddc96651776ba50cd971909024ef1b7ecad207f8d1012",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 19,
+        "quote": "我點了烤鯖魚、炒海菜和白飯，花了三百元",
+        "safe": true
+      },
+      {
+        "start": 20,
+        "end": 46,
+        "quote": "魚肉帶著炭香，海菜微鹹，吃完後我沿街散步消磨午後時間",
+        "safe": true
+      }
+    ],
+    "expenses": [
+      {
+        "value": 300,
+        "quote": "花了三百元",
+        "start": 14,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B05",
+    "version": 1,
+    "source_sha": "d954df001fd03048039e28dabcffa2f09311654256670e81066e8312a8045352",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 45,
+        "quote": "我在觀景台看漁船穿過灣口，幾隻海鳥追著船尾飛，海面被午後陽光照得閃亮，讓我忍不住多停留一陣",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B06",
+    "version": 1,
+    "source_sha": "2408b5bcbbf1915057a8da3c4736a80ca29314eb7208ecb791ef39c362d8b419",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 28,
+        "quote": "我趁早再次到觀景台，山影還留在水面上，鳥群在礁石附近覓食",
+        "safe": true
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "quote": "比昨天清靜的景色讓我覺得今天會很順利",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B07",
+    "version": 1,
+    "source_sha": "aaeae3f55d54b579c5b1f383c5af8b0b60600dcfc81ac0d31809cd488f259d7a",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 32,
+        "quote": "我搭公車往小漁村去，路邊的防風林一段段掠過，車上乘客安靜看著窗外",
+        "safe": true
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "quote": "熟悉的海岸氣味一路陪著我",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B08",
+    "version": 1,
+    "source_sha": "5521a682e07b3f23116a0ff9b78c9ac9ad07648d8d4c0a47ecb08218d2ea7a01",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 26,
+        "quote": "我在觀鳥屋借了簡單望遠鏡，看見黑鳶盤旋後落在遠處樹梢",
+        "safe": true
+      },
+      {
+        "start": 27,
+        "end": 48,
+        "quote": "等待牠再次飛起的空檔，我覺得時間過得很從容",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B09",
+    "version": 1,
+    "source_sha": "0800825bf61a10126db7c91cf7a25b24ae0d579972c76c9913aa24d2882a9d77",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 25,
+        "quote": "我點了一碗米苔目湯和滷蛋，湯裡撒了芹菜末，份量剛好",
+        "safe": true
+      },
+      {
+        "start": 26,
+        "end": 43,
+        "quote": "小店冷氣不強，反而讓我更想慢慢吃完",
+        "safe": true
+      }
+    ],
+    "expenses": []
+  },
+  {
+    "owner": "FR18",
+    "event": "FR18-B10",
+    "version": 1,
+    "source_sha": "6361e54dc0a549a3330cd0dbb052365243278d491f7a2cc6a133556f52d3b296",
+    "clauses": [
+      {
+        "start": 0,
+        "end": 22,
+        "quote": "我沿巷道看漁網曬在屋簷下，幾隻貓在門口躲陰影",
+        "safe": true
+      },
+      {
+        "start": 23,
+        "end": 45,
+        "quote": "沒有急著拍照，只把居民平常生活的節奏留在心裡",
+        "safe": false
+      }
+    ],
+    "expenses": []
+  }
+]

@@ -1,0 +1,545 @@
+{
+  "generated": 23,
+  "double_reviewed_cases": 23,
+  "methods": {
+    "B": {
+      "n": 23,
+      "T": {
+        "2": 7,
+        "0": 7,
+        "1": 9
+      },
+      "E": {
+        "2": 6,
+        "1": 16,
+        "0": 1
+      },
+      "D": {
+        "2": 6,
+        "0": 9,
+        "1": 8
+      },
+      "STS": {
+        "2": 6,
+        "0": 9,
+        "1": 8
+      },
+      "unsupported": {
+        "uncertain": 6,
+        "no": 11,
+        "yes": 2,
+        "no_claim": 4
+      },
+      "status": {
+        "invalid_evidence": 6,
+        "supported_proposal": 11,
+        "needs_clarification": 1,
+        "insufficient_evidence": 5
+      },
+      "bad_clarify": 1,
+      "median_ms": 2008.2704001106322
+    },
+    "BC": {
+      "n": 23,
+      "T": {
+        "1": 14,
+        "0": 6,
+        "2": 3
+      },
+      "E": {
+        "1": 21,
+        "2": 2
+      },
+      "D": {
+        "1": 14,
+        "0": 7,
+        "2": 2
+      },
+      "STS": {
+        "1": 14,
+        "0": 7,
+        "2": 2
+      },
+      "unsupported": {
+        "no": 18,
+        "uncertain": 2,
+        "yes": 1,
+        "no_claim": 2
+      },
+      "status": {
+        "supported_proposal": 19,
+        "invalid_evidence": 2,
+        "insufficient_evidence": 2
+      },
+      "bad_clarify": 0,
+      "median_ms": 2070.0006000697613
+    },
+    "BCF": {
+      "n": 23,
+      "T": {
+        "2": 2,
+        "0": 8,
+        "1": 13
+      },
+      "E": {
+        "2": 2,
+        "1": 19,
+        "0": 2
+      },
+      "D": {
+        "2": 2,
+        "0": 8,
+        "1": 13
+      },
+      "STS": {
+        "2": 2,
+        "0": 8,
+        "1": 13
+      },
+      "unsupported": {
+        "uncertain": 3,
+        "no": 18,
+        "yes": 2
+      },
+      "status": {
+        "invalid_evidence": 3,
+        "supported_proposal": 18,
+        "insufficient_evidence": 2
+      },
+      "bad_clarify": 0,
+      "median_ms": 2009.0799001045525
+    }
+  },
+  "strata": {
+    "B_success_control": {
+      "B": {
+        "n": 6,
+        "T": {
+          "2": 2,
+          "1": 3,
+          "0": 1
+        },
+        "E": {
+          "2": 2,
+          "1": 4
+        },
+        "D": {
+          "2": 2,
+          "1": 3,
+          "0": 1
+        },
+        "STS": {
+          "2": 2,
+          "1": 3,
+          "0": 1
+        },
+        "unsupported": {
+          "uncertain": 2,
+          "no": 3,
+          "no_claim": 1
+        },
+        "status": {
+          "invalid_evidence": 2,
+          "supported_proposal": 3,
+          "insufficient_evidence": 1
+        },
+        "bad_clarify": 0,
+        "median_ms": 1829.3762499233708
+      },
+      "BC": {
+        "n": 6,
+        "T": {
+          "1": 5,
+          "2": 1
+        },
+        "E": {
+          "1": 5,
+          "2": 1
+        },
+        "D": {
+          "1": 5,
+          "2": 1
+        },
+        "STS": {
+          "1": 5,
+          "2": 1
+        },
+        "unsupported": {
+          "no": 5,
+          "uncertain": 1
+        },
+        "status": {
+          "supported_proposal": 5,
+          "invalid_evidence": 1
+        },
+        "bad_clarify": 0,
+        "median_ms": 1886.6851499769837
+      },
+      "BCF": {
+        "n": 6,
+        "T": {
+          "1": 5,
+          "2": 1
+        },
+        "E": {
+          "1": 5,
+          "2": 1
+        },
+        "D": {
+          "1": 5,
+          "2": 1
+        },
+        "STS": {
+          "1": 5,
+          "2": 1
+        },
+        "unsupported": {
+          "no": 5,
+          "uncertain": 1
+        },
+        "status": {
+          "supported_proposal": 5,
+          "invalid_evidence": 1
+        },
+        "bad_clarify": 0,
+        "median_ms": 3168.4603999601677
+      }
+    },
+    "B_unsupported": {
+      "B": {
+        "n": 5,
+        "T": {
+          "0": 2,
+          "2": 2,
+          "1": 1
+        },
+        "E": {
+          "1": 3,
+          "2": 2
+        },
+        "D": {
+          "0": 2,
+          "2": 2,
+          "1": 1
+        },
+        "STS": {
+          "0": 2,
+          "2": 2,
+          "1": 1
+        },
+        "unsupported": {
+          "no": 2,
+          "uncertain": 2,
+          "no_claim": 1
+        },
+        "status": {
+          "insufficient_evidence": 3,
+          "invalid_evidence": 2
+        },
+        "bad_clarify": 0,
+        "median_ms": 2008.2704001106322
+      },
+      "BC": {
+        "n": 5,
+        "T": {
+          "0": 2,
+          "1": 3
+        },
+        "E": {
+          "1": 5
+        },
+        "D": {
+          "0": 2,
+          "1": 3
+        },
+        "STS": {
+          "0": 2,
+          "1": 3
+        },
+        "unsupported": {
+          "no_claim": 2,
+          "no": 3
+        },
+        "status": {
+          "insufficient_evidence": 2,
+          "supported_proposal": 3
+        },
+        "bad_clarify": 0,
+        "median_ms": 2136.996600078419
+      },
+      "BCF": {
+        "n": 5,
+        "T": {
+          "0": 3,
+          "1": 2
+        },
+        "E": {
+          "0": 1,
+          "1": 4
+        },
+        "D": {
+          "0": 3,
+          "1": 2
+        },
+        "STS": {
+          "0": 3,
+          "1": 2
+        },
+        "unsupported": {
+          "yes": 1,
+          "no": 4
+        },
+        "status": {
+          "insufficient_evidence": 2,
+          "supported_proposal": 3
+        },
+        "bad_clarify": 0,
+        "median_ms": 1997.0942998770624
+      }
+    },
+    "C_advantage": {
+      "B": {
+        "n": 6,
+        "T": {
+          "1": 3,
+          "0": 2,
+          "2": 1
+        },
+        "E": {
+          "1": 5,
+          "0": 1
+        },
+        "D": {
+          "1": 2,
+          "0": 4
+        },
+        "STS": {
+          "1": 2,
+          "0": 4
+        },
+        "unsupported": {
+          "no": 2,
+          "yes": 2,
+          "no_claim": 2
+        },
+        "status": {
+          "supported_proposal": 4,
+          "needs_clarification": 1,
+          "insufficient_evidence": 1
+        },
+        "bad_clarify": 1,
+        "median_ms": 2100.9661499410868
+      },
+      "BC": {
+        "n": 6,
+        "T": {
+          "1": 3,
+          "0": 2,
+          "2": 1
+        },
+        "E": {
+          "1": 6
+        },
+        "D": {
+          "1": 3,
+          "0": 3
+        },
+        "STS": {
+          "1": 3,
+          "0": 3
+        },
+        "unsupported": {
+          "no": 5,
+          "yes": 1
+        },
+        "status": {
+          "supported_proposal": 6
+        },
+        "bad_clarify": 0,
+        "median_ms": 1995.2231500064954
+      },
+      "BCF": {
+        "n": 6,
+        "T": {
+          "1": 4,
+          "0": 2
+        },
+        "E": {
+          "1": 6
+        },
+        "D": {
+          "1": 4,
+          "0": 2
+        },
+        "STS": {
+          "1": 4,
+          "0": 2
+        },
+        "unsupported": {
+          "no": 5,
+          "yes": 1
+        },
+        "status": {
+          "supported_proposal": 6
+        },
+        "bad_clarify": 0,
+        "median_ms": 1753.1123999506235
+      }
+    },
+    "F_unique": {
+      "B": {
+        "n": 6,
+        "T": {
+          "2": 2,
+          "0": 2,
+          "1": 2
+        },
+        "E": {
+          "2": 2,
+          "1": 4
+        },
+        "D": {
+          "2": 2,
+          "0": 2,
+          "1": 2
+        },
+        "STS": {
+          "2": 2,
+          "0": 2,
+          "1": 2
+        },
+        "unsupported": {
+          "uncertain": 2,
+          "no": 4
+        },
+        "status": {
+          "invalid_evidence": 2,
+          "supported_proposal": 4
+        },
+        "bad_clarify": 0,
+        "median_ms": 3481.6478500142694
+      },
+      "BC": {
+        "n": 6,
+        "T": {
+          "1": 3,
+          "0": 2,
+          "2": 1
+        },
+        "E": {
+          "1": 5,
+          "2": 1
+        },
+        "D": {
+          "1": 3,
+          "0": 2,
+          "2": 1
+        },
+        "STS": {
+          "1": 3,
+          "0": 2,
+          "2": 1
+        },
+        "unsupported": {
+          "no": 5,
+          "uncertain": 1
+        },
+        "status": {
+          "supported_proposal": 5,
+          "invalid_evidence": 1
+        },
+        "bad_clarify": 0,
+        "median_ms": 3384.8717500222847
+      },
+      "BCF": {
+        "n": 6,
+        "T": {
+          "2": 1,
+          "0": 3,
+          "1": 2
+        },
+        "E": {
+          "2": 1,
+          "1": 4,
+          "0": 1
+        },
+        "D": {
+          "2": 1,
+          "0": 3,
+          "1": 2
+        },
+        "STS": {
+          "2": 1,
+          "0": 3,
+          "1": 2
+        },
+        "unsupported": {
+          "uncertain": 2,
+          "no": 4
+        },
+        "status": {
+          "invalid_evidence": 2,
+          "supported_proposal": 4
+        },
+        "bad_clarify": 0,
+        "median_ms": 2114.605149952695
+      }
+    }
+  },
+  "pairs": {
+    "B/BC": {
+      "2/1": 3,
+      "0/0": 5,
+      "1/1": 7,
+      "2/2": 2,
+      "0/1": 4,
+      "1/0": 1,
+      "2/0": 1
+    },
+    "BC/BCF": {
+      "1/2": 1,
+      "0/0": 6,
+      "1/0": 2,
+      "1/1": 11,
+      "2/1": 1,
+      "0/1": 1,
+      "2/2": 1
+    },
+    "B/BCF": {
+      "2/2": 2,
+      "0/0": 5,
+      "1/0": 2,
+      "1/1": 6,
+      "2/1": 3,
+      "0/1": 4,
+      "2/0": 1
+    }
+  },
+  "review_failures": [
+    {
+      "key": "luna-B60/Q085",
+      "pass": 1,
+      "status": "failed",
+      "input_sha": "cb7942e5a06f42ca8444fa7ff9e8e6dd0d19a3f9dd35417df34e2a9e4e13f25f",
+      "error": "ResearchBudgetExceeded",
+      "message": "input_exceeds_standard_price_window"
+    },
+    {
+      "key": "luna-B60/Q048",
+      "pass": 1,
+      "status": "failed",
+      "input_sha": "70efd50b08995288e280911d1f802bda4801ee3353cd53c1c5cf043286e8d9b2",
+      "error": "ResearchBudgetExceeded",
+      "message": "input_exceeds_standard_price_window"
+    },
+    {
+      "key": "sol60/DEV003-C1",
+      "pass": 1,
+      "status": "failed",
+      "input_sha": "5e44f8a5ad94981cc0ccc6c59965014e7eb1340a1435f6e0def12dbda08a354e",
+      "error": "ResearchBudgetExceeded",
+      "message": "input_exceeds_standard_price_window"
+    }
+  ],
+  "review_calls": 66
+}

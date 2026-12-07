@@ -1,0 +1,39 @@
+{
+  "source": "de772f528f91ddf6a859cba14e2b3b8cc8ce87f416071ba230b1fbab5321b68c",
+  "corpus": "95179066ba735cf8768a6c912ea5270c865729d438e06cf87309c0c38f8733bc",
+  "questions": "6e27994556f659a577db5d96eec79d7bff863e162d3f6a7c93f60e58c4b08077",
+  "packets": "0c836712170352ee4f1f438ea219c0500c1cb0404d87f1ae125a20284fce5fa7",
+  "payloads": "8ceb13383b9fec9d87dd86bb110eb1822918264fa9a09d3b9870dbd63c4a1a3f",
+  "runner": "bd120041d31873eb42275d262c9d4b4af6b81859802a093d782b749d7fac560b",
+  "protocol": "c1d3aa7afbf3149f6e56324fea2459a2fa4c68229d8181b35540a37e7ec629b9",
+  "prompts": {
+    "B": "88782c7bec0d3b6f412065aff79af7fe25a0c2f408db4bb1e8476378548bc52c",
+    "F": "d7f86d590a47da1469250df776525707f5c0e1f4356172ffd950ba987543743e"
+  },
+  "cases": [
+    "Q007",
+    "Q012",
+    "Q017",
+    "Q036",
+    "Q030",
+    "Q055",
+    "Q098",
+    "Q031",
+    "Q056",
+    "Q050",
+    "Q062"
+  ],
+  "expected_decisions": {
+    "Q007": "answer",
+    "Q012": "answer",
+    "Q017": "answer",
+    "Q036": "answer",
+    "Q030": "answer",
+    "Q055": "answer",
+    "Q098": "answer",
+    "Q031": "clarify",
+    "Q056": "clarify",
+    "Q050": "correct_premise",
+    "Q062": "insufficient"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "calls.jsonl": "5429c8a258956f642c7f713104522a285c3d0f147340bfc52540467f84769623",
+    "hybrid.py": "4b68c781ed41ceb9bac1e8139d527a71d7d12ba6db35795230193c01067743e6",
+    "LITERATURE.md": "8c0716120cc08b3ae00f94551d25c5395e653ea68b0a3091b1613c829d209fdd",
+    "preflight.json": "35ff3a36c34fc60390d95849033b804e8acbb549ee7cffb9c251e276e84852bf",
+    "preflight_patch.py": "ea0763249399dab5076300243d7ece3fe663242d93c34990a21c24d8233600d5",
+    "PROTOCOL.md": "c99d56823f229a6068bf511d806bce2428a1c1bc32e86335087ce6734291690d",
+    "REPORT.md": "d23b018a3d388c0aecc7c495fd87c016c371b755c7462a52b7af4b908fccd8a3",
+    "results.json": "cf2b188db128281ccea90625afde47806a08f82c56ca7caf9ef973f95bdf4167",
+    "seal.py": "7b02465bda9300deecf4de98bbd11bd7b64bc3faae1746c092585e32631e9db5",
+    "summary.json": "680e3c20b7fa8d0cdccd647c03596688d7ce4377ba0d9294b7505966586e0e08",
+    "test_hybrid.py": "3cfab9e9c44badcd0f2a66d0e78ce88cd0df1b39030836d33435fa7d7ee346ea",
+    "tests.log": "194c1e1b649d9669e36109caef1b562f85580e1c27ebc600ede1ba86bd1fe90b",
+    "unscored.json": "4a9d5ddb52382e8b17f1b403c5da032d4db63622216ef3ba6d9255fee407b261",
+    "usage-summary.json": "5ba65c13fb9836cd8fe3ea595655d9e0790e8b37c3078f9d7a938bcd61a508e6",
+    "usage.jsonl": "b191d70c1bcdd785e15f5ef6b6fe2ae261bd69973d8ab41939ba0a1b91ba6441"
+  },
+  "source_manifest": "d29ea2a7a390f4ff6a814a0806f06ab061d82238a169cf056a3a7356c52d7030",
+  "status": "D1_no_go",
+  "api_calls": 20,
+  "d2": "not_run"
+}

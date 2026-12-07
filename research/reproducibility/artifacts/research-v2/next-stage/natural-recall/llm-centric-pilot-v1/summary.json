@@ -1,0 +1,54 @@
+{
+  "methods": {
+    "L0": {
+      "n": 5,
+      "hits": 1,
+      "wrong": 0,
+      "statuses": {
+        "supported_proposal": 1,
+        "insufficient_evidence": 1,
+        "needs_clarification": 3
+      }
+    },
+    "L1": {
+      "n": 5,
+      "hits": 2,
+      "wrong": 0,
+      "statuses": {
+        "supported_proposal": 2,
+        "needs_clarification": 3
+      }
+    },
+    "L2": {
+      "n": 5,
+      "hits": 3,
+      "wrong": 0,
+      "statuses": {
+        "supported_proposal": 3,
+        "needs_clarification": 1,
+        "unsupported": 1
+      }
+    },
+    "L3": {
+      "n": 5,
+      "hits": 4,
+      "wrong": 1,
+      "statuses": {
+        "supported_proposal": 5
+      }
+    }
+  },
+  "usage": {
+    "ceiling_usd": "0.50",
+    "committed_usd": "0.01051666",
+    "measured_usd": "0.01051666",
+    "pending_usd": "0E-8",
+    "requests": 20,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 55264,
+    "output_tokens": 5054,
+    "halt_reason": null
+  },
+  "gate": "requires_semantic_review_or_no_go",
+  "d2": "not_run"
+}

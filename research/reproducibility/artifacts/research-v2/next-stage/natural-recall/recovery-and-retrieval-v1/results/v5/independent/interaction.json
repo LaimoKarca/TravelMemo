@@ -1,0 +1,4405 @@
+[
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N001",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N001",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N001",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N001",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N001",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得有條以前走火車的隧道，進去後腳步聲突然變得很清楚，快走出去時聽見鳥叫，回頭還看得見裡頭一段段亮著的燈，你知道那條舊鐵道隧道叫什麼嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N014",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N014",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-10-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N014",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-10-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N014",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-10-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N014",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX03",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我記得有一回早上吃了有芹菜香的湯粄條才往坡上走進舊隧道，另一次是逛過木雕店、搭車回來又去廟裡拜過的那趟，傍晚買了炸地瓜，也記得回鎮上坐下來吃過粄條，但忘了那家麵店當時有沒有晚餐時段，如果想在傍晚回程順手買熟食，哪個地方是我確實在那個時段買到過的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-10-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N016",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX02",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N016",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX02",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N016",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX02",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N016",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX02",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N016",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX02",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我只記得在河馬旁邊站了很久，看著牠泡在水裡，一開始只露出眼睛，後來連耳朵也看不到，票根還夾在本子裡，你知道那是哪間動物園嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N029",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX01",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N029",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX01",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N029",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX01",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N029",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX01",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N029",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX01",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我在市區拜過好幾間廟，只記得有一間跨過門檻後還聽得見外頭的車流聲，有人擲筊時落地那一聲還蓋過了車聲，你知道那是哪間廟嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N002",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次我親手抄紙，撈紙漿時手抬得太急，紙漿全偏到一角，重做的那張還是有一邊比較厚，我想不起來那個地方叫什麼，你知道是在哪裡嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N002",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次我親手抄紙，撈紙漿時手抬得太急，紙漿全偏到一角，重做的那張還是有一邊比較厚，我想不起來那個地方叫什麼，你知道是在哪裡嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N002",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次我親手抄紙，撈紙漿時手抬得太急，紙漿全偏到一角，重做的那張還是有一邊比較厚，我想不起來那個地方叫什麼，你知道是在哪裡嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N002",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次我親手抄紙，撈紙漿時手抬得太急，紙漿全偏到一角，重做的那張還是有一邊比較厚，我想不起來那個地方叫什麼，你知道是在哪裡嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N002",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次我親手抄紙，撈紙漿時手抬得太急，紙漿全偏到一角，重做的那張還是有一邊比較厚，我想不起來那個地方叫什麼，你知道是在哪裡嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N006",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上我和媽媽分吃了一顆肉圓，後來到一個曬得很熱的院子，我蹲著拍石柱底座，媽媽在院子另一邊拍屋脊，回家翻照片才發現她也拍到了同一根柱子的上半截，我記得從院子走進陰涼的側廊，卻想不起來後來怎麼走出去，下午走上坡、坐在樹下吃芭樂又是在那之後，那個院子是在哪裡啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N006",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上我和媽媽分吃了一顆肉圓，後來到一個曬得很熱的院子，我蹲著拍石柱底座，媽媽在院子另一邊拍屋脊，回家翻照片才發現她也拍到了同一根柱子的上半截，我記得從院子走進陰涼的側廊，卻想不起來後來怎麼走出去，下午走上坡、坐在樹下吃芭樂又是在那之後，那個院子是在哪裡啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-05-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N006",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上我和媽媽分吃了一顆肉圓，後來到一個曬得很熱的院子，我蹲著拍石柱底座，媽媽在院子另一邊拍屋脊，回家翻照片才發現她也拍到了同一根柱子的上半截，我記得從院子走進陰涼的側廊，卻想不起來後來怎麼走出去，下午走上坡、坐在樹下吃芭樂又是在那之後，那個院子是在哪裡啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-05-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N006",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上我和媽媽分吃了一顆肉圓，後來到一個曬得很熱的院子，我蹲著拍石柱底座，媽媽在院子另一邊拍屋脊，回家翻照片才發現她也拍到了同一根柱子的上半截，我記得從院子走進陰涼的側廊，卻想不起來後來怎麼走出去，下午走上坡、坐在樹下吃芭樂又是在那之後，那個院子是在哪裡啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-05-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N006",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上我和媽媽分吃了一顆肉圓，後來到一個曬得很熱的院子，我蹲著拍石柱底座，媽媽在院子另一邊拍屋脊，回家翻照片才發現她也拍到了同一根柱子的上半截，我記得從院子走進陰涼的側廊，卻想不起來後來怎麼走出去，下午走上坡、坐在樹下吃芭樂又是在那之後，那個院子是在哪裡啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-05-17"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N007",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "媽媽看中一張畫陽台盆栽的小畫，說塑膠花盆曬到褪色的樣子跟家裡一模一樣，我只記得畫不大，想不起展覽叫什麼，那張畫是在哪個展館看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N007",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "媽媽看中一張畫陽台盆栽的小畫，說塑膠花盆曬到褪色的樣子跟家裡一模一樣，我只記得畫不大，想不起展覽叫什麼，那張畫是在哪個展館看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N007",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "媽媽看中一張畫陽台盆栽的小畫，說塑膠花盆曬到褪色的樣子跟家裡一模一樣，我只記得畫不大，想不起展覽叫什麼，那張畫是在哪個展館看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N007",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "媽媽看中一張畫陽台盆栽的小畫，說塑膠花盆曬到褪色的樣子跟家裡一模一樣，我只記得畫不大，想不起展覽叫什麼，那張畫是在哪個展館看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N007",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "媽媽看中一張畫陽台盆栽的小畫，說塑膠花盆曬到褪色的樣子跟家裡一模一樣，我只記得畫不大，想不起展覽叫什麼，那張畫是在哪個展館看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N018",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天出站後我先坐在長椅上調相機日期，本來想拍整排店面，走著走著卻開始拍店門口的字，還在對街等了好一會兒，等影子從一塊褪色的舊直招牌最後一個字上移開，我想不起招牌寫了什麼，只記得那是在午餐加烏醋、翻看早上拍的照片之前，我當時站的是哪一段街啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N018",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天出站後我先坐在長椅上調相機日期，本來想拍整排店面，走著走著卻開始拍店門口的字，還在對街等了好一會兒，等影子從一塊褪色的舊直招牌最後一個字上移開，我想不起招牌寫了什麼，只記得那是在午餐加烏醋、翻看早上拍的照片之前，我當時站的是哪一段街啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-08"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N018",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天出站後我先坐在長椅上調相機日期，本來想拍整排店面，走著走著卻開始拍店門口的字，還在對街等了好一會兒，等影子從一塊褪色的舊直招牌最後一個字上移開，我想不起招牌寫了什麼，只記得那是在午餐加烏醋、翻看早上拍的照片之前，我當時站的是哪一段街啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-08"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N018",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天出站後我先坐在長椅上調相機日期，本來想拍整排店面，走著走著卻開始拍店門口的字，還在對街等了好一會兒，等影子從一塊褪色的舊直招牌最後一個字上移開，我想不起招牌寫了什麼，只記得那是在午餐加烏醋、翻看早上拍的照片之前，我當時站的是哪一段街啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-08"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N018",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天出站後我先坐在長椅上調相機日期，本來想拍整排店面，走著走著卻開始拍店門口的字，還在對街等了好一會兒，等影子從一塊褪色的舊直招牌最後一個字上移開，我想不起招牌寫了什麼，只記得那是在午餐加烏醋、翻看早上拍的照片之前，我當時站的是哪一段街啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-08"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N019",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我和媽媽先在市場吃麵線糊，逛了一陣才看到那張老梳妝臺，媽媽在前面站了很久，說外婆會把梳子放在鏡子後面，她小時候要搬張凳子才搆得到，後來我們還買了糕餅，等車前就拆開吃了，我只記得裡面還擺了其他舊家具，那張梳妝臺是在哪裡看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N019",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我和媽媽先在市場吃麵線糊，逛了一陣才看到那張老梳妝臺，媽媽在前面站了很久，說外婆會把梳子放在鏡子後面，她小時候要搬張凳子才搆得到，後來我們還買了糕餅，等車前就拆開吃了，我只記得裡面還擺了其他舊家具，那張梳妝臺是在哪裡看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N019",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我和媽媽先在市場吃麵線糊，逛了一陣才看到那張老梳妝臺，媽媽在前面站了很久，說外婆會把梳子放在鏡子後面，她小時候要搬張凳子才搆得到，後來我們還買了糕餅，等車前就拆開吃了，我只記得裡面還擺了其他舊家具，那張梳妝臺是在哪裡看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N019",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我和媽媽先在市場吃麵線糊，逛了一陣才看到那張老梳妝臺，媽媽在前面站了很久，說外婆會把梳子放在鏡子後面，她小時候要搬張凳子才搆得到，後來我們還買了糕餅，等車前就拆開吃了，我只記得裡面還擺了其他舊家具，那張梳妝臺是在哪裡看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N019",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX04",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我和媽媽先在市場吃麵線糊，逛了一陣才看到那張老梳妝臺，媽媽在前面站了很久，說外婆會把梳子放在鏡子後面，她小時候要搬張凳子才搆得到，後來我們還買了糕餅，等車前就拆開吃了，我只記得裡面還擺了其他舊家具，那張梳妝臺是在哪裡看到的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N020",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天午飯吃了醉雞和茭白筍，下午才去抄紙，我和同行的人各做了一張，我第一次提簾框太快，紙漿全擠到右下角，重做時把手放平，晾出來的紙還是有一邊特別厚，晚一點到池邊時我還把那裡的門票放進裝紙的袋子，那間我想不起名字的工坊是哪一間啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N020",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天午飯吃了醉雞和茭白筍，下午才去抄紙，我和同行的人各做了一張，我第一次提簾框太快，紙漿全擠到右下角，重做時把手放平，晾出來的紙還是有一邊特別厚，晚一點到池邊時我還把那裡的門票放進裝紙的袋子，那間我想不起名字的工坊是哪一間啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N020",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天午飯吃了醉雞和茭白筍，下午才去抄紙，我和同行的人各做了一張，我第一次提簾框太快，紙漿全擠到右下角，重做時把手放平，晾出來的紙還是有一邊特別厚，晚一點到池邊時我還把那裡的門票放進裝紙的袋子，那間我想不起名字的工坊是哪一間啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N020",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天午飯吃了醉雞和茭白筍，下午才去抄紙，我和同行的人各做了一張，我第一次提簾框太快，紙漿全擠到右下角，重做時把手放平，晾出來的紙還是有一邊特別厚，晚一點到池邊時我還把那裡的門票放進裝紙的袋子，那間我想不起名字的工坊是哪一間啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N020",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX05",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天午飯吃了醉雞和茭白筍，下午才去抄紙，我和同行的人各做了一張，我第一次提簾框太快，紙漿全擠到右下角，重做時把手放平，晾出來的紙還是有一邊特別厚，晚一點到池邊時我還把那裡的門票放進裝紙的袋子，那間我想不起名字的工坊是哪一間啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N030",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上看了蜜蜂展板、試了蜂蜜，午飯後才走到橋上，我過橋前特地把相機揹帶調短，走到另一頭才回身拍，還聽得到橋下的水聲，姊姊已經走到前面，打手勢叫我先找個陰涼處，後來她送我去搭火車，我又在月台拍了軌道旁的草，我想不起是從哪個入口走進去的，那座橋是在哪條步道上啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N030",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上看了蜜蜂展板、試了蜂蜜，午飯後才走到橋上，我過橋前特地把相機揹帶調短，走到另一頭才回身拍，還聽得到橋下的水聲，姊姊已經走到前面，打手勢叫我先找個陰涼處，後來她送我去搭火車，我又在月台拍了軌道旁的草，我想不起是從哪個入口走進去的，那座橋是在哪條步道上啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N030",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上看了蜜蜂展板、試了蜂蜜，午飯後才走到橋上，我過橋前特地把相機揹帶調短，走到另一頭才回身拍，還聽得到橋下的水聲，姊姊已經走到前面，打手勢叫我先找個陰涼處，後來她送我去搭火車，我又在月台拍了軌道旁的草，我想不起是從哪個入口走進去的，那座橋是在哪條步道上啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N030",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上看了蜜蜂展板、試了蜂蜜，午飯後才走到橋上，我過橋前特地把相機揹帶調短，走到另一頭才回身拍，還聽得到橋下的水聲，姊姊已經走到前面，打手勢叫我先找個陰涼處，後來她送我去搭火車，我又在月台拍了軌道旁的草，我想不起是從哪個入口走進去的，那座橋是在哪條步道上啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N030",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX06",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上看了蜜蜂展板、試了蜂蜜，午飯後才走到橋上，我過橋前特地把相機揹帶調短，走到另一頭才回身拍，還聽得到橋下的水聲，姊姊已經走到前面，打手勢叫我先找個陰涼處，後來她送我去搭火車，我又在月台拍了軌道旁的草，我想不起是從哪個入口走進去的，那座橋是在哪條步道上啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N004",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在車站外喝完自己帶的茶、去排隊吃魚頭和豆皮之前，我是在哪個展館看到那幅忘了名字、遠看灰成一片、走近才看得見幾筆淡藍的畫？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N004",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在車站外喝完自己帶的茶、去排隊吃魚頭和豆皮之前，我是在哪個展館看到那幅忘了名字、遠看灰成一片、走近才看得見幾筆淡藍的畫？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-04-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N004",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在車站外喝完自己帶的茶、去排隊吃魚頭和豆皮之前，我是在哪個展館看到那幅忘了名字、遠看灰成一片、走近才看得見幾筆淡藍的畫？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-04-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N004",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在車站外喝完自己帶的茶、去排隊吃魚頭和豆皮之前，我是在哪個展館看到那幅忘了名字、遠看灰成一片、走近才看得見幾筆淡藍的畫？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-04-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N004",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在車站外喝完自己帶的茶、去排隊吃魚頭和豆皮之前，我是在哪個展館看到那幅忘了名字、遠看灰成一片、走近才看得見幾筆淡藍的畫？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-04-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N005",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N005",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N005",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N005",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 3,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N005",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天早上出站前後我有存回程火車的截圖，但已經不記得實際搭了哪班車，看完老菸廠的展、搭車去另一個鎮吃冰，傍晚又拍完廟門旁的石獅後，我是直接從那個鎮搭火車回去，還是先回早上出發的市區轉車？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N021",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在圖書館靠窗翻過地方誌、搭火車去另一個鎮吃冰之前，我是在哪個展館折回去拍那張工人站在比人還高的機器旁的工作照，我已經想不起來那台機器是做什麼用的？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N021",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在圖書館靠窗翻過地方誌、搭火車去另一個鎮吃冰之前，我是在哪個展館折回去拍那張工人站在比人還高的機器旁的工作照，我已經想不起來那台機器是做什麼用的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-06-21"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N021",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在圖書館靠窗翻過地方誌、搭火車去另一個鎮吃冰之前，我是在哪個展館折回去拍那張工人站在比人還高的機器旁的工作照，我已經想不起來那台機器是做什麼用的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-06-21"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N021",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在圖書館靠窗翻過地方誌、搭火車去另一個鎮吃冰之前，我是在哪個展館折回去拍那張工人站在比人還高的機器旁的工作照，我已經想不起來那台機器是做什麼用的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-06-21"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N021",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天在圖書館靠窗翻過地方誌、搭火車去另一個鎮吃冰之前，我是在哪個展館折回去拍那張工人站在比人還高的機器旁的工作照，我已經想不起來那台機器是做什麼用的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-06-21"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N024",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上在市場買了芭樂、中午喝了牛肉湯，下午搭了一段車去走步道，回到鎮上才買冬瓜茶，我坐在樹影下吃芭樂、聽見葉聲蓋過路人說話聲的那條步道是在哪個園區，我已經不記得入口長什麼樣了？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N024",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上在市場買了芭樂、中午喝了牛肉湯，下午搭了一段車去走步道，回到鎮上才買冬瓜茶，我坐在樹影下吃芭樂、聽見葉聲蓋過路人說話聲的那條步道是在哪個園區，我已經不記得入口長什麼樣了？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N024",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上在市場買了芭樂、中午喝了牛肉湯，下午搭了一段車去走步道，回到鎮上才買冬瓜茶，我坐在樹影下吃芭樂、聽見葉聲蓋過路人說話聲的那條步道是在哪個園區，我已經不記得入口長什麼樣了？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N024",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上在市場買了芭樂、中午喝了牛肉湯，下午搭了一段車去走步道，回到鎮上才買冬瓜茶，我坐在樹影下吃芭樂、聽見葉聲蓋過路人說話聲的那條步道是在哪個園區，我已經不記得入口長什麼樣了？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N024",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX08",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天早上在市場買了芭樂、中午喝了牛肉湯，下午搭了一段車去走步道，回到鎮上才買冬瓜茶，我坐在樹影下吃芭樂、聽見葉聲蓋過路人說話聲的那條步道是在哪個園區，我已經不記得入口長什麼樣了？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N025",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天逛完市場、買了要帶回家的米糕之後，去公園找背陰的長椅喝水之前，我是在哪裡買了印著舊窗格的明信片，又坐在屋簷下寫地址，汗還把第一個字弄糊了，我只記得附近有一排老宿舍？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N025",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天逛完市場、買了要帶回家的米糕之後，去公園找背陰的長椅喝水之前，我是在哪裡買了印著舊窗格的明信片，又坐在屋簷下寫地址，汗還把第一個字弄糊了，我只記得附近有一排老宿舍？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N025",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天逛完市場、買了要帶回家的米糕之後，去公園找背陰的長椅喝水之前，我是在哪裡買了印著舊窗格的明信片，又坐在屋簷下寫地址，汗還把第一個字弄糊了，我只記得附近有一排老宿舍？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N025",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天逛完市場、買了要帶回家的米糕之後，去公園找背陰的長椅喝水之前，我是在哪裡買了印著舊窗格的明信片，又坐在屋簷下寫地址，汗還把第一個字弄糊了，我只記得附近有一排老宿舍？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N025",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天逛完市場、買了要帶回家的米糕之後，去公園找背陰的長椅喝水之前，我是在哪裡買了印著舊窗格的明信片，又坐在屋簷下寫地址，汗還把第一個字弄糊了，我只記得附近有一排老宿舍？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N028",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N028",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N028",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N028",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N028",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX07",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買米糕那趟，在吃乾麵和餛飩湯之前，我到底是先到廟裡抬頭看那對龍，還是先逛市場，我一直以為是先去廟裡，但兩趟都去過那一帶，可能把順序記混了？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-05-16"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N003",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我們在圖書館各自翻過書，還沒去看老街牌樓、買滷豆干，媽媽是在哪個展館看到展櫃裡一張我已經記不清的照片，想起小時候有人準備拜拜時她在旁邊幫忙遞抹布的事？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N003",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我們在圖書館各自翻過書，還沒去看老街牌樓、買滷豆干，媽媽是在哪個展館看到展櫃裡一張我已經記不清的照片，想起小時候有人準備拜拜時她在旁邊幫忙遞抹布的事？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N003",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我們在圖書館各自翻過書，還沒去看老街牌樓、買滷豆干，媽媽是在哪個展館看到展櫃裡一張我已經記不清的照片，想起小時候有人準備拜拜時她在旁邊幫忙遞抹布的事？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N003",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我們在圖書館各自翻過書，還沒去看老街牌樓、買滷豆干，媽媽是在哪個展館看到展櫃裡一張我已經記不清的照片，想起小時候有人準備拜拜時她在旁邊幫忙遞抹布的事？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N003",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我們在圖書館各自翻過書，還沒去看老街牌樓、買滷豆干，媽媽是在哪個展館看到展櫃裡一張我已經記不清的照片，想起小時候有人準備拜拜時她在旁邊幫忙遞抹布的事？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N010",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次先畫了有台階的建築、把圖傳給媽媽看，還沒回到風大的橋上時，我是在哪座老宅的院子裡畫了靠地面那幾排顏色較深的紅磚，還特地把照得到光的地方留白，我只記得那一小段牆，整間老屋的樣子有點模糊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N010",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次先畫了有台階的建築、把圖傳給媽媽看，還沒回到風大的橋上時，我是在哪座老宅的院子裡畫了靠地面那幾排顏色較深的紅磚，還特地把照得到光的地方留白，我只記得那一小段牆，整間老屋的樣子有點模糊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N010",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次先畫了有台階的建築、把圖傳給媽媽看，還沒回到風大的橋上時，我是在哪座老宅的院子裡畫了靠地面那幾排顏色較深的紅磚，還特地把照得到光的地方留白，我只記得那一小段牆，整間老屋的樣子有點模糊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N010",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次先畫了有台階的建築、把圖傳給媽媽看，還沒回到風大的橋上時，我是在哪座老宅的院子裡畫了靠地面那幾排顏色較深的紅磚，還特地把照得到光的地方留白，我只記得那一小段牆，整間老屋的樣子有點模糊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N010",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX10",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次先畫了有台階的建築、把圖傳給媽媽看，還沒回到風大的橋上時，我是在哪座老宅的院子裡畫了靠地面那幾排顏色較深的紅磚，還特地把照得到光的地方留白，我只記得那一小段牆，整間老屋的樣子有點模糊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "clarify",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N013",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "clarify",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N013",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "clarify",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N013",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "clarify",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N013",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "clarify",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "N013",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我先拍了池子旁一段鐵道，另一次又照著舊照回到差不多的位置補拍，兩張角度很像，一張軌道濕得發亮，一張亮得有點刺眼，我只記得想找的那張軌面會反光，到底是哪一張？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N022",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在行李箱裝置旁拍過水窪倒影、還沒去看酒廠的舊器具時，雨突然下大，我站在相鄰兩處老建築的哪一處屋簷下，看著碎石地上的水分成兩道，其中一道還流到鞋尖附近？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N022",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在行李箱裝置旁拍過水窪倒影、還沒去看酒廠的舊器具時，雨突然下大，我站在相鄰兩處老建築的哪一處屋簷下，看著碎石地上的水分成兩道，其中一道還流到鞋尖附近？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N022",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在行李箱裝置旁拍過水窪倒影、還沒去看酒廠的舊器具時，雨突然下大，我站在相鄰兩處老建築的哪一處屋簷下，看著碎石地上的水分成兩道，其中一道還流到鞋尖附近？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N022",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在行李箱裝置旁拍過水窪倒影、還沒去看酒廠的舊器具時，雨突然下大，我站在相鄰兩處老建築的哪一處屋簷下，看著碎石地上的水分成兩道，其中一道還流到鞋尖附近？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N022",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天在行李箱裝置旁拍過水窪倒影、還沒去看酒廠的舊器具時，雨突然下大，我站在相鄰兩處老建築的哪一處屋簷下，看著碎石地上的水分成兩道，其中一道還流到鞋尖附近？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N026",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "晴天那趟，下午搭火車下車時我挪了一下被水瓶壓到的蛋糕，後來看完展又回到以前下雨時待過的木廊，中間是在哪個展館看到那件忘了名字、斜看紙影之間有空隙、回到正面就合在一起的薄紙作品？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N026",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "晴天那趟，下午搭火車下車時我挪了一下被水瓶壓到的蛋糕，後來看完展又回到以前下雨時待過的木廊，中間是在哪個展館看到那件忘了名字、斜看紙影之間有空隙、回到正面就合在一起的薄紙作品？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-09-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N026",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "晴天那趟，下午搭火車下車時我挪了一下被水瓶壓到的蛋糕，後來看完展又回到以前下雨時待過的木廊，中間是在哪個展館看到那件忘了名字、斜看紙影之間有空隙、回到正面就合在一起的薄紙作品？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-09-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N026",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "晴天那趟，下午搭火車下車時我挪了一下被水瓶壓到的蛋糕，後來看完展又回到以前下雨時待過的木廊，中間是在哪個展館看到那件忘了名字、斜看紙影之間有空隙、回到正面就合在一起的薄紙作品？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-09-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "N026",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "PX09",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "晴天那趟，下午搭火車下車時我挪了一下被水瓶壓到的蛋糕，後來看完展又回到以前下雨時待過的木廊，中間是在哪個展館看到那件忘了名字、斜看紙影之間有空隙、回到正面就合在一起的薄紙作品？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2026-09-12"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  }
+]

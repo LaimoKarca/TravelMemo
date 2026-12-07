@@ -1,0 +1,5360 @@
+{
+  "anchor_gate_cases": {
+    "Q002": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q006": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q018": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": true,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": true,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q045": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q058": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      }
+    },
+    "Q068": {
+      "a-only": {
+        "complete": true,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": true,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": true,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": true,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": true,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": true,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q079": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": false
+        },
+        "valid_position_path": false
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": false
+        },
+        "valid_position_path": false
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": false
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": false
+        },
+        "valid_position_path": false
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": false
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": false,
+          "10": true,
+          "3": false,
+          "5": false
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q085": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q086": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    },
+    "Q092": {
+      "a-only": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-a": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "b-only": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "luna-full": {
+        "complete": false,
+        "explorable": true,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": true
+      },
+      "old-k5": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      },
+      "single": {
+        "complete": false,
+        "explorable": false,
+        "retrieved": {
+          "1": true,
+          "10": true,
+          "3": true,
+          "5": true
+        },
+        "valid_position_path": false
+      }
+    }
+  },
+  "independent": {
+    "changes": {
+      "a-only -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "b-only -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> a-only": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-only": {
+        "gains": [],
+        "losses": []
+      },
+      "single -> old-k5": {
+        "gains": [],
+        "losses": []
+      }
+    },
+    "main": {
+      "a-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 3,
+            "n": 15
+          },
+          "10": {
+            "hit": 3,
+            "n": 15
+          },
+          "3": {
+            "hit": 3,
+            "n": 15
+          },
+          "5": {
+            "hit": 3,
+            "n": 15
+          }
+        },
+        "answered_turns": 7,
+        "average_first_turn_repository_calls": 16.181818181818183,
+        "clarifications_mean": 1.8181818181818181,
+        "classification": {
+          "hit": 8,
+          "n": 22
+        },
+        "direction": {
+          "hit": 3,
+          "n": 11
+        },
+        "explorable": {
+          "hit": 3,
+          "n": 15
+        },
+        "failure": {
+          "anchor_retrieval": 3,
+          "not_enough_target_evidence": 5,
+          "reference_nonanswer": 1,
+          "task": 13
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 20
+        },
+        "first_turn_local_ms": {
+          "median": 58.5179,
+          "p90": 79.00026
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 9
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 19,
+            "n": 20
+          },
+          "5": {
+            "hit": 19,
+            "n": 20
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.95,
+          "5": 0.95
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 20
+        },
+        "two_clarification_confirmed": {
+          "hit": 7,
+          "n": 20
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 3,
+          "n": 15
+        },
+        "visible_target_within_two": {
+          "hit": 16,
+          "n": 20
+        }
+      },
+      "b-a": {
+        "anchor_recall": {
+          "1": {
+            "hit": 3,
+            "n": 15
+          },
+          "10": {
+            "hit": 3,
+            "n": 15
+          },
+          "3": {
+            "hit": 3,
+            "n": 15
+          },
+          "5": {
+            "hit": 3,
+            "n": 15
+          }
+        },
+        "answered_turns": 7,
+        "average_first_turn_repository_calls": 16.181818181818183,
+        "clarifications_mean": 1.8181818181818181,
+        "classification": {
+          "hit": 8,
+          "n": 22
+        },
+        "direction": {
+          "hit": 3,
+          "n": 11
+        },
+        "explorable": {
+          "hit": 3,
+          "n": 15
+        },
+        "failure": {
+          "anchor_retrieval": 3,
+          "not_enough_target_evidence": 5,
+          "reference_nonanswer": 1,
+          "task": 13
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 20
+        },
+        "first_turn_local_ms": {
+          "median": 10.35135,
+          "p90": 20.217209999999998
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 9
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 19,
+            "n": 20
+          },
+          "5": {
+            "hit": 19,
+            "n": 20
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.95,
+          "5": 0.95
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 20
+        },
+        "two_clarification_confirmed": {
+          "hit": 7,
+          "n": 20
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 3,
+          "n": 15
+        },
+        "visible_target_within_two": {
+          "hit": 16,
+          "n": 20
+        }
+      },
+      "b-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 3,
+            "n": 15
+          },
+          "10": {
+            "hit": 3,
+            "n": 15
+          },
+          "3": {
+            "hit": 3,
+            "n": 15
+          },
+          "5": {
+            "hit": 3,
+            "n": 15
+          }
+        },
+        "answered_turns": 7,
+        "average_first_turn_repository_calls": 14.818181818181818,
+        "clarifications_mean": 1.7272727272727273,
+        "classification": {
+          "hit": 8,
+          "n": 22
+        },
+        "direction": {
+          "hit": 3,
+          "n": 11
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 15
+        },
+        "failure": {
+          "anchor_retrieval": 3,
+          "not_enough_target_evidence": 5,
+          "reference_nonanswer": 1,
+          "task": 13
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 20
+        },
+        "first_turn_local_ms": {
+          "median": 8.0856,
+          "p90": 11.30916
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 9
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 16,
+            "n": 20
+          },
+          "5": {
+            "hit": 16,
+            "n": 20
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.8,
+          "5": 0.8
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 20
+        },
+        "two_clarification_confirmed": {
+          "hit": 7,
+          "n": 20
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 15
+        },
+        "visible_target_within_two": {
+          "hit": 16,
+          "n": 20
+        }
+      },
+      "old-k5": {
+        "anchor_recall": {
+          "1": {
+            "hit": 3,
+            "n": 15
+          },
+          "10": {
+            "hit": 3,
+            "n": 15
+          },
+          "3": {
+            "hit": 3,
+            "n": 15
+          },
+          "5": {
+            "hit": 3,
+            "n": 15
+          }
+        },
+        "answered_turns": 7,
+        "average_first_turn_repository_calls": 14.818181818181818,
+        "clarifications_mean": 1.7272727272727273,
+        "classification": {
+          "hit": 8,
+          "n": 22
+        },
+        "direction": {
+          "hit": 3,
+          "n": 11
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 15
+        },
+        "failure": {
+          "anchor_retrieval": 3,
+          "not_enough_target_evidence": 5,
+          "reference_nonanswer": 1,
+          "task": 13
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 20
+        },
+        "first_turn_local_ms": {
+          "median": 8.8015,
+          "p90": 11.90421
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 9
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 16,
+            "n": 20
+          },
+          "5": {
+            "hit": 16,
+            "n": 20
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.8,
+          "5": 0.8
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 20
+        },
+        "two_clarification_confirmed": {
+          "hit": 7,
+          "n": 20
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 15
+        },
+        "visible_target_within_two": {
+          "hit": 16,
+          "n": 20
+        }
+      },
+      "single": {
+        "anchor_recall": {
+          "1": {
+            "hit": 3,
+            "n": 15
+          },
+          "10": {
+            "hit": 3,
+            "n": 15
+          },
+          "3": {
+            "hit": 3,
+            "n": 15
+          },
+          "5": {
+            "hit": 3,
+            "n": 15
+          }
+        },
+        "answered_turns": 7,
+        "average_first_turn_repository_calls": 9.363636363636363,
+        "clarifications_mean": 1.3636363636363635,
+        "classification": {
+          "hit": 8,
+          "n": 22
+        },
+        "direction": {
+          "hit": 3,
+          "n": 11
+        },
+        "explorable": {
+          "hit": 3,
+          "n": 15
+        },
+        "failure": {
+          "anchor_retrieval": 3,
+          "not_enough_target_evidence": 5,
+          "reference_nonanswer": 1,
+          "task": 13
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 20
+        },
+        "first_turn_local_ms": {
+          "median": 25.61235,
+          "p90": 54.46759999999999
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 0
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 9,
+            "n": 20
+          },
+          "5": {
+            "hit": 9,
+            "n": 20
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.45,
+          "5": 0.45
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 20
+        },
+        "two_clarification_confirmed": {
+          "hit": 7,
+          "n": 20
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 15
+        },
+        "visible_target_within_two": {
+          "hit": 9,
+          "n": 20
+        }
+      }
+    }
+  },
+  "k_sensitivity": {
+    "b-a": {
+      "anchor_recall": {
+        "1": {
+          "hit": 12,
+          "n": 43
+        },
+        "10": {
+          "hit": 16,
+          "n": 43
+        },
+        "3": {
+          "hit": 14,
+          "n": 43
+        },
+        "5": {
+          "hit": 15,
+          "n": 43
+        }
+      },
+      "answered_turns": 28,
+      "average_first_turn_repository_calls": 13.15,
+      "clarifications_mean": 1.4875,
+      "classification": {
+        "hit": 39,
+        "n": 79
+      },
+      "direction": {
+        "hit": 17,
+        "n": 43
+      },
+      "explorable": {
+        "hit": 16,
+        "n": 43
+      },
+      "failure": {
+        "anchor_not_explored": 1,
+        "answer_gate": 6,
+        "complete": 1,
+        "not_enough_target_evidence": 25,
+        "reference_nonanswer": 14,
+        "target_condition": 1,
+        "target_outside_path": 1,
+        "task": 31
+      },
+      "first_complete": {
+        "hit": 1,
+        "n": 62
+      },
+      "first_turn_local_ms": {
+        "median": 5.6734,
+        "p90": 11.756139999999998
+      },
+      "oracles": {
+        "anchor_only": {
+          "hit": 7,
+          "n": 11
+        },
+        "fixed_structure": {
+          "hit": 0,
+          "n": 3
+        },
+        "task_only": {
+          "hit": 0,
+          "n": 15
+        }
+      },
+      "target_hit": {
+        "10": {
+          "hit": 34,
+          "n": 62
+        },
+        "5": {
+          "hit": 34,
+          "n": 62
+        }
+      },
+      "target_mean_recall": {
+        "10": 0.5403225806451613,
+        "5": 0.5403225806451613
+      },
+      "two_clarification_complete": {
+        "hit": 9,
+        "n": 62
+      },
+      "two_clarification_confirmed": {
+        "hit": 4,
+        "n": 40
+      },
+      "unsupported_session_proxy": {
+        "hit": 0,
+        "n": 15
+      },
+      "valid_position_path": {
+        "hit": 15,
+        "n": 43
+      },
+      "visible_target_within_two": {
+        "hit": 31,
+        "n": 62
+      }
+    },
+    "b-a-k1": {
+      "anchor_recall": {
+        "1": {
+          "hit": 12,
+          "n": 43
+        },
+        "10": {
+          "hit": 16,
+          "n": 43
+        },
+        "3": {
+          "hit": 14,
+          "n": 43
+        },
+        "5": {
+          "hit": 15,
+          "n": 43
+        }
+      },
+      "answered_turns": 21,
+      "average_first_turn_repository_calls": 10.9,
+      "clarifications_mean": 1.425,
+      "classification": {
+        "hit": 39,
+        "n": 79
+      },
+      "direction": {
+        "hit": 17,
+        "n": 43
+      },
+      "explorable": {
+        "hit": 16,
+        "n": 43
+      },
+      "failure": {
+        "anchor_not_explored": 4,
+        "answer_gate": 4,
+        "complete": 1,
+        "not_enough_target_evidence": 24,
+        "reference_nonanswer": 14,
+        "target_condition": 1,
+        "target_outside_path": 1,
+        "task": 31
+      },
+      "first_complete": {
+        "hit": 1,
+        "n": 62
+      },
+      "first_turn_local_ms": {
+        "median": 5.76715,
+        "p90": 13.16783
+      },
+      "oracles": {
+        "anchor_only": {
+          "hit": 7,
+          "n": 11
+        },
+        "fixed_structure": {
+          "hit": 0,
+          "n": 3
+        },
+        "task_only": {
+          "hit": 0,
+          "n": 15
+        }
+      },
+      "target_hit": {
+        "10": {
+          "hit": 31,
+          "n": 62
+        },
+        "5": {
+          "hit": 31,
+          "n": 62
+        }
+      },
+      "target_mean_recall": {
+        "10": 0.4838709677419355,
+        "5": 0.4838709677419355
+      },
+      "two_clarification_complete": {
+        "hit": 6,
+        "n": 62
+      },
+      "two_clarification_confirmed": {
+        "hit": 4,
+        "n": 40
+      },
+      "unsupported_session_proxy": {
+        "hit": 0,
+        "n": 10
+      },
+      "valid_position_path": {
+        "hit": 12,
+        "n": 43
+      },
+      "visible_target_within_two": {
+        "hit": 25,
+        "n": 62
+      }
+    },
+    "b-a-k10": {
+      "anchor_recall": {
+        "1": {
+          "hit": 12,
+          "n": 43
+        },
+        "10": {
+          "hit": 16,
+          "n": 43
+        },
+        "3": {
+          "hit": 14,
+          "n": 43
+        },
+        "5": {
+          "hit": 15,
+          "n": 43
+        }
+      },
+      "answered_turns": 24,
+      "average_first_turn_repository_calls": 14.8375,
+      "clarifications_mean": 1.5,
+      "classification": {
+        "hit": 39,
+        "n": 79
+      },
+      "direction": {
+        "hit": 17,
+        "n": 43
+      },
+      "explorable": {
+        "hit": 16,
+        "n": 43
+      },
+      "failure": {
+        "answer_gate": 6,
+        "complete": 1,
+        "not_enough_target_evidence": 26,
+        "reference_nonanswer": 14,
+        "target_condition": 1,
+        "target_outside_path": 1,
+        "task": 31
+      },
+      "first_complete": {
+        "hit": 1,
+        "n": 62
+      },
+      "first_turn_local_ms": {
+        "median": 5.83675,
+        "p90": 11.03833
+      },
+      "oracles": {
+        "anchor_only": {
+          "hit": 7,
+          "n": 11
+        },
+        "fixed_structure": {
+          "hit": 0,
+          "n": 3
+        },
+        "task_only": {
+          "hit": 0,
+          "n": 15
+        }
+      },
+      "target_hit": {
+        "10": {
+          "hit": 34,
+          "n": 62
+        },
+        "5": {
+          "hit": 34,
+          "n": 62
+        }
+      },
+      "target_mean_recall": {
+        "10": 0.5403225806451613,
+        "5": 0.5403225806451613
+      },
+      "two_clarification_complete": {
+        "hit": 9,
+        "n": 62
+      },
+      "two_clarification_confirmed": {
+        "hit": 4,
+        "n": 40
+      },
+      "unsupported_session_proxy": {
+        "hit": 0,
+        "n": 13
+      },
+      "valid_position_path": {
+        "hit": 16,
+        "n": 43
+      },
+      "visible_target_within_two": {
+        "hit": 29,
+        "n": 62
+      }
+    },
+    "b-a-k3": {
+      "anchor_recall": {
+        "1": {
+          "hit": 12,
+          "n": 43
+        },
+        "10": {
+          "hit": 16,
+          "n": 43
+        },
+        "3": {
+          "hit": 14,
+          "n": 43
+        },
+        "5": {
+          "hit": 15,
+          "n": 43
+        }
+      },
+      "answered_turns": 28,
+      "average_first_turn_repository_calls": 12.025,
+      "clarifications_mean": 1.475,
+      "classification": {
+        "hit": 39,
+        "n": 79
+      },
+      "direction": {
+        "hit": 17,
+        "n": 43
+      },
+      "explorable": {
+        "hit": 16,
+        "n": 43
+      },
+      "failure": {
+        "anchor_not_explored": 2,
+        "answer_gate": 5,
+        "complete": 1,
+        "not_enough_target_evidence": 25,
+        "reference_nonanswer": 14,
+        "target_condition": 1,
+        "target_outside_path": 1,
+        "task": 31
+      },
+      "first_complete": {
+        "hit": 1,
+        "n": 62
+      },
+      "first_turn_local_ms": {
+        "median": 5.933949999999999,
+        "p90": 10.389330000000001
+      },
+      "oracles": {
+        "anchor_only": {
+          "hit": 7,
+          "n": 11
+        },
+        "fixed_structure": {
+          "hit": 0,
+          "n": 3
+        },
+        "task_only": {
+          "hit": 0,
+          "n": 15
+        }
+      },
+      "target_hit": {
+        "10": {
+          "hit": 33,
+          "n": 62
+        },
+        "5": {
+          "hit": 33,
+          "n": 62
+        }
+      },
+      "target_mean_recall": {
+        "10": 0.5241935483870968,
+        "5": 0.5241935483870968
+      },
+      "two_clarification_complete": {
+        "hit": 9,
+        "n": 62
+      },
+      "two_clarification_confirmed": {
+        "hit": 4,
+        "n": 40
+      },
+      "unsupported_session_proxy": {
+        "hit": 0,
+        "n": 15
+      },
+      "valid_position_path": {
+        "hit": 14,
+        "n": 43
+      },
+      "visible_target_within_two": {
+        "hit": 31,
+        "n": 62
+      }
+    }
+  },
+  "luna-B20": {
+    "changes": {
+      "a-only -> b-a": {
+        "gains": [
+          "Q018",
+          "Q020"
+        ],
+        "losses": [
+          "Q040"
+        ]
+      },
+      "b-only -> b-a": {
+        "gains": [
+          "Q018",
+          "Q020"
+        ],
+        "losses": []
+      },
+      "old-k5 -> a-only": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-a": {
+        "gains": [
+          "Q018",
+          "Q020"
+        ],
+        "losses": [
+          "Q040"
+        ]
+      },
+      "old-k5 -> b-only": {
+        "gains": [],
+        "losses": [
+          "Q040"
+        ]
+      },
+      "single -> old-k5": {
+        "gains": [
+          "Q083"
+        ],
+        "losses": [
+          "Q070"
+        ]
+      }
+    },
+    "main": {
+      "a-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 9,
+            "n": 43
+          },
+          "10": {
+            "hit": 14,
+            "n": 43
+          },
+          "3": {
+            "hit": 12,
+            "n": 43
+          },
+          "5": {
+            "hit": 13,
+            "n": 43
+          }
+        },
+        "answered_turns": 25,
+        "average_first_turn_repository_calls": 13.425,
+        "clarifications_mean": 1.45,
+        "classification": {
+          "hit": 40,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 14,
+          "n": 43
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 4,
+          "not_enough_target_evidence": 24,
+          "reference_nonanswer": 15,
+          "target_condition": 2,
+          "target_outside_path": 1,
+          "task": 33
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 62
+        },
+        "first_turn_local_ms": {
+          "median": 22.7956,
+          "p90": 40.766830000000006
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 5,
+            "n": 11
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 14
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 36,
+            "n": 62
+          },
+          "5": {
+            "hit": 36,
+            "n": 62
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5725806451612904,
+          "5": 0.5725806451612904
+        },
+        "two_clarification_complete": {
+          "hit": 8,
+          "n": 62
+        },
+        "two_clarification_confirmed": {
+          "hit": 4,
+          "n": 40
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 13
+        },
+        "valid_position_path": {
+          "hit": 13,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 34,
+          "n": 62
+        }
+      },
+      "b-a": {
+        "anchor_recall": {
+          "1": {
+            "hit": 12,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 14,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 28,
+        "average_first_turn_repository_calls": 13.15,
+        "clarifications_mean": 1.4875,
+        "classification": {
+          "hit": 39,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 16,
+          "n": 43
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 6,
+          "complete": 1,
+          "not_enough_target_evidence": 25,
+          "reference_nonanswer": 14,
+          "target_condition": 1,
+          "target_outside_path": 1,
+          "task": 31
+        },
+        "first_complete": {
+          "hit": 1,
+          "n": 62
+        },
+        "first_turn_local_ms": {
+          "median": 5.6734,
+          "p90": 11.756139999999998
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 7,
+            "n": 11
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 15
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 34,
+            "n": 62
+          },
+          "5": {
+            "hit": 34,
+            "n": 62
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5403225806451613,
+          "5": 0.5403225806451613
+        },
+        "two_clarification_complete": {
+          "hit": 9,
+          "n": 62
+        },
+        "two_clarification_confirmed": {
+          "hit": 4,
+          "n": 40
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 15
+        },
+        "valid_position_path": {
+          "hit": 15,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 31,
+          "n": 62
+        }
+      },
+      "b-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 12,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 14,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 21,
+        "average_first_turn_repository_calls": 11.125,
+        "clarifications_mean": 1.45,
+        "classification": {
+          "hit": 39,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 43
+        },
+        "failure": {
+          "anchor_plausibility": 11,
+          "answer_gate": 1,
+          "not_enough_target_evidence": 22,
+          "reference_nonanswer": 14,
+          "task": 32
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 62
+        },
+        "first_turn_local_ms": {
+          "median": 5.9322,
+          "p90": 12.27486
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 7,
+            "n": 11
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 15
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 21,
+            "n": 62
+          },
+          "5": {
+            "hit": 21,
+            "n": 62
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.3387096774193548,
+          "5": 0.3387096774193548
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 62
+        },
+        "two_clarification_confirmed": {
+          "hit": 3,
+          "n": 40
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 11
+        },
+        "valid_position_path": {
+          "hit": 1,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 25,
+          "n": 62
+        }
+      },
+      "old-k5": {
+        "anchor_recall": {
+          "1": {
+            "hit": 11,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 14,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 22,
+        "average_first_turn_repository_calls": 11.8625,
+        "clarifications_mean": 1.375,
+        "classification": {
+          "hit": 40,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 2,
+          "n": 43
+        },
+        "failure": {
+          "anchor_plausibility": 10,
+          "answer_gate": 1,
+          "not_enough_target_evidence": 21,
+          "reference_nonanswer": 15,
+          "task": 33
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 62
+        },
+        "first_turn_local_ms": {
+          "median": 5.425000000000001,
+          "p90": 7.70461
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 6,
+            "n": 13
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 17
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 26,
+            "n": 62
+          },
+          "5": {
+            "hit": 26,
+            "n": 62
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.41935483870967744,
+          "5": 0.41935483870967744
+        },
+        "two_clarification_complete": {
+          "hit": 8,
+          "n": 62
+        },
+        "two_clarification_confirmed": {
+          "hit": 4,
+          "n": 40
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 12
+        },
+        "valid_position_path": {
+          "hit": 2,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 31,
+          "n": 62
+        }
+      },
+      "single": {
+        "anchor_recall": {
+          "1": {
+            "hit": 10,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 13,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 22,
+        "average_first_turn_repository_calls": 8.225,
+        "clarifications_mean": 1.2,
+        "classification": {
+          "hit": 40,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 11,
+          "n": 43
+        },
+        "failure": {
+          "anchor_not_explored": 5,
+          "anchor_plausibility": 5,
+          "not_enough_target_evidence": 22,
+          "reference_nonanswer": 15,
+          "task": 33
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 62
+        },
+        "first_turn_local_ms": {
+          "median": 14.1613,
+          "p90": 24.849050000000002
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 0
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 15,
+            "n": 62
+          },
+          "5": {
+            "hit": 15,
+            "n": 62
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.24193548387096775,
+          "5": 0.24193548387096775
+        },
+        "two_clarification_complete": {
+          "hit": 8,
+          "n": 62
+        },
+        "two_clarification_confirmed": {
+          "hit": 5,
+          "n": 40
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 12
+        },
+        "valid_position_path": {
+          "hit": 2,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 18,
+          "n": 62
+        }
+      }
+    }
+  },
+  "luna-B60": {
+    "changes": {
+      "a-only -> b-a": {
+        "gains": [
+          "Q018"
+        ],
+        "losses": [
+          "Q040"
+        ]
+      },
+      "b-only -> b-a": {
+        "gains": [
+          "Q018"
+        ],
+        "losses": []
+      },
+      "old-k5 -> a-only": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-a": {
+        "gains": [
+          "Q018"
+        ],
+        "losses": [
+          "Q040"
+        ]
+      },
+      "old-k5 -> b-only": {
+        "gains": [],
+        "losses": [
+          "Q040"
+        ]
+      },
+      "single -> old-k5": {
+        "gains": [
+          "Q083"
+        ],
+        "losses": []
+      }
+    },
+    "main": {
+      "a-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 9,
+            "n": 43
+          },
+          "10": {
+            "hit": 14,
+            "n": 43
+          },
+          "3": {
+            "hit": 12,
+            "n": 43
+          },
+          "5": {
+            "hit": 13,
+            "n": 43
+          }
+        },
+        "answered_turns": 22,
+        "average_first_turn_repository_calls": 16.6125,
+        "clarifications_mean": 1.6,
+        "classification": {
+          "hit": 40,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 14,
+          "n": 43
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 4,
+          "not_enough_target_evidence": 22,
+          "reference_nonanswer": 18,
+          "target_condition": 2,
+          "target_outside_path": 1,
+          "task": 32
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 59
+        },
+        "first_turn_local_ms": {
+          "median": 16.09615,
+          "p90": 25.24026
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 5,
+            "n": 11
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 14
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 35,
+            "n": 59
+          },
+          "5": {
+            "hit": 35,
+            "n": 59
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5734463276836158,
+          "5": 0.5706214689265536
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 59
+        },
+        "two_clarification_confirmed": {
+          "hit": 3,
+          "n": 39
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 11
+        },
+        "valid_position_path": {
+          "hit": 13,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 34,
+          "n": 59
+        }
+      },
+      "b-a": {
+        "anchor_recall": {
+          "1": {
+            "hit": 12,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 14,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 18,
+        "average_first_turn_repository_calls": 15.4375,
+        "clarifications_mean": 1.5875,
+        "classification": {
+          "hit": 39,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 16,
+          "n": 43
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 5,
+          "not_enough_target_evidence": 24,
+          "reference_nonanswer": 17,
+          "target_condition": 1,
+          "target_outside_path": 1,
+          "task": 31
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 59
+        },
+        "first_turn_local_ms": {
+          "median": 15.223700000000001,
+          "p90": 22.247269999999997
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 6,
+            "n": 11
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 15
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 31,
+            "n": 59
+          },
+          "5": {
+            "hit": 31,
+            "n": 59
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5169491525423728,
+          "5": 0.5141242937853107
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 59
+        },
+        "two_clarification_confirmed": {
+          "hit": 2,
+          "n": 39
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 10
+        },
+        "valid_position_path": {
+          "hit": 15,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 29,
+          "n": 59
+        }
+      },
+      "b-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 12,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 14,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 17,
+        "average_first_turn_repository_calls": 13.8625,
+        "clarifications_mean": 1.5625,
+        "classification": {
+          "hit": 39,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 43
+        },
+        "failure": {
+          "anchor_plausibility": 11,
+          "answer_gate": 1,
+          "not_enough_target_evidence": 20,
+          "reference_nonanswer": 17,
+          "task": 31
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 59
+        },
+        "first_turn_local_ms": {
+          "median": 14.8031,
+          "p90": 26.115370000000002
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 6,
+            "n": 11
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 15
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 21,
+            "n": 59
+          },
+          "5": {
+            "hit": 21,
+            "n": 59
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.3559322033898305,
+          "5": 0.3559322033898305
+        },
+        "two_clarification_complete": {
+          "hit": 6,
+          "n": 59
+        },
+        "two_clarification_confirmed": {
+          "hit": 2,
+          "n": 39
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 9
+        },
+        "valid_position_path": {
+          "hit": 1,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 26,
+          "n": 59
+        }
+      },
+      "old-k5": {
+        "anchor_recall": {
+          "1": {
+            "hit": 11,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 14,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 22,
+        "average_first_turn_repository_calls": 15.35,
+        "clarifications_mean": 1.55,
+        "classification": {
+          "hit": 40,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 2,
+          "n": 43
+        },
+        "failure": {
+          "anchor_plausibility": 10,
+          "answer_gate": 1,
+          "not_enough_target_evidence": 19,
+          "reference_nonanswer": 18,
+          "task": 32
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 59
+        },
+        "first_turn_local_ms": {
+          "median": 16.1714,
+          "p90": 21.41171
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 6,
+            "n": 13
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 17
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 26,
+            "n": 59
+          },
+          "5": {
+            "hit": 26,
+            "n": 59
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.4293785310734463,
+          "5": 0.4293785310734463
+        },
+        "two_clarification_complete": {
+          "hit": 7,
+          "n": 59
+        },
+        "two_clarification_confirmed": {
+          "hit": 3,
+          "n": 39
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 11
+        },
+        "valid_position_path": {
+          "hit": 2,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 32,
+          "n": 59
+        }
+      },
+      "single": {
+        "anchor_recall": {
+          "1": {
+            "hit": 10,
+            "n": 43
+          },
+          "10": {
+            "hit": 16,
+            "n": 43
+          },
+          "3": {
+            "hit": 13,
+            "n": 43
+          },
+          "5": {
+            "hit": 15,
+            "n": 43
+          }
+        },
+        "answered_turns": 21,
+        "average_first_turn_repository_calls": 11.2625,
+        "clarifications_mean": 1.3625,
+        "classification": {
+          "hit": 40,
+          "n": 79
+        },
+        "direction": {
+          "hit": 17,
+          "n": 43
+        },
+        "explorable": {
+          "hit": 11,
+          "n": 43
+        },
+        "failure": {
+          "anchor_not_explored": 5,
+          "anchor_plausibility": 5,
+          "not_enough_target_evidence": 20,
+          "reference_nonanswer": 18,
+          "task": 32
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 59
+        },
+        "first_turn_local_ms": {
+          "median": 4.885400000000001,
+          "p90": 19.258969999999998
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 0
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 15,
+            "n": 59
+          },
+          "5": {
+            "hit": 15,
+            "n": 59
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.24293785310734464,
+          "5": 0.24293785310734464
+        },
+        "two_clarification_complete": {
+          "hit": 6,
+          "n": 59
+        },
+        "two_clarification_confirmed": {
+          "hit": 3,
+          "n": 39
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 10
+        },
+        "valid_position_path": {
+          "hit": 2,
+          "n": 43
+        },
+        "visible_target_within_two": {
+          "hit": 19,
+          "n": 59
+        }
+      }
+    }
+  },
+  "luna_pilot": {
+    "activated_changes": {
+      "luna-full": {
+        "gains": [
+          "Q015",
+          "Q024",
+          "Q029"
+        ],
+        "losses": []
+      },
+      "luna-hypernym": {
+        "gains": [
+          "Q024",
+          "Q029"
+        ],
+        "losses": []
+      },
+      "luna-synonym": {
+        "gains": [
+          "Q024",
+          "Q029"
+        ],
+        "losses": []
+      }
+    },
+    "activated_metrics": {
+      "b-a": {
+        "anchor_recall": {
+          "1": {
+            "hit": 8,
+            "n": 10
+          },
+          "10": {
+            "hit": 10,
+            "n": 10
+          },
+          "3": {
+            "hit": 8,
+            "n": 10
+          },
+          "5": {
+            "hit": 9,
+            "n": 10
+          }
+        },
+        "answered_turns": 7,
+        "average_first_turn_repository_calls": 14.7,
+        "clarifications_mean": 1.6,
+        "classification": {
+          "hit": 18,
+          "n": 20
+        },
+        "direction": {
+          "hit": 10,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 10,
+          "n": 10
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 5,
+          "not_enough_target_evidence": 9,
+          "reference_nonanswer": 2,
+          "target_outside_path": 1,
+          "task": 2
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 17
+        },
+        "first_turn_local_ms": {
+          "median": 4.27805,
+          "p90": 11.8803
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 3,
+            "n": 6
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 8
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 10,
+            "n": 17
+          },
+          "5": {
+            "hit": 10,
+            "n": 17
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5882352941176471,
+          "5": 0.5882352941176471
+        },
+        "two_clarification_complete": {
+          "hit": 3,
+          "n": 17
+        },
+        "two_clarification_confirmed": {
+          "hit": 1,
+          "n": 9
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 5
+        },
+        "valid_position_path": {
+          "hit": 9,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 6,
+          "n": 17
+        }
+      },
+      "luna-full": {
+        "anchor_recall": {
+          "1": {
+            "hit": 8,
+            "n": 10
+          },
+          "10": {
+            "hit": 10,
+            "n": 10
+          },
+          "3": {
+            "hit": 9,
+            "n": 10
+          },
+          "5": {
+            "hit": 9,
+            "n": 10
+          }
+        },
+        "answered_turns": 10,
+        "average_first_turn_repository_calls": 21.75,
+        "clarifications_mean": 1.75,
+        "classification": {
+          "hit": 18,
+          "n": 20
+        },
+        "direction": {
+          "hit": 10,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 10,
+          "n": 10
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 5,
+          "not_enough_target_evidence": 9,
+          "reference_nonanswer": 2,
+          "target_outside_path": 1,
+          "task": 2
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 17
+        },
+        "first_turn_local_ms": {
+          "median": 8.0229,
+          "p90": 16.45399
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 3,
+            "n": 6
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 8
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 15,
+            "n": 17
+          },
+          "5": {
+            "hit": 15,
+            "n": 17
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.8823529411764706,
+          "5": 0.8823529411764706
+        },
+        "two_clarification_complete": {
+          "hit": 6,
+          "n": 17
+        },
+        "two_clarification_confirmed": {
+          "hit": 4,
+          "n": 9
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 8
+        },
+        "valid_position_path": {
+          "hit": 9,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 11,
+          "n": 17
+        }
+      },
+      "luna-hypernym": {
+        "anchor_recall": {
+          "1": {
+            "hit": 8,
+            "n": 10
+          },
+          "10": {
+            "hit": 10,
+            "n": 10
+          },
+          "3": {
+            "hit": 9,
+            "n": 10
+          },
+          "5": {
+            "hit": 9,
+            "n": 10
+          }
+        },
+        "answered_turns": 9,
+        "average_first_turn_repository_calls": 21.0,
+        "clarifications_mean": 1.65,
+        "classification": {
+          "hit": 18,
+          "n": 20
+        },
+        "direction": {
+          "hit": 10,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 10,
+          "n": 10
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 5,
+          "not_enough_target_evidence": 9,
+          "reference_nonanswer": 2,
+          "target_outside_path": 1,
+          "task": 2
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 17
+        },
+        "first_turn_local_ms": {
+          "median": 6.1736,
+          "p90": 17.34667
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 3,
+            "n": 6
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 8
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 14,
+            "n": 17
+          },
+          "5": {
+            "hit": 14,
+            "n": 17
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.8235294117647058,
+          "5": 0.8235294117647058
+        },
+        "two_clarification_complete": {
+          "hit": 5,
+          "n": 17
+        },
+        "two_clarification_confirmed": {
+          "hit": 3,
+          "n": 9
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 9,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 10,
+          "n": 17
+        }
+      },
+      "luna-synonym": {
+        "anchor_recall": {
+          "1": {
+            "hit": 8,
+            "n": 10
+          },
+          "10": {
+            "hit": 10,
+            "n": 10
+          },
+          "3": {
+            "hit": 8,
+            "n": 10
+          },
+          "5": {
+            "hit": 9,
+            "n": 10
+          }
+        },
+        "answered_turns": 9,
+        "average_first_turn_repository_calls": 21.0,
+        "clarifications_mean": 1.65,
+        "classification": {
+          "hit": 18,
+          "n": 20
+        },
+        "direction": {
+          "hit": 10,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 10,
+          "n": 10
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "answer_gate": 5,
+          "not_enough_target_evidence": 9,
+          "reference_nonanswer": 2,
+          "target_outside_path": 1,
+          "task": 2
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 17
+        },
+        "first_turn_local_ms": {
+          "median": 9.81665,
+          "p90": 35.17502
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 3,
+            "n": 6
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 3
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 8
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 14,
+            "n": 17
+          },
+          "5": {
+            "hit": 14,
+            "n": 17
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.8235294117647058,
+          "5": 0.8235294117647058
+        },
+        "two_clarification_complete": {
+          "hit": 5,
+          "n": 17
+        },
+        "two_clarification_confirmed": {
+          "hit": 3,
+          "n": 9
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 7
+        },
+        "valid_position_path": {
+          "hit": 9,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 10,
+          "n": 17
+        }
+      }
+    },
+    "applied_cases": {
+      "luna-full": [
+        "Q004",
+        "Q015",
+        "Q022",
+        "Q024",
+        "Q029",
+        "Q031",
+        "Q032",
+        "Q069",
+        "Q045",
+        "Q058",
+        "Q068",
+        "Q070",
+        "Q085",
+        "Q092"
+      ],
+      "luna-hypernym": [
+        "Q004",
+        "Q022",
+        "Q024",
+        "Q029",
+        "Q031",
+        "Q032",
+        "Q069",
+        "Q045",
+        "Q058",
+        "Q068",
+        "Q070",
+        "Q085",
+        "Q092"
+      ],
+      "luna-synonym": [
+        "Q004",
+        "Q022",
+        "Q024",
+        "Q029",
+        "Q031",
+        "Q032",
+        "Q069",
+        "Q058",
+        "Q068",
+        "Q085",
+        "Q092"
+      ]
+    },
+    "mean_api_ms": 4317.928884993307,
+    "meter": {
+      "ceiling_usd": "0.50",
+      "committed_usd": "0.00265982",
+      "halt_reason": null,
+      "input_tokens": 9083,
+      "measured_usd": "0.00265982",
+      "output_tokens": 2524,
+      "pending_usd": "0E-8",
+      "requests": 20,
+      "requests_without_verified_usage": 0
+    },
+    "paired_activated_case_ids": [
+      "Q004",
+      "Q015",
+      "Q017",
+      "Q021",
+      "Q022",
+      "Q024",
+      "Q029",
+      "Q031",
+      "Q032",
+      "Q069",
+      "Q013",
+      "Q018",
+      "Q045",
+      "Q058",
+      "Q068",
+      "Q070",
+      "Q079",
+      "Q085",
+      "Q086",
+      "Q092"
+    ],
+    "ranking_only": {
+      "luna-full": {
+        "anchor": {
+          "bm25": {
+            "1": {
+              "hit": 4,
+              "n": 10
+            },
+            "10": {
+              "hit": 9,
+              "n": 10
+            },
+            "5": {
+              "hit": 8,
+              "n": 10
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 10,
+              "n": 10
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          }
+        },
+        "target": {
+          "bm25": {
+            "1": {
+              "hit": 3,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 6,
+              "n": 7
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 4,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 6,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          }
+        }
+      },
+      "luna-hypernym": {
+        "anchor": {
+          "bm25": {
+            "1": {
+              "hit": 4,
+              "n": 10
+            },
+            "10": {
+              "hit": 8,
+              "n": 10
+            },
+            "5": {
+              "hit": 7,
+              "n": 10
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 10,
+              "n": 10
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          }
+        },
+        "target": {
+          "bm25": {
+            "1": {
+              "hit": 3,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 6,
+              "n": 7
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 5,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 6,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          }
+        }
+      },
+      "luna-synonym": {
+        "anchor": {
+          "bm25": {
+            "1": {
+              "hit": 4,
+              "n": 10
+            },
+            "10": {
+              "hit": 8,
+              "n": 10
+            },
+            "5": {
+              "hit": 7,
+              "n": 10
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 10,
+              "n": 10
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          }
+        },
+        "target": {
+          "bm25": {
+            "1": {
+              "hit": 3,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 6,
+              "n": 7
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 4,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 5,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          }
+        }
+      },
+      "unexpanded": {
+        "anchor": {
+          "bm25": {
+            "1": {
+              "hit": 4,
+              "n": 10
+            },
+            "10": {
+              "hit": 8,
+              "n": 10
+            },
+            "5": {
+              "hit": 7,
+              "n": 10
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 5,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 10,
+              "n": 10
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 6,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          }
+        },
+        "target": {
+          "bm25": {
+            "1": {
+              "hit": 3,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 6,
+              "n": 7
+            }
+          },
+          "e5": {
+            "1": {
+              "hit": 6,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 6,
+              "n": 7
+            }
+          },
+          "rrf": {
+            "1": {
+              "hit": 6,
+              "n": 7
+            },
+            "10": {
+              "hit": 7,
+              "n": 7
+            },
+            "5": {
+              "hit": 7,
+              "n": 7
+            }
+          }
+        }
+      }
+    },
+    "strata": {
+      "direct": {
+        "b-a": {
+          "anchor_recall": {
+            "1": {
+              "hit": 0,
+              "n": 0
+            },
+            "10": {
+              "hit": 0,
+              "n": 0
+            },
+            "3": {
+              "hit": 0,
+              "n": 0
+            },
+            "5": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "answered_turns": 1,
+          "average_first_turn_repository_calls": 11.3,
+          "clarifications_mean": 1.7,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 0,
+            "n": 0
+          },
+          "explorable": {
+            "hit": 0,
+            "n": 0
+          },
+          "failure": {
+            "not_enough_target_evidence": 7,
+            "reference_nonanswer": 2,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 8
+          },
+          "first_turn_local_ms": {
+            "median": 3.27215,
+            "p90": 13.06772
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 0,
+              "n": 0
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 0
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 1,
+              "n": 8
+            },
+            "5": {
+              "hit": 1,
+              "n": 8
+            }
+          },
+          "target_mean_recall": {
+            "10": 0.125,
+            "5": 0.125
+          },
+          "two_clarification_complete": {
+            "hit": 1,
+            "n": 8
+          },
+          "two_clarification_confirmed": {
+            "hit": 1,
+            "n": 6
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 1
+          },
+          "valid_position_path": {
+            "hit": 0,
+            "n": 0
+          },
+          "visible_target_within_two": {
+            "hit": 1,
+            "n": 8
+          }
+        },
+        "luna-full": {
+          "anchor_recall": {
+            "1": {
+              "hit": 0,
+              "n": 0
+            },
+            "10": {
+              "hit": 0,
+              "n": 0
+            },
+            "3": {
+              "hit": 0,
+              "n": 0
+            },
+            "5": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "answered_turns": 4,
+          "average_first_turn_repository_calls": 25.4,
+          "clarifications_mean": 2.0,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 0,
+            "n": 0
+          },
+          "explorable": {
+            "hit": 0,
+            "n": 0
+          },
+          "failure": {
+            "not_enough_target_evidence": 7,
+            "reference_nonanswer": 2,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 8
+          },
+          "first_turn_local_ms": {
+            "median": 12.5327,
+            "p90": 18.589170000000003
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 0,
+              "n": 0
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 0
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 6,
+              "n": 8
+            },
+            "5": {
+              "hit": 6,
+              "n": 8
+            }
+          },
+          "target_mean_recall": {
+            "10": 0.75,
+            "5": 0.75
+          },
+          "two_clarification_complete": {
+            "hit": 4,
+            "n": 8
+          },
+          "two_clarification_confirmed": {
+            "hit": 4,
+            "n": 6
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 4
+          },
+          "valid_position_path": {
+            "hit": 0,
+            "n": 0
+          },
+          "visible_target_within_two": {
+            "hit": 6,
+            "n": 8
+          }
+        },
+        "luna-hypernym": {
+          "anchor_recall": {
+            "1": {
+              "hit": 0,
+              "n": 0
+            },
+            "10": {
+              "hit": 0,
+              "n": 0
+            },
+            "3": {
+              "hit": 0,
+              "n": 0
+            },
+            "5": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "answered_turns": 3,
+          "average_first_turn_repository_calls": 23.9,
+          "clarifications_mean": 1.8,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 0,
+            "n": 0
+          },
+          "explorable": {
+            "hit": 0,
+            "n": 0
+          },
+          "failure": {
+            "not_enough_target_evidence": 7,
+            "reference_nonanswer": 2,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 8
+          },
+          "first_turn_local_ms": {
+            "median": 11.24695,
+            "p90": 29.128000000000004
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 0,
+              "n": 0
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 0
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 5,
+              "n": 8
+            },
+            "5": {
+              "hit": 5,
+              "n": 8
+            }
+          },
+          "target_mean_recall": {
+            "10": 0.625,
+            "5": 0.625
+          },
+          "two_clarification_complete": {
+            "hit": 3,
+            "n": 8
+          },
+          "two_clarification_confirmed": {
+            "hit": 3,
+            "n": 6
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 3
+          },
+          "valid_position_path": {
+            "hit": 0,
+            "n": 0
+          },
+          "visible_target_within_two": {
+            "hit": 5,
+            "n": 8
+          }
+        },
+        "luna-synonym": {
+          "anchor_recall": {
+            "1": {
+              "hit": 0,
+              "n": 0
+            },
+            "10": {
+              "hit": 0,
+              "n": 0
+            },
+            "3": {
+              "hit": 0,
+              "n": 0
+            },
+            "5": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "answered_turns": 3,
+          "average_first_turn_repository_calls": 23.9,
+          "clarifications_mean": 1.8,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 0,
+            "n": 0
+          },
+          "explorable": {
+            "hit": 0,
+            "n": 0
+          },
+          "failure": {
+            "not_enough_target_evidence": 7,
+            "reference_nonanswer": 2,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 8
+          },
+          "first_turn_local_ms": {
+            "median": 16.668750000000003,
+            "p90": 35.17502
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 0,
+              "n": 0
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 0
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 0
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 5,
+              "n": 8
+            },
+            "5": {
+              "hit": 5,
+              "n": 8
+            }
+          },
+          "target_mean_recall": {
+            "10": 0.625,
+            "5": 0.625
+          },
+          "two_clarification_complete": {
+            "hit": 3,
+            "n": 8
+          },
+          "two_clarification_confirmed": {
+            "hit": 3,
+            "n": 6
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 3
+          },
+          "valid_position_path": {
+            "hit": 0,
+            "n": 0
+          },
+          "visible_target_within_two": {
+            "hit": 5,
+            "n": 8
+          }
+        }
+      },
+      "temporal": {
+        "b-a": {
+          "anchor_recall": {
+            "1": {
+              "hit": 8,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "3": {
+              "hit": 8,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          },
+          "answered_turns": 6,
+          "average_first_turn_repository_calls": 18.1,
+          "clarifications_mean": 1.5,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 10,
+            "n": 10
+          },
+          "explorable": {
+            "hit": 10,
+            "n": 10
+          },
+          "failure": {
+            "anchor_not_explored": 1,
+            "answer_gate": 5,
+            "not_enough_target_evidence": 2,
+            "target_outside_path": 1,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 9
+          },
+          "first_turn_local_ms": {
+            "median": 4.27805,
+            "p90": 11.66417
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 3,
+              "n": 6
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 3
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 8
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 9,
+              "n": 9
+            },
+            "5": {
+              "hit": 9,
+              "n": 9
+            }
+          },
+          "target_mean_recall": {
+            "10": 1.0,
+            "5": 1.0
+          },
+          "two_clarification_complete": {
+            "hit": 2,
+            "n": 9
+          },
+          "two_clarification_confirmed": {
+            "hit": 0,
+            "n": 3
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 4
+          },
+          "valid_position_path": {
+            "hit": 9,
+            "n": 10
+          },
+          "visible_target_within_two": {
+            "hit": 5,
+            "n": 9
+          }
+        },
+        "luna-full": {
+          "anchor_recall": {
+            "1": {
+              "hit": 8,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "3": {
+              "hit": 9,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          },
+          "answered_turns": 6,
+          "average_first_turn_repository_calls": 18.1,
+          "clarifications_mean": 1.5,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 10,
+            "n": 10
+          },
+          "explorable": {
+            "hit": 10,
+            "n": 10
+          },
+          "failure": {
+            "anchor_not_explored": 1,
+            "answer_gate": 5,
+            "not_enough_target_evidence": 2,
+            "target_outside_path": 1,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 9
+          },
+          "first_turn_local_ms": {
+            "median": 5.854150000000001,
+            "p90": 11.52218
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 3,
+              "n": 6
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 3
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 8
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 9,
+              "n": 9
+            },
+            "5": {
+              "hit": 9,
+              "n": 9
+            }
+          },
+          "target_mean_recall": {
+            "10": 1.0,
+            "5": 1.0
+          },
+          "two_clarification_complete": {
+            "hit": 2,
+            "n": 9
+          },
+          "two_clarification_confirmed": {
+            "hit": 0,
+            "n": 3
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 4
+          },
+          "valid_position_path": {
+            "hit": 9,
+            "n": 10
+          },
+          "visible_target_within_two": {
+            "hit": 5,
+            "n": 9
+          }
+        },
+        "luna-hypernym": {
+          "anchor_recall": {
+            "1": {
+              "hit": 8,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "3": {
+              "hit": 9,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          },
+          "answered_turns": 6,
+          "average_first_turn_repository_calls": 18.1,
+          "clarifications_mean": 1.5,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 10,
+            "n": 10
+          },
+          "explorable": {
+            "hit": 10,
+            "n": 10
+          },
+          "failure": {
+            "anchor_not_explored": 1,
+            "answer_gate": 5,
+            "not_enough_target_evidence": 2,
+            "target_outside_path": 1,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 9
+          },
+          "first_turn_local_ms": {
+            "median": 4.6258,
+            "p90": 8.532869999999999
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 3,
+              "n": 6
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 3
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 8
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 9,
+              "n": 9
+            },
+            "5": {
+              "hit": 9,
+              "n": 9
+            }
+          },
+          "target_mean_recall": {
+            "10": 1.0,
+            "5": 1.0
+          },
+          "two_clarification_complete": {
+            "hit": 2,
+            "n": 9
+          },
+          "two_clarification_confirmed": {
+            "hit": 0,
+            "n": 3
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 4
+          },
+          "valid_position_path": {
+            "hit": 9,
+            "n": 10
+          },
+          "visible_target_within_two": {
+            "hit": 5,
+            "n": 9
+          }
+        },
+        "luna-synonym": {
+          "anchor_recall": {
+            "1": {
+              "hit": 8,
+              "n": 10
+            },
+            "10": {
+              "hit": 10,
+              "n": 10
+            },
+            "3": {
+              "hit": 8,
+              "n": 10
+            },
+            "5": {
+              "hit": 9,
+              "n": 10
+            }
+          },
+          "answered_turns": 6,
+          "average_first_turn_repository_calls": 18.1,
+          "clarifications_mean": 1.5,
+          "classification": {
+            "hit": 9,
+            "n": 10
+          },
+          "direction": {
+            "hit": 10,
+            "n": 10
+          },
+          "explorable": {
+            "hit": 10,
+            "n": 10
+          },
+          "failure": {
+            "anchor_not_explored": 1,
+            "answer_gate": 5,
+            "not_enough_target_evidence": 2,
+            "target_outside_path": 1,
+            "task": 1
+          },
+          "first_complete": {
+            "hit": 0,
+            "n": 9
+          },
+          "first_turn_local_ms": {
+            "median": 4.46475,
+            "p90": 10.6631
+          },
+          "oracles": {
+            "anchor_only": {
+              "hit": 3,
+              "n": 6
+            },
+            "fixed_structure": {
+              "hit": 0,
+              "n": 3
+            },
+            "task_only": {
+              "hit": 0,
+              "n": 8
+            }
+          },
+          "target_hit": {
+            "10": {
+              "hit": 9,
+              "n": 9
+            },
+            "5": {
+              "hit": 9,
+              "n": 9
+            }
+          },
+          "target_mean_recall": {
+            "10": 1.0,
+            "5": 1.0
+          },
+          "two_clarification_complete": {
+            "hit": 2,
+            "n": 9
+          },
+          "two_clarification_confirmed": {
+            "hit": 0,
+            "n": 3
+          },
+          "unsupported_session_proxy": {
+            "hit": 0,
+            "n": 4
+          },
+          "valid_position_path": {
+            "hit": 9,
+            "n": 10
+          },
+          "visible_target_within_two": {
+            "hit": 5,
+            "n": 9
+          }
+        }
+      }
+    },
+    "valid_snapshots": 20
+  },
+  "sol20": {
+    "changes": {
+      "a-only -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "b-only -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> a-only": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-only": {
+        "gains": [],
+        "losses": []
+      },
+      "single -> old-k5": {
+        "gains": [],
+        "losses": []
+      }
+    },
+    "main": {
+      "a-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 1,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 0,
+        "average_first_turn_repository_calls": 10.428571428571429,
+        "clarifications_mean": 1.7142857142857142,
+        "classification": {
+          "hit": 4,
+          "n": 14
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 10
+        },
+        "failure": {
+          "not_enough_target_evidence": 3,
+          "reference_nonanswer": 1,
+          "target_outside_path": 1,
+          "task": 9
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "first_turn_local_ms": {
+          "median": 20.10695,
+          "p90": 38.49931
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 1
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 5,
+            "n": 10
+          },
+          "5": {
+            "hit": 5,
+            "n": 10
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.38333333333333336,
+          "5": 0.38333333333333336
+        },
+        "two_clarification_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "two_clarification_confirmed": {
+          "hit": 0,
+          "n": 7
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 0
+        },
+        "valid_position_path": {
+          "hit": 1,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 5,
+          "n": 10
+        }
+      },
+      "b-a": {
+        "anchor_recall": {
+          "1": {
+            "hit": 1,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 0,
+        "average_first_turn_repository_calls": 10.428571428571429,
+        "clarifications_mean": 1.7142857142857142,
+        "classification": {
+          "hit": 4,
+          "n": 14
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 10
+        },
+        "failure": {
+          "not_enough_target_evidence": 3,
+          "reference_nonanswer": 1,
+          "target_outside_path": 1,
+          "task": 9
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "first_turn_local_ms": {
+          "median": 6.8547,
+          "p90": 13.14673
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 1
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 5,
+            "n": 10
+          },
+          "5": {
+            "hit": 5,
+            "n": 10
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.38333333333333336,
+          "5": 0.38333333333333336
+        },
+        "two_clarification_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "two_clarification_confirmed": {
+          "hit": 0,
+          "n": 7
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 0
+        },
+        "valid_position_path": {
+          "hit": 1,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 5,
+          "n": 10
+        }
+      },
+      "b-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 1,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 0,
+        "average_first_turn_repository_calls": 9.785714285714286,
+        "clarifications_mean": 1.7142857142857142,
+        "classification": {
+          "hit": 4,
+          "n": 14
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 10
+        },
+        "failure": {
+          "anchor_plausibility": 1,
+          "not_enough_target_evidence": 3,
+          "reference_nonanswer": 1,
+          "task": 9
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "first_turn_local_ms": {
+          "median": 5.475300000000001,
+          "p90": 10.26259
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 1
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 5,
+            "n": 10
+          },
+          "5": {
+            "hit": 5,
+            "n": 10
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.38333333333333336,
+          "5": 0.38333333333333336
+        },
+        "two_clarification_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "two_clarification_confirmed": {
+          "hit": 0,
+          "n": 7
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 0
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 5,
+          "n": 10
+        }
+      },
+      "old-k5": {
+        "anchor_recall": {
+          "1": {
+            "hit": 1,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 0,
+        "average_first_turn_repository_calls": 9.785714285714286,
+        "clarifications_mean": 1.7142857142857142,
+        "classification": {
+          "hit": 4,
+          "n": 14
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 10
+        },
+        "failure": {
+          "anchor_plausibility": 1,
+          "not_enough_target_evidence": 3,
+          "reference_nonanswer": 1,
+          "task": 9
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "first_turn_local_ms": {
+          "median": 5.2296,
+          "p90": 6.88343
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 1
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 2
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 5,
+            "n": 10
+          },
+          "5": {
+            "hit": 5,
+            "n": 10
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.38333333333333336,
+          "5": 0.38333333333333336
+        },
+        "two_clarification_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "two_clarification_confirmed": {
+          "hit": 0,
+          "n": 7
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 0
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 5,
+          "n": 10
+        }
+      },
+      "single": {
+        "anchor_recall": {
+          "1": {
+            "hit": 1,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 0,
+        "average_first_turn_repository_calls": 2.9285714285714284,
+        "clarifications_mean": 1.4285714285714286,
+        "classification": {
+          "hit": 4,
+          "n": 14
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 10
+        },
+        "failure": {
+          "anchor_not_explored": 1,
+          "not_enough_target_evidence": 3,
+          "reference_nonanswer": 1,
+          "task": 9
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "first_turn_local_ms": {
+          "median": 0.18059999999999998,
+          "p90": 11.14521
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 0
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 0,
+            "n": 10
+          },
+          "5": {
+            "hit": 0,
+            "n": 10
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.0,
+          "5": 0.0
+        },
+        "two_clarification_complete": {
+          "hit": 0,
+          "n": 10
+        },
+        "two_clarification_confirmed": {
+          "hit": 0,
+          "n": 7
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 0
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 0,
+          "n": 10
+        }
+      }
+    }
+  },
+  "sol60": {
+    "changes": {
+      "a-only -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "b-only -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> a-only": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-a": {
+        "gains": [],
+        "losses": []
+      },
+      "old-k5 -> b-only": {
+        "gains": [],
+        "losses": []
+      },
+      "single -> old-k5": {
+        "gains": [],
+        "losses": []
+      }
+    },
+    "main": {
+      "a-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 0,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 1,
+        "average_first_turn_repository_calls": 11.5,
+        "clarifications_mean": 1.75,
+        "classification": {
+          "hit": 5,
+          "n": 16
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 10
+        },
+        "failure": {
+          "answer_gate": 1,
+          "not_enough_target_evidence": 4,
+          "task": 11
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 14
+        },
+        "first_turn_local_ms": {
+          "median": 19.91655,
+          "p90": 46.24365
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 1
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 2
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 9,
+            "n": 14
+          },
+          "5": {
+            "hit": 8,
+            "n": 14
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5357142857142857,
+          "5": 0.4880952380952381
+        },
+        "two_clarification_complete": {
+          "hit": 1,
+          "n": 14
+        },
+        "two_clarification_confirmed": {
+          "hit": 1,
+          "n": 10
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 1
+        },
+        "valid_position_path": {
+          "hit": 1,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 7,
+          "n": 14
+        }
+      },
+      "b-a": {
+        "anchor_recall": {
+          "1": {
+            "hit": 0,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 1,
+        "average_first_turn_repository_calls": 11.5,
+        "clarifications_mean": 1.75,
+        "classification": {
+          "hit": 5,
+          "n": 16
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 1,
+          "n": 10
+        },
+        "failure": {
+          "answer_gate": 1,
+          "not_enough_target_evidence": 4,
+          "task": 11
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 14
+        },
+        "first_turn_local_ms": {
+          "median": 18.1295,
+          "p90": 29.0094
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 1
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 2
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 9,
+            "n": 14
+          },
+          "5": {
+            "hit": 8,
+            "n": 14
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.5357142857142857,
+          "5": 0.4880952380952381
+        },
+        "two_clarification_complete": {
+          "hit": 1,
+          "n": 14
+        },
+        "two_clarification_confirmed": {
+          "hit": 1,
+          "n": 10
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 1
+        },
+        "valid_position_path": {
+          "hit": 1,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 7,
+          "n": 14
+        }
+      },
+      "b-only": {
+        "anchor_recall": {
+          "1": {
+            "hit": 0,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 1,
+        "average_first_turn_repository_calls": 9.625,
+        "clarifications_mean": 1.6875,
+        "classification": {
+          "hit": 5,
+          "n": 16
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 10
+        },
+        "failure": {
+          "anchor_plausibility": 1,
+          "not_enough_target_evidence": 4,
+          "task": 11
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 14
+        },
+        "first_turn_local_ms": {
+          "median": 19.3339,
+          "p90": 25.9204
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 1
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 2
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 7,
+            "n": 14
+          },
+          "5": {
+            "hit": 7,
+            "n": 14
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.41666666666666663,
+          "5": 0.41666666666666663
+        },
+        "two_clarification_complete": {
+          "hit": 1,
+          "n": 14
+        },
+        "two_clarification_confirmed": {
+          "hit": 1,
+          "n": 10
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 1
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 7,
+          "n": 14
+        }
+      },
+      "old-k5": {
+        "anchor_recall": {
+          "1": {
+            "hit": 0,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 1,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 1,
+        "average_first_turn_repository_calls": 9.625,
+        "clarifications_mean": 1.6875,
+        "classification": {
+          "hit": 5,
+          "n": 16
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 10
+        },
+        "failure": {
+          "anchor_plausibility": 1,
+          "not_enough_target_evidence": 4,
+          "task": 11
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 14
+        },
+        "first_turn_local_ms": {
+          "median": 15.86345,
+          "p90": 19.6582
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 1
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 2
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 7,
+            "n": 14
+          },
+          "5": {
+            "hit": 7,
+            "n": 14
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.41666666666666663,
+          "5": 0.41666666666666663
+        },
+        "two_clarification_complete": {
+          "hit": 1,
+          "n": 14
+        },
+        "two_clarification_confirmed": {
+          "hit": 1,
+          "n": 10
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 1
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 7,
+          "n": 14
+        }
+      },
+      "single": {
+        "anchor_recall": {
+          "1": {
+            "hit": 0,
+            "n": 10
+          },
+          "10": {
+            "hit": 1,
+            "n": 10
+          },
+          "3": {
+            "hit": 0,
+            "n": 10
+          },
+          "5": {
+            "hit": 1,
+            "n": 10
+          }
+        },
+        "answered_turns": 1,
+        "average_first_turn_repository_calls": 3.625,
+        "clarifications_mean": 1.375,
+        "classification": {
+          "hit": 5,
+          "n": 16
+        },
+        "direction": {
+          "hit": 1,
+          "n": 10
+        },
+        "explorable": {
+          "hit": 0,
+          "n": 10
+        },
+        "failure": {
+          "anchor_plausibility": 1,
+          "not_enough_target_evidence": 4,
+          "task": 11
+        },
+        "first_complete": {
+          "hit": 0,
+          "n": 14
+        },
+        "first_turn_local_ms": {
+          "median": 0.22425,
+          "p90": 26.45445
+        },
+        "oracles": {
+          "anchor_only": {
+            "hit": 0,
+            "n": 0
+          },
+          "fixed_structure": {
+            "hit": 0,
+            "n": 0
+          },
+          "task_only": {
+            "hit": 0,
+            "n": 0
+          }
+        },
+        "target_hit": {
+          "10": {
+            "hit": 1,
+            "n": 14
+          },
+          "5": {
+            "hit": 1,
+            "n": 14
+          }
+        },
+        "target_mean_recall": {
+          "10": 0.07142857142857142,
+          "5": 0.07142857142857142
+        },
+        "two_clarification_complete": {
+          "hit": 1,
+          "n": 14
+        },
+        "two_clarification_confirmed": {
+          "hit": 1,
+          "n": 10
+        },
+        "unsupported_session_proxy": {
+          "hit": 0,
+          "n": 1
+        },
+        "valid_position_path": {
+          "hit": 0,
+          "n": 10
+        },
+        "visible_target_within_two": {
+          "hit": 1,
+          "n": 14
+        }
+      }
+    }
+  }
+}

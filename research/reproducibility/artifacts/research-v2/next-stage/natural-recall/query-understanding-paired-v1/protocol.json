@@ -1,0 +1,20 @@
+{
+  "source": "4ed36492ee955cec0835ea2310b686471d5d2f7d93819c08b3d05e08bebabe79",
+  "runner": "69e333d22433856563a524a83dc861a435b5028ee45fe28d897a5becf473df4c",
+  "mode": "frozen v3 local_only; no AI review cache; raw/normalized paired",
+  "k": 5,
+  "hops": 8,
+  "bands": [
+    20,
+    60
+  ],
+  "methods": [
+    "Q0",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "join": "exact case_id and original query; no new labels",
+  "model_calls": 0
+}

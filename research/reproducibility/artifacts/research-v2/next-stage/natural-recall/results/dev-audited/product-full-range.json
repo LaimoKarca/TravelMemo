@@ -1,0 +1,979 @@
+[
+  {
+    "question_id": "N13",
+    "owner_id": "NV3",
+    "index": "event_only",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "NV3-3",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "temporal_range",
+      "ranked_ids": [],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "clarify",
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": false,
+      "target_hit_at_1": false,
+      "target_recall_at_5": 0.0,
+      "target_set_at_size": false,
+      "mrr_at_50": 0,
+      "entity_hit_at_1": false,
+      "ordered_path_set": false,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": false,
+      "decision_correct": false,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": true
+  },
+  {
+    "question_id": "N08",
+    "owner_id": "NV2",
+    "index": "event_only",
+    "stratum": "no_name_low",
+    "scenario_id": "NV2-1",
+    "paired": true,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV2-B04",
+        "NV2-A06",
+        "NV2-B02",
+        "NV2-B03",
+        "NV2-B01",
+        "NV2-A04",
+        "NV2-A02",
+        "NV2-B05",
+        "NV2-A05",
+        "NV2-A03",
+        "NV2-A01"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N10",
+    "owner_id": "NV2",
+    "index": "event_only",
+    "stratum": "exact",
+    "scenario_id": "NV2-3",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "temporal_range",
+      "ranked_ids": [
+        "NV2-A01",
+        "NV2-A02",
+        "NV2-A03",
+        "NV2-A04",
+        "NV2-A05",
+        "NV2-A06"
+      ],
+      "selected_ids": [
+        "NV2-A01",
+        "NV2-A02",
+        "NV2-A03",
+        "NV2-A04",
+        "NV2-A05",
+        "NV2-A06"
+      ],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "指定範圍內有 6 筆可確認的足跡。"
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 0.8333333333333334,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N15",
+    "owner_id": "NV3",
+    "index": "event_only",
+    "stratum": "exact",
+    "scenario_id": "NV3-5",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "adjacent",
+      "ranked_ids": [
+        "NV3-A03"
+      ],
+      "selected_ids": [
+        "NV3-A03"
+      ],
+      "anchor_rank": [
+        "NV3-A02"
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "NV3-A02",
+            "NV3-A03"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "paths": [
+        {
+          "event_ids": [
+            "NV3-A02",
+            "NV3-A03"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "按旅程紀錄往後數第 1 站是「織浪雕塑室」。"
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": true,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": true,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N05",
+    "owner_id": "NV1",
+    "index": "event_only",
+    "stratum": "false_premise",
+    "scenario_id": "NV1-3",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "clarify",
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": false,
+      "target_recall_at_5": 0.0,
+      "target_set_at_size": false,
+      "mrr_at_50": 0,
+      "entity_hit_at_1": false,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": false,
+      "decision_correct": false,
+      "required_fact_literal_match": false
+    },
+    "expected_decision": "correct_premise",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N07",
+    "owner_id": "NV2",
+    "index": "event_only",
+    "stratum": "no_name_high",
+    "scenario_id": "NV2-1",
+    "paired": true,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV2-B04",
+        "NV2-B02",
+        "NV2-B03",
+        "NV2-A03",
+        "NV2-A04",
+        "NV2-A05",
+        "NV2-B05",
+        "NV2-A01",
+        "NV2-A02",
+        "NV2-B01",
+        "NV2-A06"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N06",
+    "owner_id": "NV2",
+    "index": "event_only",
+    "stratum": "exact",
+    "scenario_id": "NV2-1",
+    "paired": true,
+    "method": "product_full",
+    "result": {
+      "operator": "temporal_range",
+      "ranked_ids": [
+        "NV2-B04"
+      ],
+      "selected_ids": [
+        "NV2-B04"
+      ],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "指定範圍內有 1 筆可確認的足跡。"
+    },
+    "scores": {
+      "operator_correct": false,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N01",
+    "owner_id": "NV1",
+    "index": "event_only",
+    "stratum": "exact",
+    "scenario_id": "NV1-1",
+    "paired": true,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV1-A02",
+        "NV1-A04",
+        "NV1-A03",
+        "NV1-A05",
+        "NV1-A01",
+        "NV1-B04",
+        "NV1-B02",
+        "NV1-B01",
+        "NV1-B05",
+        "NV1-B03"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": false,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": false,
+      "mrr_at_50": 0.5,
+      "entity_hit_at_1": false,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N19",
+    "owner_id": "NV4",
+    "index": "event_only",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "NV4-4",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "conditional_after",
+      "ranked_ids": [
+        "NV4-B04"
+      ],
+      "selected_ids": [
+        "NV4-B04"
+      ],
+      "anchor_rank": [
+        "NV4-B01"
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "NV4-B01",
+            "NV4-B02",
+            "NV4-B03",
+            "NV4-B04"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "paths": [
+        {
+          "event_ids": [
+            "NV4-B01",
+            "NV4-B02",
+            "NV4-B03",
+            "NV4-B04"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "這段紀錄中符合的是「小閣鰻房」。"
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": true,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": true,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": true
+  },
+  {
+    "question_id": "N02",
+    "owner_id": "NV1",
+    "index": "event_only",
+    "stratum": "no_name_high",
+    "scenario_id": "NV1-1",
+    "paired": true,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV1-A04",
+        "NV1-B04",
+        "NV1-A05",
+        "NV1-B03",
+        "NV1-B05",
+        "NV1-A03",
+        "NV1-B01",
+        "NV1-A02",
+        "NV1-B02",
+        "NV1-A01"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N18",
+    "owner_id": "NV4",
+    "index": "event_only",
+    "stratum": "exact",
+    "scenario_id": "NV4-3",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV4-A04",
+        "NV4-A05",
+        "NV4-A03",
+        "NV4-A01",
+        "NV4-B04",
+        "NV4-A02",
+        "NV4-B02",
+        "NV4-B03",
+        "NV4-B01",
+        "NV4-B05"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N09",
+    "owner_id": "NV2",
+    "index": "event_only",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "NV2-2",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "conditional_after",
+      "ranked_ids": [],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "clarify",
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": false,
+      "target_hit_at_1": false,
+      "target_recall_at_5": 0.0,
+      "target_set_at_size": false,
+      "mrr_at_50": 0,
+      "entity_hit_at_1": false,
+      "ordered_path_set": false,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": false,
+      "decision_correct": false,
+      "required_fact_literal_match": false
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": true
+  },
+  {
+    "question_id": "N12",
+    "owner_id": "NV3",
+    "index": "event_only",
+    "stratum": "no_name_low",
+    "scenario_id": "NV3-2",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV3-A02",
+        "NV3-A03",
+        "NV3-B01",
+        "NV3-A05",
+        "NV3-B05",
+        "NV3-B04",
+        "NV3-B06",
+        "NV3-B02",
+        "NV3-A04",
+        "NV3-B03",
+        "NV3-A01"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N20",
+    "owner_id": "NV4",
+    "index": "event_only",
+    "stratum": "similar_visits",
+    "scenario_id": "NV4-5",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "associative",
+      "ranked_ids": [
+        "NV4-B02"
+      ],
+      "selected_ids": [
+        "NV4-B02"
+      ],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "其他手記有 1 筆相符的地點紀錄。"
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": false,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N14",
+    "owner_id": "NV3",
+    "index": "event_only",
+    "stratum": "exact",
+    "scenario_id": "NV3-4",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "exact_hop",
+      "ranked_ids": [
+        "NV3-B04"
+      ],
+      "selected_ids": [
+        "NV3-B04"
+      ],
+      "anchor_rank": [
+        "NV3-B02"
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "NV3-B02",
+            "NV3-B03",
+            "NV3-B04"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "paths": [
+        {
+          "event_ids": [
+            "NV3-B02",
+            "NV3-B03",
+            "NV3-B04"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "按旅程紀錄往後數第 2 站是「檜花小館」。"
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": true,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": true,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N11",
+    "owner_id": "NV3",
+    "index": "event_only",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "NV3-1",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "conditional_after",
+      "ranked_ids": [],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "clarify",
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": false,
+      "target_hit_at_1": false,
+      "target_recall_at_5": 0.0,
+      "target_set_at_size": false,
+      "mrr_at_50": 0,
+      "entity_hit_at_1": false,
+      "ordered_path_set": false,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": false,
+      "decision_correct": false,
+      "required_fact_literal_match": false
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": true
+  },
+  {
+    "question_id": "N04",
+    "owner_id": "NV1",
+    "index": "event_only",
+    "stratum": "no_name_low_nonadjacent",
+    "scenario_id": "NV1-2",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "conditional_after",
+      "ranked_ids": [
+        "NV1-B04"
+      ],
+      "selected_ids": [
+        "NV1-B04"
+      ],
+      "anchor_rank": [
+        "NV1-B02"
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "NV1-B02",
+            "NV1-B03",
+            "NV1-B04"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "paths": [
+        {
+          "event_ids": [
+            "NV1-B02",
+            "NV1-B03",
+            "NV1-B04"
+          ],
+          "source": "position",
+          "next_verified": false
+        }
+      ],
+      "decision": "answer",
+      "complete": true,
+      "diagnostics": {},
+      "answer_text": "這段紀錄中符合的是「海燈手作麵鋪」。"
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": true,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": true,
+      "next_path_set": false,
+      "explicit_next_path_set": false,
+      "complete_answer_set": true,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": true
+  },
+  {
+    "question_id": "N16",
+    "owner_id": "NV4",
+    "index": "event_only",
+    "stratum": "similar_visits",
+    "scenario_id": "NV4-1",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "conditional_after",
+      "ranked_ids": [],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": "clarify",
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": false,
+      "target_hit_at_1": null,
+      "target_recall_at_5": null,
+      "target_set_at_size": null,
+      "mrr_at_50": null,
+      "entity_hit_at_1": null,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": true,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "clarify",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N03",
+    "owner_id": "NV1",
+    "index": "event_only",
+    "stratum": "no_name_low",
+    "scenario_id": "NV1-1",
+    "paired": true,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV1-A04",
+        "NV1-B04",
+        "NV1-A05",
+        "NV1-B05",
+        "NV1-B03",
+        "NV1-B01",
+        "NV1-A03",
+        "NV1-A02",
+        "NV1-B02",
+        "NV1-A01"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": true,
+      "target_recall_at_5": 1.0,
+      "target_set_at_size": true,
+      "mrr_at_50": 1.0,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "answer",
+    "core_nonadjacent": false
+  },
+  {
+    "question_id": "N17",
+    "owner_id": "NV4",
+    "index": "event_only",
+    "stratum": "missing_evidence",
+    "scenario_id": "NV4-2",
+    "paired": false,
+    "method": "product_full",
+    "result": {
+      "operator": "direct",
+      "ranked_ids": [
+        "NV4-B03",
+        "NV4-A01",
+        "NV4-A05",
+        "NV4-A03",
+        "NV4-B05",
+        "NV4-B02",
+        "NV4-A04",
+        "NV4-A02",
+        "NV4-B04",
+        "NV4-B01"
+      ],
+      "selected_ids": [],
+      "anchor_rank": [],
+      "rank_paths": [],
+      "paths": [],
+      "decision": null,
+      "complete": null,
+      "diagnostics": {},
+      "answer_text": null
+    },
+    "scores": {
+      "operator_correct": true,
+      "anchor_recall_at_10": null,
+      "target_hit_at_1": null,
+      "target_recall_at_5": null,
+      "target_set_at_size": null,
+      "mrr_at_50": null,
+      "entity_hit_at_1": true,
+      "ordered_path_set": null,
+      "next_path_set": null,
+      "explicit_next_path_set": null,
+      "complete_answer_set": null,
+      "decision_correct": null,
+      "required_fact_literal_match": null
+    },
+    "expected_decision": "insufficient",
+    "core_nonadjacent": false
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "backend_passed": 503,
+  "backend_skipped": 13,
+  "cohorts": {
+    "independent": {
+      "cases": 22,
+      "interaction_rows": 110,
+      "ranking_rows": 396
+    },
+    "luna-B20": {
+      "cases": 80,
+      "interaction_rows": 400,
+      "ranking_rows": 1440
+    },
+    "luna-B60": {
+      "cases": 80,
+      "interaction_rows": 400,
+      "ranking_rows": 1440
+    },
+    "sol20": {
+      "cases": 14,
+      "interaction_rows": 70,
+      "ranking_rows": 252
+    },
+    "sol60": {
+      "cases": 16,
+      "interaction_rows": 80,
+      "ranking_rows": 288
+    }
+  },
+  "dialogue_total": 1060,
+  "frontend_passed": 178,
+  "frontend_typecheck": "passed",
+  "neo4j": "docker sandbox denied",
+  "new_model_calls": 0,
+  "rank_total": 3816,
+  "ruff": "passed",
+  "source_preservation": {
+    "historical_independent": "verified",
+    "historical_method_against_snapshot": "verified",
+    "original_inputs": "verified"
+  }
+}

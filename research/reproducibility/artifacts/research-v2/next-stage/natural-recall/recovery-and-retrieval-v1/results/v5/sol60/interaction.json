@@ -1,0 +1,4146 @@
+[
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-11-09"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-11-09"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-11-09"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-11-09"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C2",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C2",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C2",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C2",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C2",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C3",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-B10",
+          "DEV002-B30",
+          "DEV002-A22",
+          "DEV002-A10"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C3",
+    "negative_feedback": true,
+    "negative_feedback_seen": true,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-B10",
+          "DEV002-B30",
+          "DEV002-A22",
+          "DEV002-A10"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「南投縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [
+          "DEV002-A"
+        ],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不是，我記得2024-11-10"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": true
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C3",
+    "negative_feedback": false,
+    "negative_feedback_seen": true,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-B10",
+          "DEV002-B30",
+          "DEV002-A22",
+          "DEV002-A10"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「南投縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip",
+          "place"
+        ],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-A20",
+          "DEV002-A13"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "你指的是「巷雨咖啡」嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不是，我記得2024-11-10"
+      },
+      {
+        "asked": [
+          "trip",
+          "place"
+        ],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-A20",
+          "DEV002-A13"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不是"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C3",
+    "negative_feedback": true,
+    "negative_feedback_seen": true,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-B10",
+          "DEV002-B30",
+          "DEV002-A22",
+          "DEV002-A10"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「南投縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip",
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [
+          "DEV002-A"
+        ],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不是，我記得2024-11-10"
+      },
+      {
+        "asked": [
+          "trip",
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [
+          "DEV002-A"
+        ],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": true
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C3",
+    "negative_feedback": true,
+    "negative_feedback_seen": true,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV002-A14",
+          "DEV002-B10",
+          "DEV002-B30",
+          "DEV002-A22",
+          "DEV002-A10"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「南投縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip",
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [
+          "DEV002-A"
+        ],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不是，我記得2024-11-10"
+      },
+      {
+        "asked": [
+          "trip",
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [
+          "DEV002-A"
+        ],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": true
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C4",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-25"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C4",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-25"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-25"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-25"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV002-C5",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV002-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV002-C5",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV002-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 3,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV002-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C6",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C6",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV002-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV002",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-01-27"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV003-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV003",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV003-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV003",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-01-01"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV003-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV003",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-01-01"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV003-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV003",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-01-01"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV003-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV003",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2024-01-01"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-05"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-05"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-05"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-05"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C3",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-B09",
+          "DEV004-A05",
+          "DEV004-B04"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C3",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-B09",
+          "DEV004-A05",
+          "DEV004-B04"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-A05",
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "對"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C3",
+    "negative_feedback": false,
+    "negative_feedback_seen": true,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-B09",
+          "DEV004-A05",
+          "DEV004-B04"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-A05",
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "記得是 2025-11-05 那天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "對"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不是，我記得2025-11-04"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C3",
+    "negative_feedback": true,
+    "negative_feedback_seen": true,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-B09",
+          "DEV004-A05",
+          "DEV004-B04"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-A05",
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "記得是 2025-11-05 那天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "對"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [
+          "DEV004-A30"
+        ],
+        "excluded_event_ids": [
+          "DEV004-A30"
+        ],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不是，我記得2025-11-04"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 3,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": true,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C3",
+    "negative_feedback": true,
+    "negative_feedback_seen": true,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-B09",
+          "DEV004-A05",
+          "DEV004-B04"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV004-A03",
+          "DEV004-A30",
+          "DEV004-A05",
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "記得是 2025-11-05 那天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "對"
+      },
+      {
+        "asked": [
+          "trip",
+          "date",
+          "place"
+        ],
+        "candidate_ids": [
+          "DEV004-A19",
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [
+          "DEV004-A30"
+        ],
+        "excluded_event_ids": [
+          "DEV004-A30"
+        ],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "你指的是「小窗版印室」嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不是，我記得2025-11-04"
+      },
+      {
+        "asked": [
+          "trip",
+          "date",
+          "place"
+        ],
+        "candidate_ids": [
+          "DEV004-A16"
+        ],
+        "excluded_anchor_ids": [
+          "DEV004-A19",
+          "DEV004-A30"
+        ],
+        "excluded_event_ids": [
+          "DEV004-A19",
+          "DEV004-A30"
+        ],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不是"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C4",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C4",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C5",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C5",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-11-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C6",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C6",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV004-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV004",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "我記得2025-12-03"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？"
+      },
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C1",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "記得是 2024-10-18 那天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "記得是 2024-10-18 那天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C1",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [
+          "trip"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "是「宜蘭縣三日手記」那趟旅程嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "記得是 2024-10-18 那天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "trip",
+          "date"
+        ],
+        "candidate_ids": [
+          "DEV006-A01",
+          "DEV006-A22",
+          "DEV006-B21",
+          "DEV006-A15",
+          "DEV006-A07"
+        ],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "仍有幾筆可能相關，線索不足以確認。可以查看這些足跡。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C4",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C4",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C4",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV006-C5",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 1,
+    "clarification_turns": 1,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV006-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？"
+      },
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV006-C5",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 2,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV006-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": true,
+    "budget": 3,
+    "clarification_turns": 2,
+    "confirmed_at": null,
+    "decision": "insufficient",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": false,
+    "id": "DEV006-C5",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": false,
+    "turns": [
+      {
+        "asked": [
+          "place"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得附近有什麼地標嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "還記得大概是哪一天嗎？",
+        "state": "active",
+        "status": "needs_clarification",
+        "user": "不知道"
+      },
+      {
+        "asked": [
+          "place",
+          "date"
+        ],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "不知道"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 0,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C6",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 1,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C6",
+    "negative_feedback": false,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 2,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  },
+  {
+    "appropriate_stop": false,
+    "budget": 3,
+    "clarification_turns": 0,
+    "confirmed_at": null,
+    "decision": "answer",
+    "ever_candidate_hit": false,
+    "first_candidate_hit": false,
+    "has_target": true,
+    "id": "DEV006-C6",
+    "negative_feedback": true,
+    "negative_feedback_seen": false,
+    "owner": "DEV006",
+    "proposed_correct": false,
+    "single_target": true,
+    "turns": [
+      {
+        "asked": [],
+        "candidate_ids": [],
+        "excluded_anchor_ids": [],
+        "excluded_event_ids": [],
+        "excluded_target_ids": [],
+        "excluded_trip_ids": [],
+        "proposed_ids": [],
+        "response": "目前的紀錄與線索不足以確認。",
+        "state": "unresolved",
+        "status": "insufficient_evidence",
+        "user": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？"
+      }
+    ],
+    "unnecessary_clarification": false,
+    "unsupported": false,
+    "wrong_exclusion": false
+  }
+]

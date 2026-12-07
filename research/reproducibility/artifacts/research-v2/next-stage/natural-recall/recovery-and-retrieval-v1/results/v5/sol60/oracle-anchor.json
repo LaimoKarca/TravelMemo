@@ -1,0 +1,908 @@
+[
+  {
+    "id": "DEV002-C3",
+    "method": "scan",
+    "result": {
+      "anchor_rank": [
+        "DEV002-A02"
+      ],
+      "answer_text": "",
+      "complete": false,
+      "decision": "answer",
+      "diagnostics": {
+        "anchor_status": {
+          "DEV002-A02": "horizon"
+        },
+        "confidence_anchor": "DEV002-A02"
+      },
+      "fact_evidence": [],
+      "operator": "temporal_range",
+      "paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09",
+            "DEV002-A10"
+          ],
+          "next_verified": true,
+          "source": "position"
+        }
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09"
+          ],
+          "next_verified": true,
+          "source": "position"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09",
+            "DEV002-A10"
+          ],
+          "next_verified": true,
+          "source": "position"
+        }
+      ],
+      "ranked_ids": [
+        "DEV002-A03",
+        "DEV002-A04",
+        "DEV002-A05",
+        "DEV002-A06",
+        "DEV002-A07",
+        "DEV002-A08",
+        "DEV002-A09",
+        "DEV002-A10"
+      ],
+      "selected_ids": [
+        "DEV002-A03",
+        "DEV002-A04",
+        "DEV002-A05",
+        "DEV002-A06",
+        "DEV002-A07",
+        "DEV002-A08",
+        "DEV002-A09",
+        "DEV002-A10"
+      ]
+    },
+    "scores": {
+      "all_targets_recalled_at_5": false,
+      "alternatives_recall_at_5": null,
+      "anchor_candidates": 1,
+      "anchor_recall_at_10": true,
+      "cited_fact_literal_recall": null,
+      "complete_answer_set": false,
+      "decision_correct": true,
+      "decision_emitted": true,
+      "duplicate_ranked_count": 0,
+      "entity_hit_at_1": false,
+      "expected_count": 3,
+      "explicit_next_path_set": false,
+      "gold_exceeds_rank_window": false,
+      "mrr_at_50": 0,
+      "next_path_set": false,
+      "operator_correct": true,
+      "ordered_path_set": false,
+      "position_or_next_path_recall_at_50": 0.0,
+      "ranked_set_f1_at_size": 0.0,
+      "ranked_set_precision_at_size": 0.0,
+      "ranked_set_recall_at_size": 0.0,
+      "required_fact_literal_match": null,
+      "returned_ranked_count": 8,
+      "scored_ranked_count": 8,
+      "selected_answer_precision": 0.0,
+      "selected_answer_recall": 0.0,
+      "selected_count": 8,
+      "selected_set_f1": 0.0,
+      "selected_set_precision": 0.0,
+      "selected_set_recall": 0.0,
+      "target_hit_at_1": false,
+      "target_recall_at_10": 0.0,
+      "target_recall_at_5": 0.0,
+      "target_recall_at_50": 0.0,
+      "target_set_at_size": false,
+      "traversed_next_path_recall_at_50": 0.0,
+      "valid_anchor_fraction_at_10": 1.0,
+      "verified_next_path_recall_at_50": 0.0
+    }
+  },
+  {
+    "id": "DEV002-C3",
+    "method": "graph",
+    "result": {
+      "anchor_rank": [
+        "DEV002-A02"
+      ],
+      "answer_text": "",
+      "complete": false,
+      "decision": "answer",
+      "diagnostics": {
+        "anchor_status": {
+          "DEV002-A02": "horizon"
+        },
+        "confidence_anchor": "DEV002-A02"
+      },
+      "fact_evidence": [],
+      "operator": "temporal_range",
+      "paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09",
+            "DEV002-A10"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        }
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09",
+            "DEV002-A10"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        }
+      ],
+      "ranked_ids": [
+        "DEV002-A03",
+        "DEV002-A04",
+        "DEV002-A05",
+        "DEV002-A06",
+        "DEV002-A07",
+        "DEV002-A08",
+        "DEV002-A09",
+        "DEV002-A10"
+      ],
+      "selected_ids": [
+        "DEV002-A03",
+        "DEV002-A04",
+        "DEV002-A05",
+        "DEV002-A06",
+        "DEV002-A07",
+        "DEV002-A08",
+        "DEV002-A09",
+        "DEV002-A10"
+      ]
+    },
+    "scores": {
+      "all_targets_recalled_at_5": false,
+      "alternatives_recall_at_5": null,
+      "anchor_candidates": 1,
+      "anchor_recall_at_10": true,
+      "cited_fact_literal_recall": null,
+      "complete_answer_set": false,
+      "decision_correct": true,
+      "decision_emitted": true,
+      "duplicate_ranked_count": 0,
+      "entity_hit_at_1": false,
+      "expected_count": 3,
+      "explicit_next_path_set": false,
+      "gold_exceeds_rank_window": false,
+      "mrr_at_50": 0,
+      "next_path_set": false,
+      "operator_correct": true,
+      "ordered_path_set": false,
+      "position_or_next_path_recall_at_50": 0.0,
+      "ranked_set_f1_at_size": 0.0,
+      "ranked_set_precision_at_size": 0.0,
+      "ranked_set_recall_at_size": 0.0,
+      "required_fact_literal_match": null,
+      "returned_ranked_count": 8,
+      "scored_ranked_count": 8,
+      "selected_answer_precision": 0.0,
+      "selected_answer_recall": 0.0,
+      "selected_count": 8,
+      "selected_set_f1": 0.0,
+      "selected_set_precision": 0.0,
+      "selected_set_recall": 0.0,
+      "target_hit_at_1": false,
+      "target_recall_at_10": 0.0,
+      "target_recall_at_5": 0.0,
+      "target_recall_at_50": 0.0,
+      "target_set_at_size": false,
+      "traversed_next_path_recall_at_50": 0.0,
+      "valid_anchor_fraction_at_10": 1.0,
+      "verified_next_path_recall_at_50": 0.0
+    }
+  },
+  {
+    "id": "DEV002-C3",
+    "method": "rerank",
+    "result": {
+      "anchor_rank": [
+        "DEV002-A02"
+      ],
+      "answer_text": "",
+      "complete": false,
+      "decision": "answer",
+      "diagnostics": {
+        "anchor_status": {
+          "DEV002-A02": "horizon"
+        },
+        "confidence_anchor": "DEV002-A02"
+      },
+      "fact_evidence": [],
+      "operator": "temporal_range",
+      "paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09",
+            "DEV002-A10"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        }
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        },
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07",
+            "DEV002-A08",
+            "DEV002-A09",
+            "DEV002-A10"
+          ],
+          "next_verified": true,
+          "source": "NEXT"
+        }
+      ],
+      "ranked_ids": [
+        "DEV002-A03",
+        "DEV002-A04",
+        "DEV002-A05",
+        "DEV002-A06",
+        "DEV002-A07",
+        "DEV002-A08",
+        "DEV002-A09",
+        "DEV002-A10"
+      ],
+      "selected_ids": [
+        "DEV002-A03",
+        "DEV002-A04",
+        "DEV002-A05",
+        "DEV002-A06",
+        "DEV002-A07",
+        "DEV002-A08",
+        "DEV002-A09",
+        "DEV002-A10"
+      ]
+    },
+    "scores": {
+      "all_targets_recalled_at_5": false,
+      "alternatives_recall_at_5": null,
+      "anchor_candidates": 1,
+      "anchor_recall_at_10": true,
+      "cited_fact_literal_recall": null,
+      "complete_answer_set": false,
+      "decision_correct": true,
+      "decision_emitted": true,
+      "duplicate_ranked_count": 0,
+      "entity_hit_at_1": false,
+      "expected_count": 3,
+      "explicit_next_path_set": false,
+      "gold_exceeds_rank_window": false,
+      "mrr_at_50": 0,
+      "next_path_set": false,
+      "operator_correct": true,
+      "ordered_path_set": false,
+      "position_or_next_path_recall_at_50": 0.0,
+      "ranked_set_f1_at_size": 0.0,
+      "ranked_set_precision_at_size": 0.0,
+      "ranked_set_recall_at_size": 0.0,
+      "required_fact_literal_match": null,
+      "returned_ranked_count": 8,
+      "scored_ranked_count": 8,
+      "selected_answer_precision": 0.0,
+      "selected_answer_recall": 0.0,
+      "selected_count": 8,
+      "selected_set_f1": 0.0,
+      "selected_set_precision": 0.0,
+      "selected_set_recall": 0.0,
+      "target_hit_at_1": false,
+      "target_recall_at_10": 0.0,
+      "target_recall_at_5": 0.0,
+      "target_recall_at_50": 0.0,
+      "target_set_at_size": false,
+      "traversed_next_path_recall_at_50": 0.0,
+      "valid_anchor_fraction_at_10": 1.0,
+      "verified_next_path_recall_at_50": 0.0
+    }
+  },
+  {
+    "id": "DEV002-C3",
+    "method": "rrf_time",
+    "result": {
+      "anchor_rank": [
+        "DEV002-A02"
+      ],
+      "answer_text": "",
+      "complete": false,
+      "decision": "answer",
+      "diagnostics": {
+        "anchor_status": {
+          "DEV002-A02": "horizon"
+        },
+        "confidence_anchor": "DEV002-A02",
+        "matching_targets_omitted": 7,
+        "rrf_shortlist": [
+          "DEV002-A18",
+          "DEV002-A22",
+          "DEV002-B10",
+          "DEV002-A14",
+          "DEV002-A07"
+        ]
+      },
+      "fact_evidence": [],
+      "operator": "temporal_range",
+      "paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": false,
+          "source": "position"
+        }
+      ],
+      "rank_paths": [
+        {
+          "event_ids": [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A04",
+            "DEV002-A05",
+            "DEV002-A06",
+            "DEV002-A07"
+          ],
+          "next_verified": false,
+          "source": "position"
+        }
+      ],
+      "ranked_ids": [
+        "DEV002-A07"
+      ],
+      "selected_ids": [
+        "DEV002-A07"
+      ]
+    },
+    "scores": {
+      "all_targets_recalled_at_5": false,
+      "alternatives_recall_at_5": null,
+      "anchor_candidates": 1,
+      "anchor_recall_at_10": true,
+      "cited_fact_literal_recall": null,
+      "complete_answer_set": false,
+      "decision_correct": true,
+      "decision_emitted": true,
+      "duplicate_ranked_count": 0,
+      "entity_hit_at_1": false,
+      "expected_count": 3,
+      "explicit_next_path_set": false,
+      "gold_exceeds_rank_window": false,
+      "mrr_at_50": 0,
+      "next_path_set": false,
+      "operator_correct": true,
+      "ordered_path_set": false,
+      "position_or_next_path_recall_at_50": 0.0,
+      "ranked_set_f1_at_size": 0.0,
+      "ranked_set_precision_at_size": 0.0,
+      "ranked_set_recall_at_size": 0.0,
+      "required_fact_literal_match": null,
+      "returned_ranked_count": 1,
+      "scored_ranked_count": 1,
+      "selected_answer_precision": 0.0,
+      "selected_answer_recall": 0.0,
+      "selected_count": 1,
+      "selected_set_f1": 0.0,
+      "selected_set_precision": 0.0,
+      "selected_set_recall": 0.0,
+      "target_hit_at_1": false,
+      "target_recall_at_10": 0.0,
+      "target_recall_at_5": 0.0,
+      "target_recall_at_50": 0.0,
+      "target_set_at_size": false,
+      "traversed_next_path_recall_at_50": 0.0,
+      "valid_anchor_fraction_at_10": 1.0,
+      "verified_next_path_recall_at_50": 0.0
+    }
+  }
+]

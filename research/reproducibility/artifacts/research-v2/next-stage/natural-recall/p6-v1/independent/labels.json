@@ -1,0 +1,234 @@
+{
+  "N005": {
+    "alternatives": [],
+    "anchors": [
+      "PX08-A01",
+      "PX08-A06",
+      "PX08-A08",
+      "PX08-A10"
+    ],
+    "answers": [],
+    "clarification": "",
+    "core": false,
+    "corrected_fact": "",
+    "decision": "insufficient",
+    "direction": "next",
+    "evidence": [
+      "PX08-A01",
+      "PX08-A06",
+      "PX08-A07",
+      "PX08-A08",
+      "PX08-A10"
+    ],
+    "evidence_sufficient": "no",
+    "facets": {
+      "decision": "insufficient",
+      "explicit_place": false,
+      "intent": "temporal_match",
+      "low_overlap": true,
+      "nonadjacent_target": false,
+      "one_answer": false,
+      "precise_date": false,
+      "source_fact_supported": false
+    },
+    "hops": [],
+    "id": "N005",
+    "identifiable_entity_ids": [
+      "PX08-A01",
+      "PX08-A06",
+      "PX08-A07",
+      "PX08-A08",
+      "PX08-A10"
+    ],
+    "lexical_leak": false,
+    "natural": true,
+    "paths": [],
+    "quotes": [
+      {
+        "event_id": "PX08-A01",
+        "quote": "出站先去加水，把回程火車的截圖存好。"
+      },
+      {
+        "event_id": "PX08-A06",
+        "quote": "看完老菸廠的展，回頭補拍原本差點略過的工作照片。"
+      },
+      {
+        "event_id": "PX08-A07",
+        "quote": "從屏東搭區間車過來。"
+      },
+      {
+        "event_id": "PX08-A08",
+        "quote": "綜合冷熱冰 65 元。"
+      },
+      {
+        "event_id": "PX08-A10",
+        "quote": "等他們讓出走道，才到門邊拍那一對石獅。"
+      }
+    ],
+    "rationale": "能確定是從屏東市搭區間車到潮州的那趟。手記止於潮州三山國王廟拍石獅，沒有寫下之後從哪站搭車。早上的紀錄只提到存了截圖，因此無法判定是直接從潮州回去，還是先回屏東市轉車。",
+    "reference_operator": "temporal_match",
+    "requested_fact": "拍完石獅後的實際回程路線，也就是直接從潮州搭火車，或先回屏東市轉車。",
+    "sufficient": false,
+    "supported_facts": [],
+    "task": "temporal_match",
+    "temporal_required": true,
+    "unique_scope": true
+  },
+  "N013": {
+    "alternatives": [
+      "PX09-A08",
+      "PX09-B03"
+    ],
+    "anchors": [
+      "PX09-A08",
+      "PX09-B03"
+    ],
+    "answers": [],
+    "clarification": "你要找的是雨天拍到兩條鐵軌濕亮的那張，還是晴天回同一段鐵道拍到軌面白得晃眼的那張？",
+    "core": false,
+    "corrected_fact": "",
+    "decision": "clarify",
+    "direction": "ambiguous",
+    "evidence": [
+      "PX09-A08",
+      "PX09-B03"
+    ],
+    "evidence_sufficient": "no",
+    "facets": {
+      "decision": "clarify",
+      "explicit_place": false,
+      "intent": "clarify",
+      "low_overlap": false,
+      "nonadjacent_target": false,
+      "one_answer": false,
+      "precise_date": false,
+      "source_fact_supported": false
+    },
+    "hops": [],
+    "id": "N013",
+    "identifiable_entity_ids": [
+      "PX09-A08",
+      "PX09-B03"
+    ],
+    "lexical_leak": false,
+    "natural": true,
+    "paths": [],
+    "quotes": [
+      {
+        "event_id": "PX09-A08",
+        "quote": "我拍了池邊一段鐵道，照片裡兩條軌都是濕亮的。"
+      },
+      {
+        "event_id": "PX09-B03",
+        "quote": "按上次照片的位置找回那段鐵道，蹲在差不多的高度再拍一次。這天軌面白得有些晃眼。"
+      }
+    ],
+    "rationale": "兩筆都能辨認，先拍與補拍的順序也有記載。兩次手記都提到鐵軌亮，「會反光」不足以判定你想找哪一張。",
+    "reference_operator": "clarify",
+    "requested_fact": "兩次在貯木池旁拍的鐵道照片中，哪一張是你想找的？",
+    "sufficient": false,
+    "supported_facts": [],
+    "task": "clarify",
+    "temporal_required": false,
+    "unique_scope": false
+  },
+  "N014": {
+    "alternatives": [],
+    "anchors": [
+      "PX03-B07",
+      "PX03-B08",
+      "PX03-B09"
+    ],
+    "answers": [
+      "PX03-B10"
+    ],
+    "clarification": "",
+    "core": false,
+    "corrected_fact": "",
+    "decision": "answer",
+    "direction": "next",
+    "evidence": [
+      "PX03-A02",
+      "PX03-B05",
+      "PX03-B07",
+      "PX03-B08",
+      "PX03-B09",
+      "PX03-B10"
+    ],
+    "evidence_sufficient": "yes",
+    "facets": {
+      "decision": "answer",
+      "explicit_place": false,
+      "intent": "temporal_range",
+      "low_overlap": true,
+      "nonadjacent_target": true,
+      "one_answer": true,
+      "precise_date": false,
+      "source_fact_supported": true
+    },
+    "hops": [
+      3,
+      2,
+      1
+    ],
+    "id": "N014",
+    "identifiable_entity_ids": [
+      "PX03-B10"
+    ],
+    "lexical_leak": true,
+    "natural": true,
+    "paths": [
+      [
+        "PX03-B07",
+        "PX03-B08",
+        "PX03-B09",
+        "PX03-B10"
+      ],
+      [
+        "PX03-B08",
+        "PX03-B09",
+        "PX03-B10"
+      ],
+      [
+        "PX03-B09",
+        "PX03-B10"
+      ]
+    ],
+    "quotes": [
+      {
+        "event_id": "PX03-A02",
+        "quote": "坐在攤邊吃五十元的湯粄條。芹菜末切得細，湯喝到底還聞得到香味。"
+      },
+      {
+        "event_id": "PX03-B05",
+        "quote": "這回點湯粄條和燙青菜"
+      },
+      {
+        "event_id": "PX03-B07",
+        "quote": "買了一枚一百二十元的木書籤。"
+      },
+      {
+        "event_id": "PX03-B08",
+        "quote": "從三義搭區間車回苗栗。"
+      },
+      {
+        "event_id": "PX03-B09",
+        "quote": "傍晚進去拜拜"
+      },
+      {
+        "event_id": "PX03-B10",
+        "quote": "回到南苗時，早上賣菜的區域已靜下來，市場口還有熟食攤在忙。買了四十元的炸地瓜"
+      }
+    ],
+    "rationale": "秋天搭車回苗栗並拜完廟後，17:26 確實在南苗市場買了炸地瓜。春天同一處記的是早上的湯粄條，金榜麵館的紀錄則都在中午，晚餐營業時段未記載。「炸地瓜」直接定位傍晚的購買紀錄。",
+    "reference_operator": "temporal_range",
+    "requested_fact": "傍晚回程曾實際買到熟食的地點",
+    "sufficient": true,
+    "supported_facts": [
+      "回到南苗時，早上賣菜的區域已靜下來，市場口還有熟食攤在忙。買了四十元的炸地瓜"
+    ],
+    "task": "temporal_range",
+    "temporal_required": true,
+    "unique_scope": true
+  }
+}

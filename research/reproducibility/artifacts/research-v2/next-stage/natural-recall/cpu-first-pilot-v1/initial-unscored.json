@@ -1,0 +1,2890 @@
+[
+  {
+    "id": "Q032",
+    "status": "supported_proposal",
+    "ids": [
+      "FR14-B04"
+    ],
+    "readings": [
+      {
+        "status": "supported_proposal",
+        "ids": [
+          "FR14-B04"
+        ],
+        "readings": [
+          {
+            "status": "supported_proposal",
+            "ids": [
+              "FR14-B04"
+            ],
+            "located": [
+              "FR14-B04"
+            ],
+            "facts": {
+              "FR14-B04": {
+                "place_name": {
+                  "value": "鹽埕牛肉麵房",
+                  "field": "place_name",
+                  "quote": "鹽埕牛肉麵房"
+                }
+              }
+            },
+            "trace": [
+              {
+                "event": "FR14-B04",
+                "state": "supported",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "高雄那趟旅程",
+                          "start": 8,
+                          "end": 14
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B01"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "semantic",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "牛肉麵",
+                          "start": 15,
+                          "end": 18
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "supported",
+                    "quote": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "literal recorded action and item"
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B08",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "高雄那趟旅程",
+                          "start": 8,
+                          "end": 14
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B01"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "semantic",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "牛肉麵",
+                          "start": 15,
+                          "end": 18
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "recorded item not established literally"
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B06",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "高雄那趟旅程",
+                          "start": 8,
+                          "end": 14
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B01"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "semantic",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "牛肉麵",
+                          "start": 15,
+                          "end": 18
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "recorded item not established literally"
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B09",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "高雄那趟旅程",
+                          "start": 8,
+                          "end": 14
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B01"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "semantic",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "牛肉麵",
+                          "start": 15,
+                          "end": 18
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "recorded item not established literally"
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B10",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "高雄那趟旅程",
+                          "start": 8,
+                          "end": 14
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B01"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "semantic",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "牛肉麵",
+                          "start": 15,
+                          "end": 18
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "recorded item not established literally"
+                  }
+                ]
+              }
+            ],
+            "coverage": {
+              "reviewed": 5,
+              "exhaustive": false
+            },
+            "compile_log": [
+              {
+                "role": "target",
+                "cue": "牛肉麵",
+                "condition": {
+                  "role": "target",
+                  "field": "dish",
+                  "op": "semantic",
+                  "value": "牛肉麵",
+                  "source": "牛肉麵",
+                  "certainty": "asserted",
+                  "source_occurrences": [
+                    {
+                      "text": "牛肉麵",
+                      "start": 15,
+                      "end": 18
+                    }
+                  ],
+                  "kind": "condition",
+                  "also_cue": [
+                    "牛肉麵"
+                  ]
+                },
+                "rule": "same_source_or_explicit_event_expense"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elapsed_ms": 36.787299904972315
+  },
+  {
+    "id": "Q059",
+    "status": "execution_error",
+    "ids": [],
+    "readings": [
+      {
+        "status": "execution_error",
+        "ids": [],
+        "reason": "KeyError: 'field'"
+      }
+    ],
+    "elapsed_ms": 0.30310009606182575
+  },
+  {
+    "id": "Q002",
+    "status": "needs_clarification",
+    "ids": [],
+    "readings": [
+      {
+        "status": "needs_clarification",
+        "ids": [],
+        "readings": [
+          {
+            "status": "insufficient_evidence",
+            "ids": [],
+            "trace": {
+              "anchors": [
+                {
+                  "event": "FR11-B07",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "早上的攤位逛完",
+                        "source": "早上的攤位逛完",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no reliable local entailment"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A03",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "早上的攤位逛完",
+                        "source": "早上的攤位逛完",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no reliable local entailment"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A02",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "早上的攤位逛完",
+                        "source": "早上的攤位逛完",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no reliable local entailment"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-B08",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "早上的攤位逛完",
+                        "source": "早上的攤位逛完",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no reliable local entailment"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A05",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "早上的攤位逛完",
+                        "source": "早上的攤位逛完",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no reliable local entailment"
+                    }
+                  ]
+                }
+              ],
+              "branches": [],
+              "anchor_exhaustive": false
+            },
+            "reason": "anchor not resolved",
+            "compile_log": []
+          },
+          {
+            "status": "needs_clarification",
+            "ids": [],
+            "reason": "dependent target unresolved",
+            "compile_log": []
+          }
+        ]
+      }
+    ],
+    "elapsed_ms": 28.204699978232384
+  },
+  {
+    "id": "Q046",
+    "status": "needs_clarification",
+    "ids": [],
+    "readings": [
+      {
+        "status": "needs_clarification",
+        "ids": [],
+        "readings": [
+          {
+            "status": "needs_clarification",
+            "ids": [],
+            "located": [],
+            "facts": {},
+            "reason": "set coverage incomplete; unknown is not false",
+            "trace": [
+              {
+                "event": "FR05-B06",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "5月17日",
+                          "start": 0,
+                          "end": 5
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "semantic",
+                      "value": "騎車途中",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "騎車途中",
+                          "start": 5,
+                          "end": 9
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "補水、擦汗或稍微歇息",
+                          "start": 14,
+                          "end": 24
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "補水、擦汗或稍微歇息"
+                      ],
+                      "atom": "a3"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "OR not established"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  }
+                ]
+              },
+              {
+                "event": "FR05-B07",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "5月17日",
+                          "start": 0,
+                          "end": 5
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "semantic",
+                      "value": "騎車途中",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "騎車途中",
+                          "start": 5,
+                          "end": 9
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "補水、擦汗或稍微歇息",
+                          "start": 14,
+                          "end": 24
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "補水、擦汗或稍微歇息"
+                      ],
+                      "atom": "a3"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "OR not established"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  }
+                ]
+              },
+              {
+                "event": "FR05-B08",
+                "state": "unknown",
+                "partial": true,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "5月17日",
+                          "start": 0,
+                          "end": 5
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "semantic",
+                      "value": "騎車途中",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "騎車途中",
+                          "start": 5,
+                          "end": 9
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "補水、擦汗或稍微歇息",
+                          "start": 14,
+                          "end": 24
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "補水、擦汗或稍微歇息"
+                      ],
+                      "atom": "a3"
+                    },
+                    "state": "supported",
+                    "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "literal cue"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  }
+                ]
+              },
+              {
+                "event": "FR05-B09",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "5月17日",
+                          "start": 0,
+                          "end": 5
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "semantic",
+                      "value": "騎車途中",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "騎車途中",
+                          "start": 5,
+                          "end": 9
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "補水、擦汗或稍微歇息",
+                          "start": 14,
+                          "end": 24
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "補水、擦汗或稍微歇息"
+                      ],
+                      "atom": "a3"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "OR not established"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  }
+                ]
+              },
+              {
+                "event": "FR05-B10",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "5月17日",
+                          "start": 0,
+                          "end": 5
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "semantic",
+                      "value": "騎車途中",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "騎車途中",
+                          "start": 5,
+                          "end": 9
+                        }
+                      ],
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "source_occurrences": [
+                        {
+                          "text": "補水、擦汗或稍微歇息",
+                          "start": 14,
+                          "end": 24
+                        }
+                      ],
+                      "kind": "condition",
+                      "also_cue": [
+                        "補水、擦汗或稍微歇息"
+                      ],
+                      "atom": "a3"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "OR not established"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no reliable local entailment"
+                  }
+                ]
+              }
+            ],
+            "coverage": {
+              "reviewed": 5,
+              "exhaustive": true
+            },
+            "compile_log": [
+              {
+                "role": "target",
+                "cue": "補水、擦汗或稍微歇息",
+                "condition": {
+                  "role": "target",
+                  "field": "activity",
+                  "op": "any_of",
+                  "value": [
+                    "補水",
+                    "擦汗",
+                    "歇息"
+                  ],
+                  "source": "補水、擦汗或稍微歇息",
+                  "certainty": "asserted",
+                  "source_occurrences": [
+                    {
+                      "text": "補水、擦汗或稍微歇息",
+                      "start": 14,
+                      "end": 24
+                    }
+                  ],
+                  "kind": "condition",
+                  "also_cue": [
+                    "補水、擦汗或稍微歇息"
+                  ]
+                },
+                "rule": "same_source_or_explicit_event_expense"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "elapsed_ms": 1.9748001359403133
+  },
+  {
+    "id": "Q028",
+    "status": "needs_clarification",
+    "ids": [],
+    "readings": [
+      {
+        "status": "needs_clarification",
+        "ids": [],
+        "readings": [
+          {
+            "status": "needs_clarification",
+            "ids": [],
+            "located": [],
+            "trace": [
+              {
+                "visit": 1,
+                "rows": [
+                  {
+                    "event": "FR18-A01",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A02",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A03",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A04",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A05",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "supported",
+                        "quote": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "literal cue"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A06",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A07",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A08",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A09",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A10",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B01",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B02",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B03",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B04",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B05",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B06",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B07",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B08",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B09",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B10",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "setting",
+                          "op": "semantic",
+                          "value": "漁港",
+                          "source": "漁港",
+                          "certainty": "asserted",
+                          "source_occurrences": [
+                            {
+                              "text": "漁港",
+                              "start": 12,
+                              "end": 14
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "兩次到漁港",
+                          "source": "兩次到漁港",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "atom": "a6"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no reliable local entailment"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "source_occurrences": [
+                            {
+                              "text": "六月二日",
+                              "start": 0,
+                              "end": 4
+                            }
+                          ],
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "unknown",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "visit-relative binding unsupported"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "reason": "pair identity not fully established",
+            "compile_log": []
+          }
+        ]
+      }
+    ],
+    "elapsed_ms": 2.1824000868946314
+  }
+]

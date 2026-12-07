@@ -1,0 +1,5180 @@
+[
+  {
+    "id": "Q032",
+    "method": "SR",
+    "status": "invalid_evidence",
+    "ids": [],
+    "reason": "bad source or empty answer",
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你在鹽埕牛肉麵房吃了半筋半肉牛肉麵。",
+          "target_source_ids": [
+            "FR14-B04.n1"
+          ],
+          "context_source_ids": [
+            "FR14-B04.place_name",
+            "FR14-B04.city",
+            "FR14-B04.trip"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR14-B04"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q032",
+    "method": "SG",
+    "status": "supported_proposal",
+    "ids": [
+      "FR14-B04"
+    ],
+    "parts": [
+      {
+        "answer": "你在鹽埕牛肉麵房吃了半筋半肉牛肉麵。",
+        "target": [
+          {
+            "id": "FR14-B04.place_name",
+            "event": "FR14-B04",
+            "field": "place_name",
+            "quote": "鹽埕牛肉麵房",
+            "start": 0,
+            "end": 6,
+            "version": 1,
+            "sha": "4bb7357206aa0da27ebb66ebf03b5a3be87079447a6388a32c238cfb11a55b72"
+          },
+          {
+            "id": "FR14-B04.n1",
+            "event": "FR14-B04",
+            "field": "notes",
+            "quote": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元。",
+            "start": 0,
+            "end": 26,
+            "version": 1,
+            "sha": "4bb7357206aa0da27ebb66ebf03b5a3be87079447a6388a32c238cfb11a55b72"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR14-B04.city",
+            "event": "FR14-B04",
+            "field": "city",
+            "quote": "高雄市",
+            "start": 0,
+            "end": 3,
+            "version": 1,
+            "sha": "4bb7357206aa0da27ebb66ebf03b5a3be87079447a6388a32c238cfb11a55b72"
+          }
+        ],
+        "checks": []
+      }
+    ],
+    "coverage": null,
+    "model_declared_checks": 0,
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你在鹽埕牛肉麵房吃了半筋半肉牛肉麵。",
+          "target_source_ids": [
+            "FR14-B04.place_name",
+            "FR14-B04.n1"
+          ],
+          "context_source_ids": [
+            "FR14-B04.city"
+          ],
+          "checks": []
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR14-B04"
+    ],
+    "hit": true,
+    "wrong": false
+  },
+  {
+    "id": "Q032",
+    "method": "TG",
+    "status": "supported_proposal",
+    "ids": [
+      "FR14-B04"
+    ],
+    "readings": [
+      {
+        "status": "supported_proposal",
+        "ids": [
+          "FR14-B04"
+        ],
+        "readings": [
+          {
+            "status": "supported_proposal",
+            "ids": [
+              "FR14-B04"
+            ],
+            "located": [
+              "FR14-B04"
+            ],
+            "facts": {
+              "FR14-B04": {
+                "place_name": {
+                  "value": "鹽埕牛肉麵房",
+                  "field": "place_name",
+                  "quote": "鹽埕牛肉麵房"
+                }
+              }
+            },
+            "trace": [
+              {
+                "event": "FR14-B04",
+                "state": "supported",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B02"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "eq",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "supported",
+                    "record_state": "supported",
+                    "provider": "luna_v2",
+                    "reason": "紀錄明確寫到本人在鹽埕牛肉麵房吃半筋半肉牛肉麵。",
+                    "sources": [
+                      {
+                        "id": "FR14-B04.n1",
+                        "event": "FR14-B04",
+                        "field": "notes",
+                        "quote": "我在鹽埕牛肉麵房吃半筋半肉牛肉麵，花了新台幣三百元。",
+                        "start": 0,
+                        "end": 26,
+                        "version": 1,
+                        "sha": "4bb7357206aa0da27ebb66ebf03b5a3be87079447a6388a32c238cfb11a55b72"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B08",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B02"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "eq",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "record_state": "unknown",
+                    "provider": "luna_v2",
+                    "reason": "紀錄提到肉燥乾麵，非牛肉麵。",
+                    "sources": []
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B09",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B02"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "eq",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "record_state": "unknown",
+                    "provider": "luna_v2",
+                    "reason": "紀錄提到看職棒，未提及牛肉麵。",
+                    "sources": []
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B10",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B02"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "eq",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "record_state": "unknown",
+                    "provider": "luna_v2",
+                    "reason": "紀錄提到搭公車，未提及牛肉麵。",
+                    "sources": []
+                  }
+                ]
+              },
+              {
+                "event": "FR14-B05",
+                "state": "unknown",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "trip_description",
+                      "op": "semantic",
+                      "value": "高雄那趟旅程",
+                      "source": "高雄那趟旅程",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "trip_city_membership",
+                      "quote": "高雄市",
+                      "event": "FR14-B02"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "dish",
+                      "op": "eq",
+                      "value": "牛肉麵",
+                      "source": "牛肉麵",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "also_cue": [
+                        "牛肉麵"
+                      ],
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "record_state": "unknown",
+                    "provider": "luna_v2",
+                    "reason": "紀錄未提及牛肉麵。",
+                    "sources": []
+                  }
+                ]
+              }
+            ],
+            "coverage": {
+              "reviewed": 5,
+              "exhaustive": false
+            },
+            "request_id": "i1r1",
+            "compile_log": [
+              {
+                "role": "target",
+                "cue": "牛肉麵",
+                "condition": {
+                  "role": "target",
+                  "field": "dish",
+                  "op": "eq",
+                  "value": "牛肉麵",
+                  "source": "牛肉麵",
+                  "certainty": "asserted",
+                  "kind": "condition",
+                  "also_cue": [
+                    "牛肉麵"
+                  ]
+                },
+                "rule": "same_source_or_explicit_event_expense"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "plans": [
+      {
+        "requests": [
+          {
+            "intent": "identify",
+            "answer_unit": "place",
+            "projection": [
+              "place_name"
+            ],
+            "anchor": [],
+            "target": [
+              "牛肉麵"
+            ],
+            "end_anchor": [],
+            "background": [
+              "高雄那趟旅程"
+            ],
+            "related_event": [],
+            "relation": {
+              "operator": "NONE",
+              "cue": "",
+              "scope": "same_trip"
+            },
+            "quantifier": "unspecified",
+            "conditions": [
+              {
+                "role": "scope",
+                "field": "trip_description",
+                "op": "semantic",
+                "value": "高雄那趟旅程",
+                "source": "高雄那趟旅程",
+                "certainty": "asserted"
+              },
+              {
+                "role": "target",
+                "field": "dish",
+                "op": "eq",
+                "value": "牛肉麵",
+                "source": "牛肉麵",
+                "certainty": "asserted"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "reason": "invalid_projection",
+        "key": [
+          "i1r1",
+          "FR14-B04",
+          "dish"
+        ]
+      }
+    ],
+    "collection_gaps": [],
+    "gold_ids": [
+      "FR14-B04"
+    ],
+    "hit": true,
+    "wrong": false
+  },
+  {
+    "id": "Q059",
+    "method": "SR",
+    "status": "supported_proposal",
+    "ids": [
+      "FR03-B03"
+    ],
+    "parts": [
+      {
+        "answer": "你是在車站巷口木窗茶屋點紅茶，花了七十元。",
+        "target": [
+          {
+            "id": "FR03-B03.place_name",
+            "event": "FR03-B03",
+            "field": "place_name",
+            "quote": "車站巷口木窗茶屋",
+            "start": 0,
+            "end": 8,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          },
+          {
+            "id": "FR03-B03.n1",
+            "event": "FR03-B03",
+            "field": "notes",
+            "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；",
+            "start": 0,
+            "end": 22,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR03-B02.n1",
+            "event": "FR03-B02",
+            "field": "notes",
+            "quote": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；",
+            "start": 0,
+            "end": 31,
+            "version": 1,
+            "sha": "1acd7a26db51a18476c041cbc263dacacfe904a31edf1dfd25517f63f9360aac"
+          },
+          {
+            "id": "FR03-B02.date",
+            "event": "FR03-B02",
+            "field": "date",
+            "quote": "2024-03-16",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "1acd7a26db51a18476c041cbc263dacacfe904a31edf1dfd25517f63f9360aac"
+          },
+          {
+            "id": "FR03-B03.date",
+            "event": "FR03-B03",
+            "field": "date",
+            "quote": "2024-03-16",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "after",
+              "event_id": "FR03-B03",
+              "reference_id": "FR03-B02",
+              "value": "",
+              "query_span": "看完老火車和轉盤機關後"
+            },
+            "pass": true,
+            "detail": {
+              "ids": [
+                "FR03-B02",
+                "FR03-B03"
+              ],
+              "source": "NEXT",
+              "trip_id": "FR03-B",
+              "trip_version": 1,
+              "versions": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "check": {
+              "kind": "price",
+              "event_id": "FR03-B03",
+              "reference_id": "",
+              "value": "70",
+              "query_span": "花了七十元"
+            },
+            "pass": true,
+            "detail": "explicit unique event expense"
+          }
+        ]
+      }
+    ],
+    "coverage": null,
+    "model_declared_checks": 2,
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在車站巷口木窗茶屋點紅茶，花了七十元。",
+          "target_source_ids": [
+            "FR03-B03.place_name",
+            "FR03-B03.n1"
+          ],
+          "context_source_ids": [
+            "FR03-B02.n1",
+            "FR03-B02.date",
+            "FR03-B03.date"
+          ],
+          "checks": [
+            {
+              "kind": "after",
+              "event_id": "FR03-B03",
+              "reference_id": "FR03-B02",
+              "value": "",
+              "query_span": "看完老火車和轉盤機關後"
+            },
+            {
+              "kind": "price",
+              "event_id": "FR03-B03",
+              "reference_id": "",
+              "value": "70",
+              "query_span": "花了七十元"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR03-B03"
+    ],
+    "hit": true,
+    "wrong": false
+  },
+  {
+    "id": "Q059",
+    "method": "SG",
+    "status": "supported_proposal",
+    "ids": [
+      "FR03-B03"
+    ],
+    "parts": [
+      {
+        "answer": "你是在車站巷口木窗茶屋喝紅茶，花了七十元。",
+        "target": [
+          {
+            "id": "FR03-B03.place_name",
+            "event": "FR03-B03",
+            "field": "place_name",
+            "quote": "車站巷口木窗茶屋",
+            "start": 0,
+            "end": 8,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          },
+          {
+            "id": "FR03-B03.n1",
+            "event": "FR03-B03",
+            "field": "notes",
+            "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；",
+            "start": 0,
+            "end": 22,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR03-B02.n1",
+            "event": "FR03-B02",
+            "field": "notes",
+            "quote": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；",
+            "start": 0,
+            "end": 31,
+            "version": 1,
+            "sha": "1acd7a26db51a18476c041cbc263dacacfe904a31edf1dfd25517f63f9360aac"
+          },
+          {
+            "id": "FR03-B03.date",
+            "event": "FR03-B03",
+            "field": "date",
+            "quote": "2024-03-16",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          },
+          {
+            "id": "FR03-B03.time",
+            "event": "FR03-B03",
+            "field": "time",
+            "quote": "10:40",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          },
+          {
+            "id": "FR03-B03.city",
+            "event": "FR03-B03",
+            "field": "city",
+            "quote": "彰化縣彰化市",
+            "start": 0,
+            "end": 6,
+            "version": 1,
+            "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "city",
+              "event_id": "FR03-B03",
+              "reference_id": "",
+              "value": "彰化縣彰化市",
+              "query_span": "彰化行程"
+            },
+            "pass": true,
+            "detail": "city: 彰化縣彰化市"
+          },
+          {
+            "check": {
+              "kind": "same_day",
+              "event_id": "FR03-B02",
+              "reference_id": "FR03-B03",
+              "value": "",
+              "query_span": "看完老火車和轉盤機關後"
+            },
+            "pass": true,
+            "detail": "date"
+          },
+          {
+            "check": {
+              "kind": "after",
+              "event_id": "FR03-B03",
+              "reference_id": "FR03-B02",
+              "value": "",
+              "query_span": "看完老火車和轉盤機關後"
+            },
+            "pass": true,
+            "detail": {
+              "ids": [
+                "FR03-B02",
+                "FR03-B03"
+              ],
+              "source": "NEXT",
+              "trip_id": "FR03-B",
+              "trip_version": 1,
+              "versions": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "check": {
+              "kind": "price",
+              "event_id": "FR03-B03",
+              "reference_id": "",
+              "value": "70",
+              "query_span": "花了七十元"
+            },
+            "pass": true,
+            "detail": "explicit unique event expense"
+          }
+        ]
+      }
+    ],
+    "coverage": null,
+    "model_declared_checks": 4,
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "你是在車站巷口木窗茶屋喝紅茶，花了七十元。",
+          "target_source_ids": [
+            "FR03-B03.place_name",
+            "FR03-B03.n1"
+          ],
+          "context_source_ids": [
+            "FR03-B02.n1",
+            "FR03-B03.date",
+            "FR03-B03.time",
+            "FR03-B03.city"
+          ],
+          "checks": [
+            {
+              "kind": "city",
+              "event_id": "FR03-B03",
+              "reference_id": "",
+              "value": "彰化縣彰化市",
+              "query_span": "彰化行程"
+            },
+            {
+              "kind": "same_day",
+              "event_id": "FR03-B02",
+              "reference_id": "FR03-B03",
+              "value": "",
+              "query_span": "看完老火車和轉盤機關後"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR03-B03",
+              "reference_id": "FR03-B02",
+              "value": "",
+              "query_span": "看完老火車和轉盤機關後"
+            },
+            {
+              "kind": "price",
+              "event_id": "FR03-B03",
+              "reference_id": "",
+              "value": "70",
+              "query_span": "花了七十元"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR03-B03"
+    ],
+    "hit": true,
+    "wrong": false
+  },
+  {
+    "id": "Q059",
+    "method": "TG",
+    "status": "needs_clarification",
+    "ids": [],
+    "readings": [
+      {
+        "status": "needs_clarification",
+        "ids": [],
+        "readings": [
+          {
+            "status": "needs_clarification",
+            "ids": [],
+            "located": [],
+            "trace": {
+              "anchors": [
+                {
+                  "event": "FR03-B02",
+                  "state": "supported",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "scope",
+                        "field": "trip_description",
+                        "op": "semantic",
+                        "value": "彰化行程",
+                        "source": "彰化行程",
+                        "certainty": "asserted",
+                        "kind": "condition",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "provider": "metadata",
+                      "proof": {
+                        "field": "trip_city_membership",
+                        "quote": "彰化縣彰化市",
+                        "event": "FR03-B01"
+                      },
+                      "reason": "typed hard predicate"
+                    },
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "看完老火車和轉盤機關",
+                        "source": "看完老火車和轉盤機關",
+                        "certainty": "asserted",
+                        "atom": "a4"
+                      },
+                      "state": "supported",
+                      "record_state": "supported",
+                      "provider": "luna_v2",
+                      "reason": "原文記載參觀扇形車庫的機關與老火車，並聽轉盤運作說明。",
+                      "sources": [
+                        {
+                          "id": "FR03-B02.n1",
+                          "event": "FR03-B02",
+                          "field": "notes",
+                          "quote": "我沿參觀動線看扇形車庫的機關與老火車，聽導覽說明轉盤如何運作；",
+                          "start": 0,
+                          "end": 31,
+                          "version": 1,
+                          "sha": "1acd7a26db51a18476c041cbc263dacacfe904a31edf1dfd25517f63f9360aac"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "event": "FR03-B03",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "scope",
+                        "field": "trip_description",
+                        "op": "semantic",
+                        "value": "彰化行程",
+                        "source": "彰化行程",
+                        "certainty": "asserted",
+                        "kind": "condition",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "provider": "metadata",
+                      "proof": {
+                        "field": "trip_city_membership",
+                        "quote": "彰化縣彰化市",
+                        "event": "FR03-B01"
+                      },
+                      "reason": "typed hard predicate"
+                    },
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "看完老火車和轉盤機關",
+                        "source": "看完老火車和轉盤機關",
+                        "certainty": "asserted",
+                        "atom": "a4"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR03-B05",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "scope",
+                        "field": "trip_description",
+                        "op": "semantic",
+                        "value": "彰化行程",
+                        "source": "彰化行程",
+                        "certainty": "asserted",
+                        "kind": "condition",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "provider": "metadata",
+                      "proof": {
+                        "field": "trip_city_membership",
+                        "quote": "彰化縣彰化市",
+                        "event": "FR03-B01"
+                      },
+                      "reason": "typed hard predicate"
+                    },
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "看完老火車和轉盤機關",
+                        "source": "看完老火車和轉盤機關",
+                        "certainty": "asserted",
+                        "atom": "a4"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR03-B04",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "scope",
+                        "field": "trip_description",
+                        "op": "semantic",
+                        "value": "彰化行程",
+                        "source": "彰化行程",
+                        "certainty": "asserted",
+                        "kind": "condition",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "provider": "metadata",
+                      "proof": {
+                        "field": "trip_city_membership",
+                        "quote": "彰化縣彰化市",
+                        "event": "FR03-B01"
+                      },
+                      "reason": "typed hard predicate"
+                    },
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "看完老火車和轉盤機關",
+                        "source": "看完老火車和轉盤機關",
+                        "certainty": "asserted",
+                        "atom": "a4"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR03-B01",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "scope",
+                        "field": "trip_description",
+                        "op": "semantic",
+                        "value": "彰化行程",
+                        "source": "彰化行程",
+                        "certainty": "asserted",
+                        "kind": "condition",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "provider": "metadata",
+                      "proof": {
+                        "field": "trip_city_membership",
+                        "quote": "彰化縣彰化市",
+                        "event": "FR03-B01"
+                      },
+                      "reason": "typed hard predicate"
+                    },
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "看完老火車和轉盤機關",
+                        "source": "看完老火車和轉盤機關",
+                        "certainty": "asserted",
+                        "atom": "a4"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                }
+              ],
+              "branches": [
+                {
+                  "anchor": "FR03-B02",
+                  "rows": [
+                    {
+                      "event": "FR03-B03",
+                      "state": "unknown",
+                      "partial": true,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "scope",
+                            "field": "trip_description",
+                            "op": "semantic",
+                            "value": "彰化行程",
+                            "source": "彰化行程",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "supported",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "trip_city_membership",
+                            "quote": "彰化縣彰化市",
+                            "event": "FR03-B01"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "drink",
+                            "op": "eq",
+                            "value": "紅茶",
+                            "source": "紅茶",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a2"
+                          },
+                          "state": "supported",
+                          "record_state": "supported",
+                          "provider": "luna_v2",
+                          "reason": "原文記載點了一杯紅茶。",
+                          "sources": [
+                            {
+                              "id": "FR03-B03.n1",
+                              "event": "FR03-B03",
+                              "field": "notes",
+                              "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；",
+                              "start": 0,
+                              "end": 22,
+                              "version": 1,
+                              "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+                            }
+                          ]
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "price",
+                            "op": "eq",
+                            "value": "七十元",
+                            "source": "花了七十元",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a3"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no unique indexed expenditure"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "喝紅茶",
+                            "source": "喝紅茶",
+                            "certainty": "asserted",
+                            "atom": "a5"
+                          },
+                          "state": "supported",
+                          "record_state": "supported",
+                          "provider": "luna_v2",
+                          "reason": "原文記載點紅茶，與喝紅茶的線索相符。",
+                          "sources": [
+                            {
+                              "id": "FR03-B03.n1",
+                              "event": "FR03-B03",
+                              "field": "notes",
+                              "quote": "我在車站巷口木窗茶屋點一杯紅茶，花費七十元；",
+                              "start": 0,
+                              "end": 22,
+                              "version": 1,
+                              "sha": "084e7bbc3ac00109b2fa372907475eaf05d793f6f63afb0de0d1b09df67cdc8a"
+                            }
+                          ]
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR03-B02",
+                          "FR03-B03"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR03-B",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1
+                        ]
+                      }
+                    },
+                    {
+                      "event": "FR03-B04",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "scope",
+                            "field": "trip_description",
+                            "op": "semantic",
+                            "value": "彰化行程",
+                            "source": "彰化行程",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "supported",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "trip_city_membership",
+                            "quote": "彰化縣彰化市",
+                            "event": "FR03-B01"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "drink",
+                            "op": "eq",
+                            "value": "紅茶",
+                            "source": "紅茶",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a2"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "price",
+                            "op": "eq",
+                            "value": "七十元",
+                            "source": "花了七十元",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a3"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no unique indexed expenditure"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "喝紅茶",
+                            "source": "喝紅茶",
+                            "certainty": "asserted",
+                            "atom": "a5"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR03-B02",
+                          "FR03-B03",
+                          "FR03-B04"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR03-B",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    },
+                    {
+                      "event": "FR03-B05",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "scope",
+                            "field": "trip_description",
+                            "op": "semantic",
+                            "value": "彰化行程",
+                            "source": "彰化行程",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "supported",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "trip_city_membership",
+                            "quote": "彰化縣彰化市",
+                            "event": "FR03-B01"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "drink",
+                            "op": "eq",
+                            "value": "紅茶",
+                            "source": "紅茶",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a2"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "price",
+                            "op": "eq",
+                            "value": "七十元",
+                            "source": "花了七十元",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a3"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no unique indexed expenditure"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "喝紅茶",
+                            "source": "喝紅茶",
+                            "certainty": "asserted",
+                            "atom": "a5"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR03-B02",
+                          "FR03-B03",
+                          "FR03-B04",
+                          "FR03-B05"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR03-B",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  ],
+                  "truncated": false
+                }
+              ],
+              "anchor_exhaustive": true
+            },
+            "request_id": "i1r1",
+            "compile_log": []
+          }
+        ]
+      }
+    ],
+    "plans": [
+      {
+        "requests": [
+          {
+            "intent": "identify",
+            "answer_unit": "place",
+            "projection": [
+              "place_name"
+            ],
+            "anchor": [
+              "看完老火車和轉盤機關"
+            ],
+            "target": [
+              "喝紅茶"
+            ],
+            "end_anchor": [],
+            "background": [
+              "彰化行程中"
+            ],
+            "related_event": [],
+            "relation": {
+              "operator": "AFTER",
+              "cue": "看完老火車和轉盤機關後",
+              "scope": "same_trip"
+            },
+            "quantifier": "unspecified",
+            "conditions": [
+              {
+                "role": "scope",
+                "field": "trip_description",
+                "op": "semantic",
+                "value": "彰化行程",
+                "source": "彰化行程",
+                "certainty": "asserted"
+              },
+              {
+                "role": "target",
+                "field": "drink",
+                "op": "eq",
+                "value": "紅茶",
+                "source": "紅茶",
+                "certainty": "asserted"
+              },
+              {
+                "role": "target",
+                "field": "price",
+                "op": "eq",
+                "value": "七十元",
+                "source": "花了七十元",
+                "certainty": "asserted"
+              }
+            ],
+            "relation_subject": "target",
+            "exclude_same_event": true
+          }
+        ]
+      }
+    ],
+    "rejected": [],
+    "collection_gaps": [],
+    "gold_ids": [
+      "FR03-B03"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q002",
+    "method": "SR",
+    "status": "invalid_evidence",
+    "ids": [],
+    "reason": "bad source or empty answer",
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "午餐點了半份蝦仁肉圓和一碗魚皮湯；吃完後沿著河樂廣場水池邊散步，看孩子追水花，並在陰影下坐了一會兒。",
+          "target_source_ids": [
+            "FR11-A04.FR11-A04.n1",
+            "FR11-A05.FR11-A05.n1"
+          ],
+          "context_source_ids": [
+            "FR11-A04.date",
+            "FR11-A04.time",
+            "FR11-A05.date",
+            "FR11-A05.time",
+            "FR11-A05.FR11-A05.n2"
+          ],
+          "checks": [
+            {
+              "kind": "after",
+              "event_id": "FR11-A05",
+              "reference_id": "FR11-A04",
+              "value": "",
+              "query_span": "吃完午餐後"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q002",
+    "method": "SG",
+    "status": "supported_proposal",
+    "ids": [
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "parts": [
+      {
+        "answer": "午餐點了半份蝦仁肉圓和一碗魚皮湯。吃完後沿著河樂廣場的水池邊散步，看孩子追著水花跑，並在陰影下坐了一會兒。",
+        "target": [
+          {
+            "id": "FR11-A04.n1",
+            "event": "FR11-A04",
+            "field": "notes",
+            "quote": "我點了半份蝦仁肉圓和一碗魚皮湯，湯頭清爽，肉圓外皮帶點脆。",
+            "start": 0,
+            "end": 29,
+            "version": 1,
+            "sha": "0fe970bbcb2efe01d3f4e03e9feaf58cb5e386e5ec83b360e3adbf67fc6313b0"
+          },
+          {
+            "id": "FR11-A05.n1",
+            "event": "FR11-A05",
+            "field": "notes",
+            "quote": "我沿著水池邊散步，看孩子追著水花跑，自己找陰影坐了一會兒。",
+            "start": 0,
+            "end": 29,
+            "version": 1,
+            "sha": "e31e8f7747920dc691832c914bc927750f6354cbf665d791d22cddd2a9fc69d4"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR11-A03.n1",
+            "event": "FR11-A03",
+            "field": "notes",
+            "quote": "我沿著攤位慢慢看，聽老闆招呼熟客，也看見幾種叫不出名字的乾貨。",
+            "start": 0,
+            "end": 31,
+            "version": 1,
+            "sha": "e98486d3d0c1c14587fac1f8da434a612436064d69824466fee8f0066cd0d8d5"
+          },
+          {
+            "id": "FR11-A04.date",
+            "event": "FR11-A04",
+            "field": "date",
+            "quote": "2024-11-02",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "0fe970bbcb2efe01d3f4e03e9feaf58cb5e386e5ec83b360e3adbf67fc6313b0"
+          },
+          {
+            "id": "FR11-A05.date",
+            "event": "FR11-A05",
+            "field": "date",
+            "quote": "2024-11-02",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "e31e8f7747920dc691832c914bc927750f6354cbf665d791d22cddd2a9fc69d4"
+          },
+          {
+            "id": "FR11-A04.time",
+            "event": "FR11-A04",
+            "field": "time",
+            "quote": "12:40",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "0fe970bbcb2efe01d3f4e03e9feaf58cb5e386e5ec83b360e3adbf67fc6313b0"
+          },
+          {
+            "id": "FR11-A05.time",
+            "event": "FR11-A05",
+            "field": "time",
+            "quote": "14:15",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "e31e8f7747920dc691832c914bc927750f6354cbf665d791d22cddd2a9fc69d4"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "after",
+              "event_id": "FR11-A05",
+              "reference_id": "FR11-A04",
+              "value": "",
+              "query_span": "吃完午餐後"
+            },
+            "pass": true,
+            "detail": {
+              "ids": [
+                "FR11-A04",
+                "FR11-A05"
+              ],
+              "source": "NEXT",
+              "trip_id": "FR11-A",
+              "trip_version": 1,
+              "versions": [
+                1,
+                1
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "coverage": null,
+    "model_declared_checks": 1,
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "午餐點了半份蝦仁肉圓和一碗魚皮湯。吃完後沿著河樂廣場的水池邊散步，看孩子追著水花跑，並在陰影下坐了一會兒。",
+          "target_source_ids": [
+            "FR11-A04.n1",
+            "FR11-A05.n1"
+          ],
+          "context_source_ids": [
+            "FR11-A03.n1",
+            "FR11-A04.date",
+            "FR11-A05.date",
+            "FR11-A04.time",
+            "FR11-A05.time"
+          ],
+          "checks": [
+            {
+              "kind": "after",
+              "event_id": "FR11-A05",
+              "reference_id": "FR11-A04",
+              "value": "",
+              "query_span": "吃完午餐後"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "hit": true,
+    "wrong": false
+  },
+  {
+    "id": "Q002",
+    "method": "TG",
+    "status": "needs_clarification",
+    "ids": [],
+    "readings": [
+      {
+        "status": "needs_clarification",
+        "ids": [],
+        "readings": [
+          {
+            "status": "insufficient_evidence",
+            "ids": [],
+            "located": [],
+            "trace": {
+              "anchors": [
+                {
+                  "event": "FR11-A04",
+                  "state": "supported",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "record_state": "supported",
+                      "provider": "luna_v2",
+                      "reason": "原文提及午餐。",
+                      "sources": [
+                        {
+                          "id": "FR11-A04.n2",
+                          "event": "FR11-A04",
+                          "field": "notes",
+                          "quote": "午餐吃得剛好，坐在窗邊看人群來來去去，心情也安定下來。",
+                          "start": 29,
+                          "end": 56,
+                          "version": 1,
+                          "sha": "0fe970bbcb2efe01d3f4e03e9feaf58cb5e386e5ec83b360e3adbf67fc6313b0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-B04",
+                  "state": "supported",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "supported",
+                      "record_state": "supported",
+                      "provider": "luna_v2",
+                      "reason": "原文提及午餐。",
+                      "sources": [
+                        {
+                          "id": "FR11-B04.n2",
+                          "event": "FR11-B04",
+                          "field": "notes",
+                          "quote": "午餐花了二百四十元，吃完走回街上時，覺得鹹香味很適合港邊午後。",
+                          "start": 26,
+                          "end": 57,
+                          "version": 1,
+                          "sha": "570faf4903961588cd53323bb54d382cff9acf2e61b7d5181432adea1cbc5ffe"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A02",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A05",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A07",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a1"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                }
+              ],
+              "branches": [
+                {
+                  "anchor": "FR11-A04",
+                  "rows": [
+                    {
+                      "event": "FR11-A05",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "早上的攤位逛完後",
+                            "source": "早上的攤位逛完後",
+                            "certainty": "asserted",
+                            "atom": "a2"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-A04",
+                          "FR11-A05"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-A",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1
+                        ]
+                      }
+                    },
+                    {
+                      "event": "FR11-A06",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "早上的攤位逛完後",
+                            "source": "早上的攤位逛完後",
+                            "certainty": "asserted",
+                            "atom": "a2"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-A04",
+                          "FR11-A05",
+                          "FR11-A06"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-A",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    },
+                    {
+                      "event": "FR11-A07",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "早上的攤位逛完後",
+                            "source": "早上的攤位逛完後",
+                            "certainty": "asserted",
+                            "atom": "a2"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-A04",
+                          "FR11-A05",
+                          "FR11-A06",
+                          "FR11-A07"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-A",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  ],
+                  "truncated": false
+                },
+                {
+                  "anchor": "FR11-B04",
+                  "rows": [
+                    {
+                      "event": "FR11-B05",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "早上的攤位逛完後",
+                            "source": "早上的攤位逛完後",
+                            "certainty": "asserted",
+                            "atom": "a2"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-B04",
+                          "FR11-B05"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-B",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  ],
+                  "truncated": false
+                }
+              ],
+              "anchor_exhaustive": false
+            },
+            "request_id": "i1r1",
+            "compile_log": []
+          },
+          {
+            "status": "needs_clarification",
+            "ids": [],
+            "trace": {
+              "anchors": [
+                {
+                  "event": "FR11-A04",
+                  "state": "supported",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a2"
+                      },
+                      "state": "supported",
+                      "record_state": "supported",
+                      "provider": "luna_v2",
+                      "reason": "原文提及午餐。",
+                      "sources": [
+                        {
+                          "id": "FR11-A04.n2",
+                          "event": "FR11-A04",
+                          "field": "notes",
+                          "quote": "午餐吃得剛好，坐在窗邊看人群來來去去，心情也安定下來。",
+                          "start": 29,
+                          "end": 56,
+                          "version": 1,
+                          "sha": "0fe970bbcb2efe01d3f4e03e9feaf58cb5e386e5ec83b360e3adbf67fc6313b0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-B04",
+                  "state": "supported",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a2"
+                      },
+                      "state": "supported",
+                      "record_state": "supported",
+                      "provider": "luna_v2",
+                      "reason": "原文提及午餐。",
+                      "sources": [
+                        {
+                          "id": "FR11-B04.n2",
+                          "event": "FR11-B04",
+                          "field": "notes",
+                          "quote": "午餐花了二百四十元，吃完走回街上時，覺得鹹香味很適合港邊午後。",
+                          "start": 26,
+                          "end": 57,
+                          "version": 1,
+                          "sha": "570faf4903961588cd53323bb54d382cff9acf2e61b7d5181432adea1cbc5ffe"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A02",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a2"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A05",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a2"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                },
+                {
+                  "event": "FR11-A07",
+                  "state": "unknown",
+                  "partial": false,
+                  "items": [
+                    {
+                      "atom": {
+                        "role": "anchor",
+                        "kind": "cue",
+                        "value": "午餐",
+                        "source": "午餐",
+                        "certainty": "asserted",
+                        "atom": "a2"
+                      },
+                      "state": "unknown",
+                      "quote": "",
+                      "field": "notes",
+                      "provider": "local",
+                      "reason": "no validated source selection"
+                    }
+                  ]
+                }
+              ],
+              "branches": [
+                {
+                  "anchor": "FR11-A04",
+                  "rows": [
+                    {
+                      "event": "FR11-A05",
+                      "state": "supported",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "time_of_day",
+                            "op": "semantic",
+                            "value": "午後",
+                            "source": "午後",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "supported",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "time_of_day",
+                            "quote": "time metadata: 14:15 (conventional period)"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "午後散步",
+                            "source": "午後散步",
+                            "certainty": "asserted",
+                            "atom": "a3"
+                          },
+                          "state": "supported",
+                          "record_state": "supported",
+                          "provider": "luna_v2",
+                          "reason": "本人沿水池邊散步，原文明確標示午後。",
+                          "sources": [
+                            {
+                              "id": "FR11-A05.n1",
+                              "event": "FR11-A05",
+                              "field": "notes",
+                              "quote": "我沿著水池邊散步，看孩子追著水花跑，自己找陰影坐了一會兒。",
+                              "start": 0,
+                              "end": 29,
+                              "version": 1,
+                              "sha": "e31e8f7747920dc691832c914bc927750f6354cbf665d791d22cddd2a9fc69d4"
+                            },
+                            {
+                              "id": "FR11-A05.n2",
+                              "event": "FR11-A05",
+                              "field": "notes",
+                              "quote": "午後光線落在水面上，城市聲音像退遠了，適合把步調放慢。",
+                              "start": 29,
+                              "end": 56,
+                              "version": 1,
+                              "sha": "e31e8f7747920dc691832c914bc927750f6354cbf665d791d22cddd2a9fc69d4"
+                            }
+                          ]
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-A04",
+                          "FR11-A05"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-A",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1
+                        ]
+                      }
+                    },
+                    {
+                      "event": "FR11-A06",
+                      "state": "unknown",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "time_of_day",
+                            "op": "semantic",
+                            "value": "午後",
+                            "source": "午後",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "supported",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "time_of_day",
+                            "quote": "time metadata: 16:10 (conventional period)"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "午後散步",
+                            "source": "午後散步",
+                            "certainty": "asserted",
+                            "atom": "a3"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-A04",
+                          "FR11-A05",
+                          "FR11-A06"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-A",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    },
+                    {
+                      "event": "FR11-A07",
+                      "state": "contradicted",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "time_of_day",
+                            "op": "semantic",
+                            "value": "午後",
+                            "source": "午後",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "contradicted",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "time_of_day",
+                            "quote": "time metadata: 18:00 (conventional period)"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "午後散步",
+                            "source": "午後散步",
+                            "certainty": "asserted",
+                            "atom": "a3"
+                          },
+                          "state": "unknown",
+                          "quote": "",
+                          "field": "notes",
+                          "provider": "local",
+                          "reason": "no validated source selection"
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-A04",
+                          "FR11-A05",
+                          "FR11-A06",
+                          "FR11-A07"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-A",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1,
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  ],
+                  "truncated": false
+                },
+                {
+                  "anchor": "FR11-B04",
+                  "rows": [
+                    {
+                      "event": "FR11-B05",
+                      "state": "supported",
+                      "partial": false,
+                      "items": [
+                        {
+                          "atom": {
+                            "role": "target",
+                            "field": "time_of_day",
+                            "op": "semantic",
+                            "value": "午後",
+                            "source": "午後",
+                            "certainty": "asserted",
+                            "kind": "condition",
+                            "atom": "a1"
+                          },
+                          "state": "supported",
+                          "provider": "metadata",
+                          "proof": {
+                            "field": "time_of_day",
+                            "quote": "time metadata: 14:00 (conventional period)"
+                          },
+                          "reason": "typed hard predicate"
+                        },
+                        {
+                          "atom": {
+                            "role": "target",
+                            "kind": "cue",
+                            "value": "午後散步",
+                            "source": "午後散步",
+                            "certainty": "asserted",
+                            "atom": "a3"
+                          },
+                          "state": "supported",
+                          "record_state": "supported",
+                          "provider": "luna_v2",
+                          "reason": "本人沿河岸步道行走，原文明確標示午後。",
+                          "sources": [
+                            {
+                              "id": "FR11-B05.n1",
+                              "event": "FR11-B05",
+                              "field": "notes",
+                              "quote": "我沿著河岸步道走到橋下，看水面反射兩側樓影，也看見船慢慢靠岸。",
+                              "start": 0,
+                              "end": 31,
+                              "version": 1,
+                              "sha": "fbcbe48497d94d18b5092943b8678c278c639415961f841327146f3e300e7f86"
+                            },
+                            {
+                              "id": "FR11-B05.n2",
+                              "event": "FR11-B05",
+                              "field": "notes",
+                              "quote": "午後風不算大，我在欄杆旁停留，讓眼睛從展廳裡的文字休息。",
+                              "start": 31,
+                              "end": 59,
+                              "version": 1,
+                              "sha": "fbcbe48497d94d18b5092943b8678c278c639415961f841327146f3e300e7f86"
+                            }
+                          ]
+                        }
+                      ],
+                      "path": {
+                        "ids": [
+                          "FR11-B04",
+                          "FR11-B05"
+                        ],
+                        "source": "NEXT",
+                        "trip_id": "FR11-B",
+                        "trip_version": 1,
+                        "versions": [
+                          1,
+                          1
+                        ]
+                      }
+                    }
+                  ],
+                  "truncated": false
+                }
+              ],
+              "anchor_exhaustive": false
+            },
+            "reason": "anchor alternatives differ",
+            "request_id": "i1r2",
+            "compile_log": []
+          }
+        ]
+      }
+    ],
+    "plans": [
+      {
+        "requests": [
+          {
+            "intent": "identify",
+            "answer_unit": "event",
+            "projection": [
+              "dish"
+            ],
+            "anchor": [
+              "午餐"
+            ],
+            "target": [
+              "早上的攤位逛完後"
+            ],
+            "end_anchor": [],
+            "background": [],
+            "related_event": [],
+            "relation": {
+              "operator": "AFTER",
+              "cue": "早上的攤位逛完後",
+              "scope": "unspecified"
+            },
+            "quantifier": "unspecified",
+            "conditions": []
+          },
+          {
+            "intent": "identify",
+            "answer_unit": "event",
+            "projection": [
+              "experience"
+            ],
+            "anchor": [
+              "午餐"
+            ],
+            "target": [
+              "午後散步"
+            ],
+            "end_anchor": [],
+            "background": [],
+            "related_event": [],
+            "relation": {
+              "operator": "AFTER",
+              "cue": "吃完午餐後",
+              "scope": "unspecified"
+            },
+            "quantifier": "unspecified",
+            "conditions": [
+              {
+                "role": "target",
+                "field": "time_of_day",
+                "op": "eq",
+                "value": "午後",
+                "source": "午後",
+                "certainty": "asserted"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "reason": "invalid_or_conflicting_not_recorded",
+        "key": [
+          "p2",
+          "FR11-B04"
+        ]
+      }
+    ],
+    "collection_gaps": [],
+    "gold_ids": [
+      "FR11-A04",
+      "FR11-A05"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q046",
+    "method": "SR",
+    "status": "needs_clarification",
+    "ids": [],
+    "reason": "collection only candidate scope",
+    "located": [
+      "FR05-B08"
+    ],
+    "parts": [
+      {
+        "answer": "5月17日騎車途中有記錄到的休息點是「堤岸白椅休息處」；你在那裡坐下補水。",
+        "target": [
+          {
+            "id": "FR05-B08.place_name",
+            "event": "FR05-B08",
+            "field": "place_name",
+            "quote": "堤岸白椅休息處",
+            "start": 0,
+            "end": 7,
+            "version": 1,
+            "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+          },
+          {
+            "id": "FR05-B08.n1",
+            "event": "FR05-B08",
+            "field": "notes",
+            "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。",
+            "start": 0,
+            "end": 23,
+            "version": 1,
+            "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR05-B08.date",
+            "event": "FR05-B08",
+            "field": "date",
+            "quote": "2024-05-17",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+          },
+          {
+            "id": "FR05-B07.n1",
+            "event": "FR05-B07",
+            "field": "notes",
+            "quote": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。",
+            "start": 0,
+            "end": 26,
+            "version": 1,
+            "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "date",
+              "event_id": "FR05-B08",
+              "reference_id": "",
+              "value": "2024-05-17",
+              "query_span": "5月17日"
+            },
+            "pass": true,
+            "detail": "date: 2024-05-17"
+          },
+          {
+            "check": {
+              "kind": "date",
+              "event_id": "FR05-B07",
+              "reference_id": "",
+              "value": "2024-05-17",
+              "query_span": "5月17日"
+            },
+            "pass": true,
+            "detail": "date: 2024-05-17"
+          },
+          {
+            "check": {
+              "kind": "same_day",
+              "event_id": "FR05-B08",
+              "reference_id": "FR05-B07",
+              "value": "",
+              "query_span": "騎車途中"
+            },
+            "pass": true,
+            "detail": "date"
+          }
+        ]
+      }
+    ],
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "5月17日騎車途中有記錄到的休息點是「堤岸白椅休息處」；你在那裡坐下補水。",
+          "target_source_ids": [
+            "FR05-B08.place_name",
+            "FR05-B08.n1"
+          ],
+          "context_source_ids": [
+            "FR05-B08.date",
+            "FR05-B07.n1"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-B08",
+              "reference_id": "",
+              "value": "2024-05-17",
+              "query_span": "5月17日"
+            },
+            {
+              "kind": "date",
+              "event_id": "FR05-B07",
+              "reference_id": "",
+              "value": "2024-05-17",
+              "query_span": "5月17日"
+            },
+            {
+              "kind": "same_day",
+              "event_id": "FR05-B08",
+              "reference_id": "FR05-B07",
+              "value": "",
+              "query_span": "騎車途中"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "candidate_only",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR05-B08"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q046",
+    "method": "SG",
+    "status": "needs_clarification",
+    "ids": [],
+    "reason": "collection only candidate scope",
+    "located": [
+      "FR05-B08"
+    ],
+    "parts": [
+      {
+        "answer": "堤岸白椅休息處：騎車途中坐下補水的休息點。",
+        "target": [
+          {
+            "id": "FR05-B08.place_name",
+            "event": "FR05-B08",
+            "field": "place_name",
+            "quote": "堤岸白椅休息處",
+            "start": 0,
+            "end": 7,
+            "version": 1,
+            "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+          },
+          {
+            "id": "FR05-B08.n1",
+            "event": "FR05-B08",
+            "field": "notes",
+            "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。",
+            "start": 0,
+            "end": 23,
+            "version": 1,
+            "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR05-B08.date",
+            "event": "FR05-B08",
+            "field": "date",
+            "quote": "2024-05-17",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+          },
+          {
+            "id": "FR05-B07.n1",
+            "event": "FR05-B07",
+            "field": "notes",
+            "quote": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。",
+            "start": 0,
+            "end": 26,
+            "version": 1,
+            "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "date",
+              "event_id": "FR05-B08",
+              "reference_id": "",
+              "value": "2024-05-17",
+              "query_span": "5月17日"
+            },
+            "pass": true,
+            "detail": "date: 2024-05-17"
+          }
+        ]
+      }
+    ],
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "堤岸白椅休息處：騎車途中坐下補水的休息點。",
+          "target_source_ids": [
+            "FR05-B08.place_name",
+            "FR05-B08.n1"
+          ],
+          "context_source_ids": [
+            "FR05-B08.date",
+            "FR05-B07.n1"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR05-B08",
+              "reference_id": "",
+              "value": "2024-05-17",
+              "query_span": "5月17日"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "candidate_only",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR05-B08"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q046",
+    "method": "TG",
+    "status": "needs_clarification",
+    "ids": [],
+    "reason": "declared collection outside packet",
+    "located": [
+      "FR05-B08"
+    ],
+    "readings": [
+      {
+        "status": "supported_proposal",
+        "ids": [
+          "FR05-B08"
+        ],
+        "readings": [
+          {
+            "status": "supported_proposal",
+            "ids": [
+              "FR05-B08"
+            ],
+            "located": [
+              "FR05-B08"
+            ],
+            "facts": {
+              "FR05-B08": {
+                "place_name": {
+                  "value": "堤岸白椅休息處",
+                  "field": "place_name",
+                  "quote": "堤岸白椅休息處"
+                }
+              }
+            },
+            "trace": [
+              {
+                "event": "FR05-B07",
+                "state": "contradicted",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "eq",
+                      "value": "騎車",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "supported",
+                    "record_state": "supported",
+                    "provider": "luna_v2",
+                    "reason": "原文記載沿自行車道騎行。",
+                    "sources": [
+                      {
+                        "id": "FR05-B07.n1",
+                        "event": "FR05-B07",
+                        "field": "notes",
+                        "quote": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。",
+                        "start": 0,
+                        "end": 26,
+                        "version": 1,
+                        "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+                      }
+                    ]
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "稍微歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a3"
+                    },
+                    "state": "contradicted",
+                    "record_state": "not_recorded",
+                    "provider": "luna_v2",
+                    "reason": "Luna explicitly reports no matching recorded activity in reviewed event; not a world claim",
+                    "sources": [
+                      {
+                        "id": "FR05-B07.n1",
+                        "event": "FR05-B07",
+                        "field": "notes",
+                        "quote": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。",
+                        "start": 0,
+                        "end": 26,
+                        "version": 1,
+                        "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+                      },
+                      {
+                        "id": "FR05-B07.n2",
+                        "event": "FR05-B07",
+                        "field": "notes",
+                        "quote": "工業景色和水面並排，少了觀光明信片的整齊，反而讓我感到城市真實而有力量。",
+                        "start": 26,
+                        "end": 62,
+                        "version": 1,
+                        "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+                      }
+                    ]
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "contradicted",
+                    "record_state": "not_recorded",
+                    "provider": "luna_v2",
+                    "reason": "Luna explicitly reports no matching recorded activity in reviewed event; not a world claim",
+                    "sources": [
+                      {
+                        "id": "FR05-B07.n1",
+                        "event": "FR05-B07",
+                        "field": "notes",
+                        "quote": "我沿前鎮河岸自行車道騎過堤岸，看到貨船慢慢轉向港區。",
+                        "start": 0,
+                        "end": 26,
+                        "version": 1,
+                        "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+                      },
+                      {
+                        "id": "FR05-B07.n2",
+                        "event": "FR05-B07",
+                        "field": "notes",
+                        "quote": "工業景色和水面並排，少了觀光明信片的整齊，反而讓我感到城市真實而有力量。",
+                        "start": 26,
+                        "end": 62,
+                        "version": 1,
+                        "sha": "7fd0dc9d2ca56e6c1531174631ab92cf6d6828b767685b33e5b53b7d7fc1fb1a"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "event": "FR05-B08",
+                "state": "supported",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "eq",
+                      "value": "騎車",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "supported",
+                    "record_state": "supported",
+                    "provider": "luna_v2",
+                    "reason": "前一個相鄰事件記載沿自行車道騎行；同旅程、同日期相鄰兩步內，可作活動脈絡。",
+                    "sources": [
+                      {
+                        "id": "FR05-B08.n1",
+                        "event": "FR05-B08",
+                        "field": "notes",
+                        "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。",
+                        "start": 0,
+                        "end": 23,
+                        "version": 1,
+                        "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+                      }
+                    ]
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "稍微歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a3"
+                    },
+                    "state": "supported",
+                    "record_state": "supported",
+                    "provider": "luna_v2",
+                    "reason": "原文記載在休息處補水，符合其中一項活動。",
+                    "sources": [
+                      {
+                        "id": "FR05-B08.n1",
+                        "event": "FR05-B08",
+                        "field": "notes",
+                        "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。",
+                        "start": 0,
+                        "end": 23,
+                        "version": 1,
+                        "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+                      }
+                    ]
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "supported",
+                    "record_state": "supported",
+                    "provider": "luna_v2",
+                    "reason": "原文記載坐在白椅休息處補水，符合休息點線索。",
+                    "sources": [
+                      {
+                        "id": "FR05-B08.place_name",
+                        "event": "FR05-B08",
+                        "field": "place_name",
+                        "quote": "堤岸白椅休息處",
+                        "start": 0,
+                        "end": 7,
+                        "version": 1,
+                        "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+                      },
+                      {
+                        "id": "FR05-B08.n1",
+                        "event": "FR05-B08",
+                        "field": "notes",
+                        "quote": "我坐在堤岸白椅休息處補水，遠遠聽見工地機具聲。",
+                        "start": 0,
+                        "end": 23,
+                        "version": 1,
+                        "sha": "49b49350b9d8f8c033ecff67b180741b1a48216cf0ad8ed5f4f2fcf48df49026"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "event": "FR05-B09",
+                "state": "contradicted",
+                "partial": false,
+                "items": [
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "date",
+                      "op": "partial",
+                      "value": "05-17",
+                      "source": "5月17日",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a1"
+                    },
+                    "state": "supported",
+                    "provider": "metadata",
+                    "proof": {
+                      "field": "date",
+                      "quote": "date: 2024-05-17"
+                    },
+                    "reason": "typed hard predicate"
+                  },
+                  {
+                    "atom": {
+                      "role": "scope",
+                      "field": "activity",
+                      "op": "eq",
+                      "value": "騎車",
+                      "source": "騎車途中",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a2"
+                    },
+                    "state": "unknown",
+                    "quote": "",
+                    "field": "notes",
+                    "provider": "local",
+                    "reason": "no validated source selection"
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "field": "activity",
+                      "op": "any_of",
+                      "value": [
+                        "補水",
+                        "擦汗",
+                        "稍微歇息"
+                      ],
+                      "source": "補水、擦汗或稍微歇息",
+                      "certainty": "asserted",
+                      "kind": "condition",
+                      "atom": "a3"
+                    },
+                    "state": "contradicted",
+                    "record_state": "not_recorded",
+                    "provider": "luna_v2",
+                    "reason": "Luna explicitly reports no matching recorded activity in reviewed event; not a world claim",
+                    "sources": [
+                      {
+                        "id": "FR05-B09.n1",
+                        "event": "FR05-B09",
+                        "field": "notes",
+                        "quote": "我在南風魚丸麵攤點魚丸湯麵和滷豆腐，總共一百四十五元。",
+                        "start": 0,
+                        "end": 27,
+                        "version": 1,
+                        "sha": "f4c36285f9316f038f2b189282d5fe3abe04730a4f75cc023971220859b8797d"
+                      },
+                      {
+                        "id": "FR05-B09.n2",
+                        "event": "FR05-B09",
+                        "field": "notes",
+                        "quote": "湯麵很快就上桌，我吃完後把沿途看到的船影記在手機備忘錄裡。",
+                        "start": 27,
+                        "end": 56,
+                        "version": 1,
+                        "sha": "f4c36285f9316f038f2b189282d5fe3abe04730a4f75cc023971220859b8797d"
+                      }
+                    ]
+                  },
+                  {
+                    "atom": {
+                      "role": "target",
+                      "kind": "cue",
+                      "value": "休息點",
+                      "source": "休息點",
+                      "certainty": "asserted",
+                      "atom": "a4"
+                    },
+                    "state": "contradicted",
+                    "record_state": "not_recorded",
+                    "provider": "luna_v2",
+                    "reason": "Luna explicitly reports no matching recorded activity in reviewed event; not a world claim",
+                    "sources": [
+                      {
+                        "id": "FR05-B09.n1",
+                        "event": "FR05-B09",
+                        "field": "notes",
+                        "quote": "我在南風魚丸麵攤點魚丸湯麵和滷豆腐，總共一百四十五元。",
+                        "start": 0,
+                        "end": 27,
+                        "version": 1,
+                        "sha": "f4c36285f9316f038f2b189282d5fe3abe04730a4f75cc023971220859b8797d"
+                      },
+                      {
+                        "id": "FR05-B09.n2",
+                        "event": "FR05-B09",
+                        "field": "notes",
+                        "quote": "湯麵很快就上桌，我吃完後把沿途看到的船影記在手機備忘錄裡。",
+                        "start": 27,
+                        "end": 56,
+                        "version": 1,
+                        "sha": "f4c36285f9316f038f2b189282d5fe3abe04730a4f75cc023971220859b8797d"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "coverage": {
+              "reviewed": 3,
+              "exhaustive": true
+            },
+            "request_id": "i1r1",
+            "compile_log": []
+          }
+        ]
+      }
+    ],
+    "plans": [
+      {
+        "requests": [
+          {
+            "intent": "list",
+            "answer_unit": "place_set",
+            "projection": [
+              "place_name"
+            ],
+            "anchor": [],
+            "target": [
+              "休息點"
+            ],
+            "end_anchor": [],
+            "background": [],
+            "related_event": [],
+            "relation": {
+              "operator": "NONE",
+              "cue": "",
+              "scope": "unspecified"
+            },
+            "quantifier": "all",
+            "conditions": [
+              {
+                "role": "scope",
+                "field": "date",
+                "op": "partial",
+                "value": "05-17",
+                "source": "5月17日",
+                "certainty": "asserted"
+              },
+              {
+                "role": "scope",
+                "field": "activity",
+                "op": "eq",
+                "value": "騎車",
+                "source": "騎車途中",
+                "certainty": "asserted"
+              },
+              {
+                "role": "target",
+                "field": "activity",
+                "op": "any_of",
+                "value": [
+                  "補水",
+                  "擦汗",
+                  "稍微歇息"
+                ],
+                "source": "補水、擦汗或稍微歇息",
+                "certainty": "asserted"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "reason": "invalid_or_conflicting_not_recorded",
+        "key": [
+          "p1",
+          "FR05-B09"
+        ]
+      },
+      {
+        "reason": "invalid_projection",
+        "key": [
+          "i1r1",
+          "FR05-B08",
+          "activity"
+        ]
+      }
+    ],
+    "collection_gaps": [
+      "i1r1"
+    ],
+    "gold_ids": [
+      "FR05-B08"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q028",
+    "method": "SR",
+    "status": "invalid_evidence",
+    "ids": [],
+    "reason": "deterministic check failed",
+    "checks": [
+      {
+        "check": {
+          "kind": "next_day",
+          "event_id": "FR18-A06",
+          "reference_id": "FR18-A05",
+          "value": "",
+          "query_span": "隔天"
+        },
+        "pass": false,
+        "detail": "reference not cited"
+      }
+    ],
+    "parts": [
+      {
+        "answer": "六月二日那次，你看到漁船回到岸邊、漁夫整理漁網，海鳥跟著船尾盤旋，港口很忙碌。",
+        "target": [
+          {
+            "id": "FR18-A05.n1",
+            "event": "FR18-A05",
+            "field": "notes",
+            "quote": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+            "start": 0,
+            "end": 46,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR18-A05.date",
+            "event": "FR18-A05",
+            "field": "date",
+            "quote": "2025-06-02",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          },
+          {
+            "id": "FR18-A05.time",
+            "event": "FR18-A05",
+            "field": "time",
+            "quote": "14:00",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          },
+          {
+            "id": "FR18-A05.place_name",
+            "event": "FR18-A05",
+            "field": "place_name",
+            "quote": "白礁漁港",
+            "start": 0,
+            "end": 4,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "date",
+              "event_id": "FR18-A05",
+              "reference_id": "",
+              "value": "2025-06-02",
+              "query_span": "六月二日"
+            },
+            "pass": true,
+            "detail": "date: 2025-06-02"
+          }
+        ]
+      },
+      {
+        "answer": "隔天清晨，你看到魚販卸下冰箱與漁獲，灰藍色的海面；你覺得這裡比昨天安靜。",
+        "target": [
+          {
+            "id": "FR18-A06.n1",
+            "event": "FR18-A06",
+            "field": "notes",
+            "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；",
+            "start": 0,
+            "end": 29,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          },
+          {
+            "id": "FR18-A06.n2",
+            "event": "FR18-A06",
+            "field": "notes",
+            "quote": "同一處景色比昨天安靜，讓我想多看一會。",
+            "start": 29,
+            "end": 48,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR18-A06.date",
+            "event": "FR18-A06",
+            "field": "date",
+            "quote": "2025-06-03",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          },
+          {
+            "id": "FR18-A06.time",
+            "event": "FR18-A06",
+            "field": "time",
+            "quote": "07:20",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          },
+          {
+            "id": "FR18-A06.place_name",
+            "event": "FR18-A06",
+            "field": "place_name",
+            "quote": "白礁漁港",
+            "start": 0,
+            "end": 4,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "next_day",
+              "event_id": "FR18-A06",
+              "reference_id": "FR18-A05",
+              "value": "",
+              "query_span": "隔天"
+            },
+            "pass": false,
+            "detail": "reference not cited"
+          },
+          {
+            "check": {
+              "kind": "time_period",
+              "event_id": "FR18-A06",
+              "reference_id": "",
+              "value": "清晨",
+              "query_span": "清晨"
+            },
+            "pass": true,
+            "detail": "time metadata: 07:20 (conventional period)"
+          }
+        ]
+      }
+    ],
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "六月二日那次，你看到漁船回到岸邊、漁夫整理漁網，海鳥跟著船尾盤旋，港口很忙碌。",
+          "target_source_ids": [
+            "FR18-A05.n1"
+          ],
+          "context_source_ids": [
+            "FR18-A05.date",
+            "FR18-A05.time",
+            "FR18-A05.place_name"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR18-A05",
+              "reference_id": "",
+              "value": "2025-06-02",
+              "query_span": "六月二日"
+            }
+          ]
+        },
+        {
+          "answer": "隔天清晨，你看到魚販卸下冰箱與漁獲，灰藍色的海面；你覺得這裡比昨天安靜。",
+          "target_source_ids": [
+            "FR18-A06.n1",
+            "FR18-A06.n2"
+          ],
+          "context_source_ids": [
+            "FR18-A06.date",
+            "FR18-A06.time",
+            "FR18-A06.place_name"
+          ],
+          "checks": [
+            {
+              "kind": "next_day",
+              "event_id": "FR18-A06",
+              "reference_id": "FR18-A05",
+              "value": "",
+              "query_span": "隔天"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "FR18-A06",
+              "reference_id": "",
+              "value": "清晨",
+              "query_span": "清晨"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR18-A05",
+      "FR18-A06"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q028",
+    "method": "SG",
+    "status": "invalid_evidence",
+    "ids": [],
+    "reason": "deterministic check failed",
+    "checks": [
+      {
+        "check": {
+          "kind": "after",
+          "event_id": "FR18-A06",
+          "reference_id": "FR18-A05",
+          "value": "",
+          "query_span": "隔天"
+        },
+        "pass": false,
+        "detail": "reference not cited"
+      }
+    ],
+    "parts": [
+      {
+        "answer": "六月二日那次，你看見漁船回到岸邊、漁夫整理漁網，海鳥跟著船尾盤旋，港口聲音忙碌。",
+        "target": [
+          {
+            "id": "FR18-A05.n1",
+            "event": "FR18-A05",
+            "field": "notes",
+            "quote": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+            "start": 0,
+            "end": 46,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR18-A05.date",
+            "event": "FR18-A05",
+            "field": "date",
+            "quote": "2025-06-02",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          },
+          {
+            "id": "FR18-A05.time",
+            "event": "FR18-A05",
+            "field": "time",
+            "quote": "14:00",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          },
+          {
+            "id": "FR18-A05.place_name",
+            "event": "FR18-A05",
+            "field": "place_name",
+            "quote": "白礁漁港",
+            "start": 0,
+            "end": 4,
+            "version": 1,
+            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "date",
+              "event_id": "FR18-A05",
+              "reference_id": "",
+              "value": "2025-06-02",
+              "query_span": "六月二日"
+            },
+            "pass": true,
+            "detail": "date: 2025-06-02"
+          }
+        ]
+      },
+      {
+        "answer": "隔天清晨再到港邊時，你看見魚販卸下冰箱與漁獲，海面泛著灰藍光；你覺得同一處比前一天安靜。",
+        "target": [
+          {
+            "id": "FR18-A06.n1",
+            "event": "FR18-A06",
+            "field": "notes",
+            "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；",
+            "start": 0,
+            "end": 29,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          },
+          {
+            "id": "FR18-A06.n2",
+            "event": "FR18-A06",
+            "field": "notes",
+            "quote": "同一處景色比昨天安靜，讓我想多看一會。",
+            "start": 29,
+            "end": 48,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          }
+        ],
+        "context": [
+          {
+            "id": "FR18-A06.date",
+            "event": "FR18-A06",
+            "field": "date",
+            "quote": "2025-06-03",
+            "start": 0,
+            "end": 10,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          },
+          {
+            "id": "FR18-A06.time",
+            "event": "FR18-A06",
+            "field": "time",
+            "quote": "07:20",
+            "start": 0,
+            "end": 5,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          },
+          {
+            "id": "FR18-A06.place_name",
+            "event": "FR18-A06",
+            "field": "place_name",
+            "quote": "白礁漁港",
+            "start": 0,
+            "end": 4,
+            "version": 1,
+            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+          }
+        ],
+        "checks": [
+          {
+            "check": {
+              "kind": "date",
+              "event_id": "FR18-A06",
+              "reference_id": "",
+              "value": "2025-06-03",
+              "query_span": "隔天"
+            },
+            "pass": true,
+            "detail": "date: 2025-06-03"
+          },
+          {
+            "check": {
+              "kind": "time_period",
+              "event_id": "FR18-A06",
+              "reference_id": "",
+              "value": "清晨",
+              "query_span": "清晨"
+            },
+            "pass": true,
+            "detail": "time metadata: 07:20 (conventional period)"
+          },
+          {
+            "check": {
+              "kind": "after",
+              "event_id": "FR18-A06",
+              "reference_id": "FR18-A05",
+              "value": "",
+              "query_span": "隔天"
+            },
+            "pass": false,
+            "detail": "reference not cited"
+          }
+        ]
+      }
+    ],
+    "model_output": {
+      "status": "supported_proposal",
+      "parts": [
+        {
+          "answer": "六月二日那次，你看見漁船回到岸邊、漁夫整理漁網，海鳥跟著船尾盤旋，港口聲音忙碌。",
+          "target_source_ids": [
+            "FR18-A05.n1"
+          ],
+          "context_source_ids": [
+            "FR18-A05.date",
+            "FR18-A05.time",
+            "FR18-A05.place_name"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR18-A05",
+              "reference_id": "",
+              "value": "2025-06-02",
+              "query_span": "六月二日"
+            }
+          ]
+        },
+        {
+          "answer": "隔天清晨再到港邊時，你看見魚販卸下冰箱與漁獲，海面泛著灰藍光；你覺得同一處比前一天安靜。",
+          "target_source_ids": [
+            "FR18-A06.n1",
+            "FR18-A06.n2"
+          ],
+          "context_source_ids": [
+            "FR18-A06.date",
+            "FR18-A06.time",
+            "FR18-A06.place_name"
+          ],
+          "checks": [
+            {
+              "kind": "date",
+              "event_id": "FR18-A06",
+              "reference_id": "",
+              "value": "2025-06-03",
+              "query_span": "隔天"
+            },
+            {
+              "kind": "time_period",
+              "event_id": "FR18-A06",
+              "reference_id": "",
+              "value": "清晨",
+              "query_span": "清晨"
+            },
+            {
+              "kind": "after",
+              "event_id": "FR18-A06",
+              "reference_id": "FR18-A05",
+              "value": "",
+              "query_span": "隔天"
+            }
+          ]
+        }
+      ],
+      "collection_scope": "none",
+      "scope_value": "",
+      "clarification": ""
+    },
+    "gold_ids": [
+      "FR18-A05",
+      "FR18-A06"
+    ],
+    "hit": false,
+    "wrong": false
+  },
+  {
+    "id": "Q028",
+    "method": "TG",
+    "status": "needs_clarification",
+    "ids": [],
+    "readings": [
+      {
+        "status": "needs_clarification",
+        "ids": [],
+        "readings": [
+          {
+            "status": "needs_clarification",
+            "ids": [],
+            "located": [
+              "FR18-A05",
+              "FR18-A06"
+            ],
+            "trace": [
+              {
+                "visit": 1,
+                "rows": [
+                  {
+                    "event": "FR18-A03",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-02"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A04",
+                    "state": "unknown",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-02"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A05",
+                    "state": "supported",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "supported",
+                        "record_state": "supported",
+                        "provider": "luna_v2",
+                        "reason": "記載在漁港看到漁船靠岸、漁夫整理漁網、海鳥盤旋及港口忙碌景象。",
+                        "sources": [
+                          {
+                            "id": "FR18-A05.n1",
+                            "event": "FR18-A05",
+                            "field": "notes",
+                            "quote": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+                            "start": 0,
+                            "end": 46,
+                            "version": 1,
+                            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+                          }
+                        ]
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "supported",
+                        "record_state": "supported",
+                        "provider": "luna_v2",
+                        "reason": "原文記載本人在白礁漁港看漁船回到岸邊。",
+                        "sources": [
+                          {
+                            "id": "FR18-A05.n1",
+                            "event": "FR18-A05",
+                            "field": "notes",
+                            "quote": "我在白礁漁港看漁船回到岸邊，幾位漁夫整理漁網，海鳥跟著船尾盤旋，港口忙碌的聲音讓我停留許久。",
+                            "start": 0,
+                            "end": 46,
+                            "version": 1,
+                            "sha": "069ed215e6397fde46d98b85235630f33136de7a5fd0d25fb83ef25bd09ecc8c"
+                          }
+                        ]
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-02"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A06",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "supported",
+                        "record_state": "supported",
+                        "provider": "luna_v2",
+                        "reason": "記載清晨港邊魚販卸下冰箱與漁獲、海面泛灰藍光，以及景色比前一天安靜。",
+                        "sources": [
+                          {
+                            "id": "FR18-A06.n1",
+                            "event": "FR18-A06",
+                            "field": "notes",
+                            "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；",
+                            "start": 0,
+                            "end": 29,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          },
+                          {
+                            "id": "FR18-A06.n2",
+                            "event": "FR18-A06",
+                            "field": "notes",
+                            "quote": "同一處景色比昨天安靜，讓我想多看一會。",
+                            "start": 29,
+                            "end": 48,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          }
+                        ]
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "supported",
+                        "record_state": "supported",
+                        "provider": "luna_v2",
+                        "reason": "原文記載本人清晨再到港邊；地點名稱為白礁漁港。",
+                        "sources": [
+                          {
+                            "id": "FR18-A06.n1",
+                            "event": "FR18-A06",
+                            "field": "notes",
+                            "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；",
+                            "start": 0,
+                            "end": 29,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          },
+                          {
+                            "id": "FR18-A06.place_name",
+                            "event": "FR18-A06",
+                            "field": "place_name",
+                            "quote": "白礁漁港",
+                            "start": 0,
+                            "end": 4,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          }
+                        ]
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-03"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A07",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-03"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A08",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-03"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B05",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-16"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B06",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-17"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B07",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-17"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B08",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "partial",
+                          "value": "06-02",
+                          "source": "六月二日",
+                          "certainty": "asserted",
+                          "binding": "visit_1",
+                          "kind": "condition",
+                          "atom": "a1"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-17"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "visit": 2,
+                "first": "FR18-A05",
+                "rows": [
+                  {
+                    "event": "FR18-A03",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 10:00 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-02"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A04",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 12:00 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-02"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A06",
+                    "state": "supported",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "supported",
+                        "record_state": "supported",
+                        "provider": "luna_v2",
+                        "reason": "記載清晨港邊魚販卸下冰箱與漁獲、海面泛灰藍光，以及景色比前一天安靜。",
+                        "sources": [
+                          {
+                            "id": "FR18-A06.n1",
+                            "event": "FR18-A06",
+                            "field": "notes",
+                            "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；",
+                            "start": 0,
+                            "end": 29,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          },
+                          {
+                            "id": "FR18-A06.n2",
+                            "event": "FR18-A06",
+                            "field": "notes",
+                            "quote": "同一處景色比昨天安靜，讓我想多看一會。",
+                            "start": 29,
+                            "end": 48,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          }
+                        ]
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "supported",
+                        "record_state": "supported",
+                        "provider": "luna_v2",
+                        "reason": "原文記載本人清晨再到港邊；地點名稱為白礁漁港。",
+                        "sources": [
+                          {
+                            "id": "FR18-A06.n1",
+                            "event": "FR18-A06",
+                            "field": "notes",
+                            "quote": "我趁清晨再到港邊，看到魚販卸下冰箱與漁獲，海面泛著灰藍光；",
+                            "start": 0,
+                            "end": 29,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          },
+                          {
+                            "id": "FR18-A06.place_name",
+                            "event": "FR18-A06",
+                            "field": "place_name",
+                            "quote": "白礁漁港",
+                            "start": 0,
+                            "end": 4,
+                            "version": 1,
+                            "sha": "c3ef2d61f3e288a98781a86f0d9dcec24fbc71d694ecc79afeed4041997d91e1"
+                          }
+                        ]
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 07:20 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-03"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A07",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 09:00 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-03"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-A08",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 10:30 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-03"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B05",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 14:30 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-16"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B06",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "supported",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 07:20 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-17"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B07",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 09:10 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-17"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  },
+                  {
+                    "event": "FR18-B08",
+                    "state": "contradicted",
+                    "partial": false,
+                    "items": [
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "experience",
+                          "op": "semantic",
+                          "value": "港邊景象",
+                          "source": "港邊景象",
+                          "certainty": "asserted",
+                          "kind": "condition",
+                          "atom": "a4"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "kind": "cue",
+                          "value": "到漁港時",
+                          "source": "到漁港時",
+                          "certainty": "asserted",
+                          "atom": "a5"
+                        },
+                        "state": "unknown",
+                        "quote": "",
+                        "field": "notes",
+                        "provider": "local",
+                        "reason": "no validated source selection"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "time_of_day",
+                          "op": "semantic",
+                          "value": "清晨",
+                          "source": "清晨",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a3"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "time_of_day",
+                          "quote": "time metadata: 10:40 (conventional period)"
+                        },
+                        "reason": "typed hard predicate"
+                      },
+                      {
+                        "atom": {
+                          "role": "target",
+                          "field": "date",
+                          "op": "eq",
+                          "value": "2025-06-03",
+                          "source": "隔天",
+                          "certainty": "asserted",
+                          "binding": "visit_2",
+                          "kind": "condition",
+                          "atom": "a2"
+                        },
+                        "state": "contradicted",
+                        "provider": "metadata",
+                        "proof": {
+                          "field": "date",
+                          "quote": "date: 2025-06-17"
+                        },
+                        "reason": "typed hard predicate"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "reason": "pair identity not fully established",
+            "request_id": "i1r1",
+            "compile_log": []
+          }
+        ]
+      }
+    ],
+    "plans": [
+      {
+        "requests": [
+          {
+            "intent": "compare",
+            "answer_unit": "event_set",
+            "projection": [
+              "experience"
+            ],
+            "anchor": [],
+            "target": [
+              "到漁港時"
+            ],
+            "end_anchor": [],
+            "background": [],
+            "related_event": [],
+            "relation": {
+              "operator": "MULTI_VISIT",
+              "cue": "兩次到漁港時",
+              "scope": "unspecified"
+            },
+            "quantifier": "all",
+            "conditions": [
+              {
+                "role": "target",
+                "field": "date",
+                "op": "partial",
+                "value": "06-02",
+                "source": "六月二日",
+                "certainty": "asserted",
+                "binding": "visit_1"
+              },
+              {
+                "role": "target",
+                "field": "relative_date",
+                "op": "next_day",
+                "value": "next_day",
+                "source": "隔天",
+                "certainty": "asserted",
+                "binding": "visit_2"
+              },
+              {
+                "role": "target",
+                "field": "time_of_day",
+                "op": "eq",
+                "value": "清晨",
+                "source": "清晨",
+                "certainty": "asserted",
+                "binding": "visit_2"
+              },
+              {
+                "role": "target",
+                "field": "experience",
+                "op": "semantic",
+                "value": "港邊景象",
+                "source": "港邊景象",
+                "certainty": "asserted"
+              }
+            ],
+            "visit_count": 2,
+            "exclude_same_event": true,
+            "exclude_same_place": false
+          }
+        ]
+      }
+    ],
+    "rejected": [],
+    "collection_gaps": [],
+    "gold_ids": [
+      "FR18-A05",
+      "FR18-A06"
+    ],
+    "hit": false,
+    "wrong": false
+  }
+]

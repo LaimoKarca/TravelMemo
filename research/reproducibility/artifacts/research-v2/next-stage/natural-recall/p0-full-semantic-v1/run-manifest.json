@@ -1,0 +1,30 @@
+{
+  "sha256": {
+    "attempts.jsonl": "66a78b33dc602eb09f1237c856e7f29754fc41d55887f4c8de6233e4f051730b",
+    "disagreements.json": "02259249ad7440ce4ce7a88f367891213f7646b94fc3020e27068514d2d62f5f",
+    "jobs.json": "bc144b83f431b40de4a15bfadde100e804642f66f8396d503cf83a4fa5e7971b",
+    "judge.py": "f98d67274b503370df7123d07b41ffeb9ea415ff96d1da14354698334df468c3",
+    "mapping.json": "986f60c946496c3b3ef7eef6885758dfed91b00f3bbba0d453738c27dd629bbf",
+    "preflight.json": "213ad9e3c74a00e755b979eeb597c4e0d8b60897e6d2f120b91d6d04a176f6b5",
+    "PROTOCOL.md": "d1f196e61f6a48e49ff6c285e2def03cbc989da0b7f4b60778d9f2dac0a0d3c6",
+    "reference-review.json": "cd345a05a46d964a8c49c91b18f621a0eeb9b365b8918e8f12ed91a504a5bda7",
+    "REPORT.md": "d4178df467ba6e574d4ca12b661d46aeaeb289715d0826b1164eb6765186791c",
+    "reviews.jsonl": "ebb35c31bff91c8b0941ced06137faa57a051e2ceea85a856d0ed47c3805c464",
+    "score.py": "e39b8b93e431b12d1fcb035b4ddad7c4213bb404f742aeed2489f62dca689249",
+    "scores.json": "5d7e58d6744c5261ed45e46aac9191a58bb06fb4b378030f7c1398e82fc5f4ad",
+    "seal.py": "2fa0c8c2479465cac54bd30a98982f52ef259079244bf05190ebbf51b6c78e07",
+    "sensitivity.json": "021f31792b01ab981007dcf105b56cf97322caa22d0602de1c01bb1610ca20e7",
+    "sensitivity.py": "ce187338c14193dcb91ac91f59aaa73d5939b21911ab5c6662561e99cd9efd78",
+    "summary.json": "ccaa7f59abe5d4ea6503aa0cb434d6c82a1ccb04d55905602f3ac03afb9eb534",
+    "usage-summary.json": "39687fd252878609dc3784fbfc3c98a49978d006715f46969fccb514c1ce2ba1",
+    "usage.jsonl": "ecab3e3f263be472de9b8a1a5f740713620742da5a0b56f3e6a9974f12f0522a"
+  },
+  "status": "complete_AI_semantic_review_B_preferred_controlled_integration_not_deployed",
+  "source_manifest": "c0554009f4ae35f620b18758cdba89bfe709dc237840200d46a868796afc97bf",
+  "paired_cases": 208,
+  "outputs": 624,
+  "api_calls": 490,
+  "budget_ceiling_usd": "5",
+  "committed_usd": "0.70754417",
+  "production_deployed": false
+}

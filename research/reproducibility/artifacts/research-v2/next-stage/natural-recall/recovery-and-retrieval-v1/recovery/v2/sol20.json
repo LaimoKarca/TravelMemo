@@ -1,0 +1,4857 @@
+[
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {},
+    "owner_id": "DEV001",
+    "provenance": {
+      "band": "20",
+      "question": "DEV001/question-C1/sealed.json"
+    },
+    "query_text": "這張有畫到屋簷的木屋速寫，我是在哪一站畫的啊？",
+    "question_id": "DEV001-C1",
+    "remaining_ambiguity": "缺少已封存的雙輪證據",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {},
+    "owner_id": "DEV001",
+    "provenance": {
+      "band": "20",
+      "question": "DEV001/question-C2/sealed.json"
+    },
+    "query_text": "後來我回去走的是哪一段河岸？那張河景明信片又是在哪裡挑的？",
+    "question_id": "DEV001-C2",
+    "remaining_ambiguity": "缺少已封存的雙輪證據",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {},
+    "owner_id": "DEV001",
+    "provenance": {
+      "band": "20",
+      "question": "DEV001/question-C3/sealed.json"
+    },
+    "query_text": "我想一下，從上樓看木器，到買了熱咖啡帶走，這兩站也算進去的話，我一路是先後去了哪些地方啊？",
+    "question_id": "DEV001-C3",
+    "remaining_ambiguity": "缺少已封存的雙輪證據",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {},
+    "owner_id": "DEV001",
+    "provenance": {
+      "band": "20",
+      "question": "DEV001/question-C4/sealed.json"
+    },
+    "query_text": "我想拿來補小冊子封面那個毛邊的棉布，是在哪裡買的啊？",
+    "question_id": "DEV001-C4",
+    "remaining_ambiguity": "缺少已封存的雙輪證據",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {},
+    "owner_id": "DEV001",
+    "provenance": {
+      "band": "20",
+      "question": "DEV001/question-C5/sealed.json"
+    },
+    "query_text": "欸，我只記得那頓早餐有豆漿，那家店是在我去哪裡玩的時候吃的啊？",
+    "question_id": "DEV001-C5",
+    "remaining_ambiguity": "缺少已封存的雙輪證據",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {},
+    "owner_id": "DEV001",
+    "provenance": {
+      "band": "20",
+      "question": "DEV001/question-C6/sealed.json"
+    },
+    "query_text": "我在臺北轉運站等車的時候，在小冊最後一頁寫了些什麼啊？",
+    "question_id": "DEV001-C6",
+    "remaining_ambiguity": "缺少已封存的雙輪證據",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV002-A01"
+      ],
+      "answers": [
+        "DEV002-A03"
+      ],
+      "case_id": "C1",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV002-A01",
+        "DEV002-A03"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "temporal_match",
+        "low_overlap": true,
+        "nonadjacent_target": true,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "湖口單車行",
+      "identifiable_entity_ids": [
+        "DEV002-A03"
+      ],
+      "lexical": {
+        "competing_max": 0.03389830508474576,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.015151515151515152,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "前籃",
+          "有前",
+          "籃的"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.046875,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV002-A01",
+          "DEV002-A02",
+          "DEV002-A03"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV002-A01",
+          "quote": "七點半到魚池，先在路口買一份香菇飯糰，付了四十五元。"
+        },
+        {
+          "event_id": "DEV002-A03",
+          "quote": "租了一輛有前籃的自行車，把外套和水壺都放進去。"
+        }
+      ],
+      "rationale": "買飯糰是時間起點。手記依序記載買飯糰、在船埠吃完飯糰，以及租到有前籃的自行車。",
+      "reference_operator": "temporal_match",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV002-A03"
+      ],
+      "task": "temporal_match",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV002-A01",
+      "DEV002-A03"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV002-A01",
+        "quote": "七點半到魚池，先在路口買一份香菇飯糰，付了四十五元。"
+      },
+      {
+        "event_id": "DEV002-A03",
+        "quote": "租了一輛有前籃的自行車，把外套和水壺都放進去。"
+      }
+    ],
+    "original_label": {
+      "DEV002/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "記載早上購買飯糰的事件。",
+            "event_id": "DEV002-A01",
+            "quote": "七點半到魚池，先在路口買一份香菇飯糰，付了四十五元。"
+          },
+          {
+            "claim": "記載在湖口單車行租到有前籃的自行車。",
+            "event_id": "DEV002-A03",
+            "quote": "租了一輛有前籃的自行車，把外套和水壺都放進去。"
+          }
+        ],
+        "fact": "湖口單車行",
+        "paths": [
+          [
+            "DEV002-A01",
+            "DEV002-A02",
+            "DEV002-A03"
+          ]
+        ],
+        "rationale": "買飯糰是時間起點。手記依序記載買飯糰、在船埠吃完飯糰，以及租到有前籃的自行車。",
+        "relations": "next",
+        "targets": [
+          "DEV002-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV002/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆是買飯糰的紀錄。",
+            "event_id": "DEV002-A01",
+            "quote": "七點半到魚池，先在路口買一份香菇飯糰，付了四十五元。"
+          },
+          {
+            "claim": "這筆記載在湖口單車行租了一輛有前籃的自行車。",
+            "event_id": "DEV002-A03",
+            "quote": "租了一輛有前籃的自行車，把外套和水壺都放進去。"
+          }
+        ],
+        "fact": "湖口單車行",
+        "paths": [
+          [
+            "DEV002-A01",
+            "DEV002-A02",
+            "DEV002-A03"
+          ]
+        ],
+        "rationale": "手記依序記下買飯糰、在船埠吃完飯糰和租車。",
+        "relations": "next",
+        "targets": [
+          "DEV002-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV002",
+    "provenance": {
+      "band": "20",
+      "question": "DEV002/question-C1/sealed.json"
+    },
+    "query_text": "買完飯糰之後，我是在哪裡租到那台有前籃的腳踏車啊？",
+    "question_id": "DEV002-C1",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV002-B15"
+      ],
+      "answers": [
+        "DEV002-B27",
+        "DEV002-B28"
+      ],
+      "case_id": "C2",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV002-B15",
+        "DEV002-B27",
+        "DEV002-B28"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "temporal_match",
+        "low_overlap": true,
+        "nonadjacent_target": true,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "先到留光照相館展室看港邊照片，後到騎樓咖哩炒麵吃最後一餐。",
+      "identifiable_entity_ids": [
+        "DEV002-B27",
+        "DEV002-B28"
+      ],
+      "lexical": {
+        "competing_max": 0.03409090909090909,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.030927835051546393,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "一餐",
+          "晚回",
+          "晾乾",
+          "港邊",
+          "照片",
+          "畫晾",
+          "看港"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.06521739130434782,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV002-B15",
+          "DEV002-B16",
+          "DEV002-B27"
+        ],
+        [
+          "DEV002-B15",
+          "DEV002-B16",
+          "DEV002-B27",
+          "DEV002-B28"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV002-B15",
+          "quote": "趁版畫晾乾，到隔壁喝了一杯帶柚皮香的淺焙手沖。"
+        },
+        {
+          "event_id": "DEV002-B27",
+          "quote": "傍晚回到仁愛區，進照相館改成的展室看港邊照片。"
+        },
+        {
+          "event_id": "DEV002-B28",
+          "quote": "最後一餐點了咖哩炒麵，請店員另外放一匙辣醬。"
+        }
+      ],
+      "rationale": "1 月 26 日喝咖啡後，1 月 27 日 17:15 回到仁愛區看照片，18:30 吃最後一餐。",
+      "reference_operator": "temporal_match",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV002-B27",
+        "DEV002-B28"
+      ],
+      "task": "temporal_match",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV002-B15",
+      "DEV002-B27",
+      "DEV002-B28"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV002-B15",
+        "quote": "趁版畫晾乾，到隔壁喝了一杯帶柚皮香的淺焙手沖。"
+      },
+      {
+        "event_id": "DEV002-B27",
+        "quote": "傍晚回到仁愛區，進照相館改成的展室看港邊照片。"
+      },
+      {
+        "event_id": "DEV002-B28",
+        "quote": "最後一餐點了咖哩炒麵，請店員另外放一匙辣醬。"
+      }
+    ],
+    "original_label": {
+      "DEV002/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-B15"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "確認時間起點是等版畫晾乾時喝咖啡。",
+            "event_id": "DEV002-B15",
+            "quote": "趁版畫晾乾，到隔壁喝了一杯帶柚皮香的淺焙手沖。"
+          },
+          {
+            "claim": "確認最後一天傍晚先在留光照相館展室看港邊照片。",
+            "event_id": "DEV002-B27",
+            "quote": "傍晚回到仁愛區，進照相館改成的展室看港邊照片。"
+          },
+          {
+            "claim": "確認後來在騎樓咖哩炒麵吃了這趟旅行的最後一餐。",
+            "event_id": "DEV002-B28",
+            "quote": "最後一餐點了咖哩炒麵，請店員另外放一匙辣醬。"
+          }
+        ],
+        "fact": "先到留光照相館展室看港邊照片，後到騎樓咖哩炒麵吃最後一餐。",
+        "paths": [
+          [
+            "DEV002-B15",
+            "DEV002-B16",
+            "DEV002-B27"
+          ],
+          [
+            "DEV002-B15",
+            "DEV002-B16",
+            "DEV002-B27",
+            "DEV002-B28"
+          ]
+        ],
+        "rationale": "1 月 26 日喝咖啡後，1 月 27 日 17:15 回到仁愛區看照片，18:30 吃最後一餐。",
+        "relations": "next",
+        "targets": [
+          "DEV002-B27",
+          "DEV002-B28"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV002/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-B15"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆是等版畫晾乾時喝咖啡的紀錄。",
+            "event_id": "DEV002-B15",
+            "quote": "趁版畫晾乾，到隔壁喝了一杯帶柚皮香的淺焙手沖。"
+          },
+          {
+            "claim": "最後一天傍晚回到仁愛區後，在留光照相館展室看港邊照片。",
+            "event_id": "DEV002-B27",
+            "quote": "傍晚回到仁愛區，進照相館改成的展室看港邊照片。"
+          },
+          {
+            "claim": "手記明確把在騎樓咖哩炒麵吃的這餐記為最後一餐。",
+            "event_id": "DEV002-B28",
+            "quote": "最後一餐點了咖哩炒麵，請店員另外放一匙辣醬。"
+          }
+        ],
+        "fact": "先到留光照相館展室看港邊照片，後到騎樓咖哩炒麵吃最後一餐。",
+        "paths": [
+          [
+            "DEV002-B15",
+            "DEV002-B16",
+            "DEV002-B27"
+          ],
+          [
+            "DEV002-B15",
+            "DEV002-B16",
+            "DEV002-B27",
+            "DEV002-B28"
+          ]
+        ],
+        "rationale": "喝咖啡的紀錄在 1 月 26 日。1 月 27 日先於 17:15 看照片，再於 18:30 吃最後一餐。",
+        "relations": "next",
+        "targets": [
+          "DEV002-B27",
+          "DEV002-B28"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV002",
+    "provenance": {
+      "band": "20",
+      "question": "DEV002/question-C2/sealed.json"
+    },
+    "query_text": "等版畫晾乾時喝咖啡那段過後，最後一天傍晚回到市區，我是先去哪裡看港邊的照片，後來又在哪裡吃那趟旅行的最後一餐？",
+    "question_id": "DEV002-C2",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV002/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-A02"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "確認往後翻的起點是早上在船埠石階吃飯糰。",
+            "event_id": "DEV002-A02",
+            "quote": "坐在船埠外側的石階吃完飯糰。"
+          },
+          {
+            "claim": "確認前一天入住杉窗旅宿。",
+            "event_id": "DEV002-A08",
+            "quote": "下午一路慢走，五點才到旅宿辦入住。"
+          },
+          {
+            "claim": "確認換住處當天先在長埕客棧領取房門鑰匙。",
+            "event_id": "DEV002-A14",
+            "quote": "五點領到房門鑰匙，把背包放在門邊，找出兩個空瓶。"
+          },
+          {
+            "claim": "確認買水前繞到長埕水圳小徑。",
+            "event_id": "DEV002-A15",
+            "quote": "出門買水前繞到後巷的水圳。"
+          },
+          {
+            "claim": "確認最後在禾埕雜貨店買水。",
+            "event_id": "DEV002-A16",
+            "quote": "在雜貨店買兩顆鹹酸梅糖和一瓶水。"
+          }
+        ],
+        "fact": "依序去了長埕客棧、長埕水圳小徑、禾埕雜貨店。",
+        "paths": [
+          [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A08",
+            "DEV002-A14"
+          ],
+          [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A08",
+            "DEV002-A14",
+            "DEV002-A15"
+          ],
+          [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A08",
+            "DEV002-A14",
+            "DEV002-A15",
+            "DEV002-A16"
+          ]
+        ],
+        "rationale": "11 月 9 日在船埠吃飯糰，當晚住杉窗旅宿。11 月 10 日 17:00 領鑰匙、17:15 繞到水圳、17:45 買水。",
+        "relations": "next",
+        "targets": [
+          "DEV002-A14",
+          "DEV002-A15",
+          "DEV002-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV002/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-A02"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆是早上在水邊吃飯糰的紀錄。",
+            "event_id": "DEV002-A02",
+            "quote": "坐在船埠外側的石階吃完飯糰。"
+          },
+          {
+            "claim": "在長埕客棧領到鑰匙，是所問時段的起點。",
+            "event_id": "DEV002-A14",
+            "quote": "五點領到房門鑰匙，把背包放在門邊，找出兩個空瓶。"
+          },
+          {
+            "claim": "買水前先繞到長埕水圳小徑。",
+            "event_id": "DEV002-A15",
+            "quote": "出門買水前繞到後巷的水圳。"
+          },
+          {
+            "claim": "在禾埕雜貨店買到水，是所問時段的終點。",
+            "event_id": "DEV002-A16",
+            "quote": "在雜貨店買兩顆鹹酸梅糖和一瓶水。"
+          }
+        ],
+        "fact": "依序是長埕客棧、長埕水圳小徑、禾埕雜貨店。",
+        "paths": [
+          [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A08",
+            "DEV002-A14"
+          ],
+          [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A08",
+            "DEV002-A14",
+            "DEV002-A15"
+          ],
+          [
+            "DEV002-A02",
+            "DEV002-A03",
+            "DEV002-A08",
+            "DEV002-A14",
+            "DEV002-A15",
+            "DEV002-A16"
+          ]
+        ],
+        "rationale": "11 月 9 日在蘆影船埠吃飯糰。隔天從 17:00 領鑰匙到 17:45 買水，手記依序記錄了三處地點。",
+        "relations": "next",
+        "targets": [
+          "DEV002-A14",
+          "DEV002-A15",
+          "DEV002-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV002",
+    "provenance": {
+      "band": "20",
+      "question": "DEV002/question-C3/sealed.json"
+    },
+    "query_text": "從早上坐在水邊吃東西那段往後翻，換住處那天，我從領鑰匙到買完水，先後去了哪些地方？",
+    "question_id": "DEV002-C3",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV002/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-B01"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "確認當天早上喝魚粥的起點。",
+            "event_id": "DEV002-B01",
+            "quote": "到基隆先喝一碗虱目魚粥，五十元。"
+          },
+          {
+            "claim": "確認吃完魚粥後沿港背長階往上走。",
+            "event_id": "DEV002-B02",
+            "quote": "吃完沿階梯往上走，在轉角看見港面從兩排房子之間露出來。"
+          },
+          {
+            "claim": "確認舊招牌是在港背街屋展廊看到的。",
+            "event_id": "DEV002-B03",
+            "quote": "長階下方有一面老街招牌展牆。我在騎樓讀每塊牌旁的店名，發現有一塊被翻過來再用，背面還看得出原先漆的紅字。"
+          }
+        ],
+        "fact": "港背街屋展廊",
+        "paths": [
+          [
+            "DEV002-B01",
+            "DEV002-B02",
+            "DEV002-B03"
+          ]
+        ],
+        "rationale": "同日上午的手記依序記載喝魚粥、走港背長階，以及在展廊看舊招牌。",
+        "relations": "next",
+        "targets": [
+          "DEV002-B03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV002/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV002-B01",
+          "DEV002-B02"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆是當天早上吃魚粥的紀錄。",
+            "event_id": "DEV002-B01",
+            "quote": "到基隆先喝一碗虱目魚粥，五十元。"
+          },
+          {
+            "claim": "吃完後走的是港背長階。",
+            "event_id": "DEV002-B02",
+            "quote": "吃完沿階梯往上走，在轉角看見港面從兩排房子之間露出來。"
+          },
+          {
+            "claim": "在港背街屋展廊看到老街招牌，還讀了牌旁的店名。",
+            "event_id": "DEV002-B03",
+            "quote": "長階下方有一面老街招牌展牆。我在騎樓讀每塊牌旁的店名，發現有一塊被翻過來再用，背面還看得出原先漆的紅字。"
+          }
+        ],
+        "fact": "港背街屋展廊",
+        "paths": [
+          [
+            "DEV002-B01",
+            "DEV002-B02",
+            "DEV002-B03"
+          ],
+          [
+            "DEV002-B02",
+            "DEV002-B03"
+          ]
+        ],
+        "rationale": "同日上午的紀錄依序是吃魚粥、走港背長階和看老街招牌。",
+        "relations": "next",
+        "targets": [
+          "DEV002-B03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV002",
+    "provenance": {
+      "band": "20",
+      "question": "DEV002/question-C4/sealed.json"
+    },
+    "query_text": "欸，那天早上喝完魚粥，後來走完階梯，我是在哪裡看到那幾塊舊招牌的啊？",
+    "question_id": "DEV002-C4",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [],
+      "answers": [],
+      "case_id": "C5",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonanswer_decision",
+        "nonadjacent_path_missing",
+        "naturalness_unconfirmed",
+        "source_support_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "insufficient",
+      "direction": "none",
+      "evidence": [
+        "DEV002-A28"
+      ],
+      "facets": {
+        "decision": "insufficient",
+        "explicit_place": false,
+        "intent": "direct",
+        "low_overlap": true,
+        "nonadjacent_target": false,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": false,
+        "time_evidence": false
+      },
+      "fact": "",
+      "identifiable_entity_ids": [],
+      "lexical": {
+        "competing_max": 0.014084507042253521,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.03076923076923077,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "兩杯",
+          "試喝"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.03076923076923077,
+        "specified_hop": false
+      },
+      "paths": [],
+      "quotes": [
+        {
+          "event_id": "DEV002-A28",
+          "quote": "下午到茶坊，試喝同一款烏龍的兩次沖泡。第一杯放涼後有烤米香，第二杯吞下去才回甘。"
+        }
+      ],
+      "rationale": "竹籬焙茶坊的手記可確認試喝兩杯烏龍茶，試喝費用未記載。",
+      "reference_operator": "direct",
+      "relations": "none",
+      "sufficient": false,
+      "targets": [],
+      "task": "direct",
+      "unsupported": [
+        "兩杯茶的試喝費用及是否收費。"
+      ]
+    },
+    "evidence_event_ids": [
+      "DEV002-A28"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV002-A28",
+        "quote": "下午到茶坊，試喝同一款烏龍的兩次沖泡。第一杯放涼後有烤米香，第二杯吞下去才回甘。"
+      }
+    ],
+    "original_label": {
+      "DEV002/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "記載試喝同款烏龍茶的兩次沖泡及兩杯的風味。",
+            "event_id": "DEV002-A28",
+            "quote": "下午到茶坊，試喝同一款烏龍的兩次沖泡。第一杯放涼後有烤米香，第二杯吞下去才回甘。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "竹籬焙茶坊的手記可確認試喝兩杯烏龍茶，試喝費用未記載。",
+        "relations": "none",
+        "targets": [],
+        "task": "direct",
+        "unsupported": [
+          "兩杯茶的試喝費用及是否收費。"
+        ]
+      },
+      "DEV002/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "這筆記載試喝同款烏龍的兩次沖泡，內容只有兩杯茶的風味與試喝過程。",
+            "event_id": "DEV002-A28",
+            "quote": "下午到茶坊，試喝同一款烏龍的兩次沖泡。第一杯放涼後有烤米香，第二杯吞下去才回甘。我把兩杯並排放著，輪流各抿一口。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "手記可確認兩杯烏龍茶的試喝，費用未記載。",
+        "relations": "none",
+        "targets": [],
+        "task": "direct",
+        "unsupported": [
+          "試喝是否收費及實際金額"
+        ]
+      }
+    },
+    "owner_id": "DEV002",
+    "provenance": {
+      "band": "20",
+      "question": "DEV002/question-C5/sealed.json"
+    },
+    "query_text": "那天挑茶葉前，光試喝那兩杯茶花了多少錢啊？",
+    "question_id": "DEV002-C5",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV002/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "確認當晚在基隆車站進站、候車並上車，以及在月台移動花生糖。",
+            "event_id": "DEV002-B30",
+            "quote": "到基隆站刷卡進站，在月台等車時把花生糖移到背包前袋，免得壓到版畫。上車坐定後翻開本子，才發現今天抄的路名旁還沾著一圈淡淡的咖啡杯印。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "1 月 27 日 19:45 的手記可確認從基隆車站搭車。當天是否買糖，以及購買與搭車的先後，均無從確認。",
+        "relations": "none",
+        "targets": [],
+        "task": "conditional_after",
+        "unsupported": [
+          "2025 年 1 月 27 日搭車前買了糖。"
+        ]
+      },
+      "DEV002/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "1 月 27 日晚上確有從基隆車站搭車的紀錄。站內記下的糖果動作是把花生糖移到背包前袋。",
+            "event_id": "DEV002-B30",
+            "quote": "到基隆站刷卡進站，在月台等車時把花生糖移到背包前袋，免得壓到版畫。上車坐定後翻開本子，才發現今天抄的路名旁還沾著一圈淡淡的咖啡杯印。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "當晚的搭車地點可確認為基隆車站。手記缺少題目所指的購糖紀錄，因此無法確認從買糖到搭車的順序。",
+        "relations": "next",
+        "targets": [],
+        "task": "conditional_after",
+        "unsupported": [
+          "當天買糖的事件，以及買糖與搭車的先後關係"
+        ]
+      }
+    },
+    "owner_id": "DEV002",
+    "provenance": {
+      "band": "20",
+      "question": "DEV002/question-C6/sealed.json"
+    },
+    "query_text": "2025 年 1 月 27 日晚上，買完糖之後，我是從哪個車站搭車離開的？",
+    "question_id": "DEV002-C6",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV003-A01"
+      ],
+      "answers": [
+        "DEV003-A03"
+      ],
+      "case_id": "C1",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV003-A01",
+        "DEV003-A03"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "temporal_match",
+        "low_overlap": true,
+        "nonadjacent_target": true,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "臺中第二市場。",
+      "identifiable_entity_ids": [
+        "DEV003-A03"
+      ],
+      "lexical": {
+        "competing_max": 0.0125,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.014084507042253521,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "米腸",
+          "糕的",
+          "糯米",
+          "紅磚",
+          "蔔糕",
+          "蘿蔔",
+          "裡吃"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.08955223880597014,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV003-A01",
+          "DEV003-A02",
+          "DEV003-A03"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV003-A01",
+          "quote": "元旦早上從新站出來，先繞到舊站正面。紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。"
+        },
+        {
+          "event_id": "DEV003-A03",
+          "quote": "十一點多在市場裡吃蘿蔔糕配糯米腸。"
+        }
+      ],
+      "rationale": "以拍攝紅磚建築為起點，找出同一天稍後符合兩項餐點的紀錄。",
+      "reference_operator": "temporal_match",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV003-A03"
+      ],
+      "task": "temporal_match",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV003-A01",
+      "DEV003-A03"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV003-A01",
+        "quote": "元旦早上從新站出來，先繞到舊站正面。紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。"
+      },
+      {
+        "event_id": "DEV003-A03",
+        "quote": "十一點多在市場裡吃蘿蔔糕配糯米腸。"
+      }
+    ],
+    "original_label": {
+      "DEV003/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "舊臺中車站是早上拍攝的紅磚建築。",
+            "event_id": "DEV003-A01",
+            "quote": "元旦早上從新站出來，先繞到舊站正面。紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。"
+          },
+          {
+            "claim": "當天 11:15 在臺中第二市場吃蘿蔔糕配糯米腸。",
+            "event_id": "DEV003-A03",
+            "quote": "十一點多在市場裡吃蘿蔔糕配糯米腸。"
+          }
+        ],
+        "fact": "臺中第二市場。",
+        "paths": [
+          [
+            "DEV003-A01",
+            "DEV003-A02",
+            "DEV003-A03"
+          ]
+        ],
+        "rationale": "以拍攝紅磚建築為起點，找出同一天稍後符合兩項餐點的紀錄。",
+        "relations": "next",
+        "targets": [
+          "DEV003-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV003/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "紅磚建築是拍照時所在的舊臺中車站。",
+            "event_id": "DEV003-A01",
+            "quote": "元旦早上從新站出來，先繞到舊站正面。紅磚牆被陽光照得很亮，我往後退了幾步，才把屋頂的鐘和門廊一起收進照片。"
+          },
+          {
+            "claim": "臺中第二市場這筆手記記下十一點多吃蘿蔔糕配糯米腸。",
+            "event_id": "DEV003-A03",
+            "quote": "十一點多在市場裡吃蘿蔔糕配糯米腸。"
+          }
+        ],
+        "fact": "臺中第二市場",
+        "paths": [
+          [
+            "DEV003-A01",
+            "DEV003-A02",
+            "DEV003-A03"
+          ]
+        ],
+        "rationale": "以拍紅磚建築為時間參照，往後找同一天符合餐點描述的用餐紀錄。",
+        "relations": "next",
+        "targets": [
+          "DEV003-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV003",
+    "provenance": {
+      "band": "20",
+      "question": "DEV003/question-C1/sealed.json"
+    },
+    "query_text": "拍完那棟紅磚建築之後，我中午是在哪裡吃糯米腸跟蘿蔔糕的？",
+    "question_id": "DEV003-C1",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV003/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-B08",
+          "DEV003-B14"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "雨勢變小後走過的石門位於二沙灣砲臺，日期是 4 月 9 日。",
+            "event_id": "DEV003-B08",
+            "quote": "雨小了才上二沙灣砲臺。穿過刻著「海門天險」的石門，滴水聲在門洞裡格外清楚。"
+          },
+          {
+            "claim": "隔天上午在主普壇看屋脊。",
+            "event_id": "DEV003-B14",
+            "quote": "沿園路到主普壇，在壇前把傘收起來，好抬頭看屋脊。"
+          },
+          {
+            "claim": "4 月 10 日 11:15 從主普壇旁走天橋到基隆塔。",
+            "event_id": "DEV003-B15",
+            "quote": "這次從主普壇旁步行過天橋到基隆塔。"
+          },
+          {
+            "claim": "4 月 10 日 11:45 在委託行街區試戴帆布帽。",
+            "event_id": "DEV003-B16",
+            "quote": "下到市區後逛委託行街區，在一個櫥窗前看到一頂有兩道車線的帆布帽。店員讓我試戴，帽簷放下來有點遮眼，我摺起一邊才看見鏡子裡的自己。"
+          }
+        ],
+        "fact": "走天橋到了基隆塔，後來在委託行街區試戴帆布帽。",
+        "paths": [
+          [
+            "DEV003-B08",
+            "DEV003-B14",
+            "DEV003-B15"
+          ],
+          [
+            "DEV003-B08",
+            "DEV003-B14",
+            "DEV003-B15",
+            "DEV003-B16"
+          ]
+        ],
+        "rationale": "石門紀錄確定隔天是 4 月 10 日。兩筆上午紀錄都在看完屋脊之後，並依序對應走天橋和試戴帽子。",
+        "relations": "next",
+        "targets": [
+          "DEV003-B15",
+          "DEV003-B16"
+        ],
+        "task": "temporal_range",
+        "unsupported": [
+          "手記未記載午飯時間。"
+        ]
+      },
+      "DEV003/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-B08",
+          "DEV003-B14"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "二沙灣砲臺的石門是用來定位隔日上午的前一日事件。",
+            "event_id": "DEV003-B08",
+            "quote": "雨小了才上二沙灣砲臺。穿過刻著「海門天險」的石門，滴水聲在門洞裡格外清楚。"
+          },
+          {
+            "claim": "隔天上午在主普壇看屋脊，界定題目所問時段的起點。",
+            "event_id": "DEV003-B14",
+            "quote": "沿園路到主普壇，在壇前把傘收起來，好抬頭看屋脊。"
+          },
+          {
+            "claim": "從主普壇旁步行過天橋到基隆塔。",
+            "event_id": "DEV003-B15",
+            "quote": "這次從主普壇旁步行過天橋到基隆塔。"
+          },
+          {
+            "claim": "後來在委託行街區試戴帆布帽。",
+            "event_id": "DEV003-B16",
+            "quote": "下到市區後逛委託行街區，在一個櫥窗前看到一頂有兩道車線的帆布帽。店員讓我試戴，帽簷放下來有點遮眼，我摺起一邊才看見鏡子裡的自己。"
+          }
+        ],
+        "fact": "先走天橋到基隆塔，後來在委託行街區試戴帽子。",
+        "paths": [
+          [
+            "DEV003-B08",
+            "DEV003-B14",
+            "DEV003-B15"
+          ],
+          [
+            "DEV003-B08",
+            "DEV003-B14",
+            "DEV003-B15",
+            "DEV003-B16"
+          ]
+        ],
+        "rationale": "石門事件定位到 4 月 9 日。4 月 10 日上午看完主普壇屋脊後，11:15 與 11:45 的紀錄依序符合過天橋和試戴帽子的描述。",
+        "relations": "next",
+        "targets": [
+          "DEV003-B15",
+          "DEV003-B16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV003",
+    "provenance": {
+      "band": "20",
+      "question": "DEV003/question-C2/sealed.json"
+    },
+    "query_text": "雨後走過石門的隔天早上，看完屋脊、還沒吃午飯那段，我走天橋到了哪裡，後來又在哪裡試戴帽子啊？",
+    "question_id": "DEV003-C2",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV003/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-A15",
+          "DEV003-A27",
+          "DEV003-A28"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "1 月 2 日在科博館畫下恐龍展示的側面輪廓。",
+            "event_id": "DEV003-A15",
+            "quote": "在生命科學廳的恐龍展示前停了很久。從正面只覺得頭大，走到側面才看見尾巴拉出去多長。我在手帳上補了張側面輪廓，才繼續往前走。"
+          },
+          {
+            "claim": "隔天下午在立法院民主議政園區停留，隔著草地看舊議事大樓。",
+            "event_id": "DEV003-A27",
+            "quote": "兩點半到民主議政園區，在舊議事大樓外看入口旁的歷史解說。上午在林家宅院得穿過幾重門才看見戲臺，這裡隔著草地就能一眼看完議事大樓的正面。"
+          },
+          {
+            "claim": "上車前曾在霧峰市區公車站等車。",
+            "event_id": "DEV003-A28",
+            "quote": "三點半回到霧峰市區等車，看到車頭顯示往臺中車站才招手。"
+          }
+        ],
+        "fact": "先在立法院民主議政園區看舊議事大樓，再到霧峰市區公車站等車。",
+        "paths": [
+          [
+            "DEV003-A15",
+            "DEV003-A16",
+            "DEV003-A27"
+          ],
+          [
+            "DEV003-A15",
+            "DEV003-A16",
+            "DEV003-A27",
+            "DEV003-A28"
+          ]
+        ],
+        "rationale": "畫側面輪廓的紀錄把範圍定在 1 月 3 日下午。園區是起點，公車站的等車也發生在上車前。",
+        "relations": "next",
+        "targets": [
+          "DEV003-A27",
+          "DEV003-A28"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV003/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-A15",
+          "DEV003-A27"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在科博館畫恐龍展示的側面輪廓，是用來定位隔天下午的事件。",
+            "event_id": "DEV003-A15",
+            "quote": "在生命科學廳的恐龍展示前停了很久。從正面只覺得頭大，走到側面才看見尾巴拉出去多長。我在手帳上補了張側面輪廓，才繼續往前走。"
+          },
+          {
+            "claim": "在立法院民主議政園區隔著草地看舊議事大樓正面。",
+            "event_id": "DEV003-A27",
+            "quote": "兩點半到民主議政園區，在舊議事大樓外看入口旁的歷史解說。上午在林家宅院得穿過幾重門才看見戲臺，這裡隔著草地就能一眼看完議事大樓的正面。"
+          },
+          {
+            "claim": "搭上往臺中車站的公車前，曾在霧峰市區公車站等車。",
+            "event_id": "DEV003-A28",
+            "quote": "三點半回到霧峰市區等車，看到車頭顯示往臺中車站才招手。"
+          }
+        ],
+        "fact": "先在立法院民主議政園區停留，之後到霧峰市區公車站等車。",
+        "paths": [
+          [
+            "DEV003-A15",
+            "DEV003-A16",
+            "DEV003-A27"
+          ],
+          [
+            "DEV003-A15",
+            "DEV003-A16",
+            "DEV003-A27",
+            "DEV003-A28"
+          ]
+        ],
+        "rationale": "畫側面輪廓的隔天是 1 月 3 日。題目從看議事大樓算起，公車站的等車停留也發生在上車前。",
+        "relations": "next",
+        "targets": [
+          "DEV003-A27",
+          "DEV003-A28"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV003",
+    "provenance": {
+      "band": "20",
+      "question": "DEV003/question-C3/sealed.json"
+    },
+    "query_text": "畫展品側面輪廓的隔天下午，從隔著草地看那棟大樓，到搭車回市區前，我都在哪些地方停過啊？",
+    "question_id": "DEV003-C3",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV003/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-B01",
+          "DEV003-B02"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "4 月 9 日從基隆車站南站出站後，把車票收進背包。",
+            "event_id": "DEV003-B01",
+            "quote": "四月這趟一早到基隆，七點四十五分從南站出來。風把車票的紙角吹得直翻。我先把票塞進背包，再沿港邊走去旅店寄放行李。"
+          },
+          {
+            "claim": "在海洋廣場欄杆邊看小船經過。",
+            "event_id": "DEV003-B02",
+            "quote": "寄好行李，吃完早餐才到海洋廣場。站在欄杆邊看一艘小船從碼頭前開過，船已經轉遠，尾流還一下一下拍到腳下的岸壁。"
+          },
+          {
+            "claim": "到基隆塔從義二路側搭電梯上去，俯看剛才在海洋廣場看船的位置。",
+            "event_id": "DEV003-B03",
+            "quote": "第一次到基隆塔，從義二路這側搭電梯上去。從上面找剛走過的海洋廣場，先認出一段沿水折過去的欄杆，才找到自己看船時站的位置。"
+          }
+        ],
+        "fact": "基隆塔，從義二路側搭電梯上去。",
+        "paths": [
+          [
+            "DEV003-B02",
+            "DEV003-B03"
+          ]
+        ],
+        "rationale": "「接著」指海洋廣場看船之後的下一筆紀錄，出站收票的描述用來確認這段行程。",
+        "relations": "next",
+        "targets": [
+          "DEV003-B03"
+        ],
+        "task": "adjacent",
+        "unsupported": []
+      },
+      "DEV003/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-B02"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "出基隆南站後先把車票收進背包，對應題目的行程背景。",
+            "event_id": "DEV003-B01",
+            "quote": "四月這趟一早到基隆，七點四十五分從南站出來。風把車票的紙角吹得直翻。我先把票塞進背包，再沿港邊走去旅店寄放行李。"
+          },
+          {
+            "claim": "在海洋廣場的水邊欄杆旁看小船經過。",
+            "event_id": "DEV003-B02",
+            "quote": "站在欄杆邊看一艘小船從碼頭前開過，船已經轉遠，尾流還一下一下拍到腳下的岸壁。"
+          },
+          {
+            "claim": "在基隆塔從義二路一側搭電梯上去，從高處找到剛走過的海洋廣場。",
+            "event_id": "DEV003-B03",
+            "quote": "第一次到基隆塔，從義二路這側搭電梯上去。從上面找剛走過的海洋廣場，先認出一段沿水折過去的欄杆，才找到自己看船時站的位置。"
+          }
+        ],
+        "fact": "基隆塔",
+        "paths": [
+          [
+            "DEV003-B02",
+            "DEV003-B03"
+          ]
+        ],
+        "rationale": "「接著」以在海洋廣場看完船為參照，下一筆手記記下搭電梯上基隆塔。",
+        "relations": "next",
+        "targets": [
+          "DEV003-B03"
+        ],
+        "task": "adjacent",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV003",
+    "provenance": {
+      "band": "20",
+      "question": "DEV003/question-C4/sealed.json"
+    },
+    "query_text": "出站收好車票後，我在水邊看完船，接著是去哪裡搭電梯上去俯瞰港邊的啊？",
+    "question_id": "DEV003-C4",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV003/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "correct_premise",
+        "evidence": [
+          {
+            "claim": "中午走河邊下層，傍晚回訪時留在橋上，看見水中映出的亮窗。",
+            "event_id": "DEV003-A08",
+            "quote": "傍晚又走回柳川。中午走的是河邊下層，這回留在橋上看對岸。水面先映出斜照的牆，沒多久就只剩幾扇亮窗，剛才站過的石階已經在陰影裡。"
+          }
+        ],
+        "fact": "傍晚是在柳川水岸步道的橋上看對岸的亮窗。中午走的是河邊下層。",
+        "paths": [],
+        "rationale": "同一筆手記直接交代傍晚看亮窗的位置，也記下中午走過的位置。",
+        "relations": "none",
+        "targets": [
+          "DEV003-A08"
+        ],
+        "task": "direct",
+        "unsupported": []
+      },
+      "DEV003/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "correct_premise",
+        "evidence": [
+          {
+            "claim": "同一筆手記交代中午走在河邊下層，傍晚回來時留在橋上，水面後來只剩幾扇亮窗的倒影。",
+            "event_id": "DEV003-A08",
+            "quote": "傍晚又走回柳川。中午走的是河邊下層，這回留在橋上看對岸。水面先映出斜照的牆，沒多久就只剩幾扇亮窗，剛才站過的石階已經在陰影裡。"
+          }
+        ],
+        "fact": "兩趟記混了。傍晚在柳川的橋上看到亮窗，中午走的是河邊下層。",
+        "paths": [],
+        "rationale": "題目要核對傍晚看到亮窗時的站位。手記直接對照兩次到柳川時的位置。",
+        "relations": "none",
+        "targets": [
+          "DEV003-A08"
+        ],
+        "task": "comparison",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV003",
+    "provenance": {
+      "band": "20",
+      "question": "DEV003/question-C5/sealed.json"
+    },
+    "query_text": "午飯後去過河邊，傍晚又繞回去，那時看到對岸那幾扇亮著燈的窗，我是站在石階下的水邊看的，還是把兩趟記混了？",
+    "question_id": "DEV003-C5",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV003/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-B27"
+        ],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "4 月 11 日下午在潮境公園草坡看浪打向岩面。",
+            "event_id": "DEV003-B27",
+            "quote": "三點四十五分到潮境公園，海風吹得背帶一直拍外套。我在草坡上看同一排浪打向不同高度的岩面，有幾波翻出白沫，有幾波到了石縫前就散了。"
+          },
+          {
+            "claim": "從公園往回走時停在望海巷海灣旁，聽到浪退回礫石間的聲音。",
+            "event_id": "DEV003-B28",
+            "quote": "五點從公園往回走，在望海巷海灣旁停了一下。剛才在草坡上聽得最清楚的是風，走到這段路邊，等車聲過去，就能聽見浪退回礫石間的細響。"
+          }
+        ],
+        "fact": "望海巷海灣旁。",
+        "paths": [
+          [
+            "DEV003-B27",
+            "DEV003-B28"
+          ]
+        ],
+        "rationale": "題目以潮境公園看浪為時間參照，詢問回程中聽見浪聲的停留地點。",
+        "relations": "next",
+        "targets": [
+          "DEV003-B28"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV003/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV003-B27"
+        ],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "4 月 11 日下午在潮境公園的草坡上看浪。",
+            "event_id": "DEV003-B27",
+            "quote": "三點四十五分到潮境公園，海風吹得背帶一直拍外套。我在草坡上看同一排浪打向不同高度的岩面，有幾波翻出白沫，有幾波到了石縫前就散了。"
+          },
+          {
+            "claim": "從公園回程在望海巷海灣旁停下來，聽到浪退回礫石間的聲音。",
+            "event_id": "DEV003-B28",
+            "quote": "五點從公園往回走，在望海巷海灣旁停了一下。剛才在草坡上聽得最清楚的是風，走到這段路邊，等車聲過去，就能聽見浪退回礫石間的細響。"
+          }
+        ],
+        "fact": "望海巷海灣",
+        "paths": [
+          [
+            "DEV003-B27",
+            "DEV003-B28"
+          ]
+        ],
+        "rationale": "以當天在潮境公園看浪為參照，回程手記同時記下停留地點與浪退入礫石的聲音。",
+        "relations": "next",
+        "targets": [
+          "DEV003-B28"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV003",
+    "provenance": {
+      "band": "20",
+      "question": "DEV003/question-C6/sealed.json"
+    },
+    "query_text": "2024 年 4 月 11 日那天，我在潮境公園看完浪，回程是在哪裡停下來聽浪退過礫石的？",
+    "question_id": "DEV003-C6",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV004-A27"
+      ],
+      "answers": [
+        "DEV004-A30"
+      ],
+      "case_id": "C1",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV004-A27",
+        "DEV004-A30"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "temporal_match",
+        "low_overlap": true,
+        "nonadjacent_target": true,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "稻埕小旅",
+      "identifiable_entity_ids": [
+        "DEV004-A30"
+      ],
+      "lexical": {
+        "competing_max": 0.0,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.0,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "行李"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.014705882352941176,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV004-A27",
+          "DEV004-A28",
+          "DEV004-A30"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV004-A27",
+          "quote": "回到早上試吃的乾貨攤，買了一小包烤魷魚和一包海苔。"
+        },
+        {
+          "event_id": "DEV004-A30",
+          "quote": "六點一刻回旅宿取行李，把乾貨塞進側袋。"
+        }
+      ],
+      "rationale": "買完零嘴後，手記先記了泊邊咖啡，18:15 回稻埕小旅取行李。",
+      "reference_operator": "temporal_match",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV004-A30"
+      ],
+      "task": "temporal_match",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV004-A27",
+      "DEV004-A30"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV004-A27",
+        "quote": "回到早上試吃的乾貨攤，買了一小包烤魷魚和一包海苔。"
+      },
+      {
+        "event_id": "DEV004-A30",
+        "quote": "六點一刻回旅宿取行李，把乾貨塞進側袋。"
+      }
+    ],
+    "original_label": {
+      "DEV004/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-A27"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆記錄是回乾貨攤買零嘴的事件。",
+            "event_id": "DEV004-A27",
+            "quote": "回到早上試吃的乾貨攤，買了一小包烤魷魚和一包海苔。"
+          },
+          {
+            "claim": "這筆記錄的地點是稻埕小旅，手記寫明回旅宿取行李。",
+            "event_id": "DEV004-A30",
+            "quote": "六點一刻回旅宿取行李，把乾貨塞進側袋。"
+          }
+        ],
+        "fact": "稻埕小旅",
+        "paths": [
+          [
+            "DEV004-A27",
+            "DEV004-A28",
+            "DEV004-A30"
+          ]
+        ],
+        "rationale": "買完零嘴後，手記先記了泊邊咖啡，18:15 回稻埕小旅取行李。",
+        "relations": "next",
+        "targets": [
+          "DEV004-A30"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV004/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-A27"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "回乾貨攤買零嘴的是海風乾貨舖這一筆。",
+            "event_id": "DEV004-A27",
+            "quote": "回到早上試吃的乾貨攤，買了一小包烤魷魚和一包海苔。"
+          },
+          {
+            "claim": "買完零嘴後，在稻埕小旅取行李。",
+            "event_id": "DEV004-A30",
+            "quote": "六點一刻回旅宿取行李，把乾貨塞進側袋。"
+          }
+        ],
+        "fact": "稻埕小旅",
+        "paths": [
+          [
+            "DEV004-A27",
+            "DEV004-A28",
+            "DEV004-A30"
+          ]
+        ],
+        "rationale": "買乾貨後，手記先記錄在泊邊咖啡停留，再記錄回旅宿取行李。",
+        "relations": "next",
+        "targets": [
+          "DEV004-A30"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV004",
+    "provenance": {
+      "band": "20",
+      "question": "DEV004/question-C1/sealed.json"
+    },
+    "query_text": "我回攤上買完零嘴之後，是去哪裡拿寄放的行李啊？",
+    "question_id": "DEV004-C1",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV004-B01"
+      ],
+      "answers": [],
+      "case_id": "C2",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonanswer_decision",
+        "nonadjacent_path_missing",
+        "naturalness_unconfirmed",
+        "source_support_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "insufficient",
+      "direction": "next",
+      "evidence": [
+        "DEV004-B01",
+        "DEV004-B03",
+        "DEV004-B08"
+      ],
+      "facets": {
+        "decision": "insufficient",
+        "explicit_place": false,
+        "intent": "temporal_range",
+        "low_overlap": true,
+        "nonadjacent_target": false,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": false,
+        "time_evidence": false
+      },
+      "fact": "",
+      "identifiable_entity_ids": [],
+      "lexical": {
+        "competing_max": 0.027777777777777776,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.025,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "等公"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.025,
+        "specified_hop": false
+      },
+      "paths": [],
+      "quotes": [
+        {
+          "event_id": "DEV004-B01",
+          "quote": "八點一刻抵達，從站口望出去已經有一排人等公車。"
+        },
+        {
+          "event_id": "DEV004-B03",
+          "quote": "九點半坐進玻璃門旁的位置，點了杯濃縮。吧台端來一小杯水，我先喝水再喝咖啡，杯底剩下的一點甜味像烤過的堅果。"
+        },
+        {
+          "event_id": "DEV004-B08",
+          "quote": "下午點了冰黑咖啡，加一片烤奶油吐司。早上的濃縮幾口就喝完，這杯有大冰塊，我坐到吐司吃完才喝了一半。"
+        }
+      ],
+      "rationale": "手記可確認出站後兩次喝咖啡的順序，但缺少當天的入住記錄，無法判定哪些店在辦入住前造訪。",
+      "reference_operator": "temporal_range",
+      "relations": "next",
+      "sufficient": false,
+      "targets": [],
+      "task": "temporal_range",
+      "unsupported": [
+        "當天辦入住的時間及其與兩次喝咖啡的先後順序"
+      ]
+    },
+    "evidence_event_ids": [
+      "DEV004-B01",
+      "DEV004-B03",
+      "DEV004-B08"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV004-B01",
+        "quote": "八點一刻抵達，從站口望出去已經有一排人等公車。"
+      },
+      {
+        "event_id": "DEV004-B03",
+        "quote": "九點半坐進玻璃門旁的位置，點了杯濃縮。吧台端來一小杯水，我先喝水再喝咖啡，杯底剩下的一點甜味像烤過的堅果。"
+      },
+      {
+        "event_id": "DEV004-B08",
+        "quote": "下午點了冰黑咖啡，加一片烤奶油吐司。早上的濃縮幾口就喝完，這杯有大冰塊，我坐到吐司吃完才喝了一半。"
+      }
+    ],
+    "original_label": {
+      "DEV004/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-B01"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "這筆記錄對應抵達臺中車站、看到有人排隊等公車的起點。",
+            "event_id": "DEV004-B01",
+            "quote": "八點一刻抵達，從站口望出去已經有一排人等公車。"
+          },
+          {
+            "claim": "當天 09:30 在玻璃門咖啡喝了濃縮。",
+            "event_id": "DEV004-B03",
+            "quote": "九點半坐進玻璃門旁的位置，點了杯濃縮。吧台端來一小杯水，我先喝水再喝咖啡，杯底剩下的一點甜味像烤過的堅果。"
+          },
+          {
+            "claim": "當天 15:15 在斜光咖啡喝了冰黑咖啡。",
+            "event_id": "DEV004-B08",
+            "quote": "下午點了冰黑咖啡，加一片烤奶油吐司。早上的濃縮幾口就喝完，這杯有大冰塊，我坐到吐司吃完才喝了一半。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "手記可確認出站後兩次喝咖啡的順序，但缺少當天的入住記錄，無法判定哪些店在辦入住前造訪。",
+        "relations": "next",
+        "targets": [],
+        "task": "temporal_range",
+        "unsupported": [
+          "當天辦入住的時間及其與兩次喝咖啡的先後順序"
+        ]
+      },
+      "DEV004/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-B01"
+        ],
+        "case_id": "C2",
+        "clarification": "那天是幾點辦入住的？",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "看到有人排隊等公車的出站事件發生在臺中車站。",
+            "event_id": "DEV004-B01",
+            "quote": "八點一刻抵達，從站口望出去已經有一排人等公車。"
+          },
+          {
+            "claim": "出站後，當天上午在玻璃門咖啡點了濃縮。",
+            "event_id": "DEV004-B03",
+            "quote": "九點半坐進玻璃門旁的位置，點了杯濃縮。"
+          },
+          {
+            "claim": "當天下午在斜光咖啡點了冰黑咖啡。",
+            "event_id": "DEV004-B08",
+            "quote": "下午點了冰黑咖啡，加一片烤奶油吐司。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "手記記載當天出站後的兩次咖啡停留。辦入住的時間缺少紀錄，因此無法確定兩次停留是否都在題目的時間範圍內。",
+        "relations": "next",
+        "targets": [],
+        "task": "temporal_range",
+        "unsupported": [
+          "辦入住的時間",
+          "出站後至入住前的完整咖啡店序列"
+        ]
+      }
+    },
+    "owner_id": "DEV004",
+    "provenance": {
+      "band": "20",
+      "question": "DEV004/question-C2/sealed.json"
+    },
+    "query_text": "那天出站看到有人排隊等公車之後，到辦入住前，我先後在哪幾家店喝了咖啡啊？",
+    "question_id": "DEV004-C2",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV004-A03",
+        "DEV004-A14",
+        "DEV004-A16"
+      ],
+      "answers": [
+        "DEV004-A14",
+        "DEV004-A15",
+        "DEV004-A16"
+      ],
+      "case_id": "C3",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV004-A03",
+        "DEV004-A14",
+        "DEV004-A15",
+        "DEV004-A16"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "temporal_range",
+        "low_overlap": true,
+        "nonadjacent_target": true,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "烏石港岸邊步道 → 潮繩雜貨舖 → 港窗咖啡",
+      "identifiable_entity_ids": [
+        "DEV004-A14",
+        "DEV004-A15",
+        "DEV004-A16"
+      ],
+      "lexical": {
+        "competing_max": 0.03571428571428571,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.03409090909090909,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "寫完"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.03409090909090909,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV004-A03",
+          "DEV004-A08",
+          "DEV004-A14"
+        ],
+        [
+          "DEV004-A03",
+          "DEV004-A08",
+          "DEV004-A14",
+          "DEV004-A15"
+        ],
+        [
+          "DEV004-A03",
+          "DEV004-A08",
+          "DEV004-A14",
+          "DEV004-A15",
+          "DEV004-A16"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV004-A03",
+          "quote": "點了杯熱手沖，帳單上寫著一百三十元。趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+        },
+        {
+          "event_id": "DEV004-A14",
+          "quote": "四點一刻走到港邊，水面上浮著兩道細長的船尾波。我留在欄杆內側，看波紋撞上港壁，再從兩邊慢慢折回來。"
+        },
+        {
+          "event_id": "DEV004-A15",
+          "quote": "港邊的小店把明信片夾在木衣夾上。我買了張畫著橘色浮球的，背面記下剛才那片灰藍色的港水，免得日後只記得卡片上畫的顏色。"
+        },
+        {
+          "event_id": "DEV004-A16",
+          "quote": "我借了桌上的原子筆，把明信片上被海風吹歪的那行字接著寫完。"
+        }
+      ],
+      "rationale": "喝熱手沖畫鐵花窗是較早的參照。所問路段包含港邊看水紋、買明信片和寫完明信片三站，依序發生在 11 月 4 日 16:15、16:30 和 17:00。",
+      "reference_operator": "temporal_range",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV004-A14",
+        "DEV004-A15",
+        "DEV004-A16"
+      ],
+      "task": "temporal_range",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV004-A03",
+      "DEV004-A14",
+      "DEV004-A15",
+      "DEV004-A16"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV004-A03",
+        "quote": "點了杯熱手沖，帳單上寫著一百三十元。趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+      },
+      {
+        "event_id": "DEV004-A14",
+        "quote": "四點一刻走到港邊，水面上浮著兩道細長的船尾波。我留在欄杆內側，看波紋撞上港壁，再從兩邊慢慢折回來。"
+      },
+      {
+        "event_id": "DEV004-A15",
+        "quote": "港邊的小店把明信片夾在木衣夾上。我買了張畫著橘色浮球的，背面記下剛才那片灰藍色的港水，免得日後只記得卡片上畫的顏色。"
+      },
+      {
+        "event_id": "DEV004-A16",
+        "quote": "我借了桌上的原子筆，把明信片上被海風吹歪的那行字接著寫完。"
+      }
+    ],
+    "original_label": {
+      "DEV004/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-A03",
+          "DEV004-A14",
+          "DEV004-A16"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在簷下咖啡喝熱手沖並畫鐵花窗，是題目指定的較早參照事件。",
+            "event_id": "DEV004-A03",
+            "quote": "點了杯熱手沖，帳單上寫著一百三十元。趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+          },
+          {
+            "claim": "在烏石港岸邊步道看波紋，是所問路段的起點。",
+            "event_id": "DEV004-A14",
+            "quote": "四點一刻走到港邊，水面上浮著兩道細長的船尾波。我留在欄杆內側，看波紋撞上港壁，再從兩邊慢慢折回來。"
+          },
+          {
+            "claim": "接著在潮繩雜貨舖買明信片，並在背面記下港水的顏色。",
+            "event_id": "DEV004-A15",
+            "quote": "港邊的小店把明信片夾在木衣夾上。我買了張畫著橘色浮球的，背面記下剛才那片灰藍色的港水，免得日後只記得卡片上畫的顏色。"
+          },
+          {
+            "claim": "在港窗咖啡寫完明信片，是所問路段的終點。",
+            "event_id": "DEV004-A16",
+            "quote": "我借了桌上的原子筆，把明信片上被海風吹歪的那行字接著寫完。"
+          }
+        ],
+        "fact": "烏石港岸邊步道 → 潮繩雜貨舖 → 港窗咖啡",
+        "paths": [
+          [
+            "DEV004-A03",
+            "DEV004-A08",
+            "DEV004-A14"
+          ],
+          [
+            "DEV004-A03",
+            "DEV004-A08",
+            "DEV004-A14",
+            "DEV004-A15"
+          ],
+          [
+            "DEV004-A03",
+            "DEV004-A08",
+            "DEV004-A14",
+            "DEV004-A15",
+            "DEV004-A16"
+          ]
+        ],
+        "rationale": "喝熱手沖畫鐵花窗是較早的參照。所問路段包含港邊看水紋、買明信片和寫完明信片三站，依序發生在 11 月 4 日 16:15、16:30 和 17:00。",
+        "relations": "next",
+        "targets": [
+          "DEV004-A14",
+          "DEV004-A15",
+          "DEV004-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV004/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-A03",
+          "DEV004-A14",
+          "DEV004-A16"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "先前喝熱手沖和畫鐵花窗的地點是簷下咖啡。",
+            "event_id": "DEV004-A03",
+            "quote": "點了杯熱手沖，帳單上寫著一百三十元。趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+          },
+          {
+            "claim": "這段行程從烏石港岸邊步道看水紋開始。",
+            "event_id": "DEV004-A14",
+            "quote": "四點一刻走到港邊，水面上浮著兩道細長的船尾波。我留在欄杆內側，看波紋撞上港壁，再從兩邊慢慢折回來。"
+          },
+          {
+            "claim": "接著在潮繩雜貨舖買明信片，並在卡片背面寫下港水的顏色。",
+            "event_id": "DEV004-A15",
+            "quote": "港邊的小店把明信片夾在木衣夾上。我買了張畫著橘色浮球的，背面記下剛才那片灰藍色的港水，免得日後只記得卡片上畫的顏色。"
+          },
+          {
+            "claim": "最後在港窗咖啡把明信片上的字寫完。",
+            "event_id": "DEV004-A16",
+            "quote": "我借了桌上的原子筆，把明信片上被海風吹歪的那行字接著寫完。"
+          }
+        ],
+        "fact": "烏石港岸邊步道 → 潮繩雜貨舖 → 港窗咖啡",
+        "paths": [
+          [
+            "DEV004-A03",
+            "DEV004-A08",
+            "DEV004-A14"
+          ],
+          [
+            "DEV004-A03",
+            "DEV004-A08",
+            "DEV004-A14",
+            "DEV004-A15"
+          ],
+          [
+            "DEV004-A03",
+            "DEV004-A08",
+            "DEV004-A14",
+            "DEV004-A15",
+            "DEV004-A16"
+          ]
+        ],
+        "rationale": "港邊看水紋和寫完明信片是所問路段的起訖。手記在這兩筆之間記載了買明信片的一站。",
+        "relations": "next",
+        "targets": [
+          "DEV004-A14",
+          "DEV004-A15",
+          "DEV004-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV004",
+    "provenance": {
+      "band": "20",
+      "question": "DEV004/question-C3/sealed.json"
+    },
+    "query_text": "喝熱咖啡畫鐵花窗之後，從在港邊看水紋到坐下寫完明信片，那一小段路我一路去了哪些地方？",
+    "question_id": "DEV004-C3",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV004-B14"
+      ],
+      "answers": [
+        "DEV004-B16"
+      ],
+      "case_id": "C4",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV004-B14",
+        "DEV004-B16"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "temporal_match",
+        "low_overlap": true,
+        "nonadjacent_target": true,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "瓦紋拓印室",
+      "identifiable_entity_ids": [
+        "DEV004-B16"
+      ],
+      "lexical": {
+        "competing_max": 0.046875,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.014925373134328358,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "做拓",
+          "片做",
+          "瓦片",
+          "飯捲"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.058823529411764705,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV004-B14",
+          "DEV004-B15",
+          "DEV004-B16"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV004-B14",
+          "quote": "中午吃豆皮飯捲，切面看得到小黃瓜和一層薄蛋。"
+        },
+        {
+          "event_id": "DEV004-B16",
+          "quote": "下午用一塊瓦片做拓印。"
+        }
+      ],
+      "rationale": "午餐後先去折頁二手書店，13:45 到瓦紋拓印室做拓印。",
+      "reference_operator": "temporal_match",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV004-B16"
+      ],
+      "task": "temporal_match",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV004-B14",
+      "DEV004-B16"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV004-B14",
+        "quote": "中午吃豆皮飯捲，切面看得到小黃瓜和一層薄蛋。"
+      },
+      {
+        "event_id": "DEV004-B16",
+        "quote": "下午用一塊瓦片做拓印。"
+      }
+    ],
+    "original_label": {
+      "DEV004/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-B14"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆記錄對應在白盤飯捲舖吃豆皮飯捲的午餐。",
+            "event_id": "DEV004-B14",
+            "quote": "中午吃豆皮飯捲，切面看得到小黃瓜和一層薄蛋。"
+          },
+          {
+            "claim": "手記寫明用瓦片做拓印，這筆記錄的地點是瓦紋拓印室。",
+            "event_id": "DEV004-B16",
+            "quote": "下午用一塊瓦片做拓印。"
+          }
+        ],
+        "fact": "瓦紋拓印室",
+        "paths": [
+          [
+            "DEV004-B14",
+            "DEV004-B15",
+            "DEV004-B16"
+          ]
+        ],
+        "rationale": "午餐後先去折頁二手書店，13:45 到瓦紋拓印室做拓印。",
+        "relations": "next",
+        "targets": [
+          "DEV004-B16"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV004/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV004-B14"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "午餐吃飯捲的紀錄對應白盤飯捲舖。",
+            "event_id": "DEV004-B14",
+            "quote": "中午吃豆皮飯捲，切面看得到小黃瓜和一層薄蛋。"
+          },
+          {
+            "claim": "當天下午用瓦片做拓印的地點是瓦紋拓印室。",
+            "event_id": "DEV004-B16",
+            "quote": "下午用一塊瓦片做拓印。"
+          }
+        ],
+        "fact": "瓦紋拓印室",
+        "paths": [
+          [
+            "DEV004-B14",
+            "DEV004-B15",
+            "DEV004-B16"
+          ]
+        ],
+        "rationale": "午餐和瓦片拓印在同一天，中間有一筆二手書店的紀錄。",
+        "relations": "next",
+        "targets": [
+          "DEV004-B16"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV004",
+    "provenance": {
+      "band": "20",
+      "question": "DEV004/question-C4/sealed.json"
+    },
+    "query_text": "那天午餐吃完飯捲後，我後來是在哪裡用瓦片做拓印的啊？",
+    "question_id": "DEV004-C4",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [],
+      "answers": [
+        "DEV004-A03",
+        "DEV004-A08"
+      ],
+      "case_id": "C5",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "none",
+      "evidence": [
+        "DEV004-A03",
+        "DEV004-A08"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "direct",
+        "low_overlap": true,
+        "nonadjacent_target": false,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": false
+      },
+      "fact": "第一次 09:30，第二次 15:45。",
+      "identifiable_entity_ids": [
+        "DEV004-A03",
+        "DEV004-A08"
+      ],
+      "lexical": {
+        "competing_max": 0.02631578947368421,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.046511627906976744,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "口的",
+          "的長",
+          "窗邊",
+          "長凳",
+          "門口"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.046511627906976744,
+        "specified_hop": false
+      },
+      "paths": [],
+      "quotes": [
+        {
+          "event_id": "DEV004-A03",
+          "quote": "趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+        },
+        {
+          "event_id": "DEV004-A08",
+          "quote": "下午十二點後的雨已經停了，回到簷下時便選了門口的長凳。"
+        }
+      ],
+      "rationale": "窗邊和雨停後的門口長凳分別對應同一天在簷下咖啡的兩筆記錄，時間取自各筆事件的時間欄位。",
+      "reference_operator": "direct",
+      "relations": "none",
+      "sufficient": true,
+      "targets": [
+        "DEV004-A03",
+        "DEV004-A08"
+      ],
+      "task": "direct",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV004-A03",
+      "DEV004-A08"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV004-A03",
+        "quote": "趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+      },
+      {
+        "event_id": "DEV004-A08",
+        "quote": "下午十二點後的雨已經停了，回到簷下時便選了門口的長凳。"
+      }
+    ],
+    "original_label": {
+      "DEV004/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "第一次坐窗邊，這筆簷下咖啡的事件時間是 09:30。",
+            "event_id": "DEV004-A03",
+            "quote": "趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+          },
+          {
+            "claim": "第二次在雨停後回店坐門口長凳，這筆簷下咖啡的事件時間是 15:45。",
+            "event_id": "DEV004-A08",
+            "quote": "下午十二點後的雨已經停了，回到簷下時便選了門口的長凳。"
+          }
+        ],
+        "fact": "第一次 09:30，第二次 15:45。",
+        "paths": [],
+        "rationale": "窗邊和雨停後的門口長凳分別對應同一天在簷下咖啡的兩筆記錄，時間取自各筆事件的時間欄位。",
+        "relations": "none",
+        "targets": [
+          "DEV004-A03",
+          "DEV004-A08"
+        ],
+        "task": "direct",
+        "unsupported": []
+      },
+      "DEV004/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "第一次在簷下咖啡坐窗邊，該筆時間為 09:30。",
+            "event_id": "DEV004-A03",
+            "quote": "趁杯子還燙手，我坐在窗邊畫下對街鐵花窗的三圈同心圓。"
+          },
+          {
+            "claim": "雨停後回到簷下咖啡坐門口長凳，該筆時間為 15:45。",
+            "event_id": "DEV004-A08",
+            "quote": "下午十二點後的雨已經停了，回到簷下時便選了門口的長凳。"
+          }
+        ],
+        "fact": "第一次 09:30，第二次 15:45。",
+        "paths": [],
+        "rationale": "窗邊和門口長凳分別對應同一天在簷下咖啡的兩筆紀錄，時間取自各筆的時間欄位。",
+        "relations": "none",
+        "targets": [
+          "DEV004-A03",
+          "DEV004-A08"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV004",
+    "provenance": {
+      "band": "20",
+      "question": "DEV004/question-C5/sealed.json"
+    },
+    "query_text": "那天我去同一家咖啡店兩次，第一次坐窗邊，雨停後又回去坐門口的長凳，兩次各是幾點啊？",
+    "question_id": "DEV004-C5",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [],
+      "answers": [
+        "DEV004-B15"
+      ],
+      "case_id": "C6",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "none",
+      "evidence": [
+        "DEV004-B15"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "direct",
+        "low_overlap": false,
+        "nonadjacent_target": false,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": false
+      },
+      "fact": "90 元",
+      "identifiable_entity_ids": [
+        "DEV004-B15"
+      ],
+      "lexical": {
+        "competing_max": 0.0136986301369863,
+        "low_overlap": false,
+        "names": [],
+        "p5_anchor_first_max": 0.14084507042253522,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "在原",
+          "屋圖",
+          "本舊",
+          "格紙",
+          "泛黃",
+          "紙留",
+          "舊街",
+          "街屋"
+        ],
+        "shared_six_character_spans": [
+          "本舊街屋圖冊"
+        ],
+        "source_max": 0.14084507042253522,
+        "specified_hop": false
+      },
+      "paths": [],
+      "quotes": [
+        {
+          "event_id": "DEV004-B15",
+          "quote": "翻到一本舊街屋圖冊，夾頁上附著一張泛黃的格紙。我照書脊上的貼紙付了九十元，把格紙留在原頁，記住那張畫了半圓瓦的圖。"
+        }
+      ],
+      "rationale": "圖冊、格紙的位置和付款金額都記在折頁二手書店的同一筆事件裡。",
+      "reference_operator": "direct",
+      "relations": "none",
+      "sufficient": true,
+      "targets": [
+        "DEV004-B15"
+      ],
+      "task": "direct",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV004-B15"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV004-B15",
+        "quote": "翻到一本舊街屋圖冊，夾頁上附著一張泛黃的格紙。我照書脊上的貼紙付了九十元，把格紙留在原頁，記住那張畫了半圓瓦的圖。"
+      }
+    ],
+    "original_label": {
+      "DEV004/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "手記確認舊街屋圖冊附有泛黃格紙，並記下實付九十元。",
+            "event_id": "DEV004-B15",
+            "quote": "翻到一本舊街屋圖冊，夾頁上附著一張泛黃的格紙。我照書脊上的貼紙付了九十元，把格紙留在原頁，記住那張畫了半圓瓦的圖。"
+          }
+        ],
+        "fact": "90 元",
+        "paths": [],
+        "rationale": "圖冊、格紙的位置和付款金額都記在折頁二手書店的同一筆事件裡。",
+        "relations": "none",
+        "targets": [
+          "DEV004-B15"
+        ],
+        "task": "direct",
+        "unsupported": []
+      },
+      "DEV004/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "舊街屋圖冊夾著泛黃格紙，格紙留在原頁，實付九十元。",
+            "event_id": "DEV004-B15",
+            "quote": "翻到一本舊街屋圖冊，夾頁上附著一張泛黃的格紙。我照書脊上的貼紙付了九十元，把格紙留在原頁，記住那張畫了半圓瓦的圖。"
+          }
+        ],
+        "fact": "90 元",
+        "paths": [],
+        "rationale": "舊街屋圖冊和留在原頁的泛黃格紙指向同一筆購書紀錄，該筆明載付款金額。",
+        "relations": "none",
+        "targets": [
+          "DEV004-B15"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV004",
+    "provenance": {
+      "band": "20",
+      "question": "DEV004/question-C6/sealed.json"
+    },
+    "query_text": "那本舊街屋圖冊，我翻過那頁後又把泛黃格紙留在原處的那本，當時買多少錢啊？",
+    "question_id": "DEV004-C6",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV005/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這是題目提到喝鹹米漿的早餐。",
+            "event_id": "DEV005-A01",
+            "quote": "鹹米漿裡有細碎的蘿蔔乾，喝到碗底還有一點胡椒辣。"
+          },
+          {
+            "claim": "一束藺草工房的紀錄寫到試編，並記下乾草折彎時裂開。",
+            "event_id": "DEV005-A03",
+            "quote": "我各折了一根，乾的在指節旁裂開，濕的還能拉回來重新編。試編剩下的三根草被我夾進折頁。"
+          }
+        ],
+        "fact": "一束藺草工房。",
+        "paths": [
+          [
+            "DEV005-A01",
+            "DEV005-A02",
+            "DEV005-A03"
+          ]
+        ],
+        "rationale": "以喝鹹米漿的早餐為參照，同日稍後的工房紀錄符合試編和乾草折裂兩項線索。",
+        "relations": "next",
+        "targets": [
+          "DEV005-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV005/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆手記記錄了在一束藺草工房試編，以及乾草折彎時裂開的情形。",
+            "event_id": "DEV005-A03",
+            "quote": "我各折了一根，乾的在指節旁裂開，濕的還能拉回來重新編。試編剩下的三根草被我夾進折頁。"
+          }
+        ],
+        "fact": "一束藺草工房",
+        "paths": [],
+        "rationale": "乾草折彎時裂開的試編細節可以直接辨認地點。",
+        "relations": "none",
+        "targets": [
+          "DEV005-A03"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV005",
+    "provenance": {
+      "band": "20",
+      "question": "DEV005/question-C1/sealed.json"
+    },
+    "query_text": "早餐喝鹹米漿那次，我後來是在哪裡試著編草，發現乾草一彎就裂的啊？",
+    "question_id": "DEV005-C1",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV005/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-B03"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "港邊活字印房是題目用來定位隔天行程的試印地點。",
+            "event_id": "DEV005-B03",
+            "quote": "照著桌上的字模索引找到一個缺角的「港」字，試印紙上那一角果然留了白。我帶走一張現場試印。"
+          },
+          {
+            "claim": "旗角望海坡是這段行程的起點，旅人在坡頂畫下航道。",
+            "event_id": "DEV005-B14",
+            "quote": "九點往望海坡上走，階梯最後一段照不到樹蔭。在坡頂把手記橫過來畫航道，剛才搭船經過的轉彎比從水面上看起來要寬。"
+          },
+          {
+            "claim": "旅人十點到了西潮沙岸，比登坡晚、比午餐早。",
+            "event_id": "DEV005-B15",
+            "quote": "十點下到沙地，鞋脫了走一小段，濕砂上留得住腳印，乾砂上的很快就被風吹平。"
+          },
+          {
+            "claim": "旅人十一點四十五分在榕下小卷米粉點餐，這是所問路段的終點。",
+            "event_id": "DEV005-B16",
+            "quote": "十一點四十五分在巷口點小卷米粉，湯面撒的是芹菜末。"
+          }
+        ],
+        "fact": "依序是旗角望海坡、西潮沙岸、榕下小卷米粉。",
+        "paths": [
+          [
+            "DEV005-B03",
+            "DEV005-B08",
+            "DEV005-B14"
+          ],
+          [
+            "DEV005-B03",
+            "DEV005-B08",
+            "DEV005-B14",
+            "DEV005-B15"
+          ],
+          [
+            "DEV005-B03",
+            "DEV005-B08",
+            "DEV005-B14",
+            "DEV005-B15",
+            "DEV005-B16"
+          ]
+        ],
+        "rationale": "試印隔天從登坡到午餐的區間，按手記順序包含起訖兩站和中間的沙岸。",
+        "relations": "next",
+        "targets": [
+          "DEV005-B14",
+          "DEV005-B15",
+          "DEV005-B16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV005/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-B03"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "9 月 24 日在港邊活字印房試印，是「隔天」的日期參照。",
+            "event_id": "DEV005-B03",
+            "quote": "試印紙上那一角果然留了白。我帶走一張現場試印。"
+          },
+          {
+            "claim": "隔天上午先到旗角望海坡，在坡頂畫出剛搭船經過的航道。",
+            "event_id": "DEV005-B14",
+            "quote": "九點往望海坡上走，階梯最後一段照不到樹蔭。在坡頂把手記橫過來畫航道，剛才搭船經過的轉彎比從水面上看起來要寬。"
+          },
+          {
+            "claim": "十點到西潮沙岸，脫鞋走過一段沙地。",
+            "event_id": "DEV005-B15",
+            "quote": "十點下到沙地，鞋脫了走一小段，濕砂上留得住腳印，乾砂上的很快就被風吹平。"
+          },
+          {
+            "claim": "十一點四十五分到榕下小卷米粉點餐，是所問路段的終點。",
+            "event_id": "DEV005-B16",
+            "quote": "十一點四十五分在巷口點小卷米粉，湯面撒的是芹菜末。"
+          }
+        ],
+        "fact": "依序去了旗角望海坡、西潮沙岸、榕下小卷米粉。",
+        "paths": [
+          [
+            "DEV005-B03",
+            "DEV005-B08",
+            "DEV005-B14"
+          ],
+          [
+            "DEV005-B03",
+            "DEV005-B08",
+            "DEV005-B14",
+            "DEV005-B15"
+          ],
+          [
+            "DEV005-B03",
+            "DEV005-B08",
+            "DEV005-B14",
+            "DEV005-B15",
+            "DEV005-B16"
+          ]
+        ],
+        "rationale": "以試印日期確定隔天為 9 月 25 日，再依手記時間列出從上坡畫航道到午餐的三站。",
+        "relations": "next",
+        "targets": [
+          "DEV005-B14",
+          "DEV005-B15",
+          "DEV005-B16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV005",
+    "provenance": {
+      "band": "20",
+      "question": "DEV005/question-C2/sealed.json"
+    },
+    "query_text": "試印隔天到了對岸，從上坡看航道到坐下吃午飯，那一路先後去了哪幾個地方？",
+    "question_id": "DEV005-C2",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV005/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-A15"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "霧埕茶試所的試茶紀錄提供這趟行程的時間參照。",
+            "event_id": "DEV005-A15",
+            "quote": "午飯後開到銅鑼，兩點四十五分喝第一盞熱茶。"
+          },
+          {
+            "claim": "同日稍晚入住緩坡小旅店，符合先試茶、再到住處的線索。",
+            "event_id": "DEV005-A16",
+            "quote": "五點十五分入住，房間窗戶朝著坡上的菜圃。"
+          },
+          {
+            "claim": "禾埕市場是該路段的起點，旅人回去時攤桌已收起。",
+            "event_id": "DEV005-A27",
+            "quote": "七點半回到第一天買青梅的市場，白天的攤桌已收進去。"
+          },
+          {
+            "claim": "禾埕後街廣場是該路段的終點，旅人在這裡坐下補畫街市路線。",
+            "event_id": "DEV005-A28",
+            "quote": "七點四十五分坐在市場後方的小廣場。白天被攤桌擋住的排水紋路，這時從階梯上看得很清楚，我照著地磚補畫了第一天的街市路線。"
+          }
+        ],
+        "fact": "從禾埕市場走到禾埕後街廣場。",
+        "paths": [
+          [
+            "DEV005-A15",
+            "DEV005-A16",
+            "DEV005-A27"
+          ],
+          [
+            "DEV005-A15",
+            "DEV005-A16",
+            "DEV005-A27",
+            "DEV005-A28"
+          ]
+        ],
+        "rationale": "試茶後入住的紀錄定位了這趟旅行。所問路段是次日從已收攤的市場到坐下補畫路線的廣場。",
+        "relations": "next",
+        "targets": [
+          "DEV005-A27",
+          "DEV005-A28"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV005/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-A16"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "8 月 11 日下午先在霧埕茶試所喝茶。",
+            "event_id": "DEV005-A15",
+            "quote": "午飯後開到銅鑼，兩點四十五分喝第一盞熱茶。"
+          },
+          {
+            "claim": "同一天稍晚入住緩坡小旅店，對應題目提到的住處。",
+            "event_id": "DEV005-A16",
+            "quote": "五點十五分入住，房間窗戶朝著坡上的菜圃。"
+          },
+          {
+            "claim": "這段路從傍晚回到已收攤的禾埕市場開始。",
+            "event_id": "DEV005-A27",
+            "quote": "七點半回到第一天買青梅的市場，白天的攤桌已收進去。"
+          },
+          {
+            "claim": "接著在禾埕後街廣場坐下，照地磚補畫街市路線。",
+            "event_id": "DEV005-A28",
+            "quote": "七點四十五分坐在市場後方的小廣場。白天被攤桌擋住的排水紋路，這時從階梯上看得很清楚，我照著地磚補畫了第一天的街市路線。"
+          }
+        ],
+        "fact": "從禾埕市場走到禾埕後街廣場。",
+        "paths": [
+          [
+            "DEV005-A16",
+            "DEV005-A27"
+          ],
+          [
+            "DEV005-A16",
+            "DEV005-A27",
+            "DEV005-A28"
+          ]
+        ],
+        "rationale": "試茶後入住的線索確定了旅程。8 月 12 日 19:30 返回市場，19:45 在市場後方的廣場補畫路線。",
+        "relations": "next",
+        "targets": [
+          "DEV005-A27",
+          "DEV005-A28"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV005",
+    "provenance": {
+      "band": "20",
+      "question": "DEV005/question-C3/sealed.json"
+    },
+    "query_text": "我記得試完茶才到住處，那趟快結束時，傍晚回到已經收攤的街市，後來還坐下來補畫走法，那一小段我是從哪裡走到哪裡啊？",
+    "question_id": "DEV005-C3",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV005/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-B15"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "西潮沙岸的紀錄寫到旅人脫鞋走過一段沙地。",
+            "event_id": "DEV005-B15",
+            "quote": "十點下到沙地，鞋脫了走一小段，濕砂上留得住腳印，乾砂上的很快就被風吹平。"
+          },
+          {
+            "claim": "同日十一點四十五分的點餐紀錄確認走沙地發生在午飯前。",
+            "event_id": "DEV005-B16",
+            "quote": "十一點四十五分在巷口點小卷米粉，湯面撒的是芹菜末。"
+          },
+          {
+            "claim": "旅人在兩岸舊書室翻到港區散步冊，並將冊內的舊照片與自己的速寫對照。",
+            "event_id": "DEV005-B27",
+            "quote": "兩點四十五分翻到一本港區散步冊，圖上的舊照片把繫船平台畫得很窄。我把上午的速寫擺在膝上對照，認出兩幅圖裡都有同一處凸出的階梯。"
+          }
+        ],
+        "fact": "兩岸舊書室。",
+        "paths": [
+          [
+            "DEV005-B15",
+            "DEV005-B16",
+            "DEV005-B27"
+          ]
+        ],
+        "rationale": "以午飯前赤腳走沙地的紀錄為參照，隔天的舊書室紀錄符合翻到散步冊並對照速寫的線索。",
+        "relations": "next",
+        "targets": [
+          "DEV005-B27"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV005/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在兩岸舊書室翻到港區散步冊，並用冊中的舊照片對照自己的速寫。",
+            "event_id": "DEV005-B27",
+            "quote": "兩點四十五分翻到一本港區散步冊，圖上的舊照片把繫船平台畫得很窄。我把上午的速寫擺在膝上對照，認出兩幅圖裡都有同一處凸出的階梯。"
+          }
+        ],
+        "fact": "兩岸舊書室",
+        "paths": [],
+        "rationale": "翻閱散步冊並對照舊照片與速寫的細節可以直接辨認地點。",
+        "relations": "none",
+        "targets": [
+          "DEV005-B27"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV005",
+    "provenance": {
+      "band": "20",
+      "question": "DEV005/question-C4/sealed.json"
+    },
+    "query_text": "那次吃午飯前，我不是有光腳走過一段沙地嗎？後來我是在哪裡翻到那本散步冊，拿裡頭的舊照片跟自己的速寫對照啊？",
+    "question_id": "DEV005-C4",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [
+        "DEV005-B03",
+        "DEV005-B30"
+      ],
+      "anchors": [
+        "DEV005-B02",
+        "DEV005-B28"
+      ],
+      "answers": [],
+      "case_id": "C5",
+      "clarification": "你指的是 9 月 24 日早上第一次看到紅磚牆，還是 9 月 26 日下午再走到紅磚牆的那次？",
+      "core": false,
+      "core_exclusions": [
+        "nonanswer_decision",
+        "nonadjacent_path_missing",
+        "naturalness_unconfirmed",
+        "source_support_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "clarify",
+      "direction": "next",
+      "evidence": [
+        "DEV005-B02",
+        "DEV005-B03",
+        "DEV005-B28",
+        "DEV005-B30"
+      ],
+      "facets": {
+        "decision": "clarify",
+        "explicit_place": false,
+        "intent": "adjacent",
+        "low_overlap": true,
+        "nonadjacent_target": false,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": false,
+        "time_evidence": false
+      },
+      "fact": "",
+      "identifiable_entity_ids": [],
+      "lexical": {
+        "competing_max": 0.014705882352941176,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.04411764705882353,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "牆的",
+          "那段"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.04411764705882353,
+        "specified_hop": false
+      },
+      "paths": [],
+      "quotes": [
+        {
+          "event_id": "DEV005-B02",
+          "quote": "我在橋下陰影裡攤開地圖，先記住一面紅磚牆，等下午走回這一帶就有個辨認方向的地方。"
+        },
+        {
+          "event_id": "DEV005-B03",
+          "quote": "九點四十五分到印房看活字展示。"
+        },
+        {
+          "event_id": "DEV005-B28",
+          "quote": "三點四十五分再走到河彎，第一天認過的紅磚牆很快就找到了。"
+        },
+        {
+          "event_id": "DEV005-B30",
+          "quote": "晚飯後沿河回到八點的候車亭。"
+        }
+      ],
+      "rationale": "兩次走過河彎南岸步道都符合紅磚牆線索，而兩次之後的下一筆手記是不同地點。需要先確定是哪一次。",
+      "reference_operator": "adjacent",
+      "relations": "next",
+      "sufficient": false,
+      "targets": [],
+      "task": "adjacent",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV005-B02",
+      "DEV005-B03",
+      "DEV005-B28",
+      "DEV005-B30"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV005-B02",
+        "quote": "我在橋下陰影裡攤開地圖，先記住一面紅磚牆，等下午走回這一帶就有個辨認方向的地方。"
+      },
+      {
+        "event_id": "DEV005-B03",
+        "quote": "九點四十五分到印房看活字展示。"
+      },
+      {
+        "event_id": "DEV005-B28",
+        "quote": "三點四十五分再走到河彎，第一天認過的紅磚牆很快就找到了。"
+      },
+      {
+        "event_id": "DEV005-B30",
+        "quote": "晚飯後沿河回到八點的候車亭。"
+      }
+    ],
+    "original_label": {
+      "DEV005/evidence-F20-R1/sealed.json": {
+        "alternatives": [
+          "DEV005-B03",
+          "DEV005-B30"
+        ],
+        "anchors": [
+          "DEV005-B02",
+          "DEV005-B28"
+        ],
+        "case_id": "C5",
+        "clarification": "你指的是 9 月 24 日早上第一次看到紅磚牆，還是 9 月 26 日下午再走到紅磚牆的那次？",
+        "decision": "clarify",
+        "evidence": [
+          {
+            "claim": "9 月 24 日早上的河彎南岸步道紀錄提到紅磚牆。",
+            "event_id": "DEV005-B02",
+            "quote": "我在橋下陰影裡攤開地圖，先記住一面紅磚牆，等下午走回這一帶就有個辨認方向的地方。"
+          },
+          {
+            "claim": "9 月 24 日那次步道紀錄之後，手記接著記下港邊活字印房。",
+            "event_id": "DEV005-B03",
+            "quote": "九點四十五分到印房看活字展示。"
+          },
+          {
+            "claim": "9 月 26 日下午再次走到河彎南岸步道，並找到同一面紅磚牆。",
+            "event_id": "DEV005-B28",
+            "quote": "三點四十五分再走到河彎，第一天認過的紅磚牆很快就找到了。"
+          },
+          {
+            "claim": "9 月 26 日那次步道紀錄之後，手記接著記下前金河口候車亭。",
+            "event_id": "DEV005-B30",
+            "quote": "晚飯後沿河回到八點的候車亭。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "兩次走過河彎南岸步道都符合紅磚牆線索，而兩次之後的下一筆手記是不同地點。需要先確定是哪一次。",
+        "relations": "next",
+        "targets": [],
+        "task": "adjacent",
+        "unsupported": []
+      },
+      "DEV005/evidence-F20-R2/sealed.json": {
+        "alternatives": [
+          "DEV005-B03",
+          "DEV005-B30"
+        ],
+        "anchors": [
+          "DEV005-B02",
+          "DEV005-B28"
+        ],
+        "case_id": "C5",
+        "clarification": "你指的是 9 月 24 日早上第一次認出紅磚牆，還是 9 月 26 日下午再走到河彎的那次？",
+        "decision": "clarify",
+        "evidence": [
+          {
+            "claim": "9 月 24 日早上走河彎南岸步道時，曾把紅磚牆記為地標。",
+            "event_id": "DEV005-B02",
+            "quote": "我在橋下陰影裡攤開地圖，先記住一面紅磚牆，等下午走回這一帶就有個辨認方向的地方。"
+          },
+          {
+            "claim": "9 月 26 日下午再次走到同一段河邊，也看到同一面紅磚牆。",
+            "event_id": "DEV005-B28",
+            "quote": "三點四十五分再走到河彎，第一天認過的紅磚牆很快就找到了。"
+          },
+          {
+            "claim": "第一次走過步道後，所提供手記的下一筆是港邊活字印房。",
+            "event_id": "DEV005-B03",
+            "quote": "九點四十五分到印房看活字展示。"
+          },
+          {
+            "claim": "第二次走過步道後，所提供手記的下一筆是前金河口候車亭，當時已用過晚飯。",
+            "event_id": "DEV005-B30",
+            "quote": "晚飯後沿河回到八點的候車亭。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "兩筆步道紀錄都符合紅磚牆的線索，各自對應不同的下一筆手記。",
+        "relations": "next",
+        "targets": [],
+        "task": "adjacent",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV005",
+    "provenance": {
+      "band": "20",
+      "question": "DEV005/question-C5/sealed.json"
+    },
+    "query_text": "我走過有紅磚牆的那段河邊之後，接著去了哪裡啊？",
+    "question_id": "DEV005-C5",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV005-B01"
+      ],
+      "answers": [
+        "DEV005-B02"
+      ],
+      "case_id": "C6",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "explicit_place",
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV005-B01",
+        "DEV005-B02"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": true,
+        "intent": "adjacent",
+        "low_overlap": false,
+        "nonadjacent_target": false,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "河彎南岸步道。",
+      "identifiable_entity_ids": [
+        "DEV005-B02"
+      ],
+      "lexical": {
+        "competing_max": 0.030303030303030304,
+        "low_overlap": false,
+        "names": [
+          "河口晨餅"
+        ],
+        "p5_anchor_first_max": 0.06557377049180328,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "絲蛋",
+          "蔔絲",
+          "蛋餅"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.06557377049180328,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV005-B01",
+          "DEV005-B02"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV005-B01",
+          "quote": "八點吃到剛起鍋的蘿蔔絲蛋餅。"
+        },
+        {
+          "event_id": "DEV005-B02",
+          "quote": "八點半沿河走，朝東那段欄杆已經被日頭曬熱。"
+        }
+      ],
+      "rationale": "題目明確問手記的下一筆，河彎南岸步道緊接在河口晨餅之後。",
+      "reference_operator": "adjacent",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV005-B02"
+      ],
+      "task": "adjacent",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV005-B01",
+      "DEV005-B02"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV005-B01",
+        "quote": "八點吃到剛起鍋的蘿蔔絲蛋餅。"
+      },
+      {
+        "event_id": "DEV005-B02",
+        "quote": "八點半沿河走，朝東那段欄杆已經被日頭曬熱。"
+      }
+    ],
+    "original_label": {
+      "DEV005/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-B01"
+        ],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "河口晨餅的紀錄寫到八點吃蘿蔔絲蛋餅。",
+            "event_id": "DEV005-B01",
+            "quote": "八點吃到剛起鍋的蘿蔔絲蛋餅。"
+          },
+          {
+            "claim": "下一筆手記寫的是八點半走到河彎南岸步道。",
+            "event_id": "DEV005-B02",
+            "quote": "八點半沿河走，朝東那段欄杆已經被日頭曬熱。"
+          }
+        ],
+        "fact": "河彎南岸步道。",
+        "paths": [
+          [
+            "DEV005-B01",
+            "DEV005-B02"
+          ]
+        ],
+        "rationale": "題目明確問手記的下一筆，河彎南岸步道緊接在河口晨餅之後。",
+        "relations": "next",
+        "targets": [
+          "DEV005-B02"
+        ],
+        "task": "adjacent",
+        "unsupported": []
+      },
+      "DEV005/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV005-B01"
+        ],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "河口晨餅的早餐紀錄是題目指定的起點。",
+            "event_id": "DEV005-B01",
+            "quote": "八點吃到剛起鍋的蘿蔔絲蛋餅。"
+          },
+          {
+            "claim": "手記下一筆記錄八點半到河彎南岸步道沿河走。",
+            "event_id": "DEV005-B02",
+            "quote": "八點半沿河走，朝東那段欄杆已經被日頭曬熱。"
+          }
+        ],
+        "fact": "河彎南岸步道",
+        "paths": [
+          [
+            "DEV005-B01",
+            "DEV005-B02"
+          ]
+        ],
+        "rationale": "題目指定手記的下一筆，當天 08:00 的早餐紀錄後緊接 08:30 的步道紀錄。",
+        "relations": "next",
+        "targets": [
+          "DEV005-B02"
+        ],
+        "task": "adjacent",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV005",
+    "provenance": {
+      "band": "20",
+      "question": "DEV005/question-C6/sealed.json"
+    },
+    "query_text": "在河口晨餅吃完蘿蔔絲蛋餅後，手記下一筆寫的是哪裡啊？",
+    "question_id": "DEV005-C6",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV006/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "早餐吃的是蔥蛋餅，餅皮靠鍋邊的地方特別脆。",
+            "event_id": "DEV006-A01",
+            "quote": "在騎樓下吃了蔥蛋餅。餅皮靠鍋邊的地方煎得特別脆，我先咬那一圈，最後才吃中間沾到醬油膏的部分。"
+          },
+          {
+            "claim": "當天中午在灰瓦魚丸米粉吃小碗魚丸米粉，喝到碗底時芹菜香更明顯。",
+            "event_id": "DEV006-A03",
+            "quote": "點小碗魚丸米粉，價目板寫六十五元。喝到碗底才發現芹菜末全沉下去了，最後一口比剛端上來時香得多。"
+          }
+        ],
+        "fact": "灰瓦魚丸米粉",
+        "paths": [
+          [
+            "DEV006-A01",
+            "DEV006-A02",
+            "DEV006-A03"
+          ]
+        ],
+        "rationale": "以脆邊蛋餅的早餐為參照，依當天午餐和芹菜香兩項線索定位店家。",
+        "relations": "next",
+        "targets": [
+          "DEV006-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV006/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "記下早上吃的蔥蛋餅和特別脆的餅皮邊緣。",
+            "event_id": "DEV006-A01",
+            "quote": "在騎樓下吃了蔥蛋餅。餅皮靠鍋邊的地方煎得特別脆，我先咬那一圈，最後才吃中間沾到醬油膏的部分。"
+          },
+          {
+            "claim": "灰瓦魚丸米粉這筆記下魚丸米粉和沉在碗底的芹菜末。",
+            "event_id": "DEV006-A03",
+            "quote": "點小碗魚丸米粉，價目板寫六十五元。喝到碗底才發現芹菜末全沉下去了，最後一口比剛端上來時香得多。"
+          }
+        ],
+        "fact": "灰瓦魚丸米粉",
+        "paths": [],
+        "rationale": "脆邊蛋餅指向同日上午的行程，魚丸米粉和碗底的芹菜末確認午餐店家。",
+        "relations": "none",
+        "targets": [
+          "DEV006-A03"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV006",
+    "provenance": {
+      "band": "20",
+      "question": "DEV006/question-C1/sealed.json"
+    },
+    "query_text": "欸，早上吃完那個邊邊很脆的蛋餅之後，午餐那碗有芹菜香的米粉是在哪家吃的啊？",
+    "question_id": "DEV006-C1",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV006/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-A14"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "韭菜水餃是前一晚的晚餐，據此確認題目所指的隔天。",
+            "event_id": "DEV006-A08",
+            "quote": "晚餐吃韭菜水餃，咬破時先嚐到肉汁，接著才是韭菜味。"
+          },
+          {
+            "claim": "隔天中午在藍門魚湯攤喝虱目魚湯，是這段行程的起點。",
+            "event_id": "DEV006-A14",
+            "quote": "先喝一碗虱目魚湯，夾起魚肉時，嫩薑絲跟著掛在筷子上。"
+          },
+          {
+            "claim": "喝湯後去了木盤煎粿攤，買了兩塊煎蘿蔔糕。",
+            "event_id": "DEV006-A15",
+            "quote": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。"
+          },
+          {
+            "claim": "泊光咖啡間的冰拿鐵標記這段行程的終點。",
+            "event_id": "DEV006-A16",
+            "quote": "在吧檯點冰拿鐵，等午飯後的熱氣散一點。"
+          }
+        ],
+        "fact": "兩站之間去了木盤煎粿攤。",
+        "paths": [
+          [
+            "DEV006-A14",
+            "DEV006-A15"
+          ]
+        ],
+        "rationale": "依「中間」取喝魚湯與喝冰拿鐵兩筆之間的地點。",
+        "relations": "next",
+        "targets": [
+          "DEV006-A15"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV006/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-A08"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆是 10 月 16 日的韭菜水餃晚餐。",
+            "event_id": "DEV006-A08",
+            "quote": "晚餐吃韭菜水餃，咬破時先嚐到肉汁，接著才是韭菜味。"
+          },
+          {
+            "claim": "隔天 12:15 在藍門魚湯攤喝虱目魚湯。",
+            "event_id": "DEV006-A14",
+            "quote": "先喝一碗虱目魚湯，夾起魚肉時，嫩薑絲跟著掛在筷子上。湯喝到一半，手才從港邊吹了一上午的風裡暖回來。"
+          },
+          {
+            "claim": "12:30 轉到同一排的木盤煎粿攤買兩塊煎蘿蔔糕。",
+            "event_id": "DEV006-A15",
+            "quote": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。"
+          },
+          {
+            "claim": "13:00 到泊光咖啡間點冰拿鐵。",
+            "event_id": "DEV006-A16",
+            "quote": "在吧檯點冰拿鐵，等午飯後的熱氣散一點。"
+          }
+        ],
+        "fact": "先在藍門魚湯攤喝湯，中間到木盤煎粿攤吃煎蘿蔔糕，最後到泊光咖啡間喝冰拿鐵。",
+        "paths": [
+          [
+            "DEV006-A08",
+            "DEV006-A14"
+          ],
+          [
+            "DEV006-A08",
+            "DEV006-A14",
+            "DEV006-A15"
+          ],
+          [
+            "DEV006-A08",
+            "DEV006-A14",
+            "DEV006-A15",
+            "DEV006-A16"
+          ]
+        ],
+        "rationale": "以水餃晚餐定位隔天，將喝熱湯與喝冰拿鐵的兩端都納入行程，依手記時間列出三站。",
+        "relations": "next",
+        "targets": [
+          "DEV006-A14",
+          "DEV006-A15",
+          "DEV006-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV006",
+    "provenance": {
+      "band": "20",
+      "question": "DEV006/question-C2/sealed.json"
+    },
+    "query_text": "吃水餃那晚的隔天中午，從喝完熱湯到坐下來喝冰的，中間先後去了哪些地方？",
+    "question_id": "DEV006-C2",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV006/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-B08"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "香菇雞湯標記了作為日期參照的那晚。",
+            "event_id": "DEV006-B08",
+            "quote": "晚飯點香菇雞湯和白飯。"
+          },
+          {
+            "claim": "隔天先到埕邊小客棧進房放東西。",
+            "event_id": "DEV006-B15",
+            "quote": "午後移動到集集，進房先把騎車那件上衣晾在窗旁。窗臺夠深，放得下手帳和早上從魚池帶走的那顆百香果。"
+          },
+          {
+            "claim": "之後到鐵窗麵攤吃晚餐，點了麻醬麵。",
+            "event_id": "DEV006-B16",
+            "quote": "晚餐要了一碗麻醬麵，桌上還有一小壺麵湯。"
+          }
+        ],
+        "fact": "先到埕邊小客棧，再到鐵窗麵攤。",
+        "paths": [
+          [
+            "DEV006-B08",
+            "DEV006-B14",
+            "DEV006-B15"
+          ],
+          [
+            "DEV006-B08",
+            "DEV006-B14",
+            "DEV006-B15",
+            "DEV006-B16"
+          ]
+        ],
+        "rationale": "以雞湯晚餐確定隔天日期，從進房放東西到晚餐吃麵的範圍包含兩個端點。從日期參照到兩個目標的路徑都經過隔天中午的紀錄。",
+        "relations": "next",
+        "targets": [
+          "DEV006-B15",
+          "DEV006-B16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV006/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-B08"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆是 11 月 11 日的香菇雞湯晚餐。",
+            "event_id": "DEV006-B08",
+            "quote": "晚飯點香菇雞湯和白飯。"
+          },
+          {
+            "claim": "隔天先到埕邊小客棧進房放東西。",
+            "event_id": "DEV006-B15",
+            "quote": "午後移動到集集，進房先把騎車那件上衣晾在窗旁。窗臺夠深，放得下手帳和早上從魚池帶走的那顆百香果。"
+          },
+          {
+            "claim": "接著到鐵窗麵攤吃麻醬麵。",
+            "event_id": "DEV006-B16",
+            "quote": "晚餐要了一碗麻醬麵，桌上還有一小壺麵湯。"
+          }
+        ],
+        "fact": "先到埕邊小客棧，接著到鐵窗麵攤。",
+        "paths": [
+          [
+            "DEV006-B08",
+            "DEV006-B14",
+            "DEV006-B15"
+          ],
+          [
+            "DEV006-B08",
+            "DEV006-B14",
+            "DEV006-B15",
+            "DEV006-B16"
+          ]
+        ],
+        "rationale": "雞湯晚餐定位到 11 月 11 日，隔天的指定區間從 17:15 進房到 18:15 吃麵。",
+        "relations": "next",
+        "targets": [
+          "DEV006-B15",
+          "DEV006-B16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV006",
+    "provenance": {
+      "band": "20",
+      "question": "DEV006/question-C3/sealed.json"
+    },
+    "query_text": "喝雞湯那晚的隔天，我從進房放東西到坐下吃麵，先後去了哪些地方？",
+    "question_id": "DEV006-C3",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV006/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-B01"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "旅人在市場入口買了兩顆百香果。",
+            "event_id": "DEV006-B01",
+            "quote": "在市場入口買了兩顆百香果，挑有點皺、拿在手上仍沉甸甸的。"
+          },
+          {
+            "claim": "買水果後在附近的攤位吃切仔麵。",
+            "event_id": "DEV006-B02",
+            "quote": "隔幾個攤位坐下吃切仔麵，加點海帶。"
+          },
+          {
+            "claim": "午飯後在半匙豆花舖吃了有花生香的花生豆花。",
+            "event_id": "DEV006-B03",
+            "quote": "飯後去吃花生豆花，請店家少淋一點糖水。花生煮得一抿就散，我慢慢吃，碗底那幾口反而最有花生香。"
+          }
+        ],
+        "fact": "半匙豆花舖",
+        "paths": [
+          [
+            "DEV006-B01",
+            "DEV006-B02",
+            "DEV006-B03"
+          ]
+        ],
+        "rationale": "市場買水果、吃午飯、吃花生豆花三筆依序符合問句線索。",
+        "relations": "next",
+        "targets": [
+          "DEV006-B03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV006/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這次在市場入口買的是百香果。",
+            "event_id": "DEV006-B01",
+            "quote": "在市場入口買了兩顆百香果，挑有點皺、拿在手上仍沉甸甸的。"
+          },
+          {
+            "claim": "半匙豆花舖這筆記下飯後吃的花生豆花，以及碗底幾口的花生香。",
+            "event_id": "DEV006-B03",
+            "quote": "飯後去吃花生豆花，請店家少淋一點糖水。花生煮得一抿就散，我慢慢吃，碗底那幾口反而最有花生香。"
+          }
+        ],
+        "fact": "半匙豆花舖",
+        "paths": [],
+        "rationale": "市場買水果定位到埔里這段行程，飯後的花生豆花辨認出甜點店。",
+        "relations": "none",
+        "targets": [
+          "DEV006-B03"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV006",
+    "provenance": {
+      "band": "20",
+      "question": "DEV006/question-C4/sealed.json"
+    },
+    "query_text": "那次在市場買了水果，吃完午飯才去吃的那碗有花生香的甜點，是在哪家店吃的啊？",
+    "question_id": "DEV006-C4",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [],
+      "answers": [],
+      "case_id": "C5",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonanswer_decision",
+        "nonadjacent_path_missing",
+        "naturalness_unconfirmed",
+        "source_support_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "insufficient",
+      "direction": "none",
+      "evidence": [
+        "DEV006-A15"
+      ],
+      "facets": {
+        "decision": "insufficient",
+        "explicit_place": false,
+        "intent": "direct",
+        "low_overlap": true,
+        "nonadjacent_target": false,
+        "one_answer": false,
+        "precise_date": false,
+        "source_fact_supported": false,
+        "time_evidence": false
+      },
+      "fact": "",
+      "identifiable_entity_ids": [],
+      "lexical": {
+        "competing_max": 0.013888888888888888,
+        "low_overlap": true,
+        "names": [],
+        "p5_anchor_first_max": 0.04411764705882353,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "兩塊",
+          "塊煎"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.04411764705882353,
+        "specified_hop": false
+      },
+      "paths": [],
+      "quotes": [
+        {
+          "event_id": "DEV006-A15",
+          "quote": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。"
+        }
+      ],
+      "rationale": "手記記載了品項與數量。兩塊煎蘿蔔糕的總價無法從提供的資料判定。",
+      "reference_operator": "direct",
+      "relations": "none",
+      "sufficient": false,
+      "targets": [],
+      "task": "direct",
+      "unsupported": [
+        "兩塊煎蘿蔔糕的單價與總價"
+      ]
+    },
+    "evidence_event_ids": [
+      "DEV006-A15"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV006-A15",
+        "quote": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。"
+      }
+    ],
+    "original_label": {
+      "DEV006/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "這筆記載買了兩塊煎蘿蔔糕，提供品項與數量。",
+            "event_id": "DEV006-A15",
+            "quote": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "手記記載了品項與數量。兩塊煎蘿蔔糕的總價無法從提供的資料判定。",
+        "relations": "none",
+        "targets": [],
+        "task": "direct",
+        "unsupported": [
+          "兩塊煎蘿蔔糕的單價與總價"
+        ]
+      },
+      "DEV006/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "insufficient",
+        "evidence": [
+          {
+            "claim": "這筆記下在木盤煎粿攤買了兩塊煎蘿蔔糕。",
+            "event_id": "DEV006-A15",
+            "quote": "轉到同一排攤位買了兩塊煎蘿蔔糕，坐在攤前吃完。外層煎得硬脆，竹籤得從切開的那一面才戳得進去。"
+          }
+        ],
+        "fact": "",
+        "paths": [],
+        "rationale": "手記可辨認品項和數量。總價需要單價或付款金額，手記未提供這兩項資訊。",
+        "relations": "none",
+        "targets": [],
+        "task": "direct",
+        "unsupported": [
+          "兩塊煎蘿蔔糕的總價"
+        ]
+      }
+    },
+    "owner_id": "DEV006",
+    "provenance": {
+      "band": "20",
+      "question": "DEV006/question-C5/sealed.json"
+    },
+    "query_text": "光看這段手記，看得出我喝完熱湯後買的那兩塊煎點心一共花了多少錢嗎？",
+    "question_id": "DEV006-C5",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": {
+      "alternatives": [],
+      "anchors": [
+        "DEV006-A27"
+      ],
+      "answers": [
+        "DEV006-A28"
+      ],
+      "case_id": "C6",
+      "clarification": "",
+      "core": false,
+      "core_exclusions": [
+        "nonadjacent_path_missing",
+        "overlap_above_limit_or_missing",
+        "naturalness_unconfirmed",
+        "temporal_requirement_unconfirmed",
+        "unresolved_scope"
+      ],
+      "decision": "answer",
+      "direction": "next",
+      "evidence": [
+        "DEV006-A27",
+        "DEV006-A28"
+      ],
+      "facets": {
+        "decision": "answer",
+        "explicit_place": false,
+        "intent": "adjacent",
+        "low_overlap": false,
+        "nonadjacent_target": false,
+        "one_answer": true,
+        "precise_date": false,
+        "source_fact_supported": true,
+        "time_evidence": true
+      },
+      "fact": "木屑咖啡屋",
+      "identifiable_entity_ids": [
+        "DEV006-A28"
+      ],
+      "lexical": {
+        "competing_max": 0.02631578947368421,
+        "low_overlap": false,
+        "names": [],
+        "p5_anchor_first_max": 0.0967741935483871,
+        "partial_name_cues": [],
+        "precise_date": false,
+        "rare_bigrams": [
+          "下一",
+          "煎餃",
+          "菜煎",
+          "高麗",
+          "麗菜"
+        ],
+        "shared_six_character_spans": [],
+        "source_max": 0.0967741935483871,
+        "specified_hop": false
+      },
+      "paths": [
+        [
+          "DEV006-A27",
+          "DEV006-A28"
+        ]
+      ],
+      "quotes": [
+        {
+          "event_id": "DEV006-A27",
+          "quote": "傍晚再吃一回餃子，這次點高麗菜煎餃。"
+        },
+        {
+          "event_id": "DEV006-A28",
+          "quote": "回咖啡屋等天黑，改點熱可可。"
+        }
+      ],
+      "rationale": "題目指定手記的下一筆，依紀錄順序取緊接高麗菜煎餃的一筆。",
+      "reference_operator": "adjacent",
+      "relations": "next",
+      "sufficient": true,
+      "targets": [
+        "DEV006-A28"
+      ],
+      "task": "adjacent",
+      "unsupported": []
+    },
+    "evidence_event_ids": [
+      "DEV006-A27",
+      "DEV006-A28"
+    ],
+    "evidence_quotes": [
+      {
+        "event_id": "DEV006-A27",
+        "quote": "傍晚再吃一回餃子，這次點高麗菜煎餃。"
+      },
+      {
+        "event_id": "DEV006-A28",
+        "quote": "回咖啡屋等天黑，改點熱可可。"
+      }
+    ],
+    "original_label": {
+      "DEV006/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-A27"
+        ],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆記載在晚灶煎餃舖點了高麗菜煎餃。",
+            "event_id": "DEV006-A27",
+            "quote": "傍晚再吃一回餃子，這次點高麗菜煎餃。"
+          },
+          {
+            "claim": "手記的下一筆是在木屑咖啡屋等天黑並點熱可可。",
+            "event_id": "DEV006-A28",
+            "quote": "回咖啡屋等天黑，改點熱可可。"
+          }
+        ],
+        "fact": "木屑咖啡屋",
+        "paths": [
+          [
+            "DEV006-A27",
+            "DEV006-A28"
+          ]
+        ],
+        "rationale": "題目指定手記的下一筆，依紀錄順序取緊接高麗菜煎餃的一筆。",
+        "relations": "next",
+        "targets": [
+          "DEV006-A28"
+        ],
+        "task": "adjacent",
+        "unsupported": []
+      },
+      "DEV006/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV006-A27"
+        ],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "這筆記下在晚灶煎餃舖點高麗菜煎餃。",
+            "event_id": "DEV006-A27",
+            "quote": "傍晚再吃一回餃子，這次點高麗菜煎餃。"
+          },
+          {
+            "claim": "緊接的手記寫到回木屑咖啡屋點熱可可。",
+            "event_id": "DEV006-A28",
+            "quote": "回咖啡屋等天黑，改點熱可可。"
+          }
+        ],
+        "fact": "木屑咖啡屋",
+        "paths": [
+          [
+            "DEV006-A27",
+            "DEV006-A28"
+          ]
+        ],
+        "rationale": "10 月 18 日 17:15 的高麗菜煎餃紀錄，下一筆是同日 18:00 的木屑咖啡屋。",
+        "relations": "next",
+        "targets": [
+          "DEV006-A28"
+        ],
+        "task": "adjacent",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV006",
+    "provenance": {
+      "band": "20",
+      "question": "DEV006/question-C6/sealed.json"
+    },
+    "query_text": "吃高麗菜煎餃那筆的下一筆，手記裡寫的是哪裡啊？",
+    "question_id": "DEV006-C6",
+    "remaining_ambiguity": "",
+    "repair_type": [],
+    "validation_status": "verified"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV007/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在石階候車亭下車後沿騎樓去找早餐。",
+            "event_id": "DEV007-A01",
+            "quote": "背著一個小包在石階旁下車，站牌底下還留著昨晚的雨水。我看了站牌附的街圖，沿騎樓走去找早餐。"
+          },
+          {
+            "claim": "在竹篩米食攤點了水粄。",
+            "event_id": "DEV007-A02",
+            "quote": "點了一碗水粄，收了五十元。"
+          },
+          {
+            "claim": "在木窗咖啡外帶熱美式。",
+            "event_id": "DEV007-A03",
+            "quote": "外帶一杯七十元的熱美式，走到街角才喝第一口，烤堅果的香氣很明顯。"
+          }
+        ],
+        "fact": "木窗咖啡。",
+        "paths": [
+          [
+            "DEV007-A01",
+            "DEV007-A02",
+            "DEV007-A03"
+          ]
+        ],
+        "rationale": "同一天早上的手記依序記載在石階候車亭下車找早餐、吃水粄和外帶熱美式。",
+        "relations": "next",
+        "targets": [
+          "DEV007-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV007/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-A01"
+        ],
+        "case_id": "C1",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "旅人早上在候車亭下車後去找早餐。",
+            "event_id": "DEV007-A01",
+            "quote": "背著一個小包在石階旁下車，站牌底下還留著昨晚的雨水。我看了站牌附的街圖，沿騎樓走去找早餐。"
+          },
+          {
+            "claim": "旅人在木窗咖啡買了外帶熱美式。",
+            "event_id": "DEV007-A03",
+            "quote": "門口木牌只寫「木窗」，杯貼印著完整店名。外帶一杯七十元的熱美式，走到街角才喝第一口，烤堅果的香氣很明顯。"
+          }
+        ],
+        "fact": "那杯外帶熱美式是在木窗咖啡買的。",
+        "paths": [
+          [
+            "DEV007-A01",
+            "DEV007-A02",
+            "DEV007-A03"
+          ]
+        ],
+        "rationale": "從早上下車找早餐的紀錄往後查，同日上午的木窗咖啡紀錄符合外帶熱咖啡的線索。",
+        "relations": "next",
+        "targets": [
+          "DEV007-A03"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV007",
+    "provenance": {
+      "band": "20",
+      "question": "DEV007/question-C1/sealed.json"
+    },
+    "query_text": "我那天早上下車先去找吃的，後來那杯外帶熱咖啡是在哪家買的啊？",
+    "question_id": "DEV007-C1",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV007/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-B14",
+          "DEV007-B30"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在寄坡郵史間看舊投遞路線圖，界定區間起點。",
+            "event_id": "DEV007-B14",
+            "quote": "在寄坡郵史間讀了舊投遞路線的手繪圖。"
+          },
+          {
+            "claim": "在青格窗咖啡點了熱美式，喝到一半時改成外帶。",
+            "event_id": "DEV007-B16",
+            "quote": "在青格窗點八十五元的熱美式，把剛印的明信片攤在桌角晾。咖啡只喝到一半就看到巷口雨停了，我請店員換了外帶杯。"
+          },
+          {
+            "claim": "回波紋咖啡點了低咖啡因美式。",
+            "event_id": "DEV007-B27",
+            "quote": "回波紋點店裡晚間也有賣的低咖啡因美式。"
+          },
+          {
+            "claim": "從基隆車站南站進站，界定區間終點。",
+            "event_id": "DEV007-B30",
+            "quote": "從來時的南站進站，刷卡前把繩子鬆掉的紙票包重新綁緊。"
+          }
+        ],
+        "fact": "依序是青格窗咖啡、波紋咖啡。",
+        "paths": [
+          [
+            "DEV007-B14",
+            "DEV007-B15",
+            "DEV007-B16"
+          ],
+          [
+            "DEV007-B14",
+            "DEV007-B15",
+            "DEV007-B16",
+            "DEV007-B27"
+          ]
+        ],
+        "rationale": "兩筆咖啡紀錄都落在看完舊投遞路線圖之後、從南站進站之前。",
+        "relations": "next",
+        "targets": [
+          "DEV007-B16",
+          "DEV007-B27"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV007/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-B14",
+          "DEV007-B30"
+        ],
+        "case_id": "C2",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在寄坡郵史間讀舊投遞路線圖是查找區間的起點。",
+            "event_id": "DEV007-B14",
+            "quote": "在寄坡郵史間讀了舊投遞路線的手繪圖。"
+          },
+          {
+            "claim": "旅人在青格窗咖啡點了熱美式，喝到一半後換成外帶杯。",
+            "event_id": "DEV007-B16",
+            "quote": "在青格窗點八十五元的熱美式，把剛印的明信片攤在桌角晾。咖啡只喝到一半就看到巷口雨停了，我請店員換了外帶杯。"
+          },
+          {
+            "claim": "旅人在回程進站前回到波紋咖啡，點了低咖啡因美式。",
+            "event_id": "DEV007-B27",
+            "quote": "回波紋點店裡晚間也有賣的低咖啡因美式。第一天坐的窗邊有人，這次坐吧檯，從斜角看出去，窗上的水痕剛好把對街招牌切成兩截。"
+          },
+          {
+            "claim": "從基隆車站南站進站是查找區間的終點。",
+            "event_id": "DEV007-B30",
+            "quote": "從來時的南站進站，刷卡前把繩子鬆掉的紙票包重新綁緊。"
+          }
+        ],
+        "fact": "先在青格窗咖啡喝熱美式，後來在波紋咖啡點了低咖啡因美式。",
+        "paths": [
+          [
+            "DEV007-B14",
+            "DEV007-B15",
+            "DEV007-B16"
+          ],
+          [
+            "DEV007-B14",
+            "DEV007-B15",
+            "DEV007-B16",
+            "DEV007-B27"
+          ]
+        ],
+        "rationale": "從讀完舊投遞路線圖到回程進站前，手記有兩筆咖啡紀錄，依時間順序列出。",
+        "relations": "next",
+        "targets": [
+          "DEV007-B16",
+          "DEV007-B27"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV007",
+    "provenance": {
+      "band": "20",
+      "question": "DEV007/question-C2/sealed.json"
+    },
+    "query_text": "從看完那張舊送信路線圖到搭車回家前，我在哪幾家店喝過咖啡？",
+    "question_id": "DEV007-C2",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV007/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-A03",
+          "DEV007-A14",
+          "DEV007-A16"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "在木窗咖啡外帶熱美式，是所問路段之前的參照事件。",
+            "event_id": "DEV007-A03",
+            "quote": "外帶一杯七十元的熱美式，走到街角才喝第一口，烤堅果的香氣很明顯。"
+          },
+          {
+            "claim": "在沿線小間看車站周邊地圖上的舊貨運線。",
+            "event_id": "DEV007-A14",
+            "quote": "沿線小間的牆上並排掛著兩張車站周邊地圖。我對著圖上的舊貨運線看了好一會兒，找到早上路過的轉角，現在那裡是一排店面。"
+          },
+          {
+            "claim": "在裁日紙室做凸版車票。",
+            "event_id": "DEV007-A15",
+            "quote": "花一百八十元做了一張凸版車票。第一壓偏了，第二次才把站名壓在紙的正中央。"
+          },
+          {
+            "claim": "在竹東轉乘站等往關西的公車。",
+            "event_id": "DEV007-A16",
+            "quote": "在公車候車區把手做的車票夾進筆記本，免得擠壞凸紋。往關西的車來時，我又確認了一次車頭的目的地才上車。"
+          }
+        ],
+        "fact": "依序是沿線小間、裁日紙室、竹東轉乘站。",
+        "paths": [
+          [
+            "DEV007-A03",
+            "DEV007-A08",
+            "DEV007-A14"
+          ],
+          [
+            "DEV007-A14",
+            "DEV007-A15"
+          ],
+          [
+            "DEV007-A14",
+            "DEV007-A15",
+            "DEV007-A16"
+          ]
+        ],
+        "rationale": "早上外帶咖啡定位旅程，所問路段從沿線小間看地圖起，經裁日紙室，到竹東轉乘站候車為止，包含兩個端點。",
+        "relations": "next",
+        "targets": [
+          "DEV007-A14",
+          "DEV007-A15",
+          "DEV007-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      },
+      "DEV007/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-A03",
+          "DEV007-A14",
+          "DEV007-A16"
+        ],
+        "case_id": "C3",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "早上在木窗咖啡外帶熱美式，是辨認這趟旅程的時間參照。",
+            "event_id": "DEV007-A03",
+            "quote": "外帶一杯七十元的熱美式，走到街角才喝第一口，烤堅果的香氣很明顯。"
+          },
+          {
+            "claim": "這一段從沿線小間看車站周邊地圖開始。",
+            "event_id": "DEV007-A14",
+            "quote": "沿線小間的牆上並排掛著兩張車站周邊地圖。我對著圖上的舊貨運線看了好一會兒，找到早上路過的轉角，現在那裡是一排店面。"
+          },
+          {
+            "claim": "看完地圖後，旅人在裁日紙室做了凸版車票。",
+            "event_id": "DEV007-A15",
+            "quote": "花一百八十元做了一張凸版車票。第一壓偏了，第二次才把站名壓在紙的正中央。"
+          },
+          {
+            "claim": "這一段到竹東轉乘站等往關西的公車為止。",
+            "event_id": "DEV007-A16",
+            "quote": "在公車候車區把手做的車票夾進筆記本，免得擠壞凸紋。往關西的車來時，我又確認了一次車頭的目的地才上車。"
+          }
+        ],
+        "fact": "先在沿線小間看地圖，再到裁日紙室做車票，最後到竹東轉乘站等公車。",
+        "paths": [
+          [
+            "DEV007-A03",
+            "DEV007-A08",
+            "DEV007-A14"
+          ],
+          [
+            "DEV007-A03",
+            "DEV007-A08",
+            "DEV007-A14",
+            "DEV007-A15"
+          ],
+          [
+            "DEV007-A03",
+            "DEV007-A08",
+            "DEV007-A14",
+            "DEV007-A15",
+            "DEV007-A16"
+          ]
+        ],
+        "rationale": "早上外帶咖啡定位了旅程，回答範圍從看舊地圖開始，包含沿途做車票及最後等公車的地點。",
+        "relations": "next",
+        "targets": [
+          "DEV007-A14",
+          "DEV007-A15",
+          "DEV007-A16"
+        ],
+        "task": "temporal_range",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV007",
+    "provenance": {
+      "band": "20",
+      "question": "DEV007/question-C3/sealed.json"
+    },
+    "query_text": "早上外帶咖啡那次之後，從看舊地圖到等公車那段，我先後去了哪些地方？",
+    "question_id": "DEV007-C3",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV007/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-B27"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "最後一晚在波紋咖啡點了低咖啡因美式。",
+            "event_id": "DEV007-B27",
+            "quote": "回波紋點店裡晚間也有賣的低咖啡因美式。"
+          },
+          {
+            "claim": "當晚從基隆車站南站進站。",
+            "event_id": "DEV007-B30",
+            "quote": "從來時的南站進站，刷卡前把繩子鬆掉的紙票包重新綁緊。"
+          }
+        ],
+        "fact": "從基隆車站南站（基隆南站）進站。",
+        "paths": [
+          [
+            "DEV007-B27",
+            "DEV007-B28",
+            "DEV007-B30"
+          ]
+        ],
+        "rationale": "最後一晚點低咖啡因美式後，手記先記下買魚乾，接著記下從南站進站。",
+        "relations": "next",
+        "targets": [
+          "DEV007-B30"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      },
+      "DEV007/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-B27"
+        ],
+        "case_id": "C4",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "最後一晚點低咖啡因美式的地點是波紋咖啡。",
+            "event_id": "DEV007-B27",
+            "quote": "回波紋點店裡晚間也有賣的低咖啡因美式。"
+          },
+          {
+            "claim": "旅人回程從基隆車站南站進站。",
+            "event_id": "DEV007-B30",
+            "quote": "從來時的南站進站，刷卡前把繩子鬆掉的紙票包重新綁緊。"
+          }
+        ],
+        "fact": "從基隆車站南站進站。",
+        "paths": [
+          [
+            "DEV007-B27",
+            "DEV007-B28",
+            "DEV007-B30"
+          ]
+        ],
+        "rationale": "最後一晚點低咖啡因美式後，旅人先到魚市買魚乾，接著從手記所記的南站進站。",
+        "relations": "next",
+        "targets": [
+          "DEV007-B30"
+        ],
+        "task": "conditional_after",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV007",
+    "provenance": {
+      "band": "20",
+      "question": "DEV007/question-C4/sealed.json"
+    },
+    "query_text": "最後一晚喝完低咖啡因美式之後，我是從哪個站口進去搭車回家的啊？",
+    "question_id": "DEV007-C4",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV007/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [
+          "DEV007-A15"
+        ],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "correct_premise",
+        "evidence": [
+          {
+            "claim": "紙車票以凸版方式把站名壓在紙上。",
+            "event_id": "DEV007-A15",
+            "quote": "花一百八十元做了一張凸版車票。第一壓偏了，第二次才把站名壓在紙的正中央。"
+          },
+          {
+            "claim": "印階梯明信片前先滾勻兩色油墨，手記並將這道工序與車票壓凸站名區分開來。",
+            "event_id": "DEV007-B15",
+            "quote": "到隔壁印務室印一張階梯圖案的明信片，材料費一百二十元。竹東做車票時是把站名壓凸，這次得先滾勻兩色油墨，手指碰一下就有印子。"
+          }
+        ],
+        "fact": "階梯明信片是先把兩色油墨滾勻再印。把站名壓凸是做紙車票時的工序。",
+        "paths": [],
+        "rationale": "明信片那筆手記直接對照兩次活動的工序。",
+        "relations": "none",
+        "targets": [
+          "DEV007-B15"
+        ],
+        "task": "comparison",
+        "unsupported": []
+      },
+      "DEV007/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C5",
+        "clarification": "",
+        "decision": "correct_premise",
+        "evidence": [
+          {
+            "claim": "紙車票用凸版把站名壓在紙上。",
+            "event_id": "DEV007-A15",
+            "quote": "花一百八十元做了一張凸版車票。第一壓偏了，第二次才把站名壓在紙的正中央。"
+          },
+          {
+            "claim": "階梯明信片的做法是先滾勻兩色油墨，再印階梯圖案。",
+            "event_id": "DEV007-B15",
+            "quote": "到隔壁印務室印一張階梯圖案的明信片，材料費一百二十元。竹東做車票時是把站名壓凸，這次得先滾勻兩色油墨，手指碰一下就有印子。"
+          }
+        ],
+        "fact": "階梯明信片是先滾勻兩色油墨，再印上階梯圖案。壓凸站名是紙車票的做法。",
+        "paths": [],
+        "rationale": "明信片的手記直接比較兩次印製，分別說明明信片使用兩色油墨和車票壓凸站名的做法。",
+        "relations": "none",
+        "targets": [
+          "DEV007-B15"
+        ],
+        "task": "comparison",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV007",
+    "provenance": {
+      "band": "20",
+      "question": "DEV007/question-C5/sealed.json"
+    },
+    "query_text": "我先做了紙車票，後來那張階梯明信片的圖案是怎麼印上去的，真的也是把字壓凸嗎？",
+    "question_id": "DEV007-C5",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  },
+  {
+    "candidate_label": null,
+    "evidence_event_ids": [],
+    "evidence_quotes": [],
+    "original_label": {
+      "DEV007/evidence-F20-R1/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "海折魚湯的餐點是九十元的清魚湯，端上來後先喝了幾口原湯。",
+            "event_id": "DEV007-B08",
+            "quote": "海折的清魚湯九十元，湯裡有薑絲和帶皮魚塊。我先喝幾口原湯，後來只加了半匙芹菜珠，魚皮的油香還留得住。"
+          }
+        ],
+        "fact": "清魚湯，90 元。",
+        "paths": [],
+        "rationale": "頭一晚的海折魚湯紀錄直接寫明餐點、價格與先喝原湯的細節。",
+        "relations": "none",
+        "targets": [
+          "DEV007-B08"
+        ],
+        "task": "direct",
+        "unsupported": []
+      },
+      "DEV007/evidence-F20-R2/sealed.json": {
+        "alternatives": [],
+        "anchors": [],
+        "case_id": "C6",
+        "clarification": "",
+        "decision": "answer",
+        "evidence": [
+          {
+            "claim": "海折魚湯點的是九十元的清魚湯，旅人先喝了幾口原湯。",
+            "event_id": "DEV007-B08",
+            "quote": "海折的清魚湯九十元，湯裡有薑絲和帶皮魚塊。我先喝幾口原湯，後來只加了半匙芹菜珠，魚皮的油香還留得住。"
+          }
+        ],
+        "fact": "點的是清魚湯，一碗 90 元。",
+        "paths": [],
+        "rationale": "海折魚湯的晚餐紀錄直接記載餐點、價格及先喝原湯的細節。",
+        "relations": "none",
+        "targets": [
+          "DEV007-B08"
+        ],
+        "task": "direct",
+        "unsupported": []
+      }
+    },
+    "owner_id": "DEV007",
+    "provenance": {
+      "band": "20",
+      "question": "DEV007/question-C6/sealed.json"
+    },
+    "query_text": "頭一晚去海折魚湯吃晚餐，端上來後我先喝了幾口湯，那次我點的是哪一碗，付了多少錢啊？",
+    "question_id": "DEV007-C6",
+    "remaining_ambiguity": "兩次既有判讀不同，需人工裁決",
+    "repair_type": [],
+    "validation_status": "unresolved"
+  }
+]

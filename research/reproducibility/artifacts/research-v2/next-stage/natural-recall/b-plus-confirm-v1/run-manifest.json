@@ -1,0 +1,48 @@
+{
+  "sha256": {
+    "calls.jsonl": "c8e2e034cb30c789914433a3c3283154543ff6da9d7cde88e7e12325d54e8d21",
+    "CODEX_HANDOFF.md": "f8bd017b2c711b2a2dc9cb08edc30e3e435c677478f9a009aa8165cc0c6102dd",
+    "confirm.py": "9ba898b3e04783aba03774dea471f8189bef2f1597a4fb81c72b8709e5989566",
+    "disagreements.json": "ec7046329423b98f392aa4f710779214f151f39e491262ac4dbb1d5f23d626e2",
+    "generation-summary.json": "7b088fc2db248e6673216ceea44e645f18b2a01826e0d58202f50c6013e3d1af",
+    "judge-inputs.json": "1f7d183c20b9503e4431c6040e41af79190d9a34a51b2a2c32d8a5b34e95856b",
+    "mapping.json": "77498315d36d618ebb021ff66d5bd7875a2c8eecc1bade0993545e31a6f70ed2",
+    "preflight.json": "8afead06620ae460791be95e342bbeaa2bcdf772210c16149ea5892f0a9083b8",
+    "prompt-B.txt": "88782c7bec0d3b6f412065aff79af7fe25a0c2f408db4bb1e8476378548bc52c",
+    "prompt-BC.txt": "c0e6eeca1ae06f61cff17d8614ffbc4a635c4a498b8aef6ddcd98635f7730a8c",
+    "PROTOCOL.md": "6d3ae9e8877f845bb220115f0138e9d5dab980fe1b4af8812dfa80d61f34e2a3",
+    "recovery-preflight.json": "5f2aba5e0305a24bd40c2c3f9975b28108f09ac532c9b5d4225a92831de2323a",
+    "recovery-reviews.jsonl": "51900af50523f57599f49971a8dd75dbaf88840cb5b6878a4e780a14f6848dad",
+    "recover_reviews.py": "85c0af918cbf5f827987169d11c34dc00feefd2be2783d6f1201d63642af3305",
+    "REPORT.md": "d08eac1b308f0841894f8d8f65be75a13463e0741d7d05e8100f8c7fb6e10c9d",
+    "reused.json": "6dda749791f2a428688d3c57039af70be56ca1d5b588665f835c2c79e08922ae",
+    "reviews.jsonl": "b7acf8ed8245228727f8691d3a608d11fc001eb8676f0fb8a043a91661358628",
+    "REVIEW_RECOVERY.md": "3c59974a1b268365b93ad42576c72f5123baeb31ffa5a68c995c718117cc785e",
+    "schemas.json": "67f6260d1448dfa809c740a43c230088540a623c00c2c4d13ebe397e2195d152",
+    "score.py": "a09003ecf41b35fddc7994c1a5412299fc923dd91f7f96ff45d883d301fcf689",
+    "scores.json": "e78adba90eef59b863085b9327597ad3c2304de7192926e95b2f51f6d9899cc9",
+    "seal.py": "27eac4a819aa6d21ccb580566e2f16422cc42b821dad4ef212ec76b90914d097",
+    "summary.json": "d4d6b4f100b7f09865d606c50ef05006f1d7150f6bb0ae4098383eb1b3a66e45",
+    "usage-summary.json": "e80b76ebeaacb9f1b9a0a6430f777c4396d38d61b40b0434d881971130d5b73d",
+    "usage.jsonl": "f0c6023544b6bde7cc9660b96c3a9fb47742e3e14fcde42d0f532c9bdcd7729f"
+  },
+  "status": "completed_B_retained_BC_no_go_risk",
+  "eligible_pairs": 207,
+  "outputs": 414,
+  "new_calls": 855,
+  "excluded": [
+    "luna-B60/Q063"
+  ],
+  "decision": "B_retained",
+  "gate": {
+    "complete": true,
+    "STS_increased": true,
+    "fresh_STS_non_decrease": true,
+    "all_risk_non_increase": false,
+    "fresh_risk_non_increase": false
+  },
+  "committed_usd": "0.83387217",
+  "production_deployed": false,
+  "codex_handoff_prepared": true,
+  "codex_integration_executed": false
+}

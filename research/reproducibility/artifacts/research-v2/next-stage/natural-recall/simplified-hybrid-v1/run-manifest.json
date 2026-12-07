@@ -1,0 +1,30 @@
+{
+  "sha256": {
+    "calls.jsonl": "0733dc637c7cb11873baeb234bc5cb650e82b89a267812cee1d20f91c4dc0bc7",
+    "candidate-coverage.json": "854900d116cb4c5464e01e22d38ad9bd7375f1728b7d9a766d0d56a7118c1138",
+    "link-results.json": "e428d4b91156b98589d9eddc4418c3c966b338b2ebe7147d1a015e02269e1f65",
+    "link-unscored.json": "c8b9c8df18bbbcdea2263cf6e9fdeb22b652779344242701b2152b70e05e7f49",
+    "LITERATURE.md": "5fdb113fe2ef7f351be0e355d7d4f26e7436a79089fbb21e1e6c941fc2375f36",
+    "packets.json": "c10fdab88e6e00ed43795d73130714da57020ac4830a8164052b25b27dea7569",
+    "preflight.json": "685ebf84df3a0a394b0a5fbec219d9136f53d0754a352b67577214707ea4bb0e",
+    "PROTOCOL.md": "baf82abd3dcada385ad6fdc197fc26bb3cdfb54d8124d1400f160e9e6be0e4a2",
+    "replay_links.py": "813926f9f8483d740d1156a2b897311cf93a40b16a4fe68863821755c46e3e7c",
+    "REPORT.md": "e32b837fab6dc4efb1293198683ada46d7caaf5e35a2eb14c8d620e4b4108b74",
+    "results.json": "068bf1336bac101be66f2e0b171cce44ff7d2a133b58b5f676c63df2526ccc19",
+    "run.py": "4fd900611fa380e8ebfffda4e08ab81763b921710d5d9eb1d3feb59e8549ec0b",
+    "seal.py": "b505a23b5f835cec8cb8df97fee80e09659ddbd9782651ea6914706146853432",
+    "simple.py": "31c7d27dcd5ea8be6a48f1b7ca5b0a7dc2dffa5c04f3190f73d31566ac758281",
+    "summary.json": "a518e9d7d5d0d395d4b7aecc193ec5143f014b477eaeea6e3d96969955069a60",
+    "test_links.py": "eb7ba6487e3196dc3066f29679207a997a7096e50020b94200688b30b43d1858",
+    "test_simple.py": "fcd0a44e23b33b2c3d60324f0f153fa4471e4eced092cff1dce76d18e377e5d4",
+    "tests.log": "8d0e3619f2f81ff8559df4dafd424d3d3d77b8303448b5eb47ba3981ecd81bd8",
+    "unscored.json": "86346309b799758266e9f217fa143fd6b12abc5a7731fb2b3d0e03f3083068fa",
+    "usage-summary.json": "4ddec480f54b0330f2b6315dc0b828f99a5598372ccbd4e9de1fd8c9354a6631",
+    "usage.jsonl": "fc5bddcfa5f3058a1f2487a1d7992f9fdb34ed2dda46426e58d0b84a3033f91d"
+  },
+  "source": "7f99de3a2a46bb2f0f7eb6b3d2b10894715b8aefd65ed638ac9561085b5a8f2d",
+  "status": "D1_no_go",
+  "api_calls": 20,
+  "offline_replays": 10,
+  "d2": "not_run"
+}

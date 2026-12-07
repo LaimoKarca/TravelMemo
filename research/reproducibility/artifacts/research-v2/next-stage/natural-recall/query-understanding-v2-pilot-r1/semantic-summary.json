@@ -1,0 +1,18 @@
+{
+  "Q1": {
+    "canonical_equal": 0,
+    "remaining_review": 30
+  },
+  "Q2": {
+    "canonical_equal": 0,
+    "remaining_review": 30
+  },
+  "Q3": {
+    "canonical_equal": 1,
+    "remaining_review": 29
+  },
+  "Q4": {
+    "canonical_equal": 0,
+    "remaining_review": 30
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "prompt_hashes": {
+    "B": "88782c7bec0d3b6f412065aff79af7fe25a0c2f408db4bb1e8476378548bc52c",
+    "F": "d7f86d590a47da1469250df776525707f5c0e1f4356172ffd950ba987543743e",
+    "C": "42da3157fd0dc8674384bc035b05d45f9047da00773117ba5f0e9d586959fc6d"
+  },
+  "runner": "057edfd2d7455f5246751a18a213d40fb2257e271149e8721f4296d43469c248",
+  "preflight": "5ddf446b85647c6b3d2ef934ac24b4053e20b2aacae82354e9faf3e8ef23d85f",
+  "max_output_tokens": 4000,
+  "max_requests": 636,
+  "ceiling": "0.50",
+  "store": false,
+  "reasoning_effort": "none",
+  "max_retries": 0
+}

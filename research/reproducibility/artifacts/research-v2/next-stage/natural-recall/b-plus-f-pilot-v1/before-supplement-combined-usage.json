@@ -1,0 +1,20 @@
+{
+  "ceiling_usd": "0.50",
+  "committed_usd": "0.15221076",
+  "measured_usd": "0.13680080",
+  "requests": 144,
+  "requests_without_verified_usage": 2,
+  "input_tokens": 793095,
+  "output_tokens": 46850,
+  "new": {
+    "ceiling_usd": "0.44089941",
+    "committed_usd": "0.09311017",
+    "measured_usd": "0.09311017",
+    "pending_usd": "0E-8",
+    "requests": 79,
+    "requests_without_verified_usage": 0,
+    "input_tokens": 531788,
+    "output_tokens": 33927,
+    "halt_reason": null
+  }
+}

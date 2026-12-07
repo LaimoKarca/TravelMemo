@@ -1,0 +1,40 @@
+{
+  "backend": {
+    "recall_expansion": "27bb5d159e82752f7fa49a274fd123018fff64c494d1358bfcef6d76ac1120c1",
+    "recall_session": "0c47ad92b7c52b50c354b61f3facb58b084266cd7746d8f88afe51fedf1a1669",
+    "retrieval": "5e96cd53d9681f0e4bb9a08209fc60e6329ec9ec3347769f6530530c2e79be19",
+    "temporal_recall": "1b032631ee74522029518a0bd0f0ac943f9005530f4427a954602e283877d4d2"
+  },
+  "baseline": {
+    "k5": {
+      "backend": {
+        "recall_session": "637f6a6b51a4ceb0e36e14b1db88db507e229e12a390aa9e08472b79763771be",
+        "retrieval": "5e96cd53d9681f0e4bb9a08209fc60e6329ec9ec3347769f6530530c2e79be19",
+        "temporal_recall": "602695cf52a772fefef192e915e34c7f99838e41a2ba7345cd30fe31eaaaa485"
+      },
+      "files": {
+        "independent.json": "45d8af6c943ad36431b929fd320ef5c1266947ee2e31385edb01e5ab65d11541",
+        "luna-B20.json": "3f6f83083f52d2a73023b87f65bc65a855a1e97b585ac196d193270b5ebdab18",
+        "luna-B60.json": "cb654598d79dd4112f0d6f8a93b13dd7447e0f299eb635efcd2008753f8be21f",
+        "sol20.json": "32d2cf2bee9b1740171a5322738aa71552be850c3f9835ac0c198e72c2bc7ef2",
+        "sol60.json": "536a708e4eaa9da33af64e9ce31e1ef52acadcfb00c8f9b79221e412330080ea"
+      }
+    },
+    "single": {
+      "backend": {
+        "recall_session": "e9aa0a47287b0e7373af90891ff5c6636811e5fe5bad36cf312022f0ad7eede6",
+        "retrieval": "5e96cd53d9681f0e4bb9a08209fc60e6329ec9ec3347769f6530530c2e79be19",
+        "temporal_recall": "a42275846c97a9ec1ac6c90f6be4a78598e42b88736398784c5529b7897ae4a0"
+      },
+      "files": {
+        "independent.json": "80876dfda34a8bc4210e5649b3c715b2adf7c57bd48c441f652997ed544f1cc5",
+        "luna-B20.json": "27f0eb91e2c86ba011114542a8e4b9894ec0f6c9a5b7926c52bdc877e0c46441",
+        "luna-B60.json": "54d727d778169799abc5201f6d088710a01f2946484b764c826ee4cefd69b412",
+        "sol20.json": "bf5c3be28f384208b58249f1ef551f80cb0983c7ace6becf98692c038d873396",
+        "sol60.json": "93b4ca04fcfc7550f715d1acbc0ff68a1b586676467f7fa2331b161edb9be667"
+      }
+    }
+  },
+  "runner": "babd2f79495cd85ff65677ce1c924ff563abeea89509319593ff07d04c88cad6",
+  "snapshots": "c0110ec33a01c6a8614e7a8f3817ae906f11228fa884bc9332898f43813a65cd"
+}
