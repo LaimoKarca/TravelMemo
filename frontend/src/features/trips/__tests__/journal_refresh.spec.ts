@@ -15,6 +15,37 @@ import type { PhotoDTO } from '@/types/photo'
 describe('Journal editing and resumable chat', () => {
   beforeEach(() => { vi.restoreAllMocks(); localStorage.clear() })
   afterEach(() => { vi.useRealTimers() })
+  it('protects a new journal draft on Escape and an outside click', async () => {
+    const wrapper = mount(TripDialog, { attachTo: document.body, props: { visible: true } })
+    await wrapper.get('#trip-name-input').setValue('還在編輯的旅行')
+    window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
+    await flushPromises()
+    expect(wrapper.emitted('cancel')).toBeUndefined()
+    expect(document.activeElement?.textContent).toBe('繼續編輯')
+    await wrapper.get('.cancel-action').trigger('click')
+    expect(wrapper.get<HTMLInputElement>('#trip-name-input').element.value).toBe('還在編輯的旅行')
+    await wrapper.get('.trip-editor').trigger('click')
+    await wrapper.get('.confirmation-backdrop .btn-danger').trigger('click')
+    expect(wrapper.emitted('cancel')).toHaveLength(1)
+    wrapper.unmount()
+  })
+
+  it('asks to discard edited footprints without prompting on an untouched create form', async () => {
+    const event = { id: 'old', place_name: '海邊', category: '未分類', date: '2026-11-21', version: 1 } as Awaited<ReturnType<typeof travel.getEvent>>
+    vi.spyOn(photos, 'listPhotos').mockResolvedValue({ items: [] })
+    const wrapper = mount(EventDialog, { props: { visible: true, event } })
+    await wrapper.get('#event-place-name').setValue('山邊')
+    await wrapper.get('button[aria-label="返回"]').trigger('click')
+    expect(wrapper.get('.confirmation-backdrop').text()).toContain('已加入足跡的照片會保留')
+    await wrapper.get('.cancel-action').trigger('click')
+    expect(wrapper.get<HTMLInputElement>('#event-place-name').element.value).toBe('山邊')
+    await wrapper.setProps({ visible: false, event: null })
+    await wrapper.setProps({ visible: true })
+    await wrapper.get('button[aria-label="返回"]').trigger('click')
+    expect(wrapper.find('.confirmation-backdrop').exists()).toBe(false)
+    expect(wrapper.emitted('cancel')).toHaveLength(1)
+    wrapper.unmount()
+  })
   it('disables journal save until a required field is present and a real edit exists', async () => {
     const trip = { id: 'edited-trip', name: '日記', start_date: '2026-01-01', end_date: '2026-01-02', timezone: 'UTC+08:00', description: '', version: 1 }
     const wrapper = mount(TripDialog, { props: { visible: true, trip } })
@@ -34,16 +65,100 @@ describe('Journal editing and resumable chat', () => {
   })
   it('updates the cover for the trip being edited', async () => {
     const trip = { id: 'edited-trip', name: 'Trip', start_date: '2026-01-01', end_date: '2026-01-02', timezone: 'Asia/Taipei', description: '', version: 1 }
-    const photo = { id: 'uploaded-cover' } as PhotoDTO
+    const photo = { id: 'uploaded-cover', status: 'ready' } as PhotoDTO
     const bind = vi.spyOn(photos, 'bindPhoto').mockResolvedValue(photo)
     const set = vi.spyOn(photos, 'setTripCover').mockResolvedValue({ photo_id: photo.id })
     const wrapper = mount(TripDialog, { props: { visible: true, trip } })
-    wrapper.findComponent(PhotoPicker).vm.$emit('upload-complete', photo)
+    const picker = wrapper.getComponent(PhotoPicker)
+    await wrapper.get('#trip-name-input').setValue('更新名稱')
+    picker.vm.$emit('update:photos', [{ ...photo, status: 'processing' }])
+    await flushPromises()
+    expect(wrapper.get('button[type="submit"]').classes()).toContain('is-photo-pending')
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.emitted('submit')).toBeUndefined()
+    expect(bind).not.toHaveBeenCalled()
+    picker.vm.$emit('update:photos', [photo])
     await flushPromises()
     expect(bind).toHaveBeenCalledWith(photo.id, 'trip', trip.id)
     expect(set).toHaveBeenCalledWith(trip.id, photo.id)
     expect(wrapper.emitted('cover-updated')?.[0]).toEqual([{ tripId: trip.id, photoId: photo.id }])
     expect(wrapper.get('.cover-preview').attributes('src')).toContain(photo.id)
+    wrapper.unmount()
+  })
+  it('keeps new journal save blocked during cover analysis and lets the user remove it', async () => {
+    const wrapper = mount(TripDialog, { props: { visible: true } })
+    await wrapper.get('#trip-name-input').setValue('新的旅程')
+    const picker = wrapper.getComponent(PhotoPicker)
+    picker.vm.$emit('update:photos', [{ id: 'cover', status: 'pending' } as PhotoDTO])
+    await flushPromises()
+    const save = wrapper.get('button[type="submit"]')
+    expect(save.attributes('aria-busy')).toBe('true')
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.emitted('submit')).toBeUndefined()
+    await picker.get('button[aria-label="移除照片"]').trigger('click')
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.emitted('submit')?.[0]?.[1]).toBeUndefined()
+    expect(wrapper.emitted('submit')).toHaveLength(1)
+    wrapper.unmount()
+  })
+  it('keeps a twelve-file album upload running when photos bind immediately', async () => {
+    const trip = { id: 'photo-trip', name: '春日散步', start_date: '2026-01-01', end_date: '2026-01-02', timezone: 'Asia/Taipei', description: '', version: 1 }
+    vi.spyOn(travel, 'listTrips').mockResolvedValue({ items: [] })
+    vi.spyOn(travel, 'getTrip').mockResolvedValue({ trip, events: [], next_edges: [] })
+    vi.spyOn(photos, 'listPhotos').mockResolvedValue({ items: [] })
+    vi.spyOn(photos, 'getTripCover').mockResolvedValue({ photo_id: null })
+    const upload = vi.spyOn(photos, 'uploadPhoto').mockImplementation(async file => ({ id: (file as File).name, status: 'pending' } as PhotoDTO))
+    const bind = vi.spyOn(photos, 'bindPhoto').mockImplementation(async id => {
+      if (id === '3.jpg' && bind.mock.calls.filter(call => call[0] === id).length === 1) throw new Error('offline')
+      return { id, status: 'processing', version: 2 } as PhotoDTO
+    })
+    const wrapper = mount(TripJournal, { props: { active: true, trips: [] } })
+    await wrapper.vm.openTrip(trip.id)
+    await flushPromises()
+    const picker = wrapper.getComponent(PhotoPicker)
+    const input = picker.findAll('input[type="file"]')[1]
+    const files = Array.from({ length: 12 }, (_, index) => new File(['image'], `${index}.jpg`, { type: 'image/jpeg' }))
+    Object.defineProperty(input.element, 'files', { value: files })
+    await input.trigger('change')
+    await flushPromises()
+
+    expect(upload).toHaveBeenCalledTimes(12)
+    expect(bind).toHaveBeenCalledTimes(12)
+    expect(wrapper.get('.album-toggle').attributes('aria-expanded')).toBe('false')
+    expect(wrapper.get('.album-upload-status').text()).toContain('已加入 11 張，11 張分析中')
+    expect(picker.get('[role="alert"]').text()).toContain('3.jpg')
+    await picker.get('[role="alert"] button').trigger('click')
+    await flushPromises()
+    expect(bind).toHaveBeenLastCalledWith('3.jpg', 'trip', trip.id)
+    expect(upload).toHaveBeenCalledTimes(12)
+    expect(wrapper.get('.album-upload-status').text()).toContain('已加入 12 張')
+    wrapper.unmount()
+  })
+  it('does not show a late album binding in a different journal', async () => {
+    const trip = { id: 'photo-trip', name: '春日散步', start_date: '2026-01-01', end_date: '2026-01-02', timezone: 'Asia/Taipei', description: '', version: 1 }
+    vi.spyOn(travel, 'listTrips').mockResolvedValue({ items: [] })
+    vi.spyOn(travel, 'getTrip').mockImplementation(async id => ({ trip: { ...trip, id }, events: [], next_edges: [] }))
+    vi.spyOn(photos, 'listPhotos').mockResolvedValue({ items: [] })
+    vi.spyOn(photos, 'getTripCover').mockResolvedValue({ photo_id: null })
+    const photo = { id: 'original-album-photo', status: 'ready' } as PhotoDTO
+    vi.spyOn(photos, 'uploadPhoto').mockResolvedValue(photo)
+    let finish!: (photo: PhotoDTO) => void
+    const bind = vi.spyOn(photos, 'bindPhoto').mockReturnValue(new Promise(resolve => { finish = resolve }))
+    const wrapper = mount(TripJournal, { props: { active: true, trips: [] } })
+    await wrapper.vm.openTrip(trip.id)
+    const picker = wrapper.getComponent(PhotoPicker)
+    const input = picker.findAll('input[type="file"]')[1]
+    Object.defineProperty(input.element, 'files', { value: [new File(['image'], 'original.jpg', { type: 'image/jpeg' })] })
+    await input.trigger('change')
+    await flushPromises()
+    expect(bind).toHaveBeenCalledWith(photo.id, 'trip', trip.id)
+
+    await wrapper.vm.openTrip('another-trip')
+    finish(photo)
+    await flushPromises()
+
+    expect(wrapper.get('.album-toggle').text()).toContain('0')
+    expect(wrapper.find('.album-upload-status').exists()).toBe(false)
     wrapper.unmount()
   })
   it('retries the cover for the already-created trip after a temporary failure', async () => {

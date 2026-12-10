@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, watch, onBeforeUnmount } from 'vue'
+import { computed, ref, watch, onBeforeUnmount } from 'vue'
 import type { PhotoDTO } from '@/types/photo'
 import { uploadPhoto, retryPhoto, getPhoto } from '@/api/photos'
 import { ApiError, getCsrfToken } from '@/api/auth'
@@ -21,6 +21,7 @@ const props = withDefaults(
     directIcons?: boolean
     nativePicker?: boolean
     hideControls?: boolean
+    attachPhoto?: (photo: PhotoDTO) => Promise<void>
     beginUpload?: () => { add: (photo: PhotoDTO) => void; finish: (error: string) => void }
   }>(),
   {
@@ -38,6 +39,7 @@ const props = withDefaults(
 const emit = defineEmits<{
   (e: 'update:photos', photos: PhotoDTO[]): void
   (e: 'upload-complete', photo: PhotoDTO): void
+  (e: 'upload-start'): void
   (e: 'remove', photoId: string): void
   (e: 'error', message: string): void
   (e: 'selection-finished'): void
@@ -56,6 +58,9 @@ const isUploading = ref(false)
 const uploadProgressText = ref('')
 const errorMessage = ref('')
 const statusTimedOut = ref(false)
+const attaching = ref(false)
+const attachmentFailures = ref<Record<string, { name: string; reason: string }>>({})
+const hasAttachmentFailures = computed(() => Object.keys(attachmentFailures.value).length > 0)
 
 watch(
   () => props.photos ?? props.initialPhotos,
@@ -71,6 +76,7 @@ let disposed = false
 let polling = false
 let uploadGeneration = 0
 const pending = () => stagedPhotos.value.some(p => p.status === 'pending' || p.status === 'processing')
+const isProcessing = computed(pending)
 
 function scheduleStatus() {
   if (disposed || statusTimer || polling || !pending() || statusAttempts >= 60) return
@@ -119,7 +125,7 @@ onBeforeUnmount(() => {
 })
 
 function triggerCamera() {
-  if (props.disabled || isUploading.value) return
+  if (props.disabled || isUploading.value || attaching.value) return
   errorMessage.value = ''
   if (cameraInputRef.value) {
     cameraInputRef.value.value = ''
@@ -128,7 +134,7 @@ function triggerCamera() {
 }
 
 function triggerGallery() {
-  if (props.disabled || isUploading.value) return
+  if (props.disabled || isUploading.value || attaching.value) return
   errorMessage.value = ''
   if (galleryInputRef.value) {
     galleryInputRef.value.value = ''
@@ -138,7 +144,7 @@ function triggerGallery() {
 
 async function handleFileChange(event: Event) {
   finishSelection()
-  if (props.disabled || isUploading.value) return
+  if (props.disabled || isUploading.value || attaching.value) return
   const target = event.target as HTMLInputElement
   const files = target.files
   if (!files || files.length === 0) return
@@ -151,9 +157,7 @@ async function handleFileChange(event: Event) {
   }
 
   const selectedFiles = Array.from(files).slice(0, remainingSlots)
-  if (files.length > remainingSlots) {
-    errorMessage.value = `已達上限，僅選取前 ${remainingSlots} 張照片。`
-  }
+  const skipped = files.length - selectedFiles.length
 
   if (props.autoUpload) {
     const receiver = props.beginUpload?.()
@@ -161,14 +165,30 @@ async function handleFileChange(event: Event) {
     const generation = ++uploadGeneration
     const isCurrent = () => !disposed && generation === uploadGeneration
     let uploadError = ''
+    let uploaded = 0
+    const failures: string[] = []
+    let refused = 0
+    errorMessage.value = ''
     isUploading.value = true
+    emit('upload-start')
     try {
       for (let i = 0; i < selectedFiles.length; i++) {
         if (session !== getCsrfToken()) break
         if (!receiver && !isCurrent()) break
         const file = selectedFiles[i]
         uploadProgressText.value = `上傳中 (${i + 1}/${selectedFiles.length})...`
-        const photoDto = await uploadPhoto(file, file.type)
+        let photoDto: PhotoDTO
+        try {
+          photoDto = await uploadPhoto(file, file.type)
+        } catch (err) {
+          const rejected = err instanceof ApiError && [400, 401, 403, 413, 415, 422, 429, 507].includes(err.status)
+          if (rejected) refused++
+          const reason = rejected ? err.detail : '無法確認是否已上傳，請先檢查照片是否出現。'
+          failures.push(`${file.name}：${reason}`)
+          if (err instanceof ApiError && [413, 415, 422].includes(err.status) && !err.detail.includes('配額')) continue
+          break
+        }
+        uploaded++
         if (session !== getCsrfToken()) break
         if (receiver) {
           receiver.add(photoDto)
@@ -176,13 +196,19 @@ async function handleFileChange(event: Event) {
           stagedPhotos.value.push(photoDto)
           emit('upload-complete', photoDto)
           emit('update:photos', [...stagedPhotos.value])
+          if (props.attachPhoto) await attachUploadedPhoto(photoDto, file.name)
         }
       }
-    } catch (err: any) {
-      uploadError = err instanceof ApiError ? err.detail : '上傳照片失敗，請檢查格式或網路連線。'
-      if (isCurrent() && !receiver) {
-        errorMessage.value = uploadError
-        emit('error', uploadError)
+      if (failures.length || skipped) {
+        const unattempted = files.length - uploaded - failures.length
+        const unknown = failures.length - refused
+        const counts = [`已上傳 ${uploaded} 張`, ...(refused ? [`${refused} 張未上傳`] : []),
+          ...(unknown ? [`${unknown} 張狀態未知`] : []), ...(unattempted ? [`${unattempted} 張未處理`] : [])].join('，') + '。'
+        uploadError = [counts, ...failures, ...(skipped ? [`此處最多可選 ${props.maxPhotos} 張照片。`] : [])].join('\n')
+        if (isCurrent() && !receiver) {
+          errorMessage.value = uploadError
+          emit('error', uploadError)
+        }
       }
     } finally {
       receiver?.finish(uploadError)
@@ -193,7 +219,26 @@ async function handleFileChange(event: Event) {
   }
 }
 
+async function attachUploadedPhoto(photo: PhotoDTO, name: string) {
+  if (!props.attachPhoto || attaching.value) return
+  const generation = uploadGeneration
+  const isCurrent = () => !disposed && generation === uploadGeneration
+  attaching.value = true
+  try {
+    await props.attachPhoto(photo)
+    if (isCurrent()) removePhoto(photo.id)
+  } catch (err) {
+    if (isCurrent()) attachmentFailures.value[photo.id] = {
+      name,
+      reason: err instanceof ApiError ? err.detail : '目前無法加入，請稍後再試。'
+    }
+  } finally {
+    attaching.value = false
+  }
+}
+
 function removePhoto(photoId: string) {
+  delete attachmentFailures.value[photoId]
   stagedPhotos.value = stagedPhotos.value.filter((p) => p.id !== photoId)
   emit('remove', photoId)
   emit('update:photos', [...stagedPhotos.value])
@@ -220,6 +265,7 @@ function clear() {
   uploadGeneration++
   stagedPhotos.value = []
   errorMessage.value = ''
+  attachmentFailures.value = {}
   if (cameraInputRef.value) cameraInputRef.value.value = ''
   if (galleryInputRef.value) galleryInputRef.value.value = ''
   emit('update:photos', [])
@@ -230,6 +276,9 @@ defineExpose({
   removePhoto,
   stagedPhotos,
   isUploading,
+  isProcessing,
+  statusTimedOut,
+  attaching,
   triggerCamera,
   triggerGallery
 })
@@ -249,7 +298,7 @@ defineExpose({
       class="sr-only"
       tabindex="-1"
       aria-hidden="true"
-      :disabled="disabled || isUploading"
+      :disabled="disabled || isUploading || attaching"
       @change="handleFileChange"
       @cancel="finishSelection"
     />
@@ -261,22 +310,22 @@ defineExpose({
       class="sr-only"
       tabindex="-1"
       aria-hidden="true"
-      :disabled="disabled || isUploading"
+      :disabled="disabled || isUploading || attaching"
       @change="handleFileChange"
       @cancel="finishSelection"
     />
 
     <!-- Action Buttons -->
     <div v-if="!hideControls" class="picker-buttons-row">
-      <button v-if="nativePicker" type="button" class="icon-button native-picker-btn" :aria-label="buttonText" :title="buttonText" :disabled="disabled || isUploading || stagedPhotos.length >= maxPhotos" @click="triggerGallery"><AppIcon name="camera" /></button>
-      <PhotoSourceMenu v-else-if="iconOnly" ref="sourceMenu" :disabled="disabled || isUploading" @camera="triggerCamera" @gallery="triggerGallery" />
+      <button v-if="nativePicker" type="button" class="icon-button native-picker-btn" :aria-label="buttonText" :title="buttonText" :disabled="disabled || isUploading || attaching || stagedPhotos.length >= maxPhotos" @click="triggerGallery"><AppIcon name="camera" /></button>
+      <PhotoSourceMenu v-else-if="iconOnly" ref="sourceMenu" :disabled="disabled || isUploading || attaching" @camera="triggerCamera" @gallery="triggerGallery" />
       <button
         v-if="!nativePicker && !iconOnly"
         type="button"
         class="btn btn-secondary picker-btn"
         :class="{ 'direct-icon-btn': directIcons }"
         :aria-label="cameraButtonText" :title="cameraButtonText"
-        :disabled="disabled || isUploading || stagedPhotos.length >= maxPhotos"
+        :disabled="disabled || isUploading || attaching || stagedPhotos.length >= maxPhotos"
         @click="triggerCamera"
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -292,7 +341,7 @@ defineExpose({
         class="btn btn-secondary picker-btn"
         :class="{ 'direct-icon-btn': directIcons }"
         :aria-label="buttonText" :title="buttonText"
-        :disabled="disabled || isUploading || stagedPhotos.length >= maxPhotos"
+        :disabled="disabled || isUploading || attaching || stagedPhotos.length >= maxPhotos"
         @click="triggerGallery"
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -304,9 +353,9 @@ defineExpose({
         <span :class="{ 'sr-only': directIcons }">{{ buttonText }}</span>
       </button>
 
-      <span v-if="isUploading" class="upload-status-text">
+      <span v-if="isUploading || attaching" class="upload-status-text" role="status">
         <span class="spinner-small ui-spinner ui-spinner--current" aria-hidden="true"></span>
-        <span>{{ uploadProgressText }}</span>
+        <span>{{ attaching ? '正在加入照片…' : uploadProgressText }}</span>
       </span>
 
       <span v-else-if="!iconOnly && maxPhotos <= 100" class="picker-count-hint">
@@ -324,8 +373,14 @@ defineExpose({
       {{ errorMessage }}
     </div>
     <p v-if="statusTimedOut" class="picker-error-msg" role="status">
-      照片仍在處理。<button type="button" class="btn-link" @click="checkStatusAgain">重新查詢</button>
+      已暫停自動查詢照片狀態。<button type="button" class="btn-link" :disabled="disabled" @click="checkStatusAgain">重新查詢</button>
     </p>
+    <div v-if="hasAttachmentFailures" class="picker-error-msg" role="alert">
+      <div v-for="photo in stagedPhotos.filter(item => attachmentFailures[item.id])" :key="photo.id">
+        {{ attachmentFailures[photo.id].name }} 已上傳，但未能加入。{{ attachmentFailures[photo.id].reason }}
+        <button type="button" class="btn-link" :disabled="disabled || isUploading || attaching" @click="attachUploadedPhoto(photo, attachmentFailures[photo.id].name)">重新加入</button>
+      </div>
+    </div>
 
     <!-- Thumbnail Previews of Staged Photos -->
     <div v-if="stagedPhotos.length > 0" class="staged-previews-grid">
@@ -345,10 +400,10 @@ defineExpose({
         <div
           v-if="photo.status === 'pending' || photo.status === 'processing'"
           class="staged-status-overlay is-processing"
-          title="識別中..."
+          :title="statusTimedOut ? '等待查詢照片狀態' : '識別中'"
         >
-          <span class="spinner-tiny ui-spinner ui-spinner--current" aria-hidden="true"></span>
-          <span class="overlay-text">識別中</span>
+          <span v-if="!statusTimedOut" class="spinner-tiny ui-spinner ui-spinner--current" aria-hidden="true"></span>
+          <span class="overlay-text">{{ statusTimedOut ? '待查詢' : '識別中' }}</span>
         </div>
 
         <!-- Status overlay for failed with retry button -->
@@ -382,7 +437,7 @@ defineExpose({
           class="btn-remove-photo"
           title="移除照片"
           aria-label="移除照片"
-          :disabled="disabled"
+          :disabled="disabled || attaching"
           @click="removePhoto(photo.id)"
         >
           ✕

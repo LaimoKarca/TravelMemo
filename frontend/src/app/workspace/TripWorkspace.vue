@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, reactive, computed, nextTick } from 'vue'
+import { ref, reactive, computed, nextTick, watch } from 'vue'
 import type { User } from '@/types/auth'
 import type { EventDestination, TripListItem } from '@/types/travel'
 import { createRecallState, type SearchItem, type SearchEvent } from '@/types/search'
@@ -30,6 +30,15 @@ const chatWorkspace = reactive<ChatWorkspaceState>({ drafts: new Map(), conversa
 // Workspace active tab navigation
 type WorkspaceTab = 'trips' | 'footprints' | 'search' | 'chat'
 const activeTab = ref<WorkspaceTab>('trips')
+const workspaceMain = ref<HTMLElement | null>(null)
+let tripScrollTop = 0
+watch(activeTab, async (tab, previous) => {
+  if (previous === 'trips') tripScrollTop = workspaceMain.value?.scrollTop ?? 0
+  await nextTick()
+  if (activeTab.value === tab && workspaceMain.value) {
+    workspaceMain.value.scrollTop = tab === 'trips' ? tripScrollTop : 0
+  }
+})
 
 interface WorkspaceTabItem {
   id: WorkspaceTab
@@ -53,8 +62,7 @@ function setTabRef(el: any, index: number) {
 
 function switchTab(tab: WorkspaceTab) {
   if (tab !== 'footprints') focusedStandaloneId.value = null
-  if (tab === 'trips') {
-    activeTab.value = tab
+  if (tab === 'trips' && activeTab.value === 'trips') {
     backToTripList()
     return
   }
@@ -116,9 +124,11 @@ const journal = ref<InstanceType<typeof TripJournal> | null>(null)
 const accountName = computed(() => props.user.email.split('@')[0])
 
 function backToTripList() {
+  tripScrollTop = 0
   activeTab.value = 'trips'
   showSourceModal.value = false
   journal.value?.backToTripList()
+  if (workspaceMain.value) workspaceMain.value.scrollTop = 0
 }
 
 async function handleJumpToTrip(payload: EventDestination) {
@@ -129,6 +139,7 @@ async function handleJumpToTrip(payload: EventDestination) {
     return
   }
   focusedStandaloneId.value = null
+  tripScrollTop = 0
   activeTab.value = 'trips'
   await nextTick()
   if (activeTab.value === 'trips') await journal.value?.openTrip(payload.tripId, payload.eventId)
@@ -243,7 +254,7 @@ function clearAlert() {
     </header>
 
     <!-- Main Content Area: Fluid and Spacious -->
-    <main class="workspace-main" :class="{ 'is-chat-tab': activeTab === 'chat' }">
+    <main ref="workspaceMain" class="workspace-main" :class="{ 'is-chat-tab': activeTab === 'chat' }">
       <div
         class="workspace-content-pane"
         :class="{ 'is-chat-pane': activeTab === 'chat' }"
@@ -334,6 +345,7 @@ function clearAlert() {
       :visible="showSourceModal"
       :event-id="sourceModalEventId"
       :initial-event="sourceModalInitialEvent"
+      :on-footprints-page="activeTab === 'footprints'"
       @close="showSourceModal = false"
       @jump="handleJumpToTrip"
     />

@@ -67,6 +67,15 @@ describe('Photos API Client', () => {
     expect(headers.get('X-CSRF-Token')).toBe('csrf-token-abc')
   })
 
+  it('reports the per-photo size limit when the proxy sends an HTML 413', async () => {
+    globalThis.fetch = vi.fn().mockResolvedValue(new Response('<h1>Payload Too Large</h1>', {
+      status: 413,
+      headers: { 'content-type': 'text/html' }
+    }))
+    await expect(uploadPhoto(new Blob(['image bytes'], { type: 'image/jpeg' })))
+      .rejects.toMatchObject({ status: 413, detail: '這張照片超過上傳大小限制。' })
+  })
+
   it('listPhotos formats query parameters correctly', async () => {
     const fetchMock = vi.fn().mockResolvedValue({
       ok: true,

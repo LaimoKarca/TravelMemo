@@ -613,6 +613,8 @@
   padding: 0.25rem 0.5rem;
   border-radius: var(--radius-xs);
   border: 1px solid var(--color-border);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 /* Answer Scope Pill */
@@ -840,17 +842,19 @@
 }
 
 .chat-save-dialog { --dialog-width: 480px; }
-.recall-feedback {
-  display: grid;
-  gap: 0.35rem;
-  margin-block: 0.6rem;
-}
-
 .recall-feedback-row {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.35rem 0.7rem;
+}
+
+.recall-place { min-width: 0; overflow-wrap: anywhere; }
+.recall-actions { display: inline-flex; align-items: center; gap: .4rem; flex: none; }
+.recall-actions .recall-action { white-space: nowrap; min-height: 2rem; padding: .25rem .6rem; font-size: var(--font-meta); }
+.recall-actions .recall-confirm { border-color: var(--color-maple-border); color: var(--color-maple-hover); }
+@media (max-width: 480px) {
+  .recall-actions .recall-action { min-height: var(--size-control); }
 }
 
 .recall-feedback-row small {

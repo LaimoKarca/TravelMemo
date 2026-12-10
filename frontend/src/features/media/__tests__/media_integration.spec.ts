@@ -218,15 +218,35 @@ describe('Media Frontend Integration', () => {
 
     // Renders photo search results section
     expect(wrapper.text()).toContain('相符照片記憶 (1)')
-    expect(wrapper.get('button[aria-controls="photo-results"]').attributes('aria-expanded')).toBe('false')
-    expect((wrapper.get('#photo-results').element as HTMLElement).style.display).toBe('none')
-    await wrapper.get('button[aria-controls="photo-results"]').trigger('click')
+    expect(wrapper.get('button[aria-controls="photo-results"]').attributes('aria-expanded')).toBe('true')
     expect((wrapper.get('#photo-results').element as HTMLElement).style.display).not.toBe('none')
+    await wrapper.get('button[aria-controls="photo-results"]').trigger('click')
+    expect((wrapper.get('#photo-results').element as HTMLElement).style.display).toBe('none')
     expect(wrapper.text()).toContain('嵐山渡月橋')
     expect(wrapper.text()).not.toContain('圖片場景高度吻合「渡月橋」')
     await wrapper.find('form.search-form-card').trigger('submit')
     await flushPromises()
-    expect((wrapper.get('#photo-results').element as HTMLElement).style.display).toBe('none')
+    expect((wrapper.get('#photo-results').element as HTMLElement).style.display).not.toBe('none')
+  })
+
+  it('does not send a text-only search while its selected photo is uploading', async () => {
+    const search = vi.spyOn(searchApi, 'searchRecall').mockResolvedValue({ items: [], clarification: null, vector_status: 'ready' })
+    let finish!: (photo: PhotoDTO) => void
+    vi.spyOn(photosApi, 'uploadPhoto').mockReturnValueOnce(new Promise(resolve => { finish = resolve }))
+    const wrapper = mount(RecallSearch, { props: { trips: mockTrips } })
+    await wrapper.get('#search-query-input').setValue('看過的橋')
+    const gallery = wrapper.findAll('input[type="file"]')[1]
+    Object.defineProperty(gallery.element, 'files', { value: [new File(['image'], 'bridge.jpg', { type: 'image/jpeg' })] })
+    await gallery.trigger('change')
+
+    expect(wrapper.get('.search-submit-btn').attributes('disabled')).toBeDefined()
+    await wrapper.get('form').trigger('submit')
+    expect(search).not.toHaveBeenCalled()
+    finish({ ...mockPhoto, status: 'ready' })
+    await flushPromises()
+    await wrapper.get('form').trigger('submit')
+    expect(search).toHaveBeenCalledExactlyOnceWith({ query: '看過的橋', limit: 10, photo_ids: [mockPhoto.id] })
+    wrapper.unmount()
   })
 
   it('EventDialog stages photos on create and passes stagedPhotoIds on submit', async () => {
@@ -262,6 +282,35 @@ describe('Media Frontend Integration', () => {
     })
     // stagedPhotoIds is passed as second argument
     expect(submitCall[1]).toEqual(['photo-chat-1'])
+  })
+
+  it('waits for photos uploaded during an edit without blocking for older pending photos', async () => {
+    const [event] = (await travelApi.getTrip('trip-1')).events
+    const older = { ...mockPhoto, id: 'older-photo', status: 'processing' } as PhotoDTO
+    const pending = { ...older, id: 'new-photo' }
+    const failed = { ...pending, status: 'failed' } as PhotoDTO
+    vi.mocked(photosApi.listPhotos).mockResolvedValueOnce({ items: [older] }).mockResolvedValue({ items: [older, failed] })
+    vi.mocked(photosApi.bindPhoto).mockResolvedValueOnce(pending)
+    vi.spyOn(photosApi, 'uploadPhoto').mockResolvedValueOnce(pending)
+    const wrapper = mount(EventDialog, { props: { visible: true, trip: mockTrips[0], event } })
+    await flushPromises()
+    await wrapper.get('#event-place-name').setValue('更新地點')
+    const save = wrapper.get('button[type="submit"]')
+    expect(save.attributes('disabled')).toBeUndefined()
+    const input = wrapper.findAll('input[type="file"]')[1]
+    Object.defineProperty(input.element, 'files', { value: [new File(['image'], 'new.jpg', { type: 'image/jpeg' })] })
+    await input.trigger('change')
+    await flushPromises()
+    expect(save.attributes('aria-busy')).toBe('true')
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.emitted('submit')).toBeUndefined()
+
+    wrapper.getComponent(PhotoGallery).vm.$emit('refresh')
+    await flushPromises()
+    expect(save.attributes('disabled')).toBeUndefined()
+    await wrapper.get('form').trigger('submit')
+    expect(wrapper.emitted('submit')).toHaveLength(1)
+    wrapper.unmount()
   })
 
   it('ignores a previous footprint photo load and prevents deleting its photo', async () => {

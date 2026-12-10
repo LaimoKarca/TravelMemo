@@ -4,6 +4,7 @@ import PhotoViewer from '@/features/media/PhotoViewer.vue'
 import PhotoPicker from '@/features/media/PhotoPicker.vue'
 import PhotoGallery from '@/features/media/PhotoGallery.vue'
 import * as photosApi from '@/api/photos'
+import { ApiError } from '@/api/auth'
 import type { PhotoDTO } from '@/types/photo'
 
 const mockPhotos: PhotoDTO[] = [
@@ -362,6 +363,53 @@ describe('PhotoPicker', () => {
     expect(wrapper.emitted('remove')).toBeTruthy()
   })
 
+  it('uploads later files when a photo in a twelve-file selection is too large', async () => {
+    const files = Array.from({ length: 12 }, (_, index) => new File(['image'], `${index}.jpg`, { type: 'image/jpeg' }))
+    const upload = vi.spyOn(photosApi, 'uploadPhoto').mockImplementation(async file => {
+      const index = files.indexOf(file as File)
+      if (index === 4) throw new ApiError(413, '圖片檔案大小超過限制。')
+      return { ...mockPhotos[0], id: `photo-${index}`, status: 'ready' }
+    })
+    const wrapper = mount(PhotoPicker)
+    const input = wrapper.findAll('input[type="file"]')[1]
+    Object.defineProperty(input.element, 'files', { value: files })
+
+    await input.trigger('change')
+    await flushPromises()
+
+    expect(upload).toHaveBeenCalledTimes(12)
+    expect(wrapper.findAll('.staged-preview-item')).toHaveLength(11)
+    expect(wrapper.get('[role="alert"]').text()).toContain('4.jpg')
+    expect(wrapper.get('[role="alert"]').text()).toContain('已上傳 11 張')
+    wrapper.unmount()
+  })
+
+  it.each([
+    new ApiError(413, '使用者相片儲存配額已滿。'),
+    new ApiError(401, '請重新登入。'),
+    new TypeError('network error'),
+  ])('stops on a batch-wide upload error and reports unattempted files', async error => {
+    const files = Array.from({ length: 4 }, (_, index) => new File(['image'], `${index}.jpg`, { type: 'image/jpeg' }))
+    const upload = vi.spyOn(photosApi, 'uploadPhoto')
+      .mockResolvedValueOnce({ ...mockPhotos[0], status: 'ready' })
+      .mockRejectedValueOnce(error)
+    const wrapper = mount(PhotoPicker)
+    const input = wrapper.findAll('input[type="file"]')[1]
+    Object.defineProperty(input.element, 'files', { value: files })
+
+    await input.trigger('change')
+    await flushPromises()
+
+    expect(upload).toHaveBeenCalledTimes(2)
+    expect(wrapper.findAll('.staged-preview-item')).toHaveLength(1)
+    const report = wrapper.get('[role="alert"]').text()
+    expect(report).toContain('已上傳 1 張')
+    expect(report).toContain(error instanceof ApiError ? '1 張未上傳' : '1 張狀態未知')
+    expect(report).toContain('2 張未處理')
+    expect(report).toContain('1.jpg')
+    wrapper.unmount()
+  })
+
   it('respects maxPhotos limit and clear method', async () => {
     const wrapper = mount(PhotoPicker, {
       props: {
@@ -486,6 +534,11 @@ describe('PhotoGallery', () => {
     // Advance 2s (first poll interval)
     vi.advanceTimersByTime(2000)
     expect(wrapper.emitted('refresh')).toBeTruthy()
+    // Refresh failures don't change the prop, but the gallery still polls and offers a manual check.
+    await vi.advanceTimersByTimeAsync(120_000)
+    expect(wrapper.emitted('refresh')).toHaveLength(10)
+    await wrapper.get('[role="status"] button').trigger('click')
+    expect(wrapper.emitted('refresh')).toHaveLength(11)
 
     // Unmounting cleans up timer without leaking
     wrapper.unmount()

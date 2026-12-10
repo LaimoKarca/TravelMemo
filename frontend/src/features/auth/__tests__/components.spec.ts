@@ -122,6 +122,19 @@ describe('Frontend Vue Components', () => {
     expect(wrapper.findComponent(LoginForm).exists()).toBe(true)
   })
 
+  it('offers to retry an unavailable session and only shows login when signed out', async () => {
+    const check = vi.spyOn(authApi, 'getMe').mockRejectedValueOnce(new authApi.ApiError(503, '服務中斷')).mockResolvedValueOnce(null)
+    const wrapper = mount(App)
+    await flushPromises()
+    expect(wrapper.get('[role="alert"]').text()).toContain('目前無法確認登入狀態')
+    expect(wrapper.findComponent(LoginForm).exists()).toBe(false)
+    await wrapper.get('.loading-state button').trigger('click')
+    await flushPromises()
+    expect(check).toHaveBeenCalledTimes(2)
+    expect(wrapper.findComponent(LoginForm).exists()).toBe(true)
+    wrapper.unmount()
+  })
+
   it('shared auth request returns UI to login when 401 is encountered', async () => {
     vi.spyOn(authApi, 'getMe').mockResolvedValue({
       user: { id: 'u-1', email: 'session-traveler@travelmemo.local' },

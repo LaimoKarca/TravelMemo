@@ -139,6 +139,28 @@ describe('TripWorkspace and Travel Components', () => {
     document.body.innerHTML = ''
   })
 
+  it('restores the journal and scroll position across tabs, then returns to the list on an explicit repeat', async () => {
+    const wrapper = mount(TripWorkspace, { props: { user: mockUser } })
+    await flushPromises()
+    await wrapper.get('.trip-card').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.album-toggle').exists()).toBe(true)
+    const main = wrapper.get<HTMLElement>('.workspace-main').element
+    main.scrollTop = 240
+    await wrapper.get('#workspace-tab-footprints').trigger('click')
+    await flushPromises()
+    expect(main.scrollTop).toBe(0)
+    await wrapper.get('#workspace-tab-trips').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.album-toggle').exists()).toBe(true)
+    expect(main.scrollTop).toBe(240)
+    expect(travelApi.getTrip).toHaveBeenCalledTimes(1)
+    await wrapper.get('#workspace-tab-trips').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.trip-card').exists()).toBe(true)
+    expect(main.scrollTop).toBe(0)
+  })
+
   it('renders the account name without the email domain, logout, and trip list', async () => {
     const wrapper = mount(TripWorkspace, {
       props: { user: mockUser }

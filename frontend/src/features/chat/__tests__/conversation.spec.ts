@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach, vi } from 'vitest'
 import { mount, flushPromises } from '@vue/test-utils'
 import { reactive } from 'vue'
 import ConversationView from '@/features/chat/ConversationView.vue'
+import PhotoPicker from '@/features/media/PhotoPicker.vue'
 import * as convApi from '@/api/conversation'
 import type { ChatWorkspaceState, ConversationSummary, Message } from '@/types/conversation'
 
@@ -139,16 +140,17 @@ describe('ConversationView', () => {
     expect(wrapper.findAll('.source-link')).toHaveLength(1)
   })
 
-  it('queues recall feedback for the current candidate without clearing the draft', async () => {
+  it('merges a current source with the matching candidate and queues feedback without clearing the draft', async () => {
     vi.mocked(convApi.listMessages).mockResolvedValue({ items: [mockMessages[0], {
       ...mockMessages[1],
+      content: '嵐山天龍寺是這筆足跡嗎？',
       status: 'needs_clarification',
       recall_session: {
         id: 'recall-1',
         status: 'active',
         clarification_turns: 1,
         candidates: [{
-          event_id: 'e-arashiyama', trip_id: 't-kyoto', trip_name: '京都行程',
+          event_id: 'e-arashiyama', version: 1, trip_id: 't-kyoto', trip_name: '京都行程',
           place_name: '嵐山天龍寺', date: '2026-11-21'
         }],
         reversible: []
@@ -158,14 +160,68 @@ describe('ConversationView', () => {
     await flushPromises()
     await wrapper.get('.conversation-item').trigger('click')
     await flushPromises()
+    const row = wrapper.get('.citation-row.recall-feedback-row')
+    expect(row.text().match(/嵐山天龍寺/g)).toHaveLength(1)
+    expect(wrapper.get('.message-assistant .message-content').text()).toBe('請確認這筆足跡。')
+    await row.get('.recall-place').trigger('click')
+    expect(wrapper.emitted('view-citation')?.[0]?.[0]).toEqual(mockMessages[1].citations[0])
     const draft = wrapper.get<HTMLTextAreaElement>('#chat-message-input')
     await draft.setValue('我記得附近還有一間廟。')
-    await wrapper.get('.recall-feedback-row button:last-child').trigger('click')
+    wrapper.getComponent(PhotoPicker).vm.$emit('update:photos', [{ id: 'draft-photo', status: 'processing' }])
+    await flushPromises()
+    expect(wrapper.get('.send-btn').attributes('disabled')).toBeDefined()
+    await row.get('.recall-actions button:last-child').trigger('click')
     expect(convApi.enqueueMessage).toHaveBeenCalledWith('c-1', expect.any(String), {
       content: '',
       recall_feedback: { session_id: 'recall-1', action: 'exclude_event', subject_id: 'e-arashiyama' }
     })
     expect(draft.element.value).toBe('我記得附近還有一間廟。')
+    expect(wrapper.getComponent(PhotoPicker).props('photos')?.map(photo => photo.id)).toEqual(['draft-photo'])
+    wrapper.unmount()
+  })
+
+  it('shows an interrupted reply and reconnects to the same accepted request', async () => {
+    const poll = vi.mocked(convApi.getChatRequest)
+    poll.mockRejectedValueOnce(new TypeError('network disconnected'))
+    const wrapper = mount(ConversationView)
+    await flushPromises()
+    await wrapper.get('.conversation-item').trigger('click')
+    await flushPromises()
+    await wrapper.get('#chat-message-input').setValue('找回清水寺的回憶')
+    await wrapper.get('form.chat-form').trigger('submit')
+    await flushPromises()
+    const [conversationId, requestId] = poll.mock.calls[0]
+    expect(wrapper.get('.thinking-text').text()).toContain('連線中斷')
+    await wrapper.get('.sending-placeholder button').trigger('click')
+    await flushPromises()
+    expect(poll.mock.calls).toEqual([[conversationId, requestId], [conversationId, requestId]])
+    expect(convApi.enqueueMessage).toHaveBeenCalledTimes(1)
+    expect(wrapper.find('.sending-placeholder').exists()).toBe(false)
+    expect(wrapper.text()).toContain('預設回覆')
+    wrapper.unmount()
+  })
+
+  it('keeps different visits, stale sources and substantive text separate', async () => {
+    const [source, deleted] = mockMessages[1].citations
+    const candidate = { event_id: source.event_id, version: 2, trip_id: source.trip_id, trip_name: '京都行程', place_name: source.place_name, date: source.date }
+    vi.mocked(convApi.listMessages).mockResolvedValue({ items: [{
+      ...mockMessages[1],
+      content: '手記提到庭園造景。你指的是嵐山天龍寺嗎？',
+      citations: [source, { ...deleted, state: 'changed' }],
+      recall_session: { id: 'recall-1', status: 'active', clarification_turns: 1, candidates: [candidate, { ...candidate, event_id: 'next-visit', date: '2026-11-22' }], reversible: [] }
+    }] })
+    const wrapper = mount(ConversationView)
+    await flushPromises()
+    await wrapper.get('.conversation-item').trigger('click')
+    await flushPromises()
+    expect(wrapper.get('.message-content').text()).toContain('手記提到庭園造景。')
+    expect(wrapper.findAll('.recall-feedback-row')).toHaveLength(2)
+    expect(wrapper.findAll('.citation-row.recall-feedback-row')).toHaveLength(0)
+    expect(wrapper.get('.source-note').text()).toBe('已更新')
+    await wrapper.get('.recall-actions button').trigger('click')
+    expect(convApi.enqueueMessage).toHaveBeenCalledWith('c-1', expect.any(String), expect.objectContaining({
+      recall_feedback: { session_id: 'recall-1', action: 'confirm_event', subject_id: source.event_id }
+    }))
     wrapper.unmount()
   })
 

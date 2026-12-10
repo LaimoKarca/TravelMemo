@@ -159,6 +159,28 @@ describe('RecallSearch', () => {
     expect(wrapper.text()).toContain('還沒找到回憶')
   })
 
+  it('keeps applied scope and limit with the results if a later search fails', async () => {
+    const search = vi.spyOn(searchApi, 'searchRecall').mockResolvedValueOnce(mockSearchResult)
+      .mockRejectedValueOnce(new Error('network'))
+    const wrapper = mount(RecallSearch, { props: { trips: mockTrips } })
+    await wrapper.get('#search-query-input').setValue('寺廟')
+    await wrapper.get('#filter-trip').setValue(':standalone')
+    await wrapper.get('form').trigger('submit')
+    await flushPromises()
+    expect(search).toHaveBeenLastCalledWith({ query: '寺廟', limit: 10, record_scope: 'standalone' })
+
+    await wrapper.get('#filter-trip').setValue(':trip')
+    await wrapper.get('#filter-limit').setValue('20')
+    expect(wrapper.get('.applied-search').text()).toBe('日常足跡 · 上限 10 筆')
+    await wrapper.get('form').trigger('submit')
+    await flushPromises()
+    expect(search).toHaveBeenLastCalledWith({ query: '寺廟', limit: 20, record_scope: 'trip' })
+    expect(wrapper.get('.results-toolbar').text()).toContain('上一次的搜尋結果')
+    expect(wrapper.get('.applied-search').text()).toBe('日常足跡 · 上限 10 筆')
+    expect(wrapper.text()).toContain('清水寺本堂')
+    wrapper.unmount()
+  })
+
   it('resets all filters when clicking reset button', async () => {
     const wrapper = mount(RecallSearch, {
       props: { trips: mockTrips }
@@ -195,7 +217,8 @@ describe('RecallSearch', () => {
     await wrapper.find('#search-query-input').setValue('慢速請求')
     await wrapper.find('form.search-form-card').trigger('submit.prevent')
 
-    // Second search request (fast)
+    // Starting over cancels the request and allows a new search immediately.
+    await wrapper.get('button.reset-btn').trigger('click')
     await wrapper.find('#search-query-input').setValue('快速請求')
     await wrapper.find('form.search-form-card').trigger('submit.prevent')
 

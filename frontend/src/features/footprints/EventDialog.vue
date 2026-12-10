@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
+import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
 import { ref, watch, computed, onBeforeUnmount } from 'vue'
 import type { Trip, Event, CreateEventPayload, UpdateEventPayload } from '@/types/travel'
 import type { PhotoDTO } from '@/types/photo'
@@ -11,6 +12,7 @@ import PhotoPicker from '@/features/media/PhotoPicker.vue'
 import { getTripLocalDate } from '@/utils/timezones'
 import { locationInputError, maxMapUrlLength, validMapUrl } from '@/utils/maps'
 
+defineOptions({ inheritAttrs: false })
 const props = withDefaults(
   defineProps<{
     visible: boolean
@@ -35,6 +37,7 @@ const emit = defineEmits<{
   (e: 'cancel'): void
   (e: 'notice', message: string, type: 'success' | 'error'): void
   (e: 'photo-deleted', photoId: string): void
+  (e: 'attachments-finished', event: Event): void
 }>()
 
 
@@ -52,6 +55,8 @@ const defaultDailyTimezone = 'Asia/Taipei'
 const notes = ref('')
 
 const clientValidationError = ref('')
+const discardPrompt = ref(false)
+const initialFields = ref('')
 
 const isEdit = computed(() => !!props.event)
 const dialogTitle = computed(() => `${isEdit.value ? '編輯' : '記錄'}${props.trip ? '旅行' : '日常'}足跡`)
@@ -106,15 +111,43 @@ const photoSession = ref(0)
 let photoLoadGeneration = 0
 const stagedPhotos = ref<PhotoDTO[]>([])
 const newPhotoPicker = ref<InstanceType<typeof PhotoPicker> | null>(null)
-const photosPending = computed(() => !isEdit.value && (
-  newPhotoPicker.value?.isUploading || stagedPhotos.value.some(photo => photo.status === 'pending' || photo.status === 'processing')
+const eventPhotoPickerRef = ref<InstanceType<typeof PhotoPicker> | null>(null)
+const pendingAttachments = ref<{ event: Event; photoIds: string[] } | null>(null)
+const retryingAttachments = ref(false)
+const newlyAttached = ref(new Set<string>())
+const photosPending = computed(() => Boolean(
+  newPhotoPicker.value?.isUploading || eventPhotoPickerRef.value?.isUploading || eventPhotoPickerRef.value?.attaching
+  || [...stagedPhotos.value, ...eventPhotos.value.filter(photo => newlyAttached.value.has(photo.id))]
+    .some(photo => photo.status === 'pending' || photo.status === 'processing')
 ))
 const savingEvent = computed(() => props.loading || photosPending.value)
-const eventPhotoPickerRef = ref<InstanceType<typeof PhotoPicker> | null>(null)
 
 function isPhotoSessionCurrent(session: number) {
   return props.visible && session === photoSession.value
 }
+
+async function attachCreatedPhotos(event: Event, photoIds: string[]) {
+  const session = photoSession.value
+  const results = await Promise.allSettled(photoIds.map(id => bindPhoto(id, 'event', event.id)))
+  if (!isPhotoSessionCurrent(session)) return false
+  const failedIds = photoIds.filter((_, index) => results[index].status === 'rejected')
+  pendingAttachments.value = failedIds.length ? { event, photoIds: failedIds } : null
+  return failedIds.length === 0
+}
+
+async function retryAttachments() {
+  const pending = pendingAttachments.value
+  if (!pending || retryingAttachments.value || props.loading) return
+  const session = photoSession.value
+  retryingAttachments.value = true
+  try {
+    if (await attachCreatedPhotos(pending.event, pending.photoIds)) emit('attachments-finished', pending.event)
+  } finally {
+    if (isPhotoSessionCurrent(session)) retryingAttachments.value = false
+  }
+}
+
+defineExpose({ attachCreatedPhotos })
 
 async function fetchEventPhotos() {
   const eventId = props.event?.id
@@ -145,15 +178,11 @@ async function handleEventPhotoUploaded(photo: PhotoDTO) {
   const eventId = props.event?.id
   if (!props.visible || !eventId) return
   const session = photoSession.value
-  try {
-    const bound = await bindPhoto(photo.id, 'event', eventId)
-    applyPhotoChange(session, () => {
-      if (!eventPhotos.value.some(item => item.id === bound.id)) eventPhotos.value.push(bound)
-      eventPhotoPickerRef.value?.removePhoto(photo.id)
-    })
-  } catch {
-    if (isPhotoSessionCurrent(session)) emit('notice', '無法將照片加入足跡。', 'error')
-  }
+  const bound = await bindPhoto(photo.id, 'event', eventId)
+  applyPhotoChange(session, () => {
+    newlyAttached.value.add(bound.id)
+    eventPhotos.value = [...eventPhotos.value.filter(item => item.id !== bound.id), bound]
+  })
 }
 
 function hasCurrentPhoto(photoId: string) {
@@ -203,7 +232,23 @@ async function handleUpdateEventPhotoCaption(payload: { photoId: string; caption
 }
 
 function handleCancel() {
-  if (props.loading) return
+  if (props.loading || retryingAttachments.value) return
+  if (pendingAttachments.value) {
+    emit('attachments-finished', pendingAttachments.value.event)
+    return
+  }
+  if (initialFields.value !== JSON.stringify(eventFields.value) || newCategory.value.trim()
+    || stagedPhotos.value.length || newPhotoPicker.value?.isUploading
+    || eventPhotoPickerRef.value?.isUploading || eventPhotoPickerRef.value?.attaching
+    || eventPhotoPickerRef.value?.stagedPhotos.length) {
+    discardPrompt.value = true
+    return
+  }
+  closeEditor()
+}
+
+function closeEditor() {
+  discardPrompt.value = false
   stagedPhotos.value = []
   emit('cancel')
 }
@@ -212,6 +257,7 @@ function handleCancel() {
 function resetFormFromProps() {
   clientValidationError.value = ''
   addingCategory.value = false
+  newCategory.value = ''
   if (props.event) {
     placeName.value = props.event.place_name
     city.value = props.event.city || ''
@@ -229,18 +275,24 @@ function resetFormFromProps() {
     eventTime.value = ''
     notes.value = ''
   }
+  initialFields.value = JSON.stringify(eventFields.value)
 }
 
 watch(() => props.visible, (visible) => {
+  discardPrompt.value = false
   stagedPhotos.value = []
   if (visible && !props.hasConflict) resetFormFromProps()
 }, { immediate: true })
 
-watch([() => props.visible, () => props.event?.id], ([visible, eventId]) => {
+watch([() => props.visible, () => props.event?.id, () => props.trip?.id], ([visible, eventId]) => {
   photoSession.value++
   loadingPhotos.value = false
   photoLoadError.value = false
   eventPhotos.value = []
+  stagedPhotos.value = []
+  newlyAttached.value.clear()
+  pendingAttachments.value = null
+  retryingAttachments.value = false
   if (visible && eventId) void fetchEventPhotos()
 }, { immediate: true })
 
@@ -252,7 +304,7 @@ watch(
 )
 
 function handleSubmit() {
-  if (savingEvent.value || !hasChanges.value) return
+  if (savingEvent.value || pendingAttachments.value || !hasChanges.value) return
   clientValidationError.value = ''
 
   const fields = eventFields.value
@@ -320,8 +372,9 @@ onBeforeUnmount(() => { photoSession.value++ })
 
 <template>
   <AppDialogFrame
+    v-bind="$attrs"
     :visible="visible"
-    :busy="loading"
+    :busy="loading || retryingAttachments"
     class="event-editor"
     labelled-by="event-dialog-title"
     panel-class="editor-dialog"
@@ -334,7 +387,7 @@ onBeforeUnmount(() => { photoSession.value++ })
           type="button"
           class="close-button"
           aria-label="關閉視窗"
-          :disabled="loading"
+          :disabled="loading || retryingAttachments"
           @click="handleCancel"
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -366,7 +419,16 @@ onBeforeUnmount(() => { photoSession.value++ })
         {{ clientValidationError || errorMessage }}
       </div>
 
-      <form class="dialog-form" @submit.prevent="handleSubmit">
+      <div v-if="pendingAttachments" class="dialog-form">
+        <div class="dialog-form-body">
+          <p role="alert">足跡已儲存，{{ pendingAttachments.photoIds.length }} 張照片已上傳但未能加入。</p>
+        </div>
+        <footer class="dialog-footer">
+          <button type="button" class="btn btn-secondary" :disabled="loading || retryingAttachments" @click="handleCancel">先完成</button>
+          <button type="button" class="btn btn-primary" :disabled="loading || retryingAttachments" :aria-busy="retryingAttachments" @click="retryAttachments">重新加入照片</button>
+        </footer>
+      </div>
+      <form v-else class="dialog-form" @submit.prevent="handleSubmit">
         <div class="dialog-form-body">
         <div class="form-group">
           <label for="event-place-name" class="form-label">地點名稱 <span class="required-star">*</span></label>
@@ -417,11 +479,11 @@ onBeforeUnmount(() => { photoSession.value++ })
 
         <section class="event-photo-section" aria-label="足跡相片">
           <div class="event-photo-heading photo-control-heading"><h4>足跡相片</h4>
-            <PhotoPicker v-if="isEdit && event" :key="photoSession" ref="eventPhotoPickerRef" :compact="true" :multiple="true" button-text="新增照片" camera-button-text="拍照" @upload-complete="handleEventPhotoUploaded" />
+            <PhotoPicker v-if="isEdit && event" :key="photoSession" ref="eventPhotoPickerRef" :disabled="loading" :compact="true" :multiple="true" button-text="新增照片" camera-button-text="拍照" :attach-photo="handleEventPhotoUploaded" />
             <PhotoPicker v-else :key="photoSession" ref="newPhotoPicker" v-model:photos="stagedPhotos" :disabled="loading" :compact="true" :multiple="true" button-text="選擇照片" camera-button-text="拍照" />
           </div>
           <p v-if="photoLoadError" role="alert">無法載入足跡照片。 <button type="button" class="btn-link" @click="fetchEventPhotos">重試</button></p>
-          <PhotoGallery v-else-if="isEdit && event" :key="photoSession" :photos="eventPhotos" :compact-empty="true" :loading="loadingPhotos" :can-set-cover="false" :can-reorder="false" :can-delete="true" :can-edit-caption="true" empty-text="此處足跡尚未附帶照片" @delete="handleDeleteEventPhoto" @retry="handleRetryEventPhoto" :save-caption="handleUpdateEventPhotoCaption" @refresh="fetchEventPhotos" />
+          <PhotoGallery v-if="isEdit && event" :key="photoSession" :photos="eventPhotos" :compact-empty="true" :loading="loadingPhotos && !eventPhotos.length" :can-set-cover="false" :can-reorder="false" :can-delete="true" :can-edit-caption="true" empty-text="此處足跡尚未附帶照片" @delete="handleDeleteEventPhoto" @retry="handleRetryEventPhoto" :save-caption="handleUpdateEventPhotoCaption" @refresh="fetchEventPhotos" />
         </section>
 
         </div>
@@ -450,6 +512,9 @@ onBeforeUnmount(() => { photoSession.value++ })
         </footer>
       </form>
   </AppDialogFrame>
+  <ConfirmDialog :visible="visible && discardPrompt" title="放棄足跡修改？"
+    message="尚未儲存的內容和待加入的照片會清除。已加入足跡的照片會保留。" cancel-text="繼續編輯" confirm-text="放棄修改"
+    @cancel="discardPrompt = false" @confirm="closeEditor" />
 </template>
 
 <style scoped src="./EventDialog.css"></style>

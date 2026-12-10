@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
+import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
 import { ref, watch, computed } from 'vue'
 import JournalNote from '@/features/trips/JournalNote.vue'
 import AppIcon from '@/components/ui/AppIcon.vue'
@@ -10,6 +11,7 @@ import type { Trip, CreateTripPayload, UpdateTripPayload } from '@/types/travel'
 import TimezoneInput from '@/components/ui/TimezoneInput.vue'
 import { normalizeTimezoneInput } from '@/utils/timezones'
 
+defineOptions({ inheritAttrs: false })
 const props = withDefaults(
   defineProps<{
     visible: boolean
@@ -43,50 +45,61 @@ const endDate = ref('')
 const timezone = ref('Asia/Taipei')
 const description = ref('')
 const clientValidationError = ref('')
+const discardPrompt = ref(false)
+const initialFields = ref('')
 const coverPicker = ref<InstanceType<typeof PhotoPicker> | null>(null)
 const newCover = ref<PhotoDTO[]>([])
-const coverUploading = computed(() => Boolean(coverPicker.value?.isUploading))
 const coverBusy = ref(false)
+const coverPending = computed(() => Boolean(coverPicker.value?.isUploading || coverPicker.value?.isProcessing
+  || newCover.value.some(photo => photo.status === 'pending' || photo.status === 'processing')))
 const coverError = ref('')
 const albumPhotos = ref<PhotoDTO[]>([])
 const currentCover = ref<string | null>(props.coverPhotoId || null)
 watch(() => props.coverPhotoId, id => { currentCover.value = id || null })
-watch(() => props.visible, visible => {
+const coverSession = ref(0)
+const isCoverSessionCurrent = (session: number) => props.visible && session === coverSession.value
+watch([() => props.visible, () => props.trip?.id], ([visible]) => {
+  coverSession.value++
+  newCover.value = []
+  coverBusy.value = false
   if (visible) {
     currentCover.value = props.coverPhotoId || null
     albumPhotos.value = []
     coverError.value = ''
-  } else {
-    newCover.value = []
   }
-})
+}, { flush: 'sync' })
 async function loadAlbum(event: Event) {
   if (!(event.target as HTMLDetailsElement).open || !props.trip) return
-  try { albumPhotos.value = (await listPhotos({ trip_id: props.trip.id })).items }
-  catch { coverError.value = '暫時無法讀取相簿。' }
+  const session = coverSession.value
+  try {
+    const album = await listPhotos({ trip_id: props.trip.id })
+    if (isCoverSessionCurrent(session)) albumPhotos.value = album.items
+  } catch {
+    if (isCoverSessionCurrent(session)) coverError.value = '暫時無法讀取相簿。'
+  }
 }
-async function chooseCover(id: string | null) {
-  if (!props.trip || coverBusy.value) return
+async function saveCover(id: string | null, needsBinding = false) {
+  if (!props.visible || !props.trip || coverBusy.value) return
   const tripId = props.trip.id
+  const session = coverSession.value
   coverBusy.value = true; coverError.value = ''
   try {
+    if (needsBinding && id) await bindPhoto(id, 'trip', tripId)
+    if (!isCoverSessionCurrent(session)) return
     await setTripCover(tripId, id)
+    if (!isCoverSessionCurrent(session)) return
     currentCover.value = id
     emit('cover-updated', { tripId, photoId: id })
-  } catch { coverError.value = '封面更新失敗，請稍後再試。' }
-  finally { coverBusy.value = false }
-}
-async function uploadCover(photo: PhotoDTO) {
-  if (!props.trip) return
-  const tripId = props.trip.id
-  try {
-    await bindPhoto(photo.id, 'trip', tripId)
-    if (props.trip?.id !== tripId) return
-    await chooseCover(photo.id)
-    coverPicker.value?.clear()
+    if (needsBinding && id) coverPicker.value?.removePhoto(id)
+  } catch {
+    if (isCoverSessionCurrent(session)) coverError.value = '封面更新失敗，請稍後再試。'
+  } finally {
+    if (isCoverSessionCurrent(session)) coverBusy.value = false
   }
-  catch { coverError.value = '封面照片加入失敗，請稍後再試。' }
 }
+watch(() => newCover.value[0]?.status, status => {
+  if (props.trip && status === 'ready') void saveCover(newCover.value[0].id, true)
+})
 
 const isEdit = computed(() => !!props.trip)
 const dialogTitle = computed(() => (isEdit.value ? '編輯旅行手記' : '建立旅行手記'))
@@ -97,6 +110,9 @@ const tripFields = computed(() => ({
   timezone: normalizeTimezoneInput(timezone.value) || 'Asia/Taipei',
   description: description.value,
 }))
+const draftFields = computed(() => JSON.stringify({ ...tripFields.value,
+  timezone: normalizeTimezoneInput(timezone.value) || timezone.value.trim()
+}))
 const hasChanges = computed(() => {
   const trip = props.trip
   if (!trip) return true
@@ -105,7 +121,7 @@ const hasChanges = computed(() => {
     || fields.timezone !== (normalizeTimezoneInput(trip.timezone) || 'Asia/Taipei')
     || fields.description !== (trip.description || '')
 })
-const savingTrip = computed(() => props.loading || coverUploading.value || coverBusy.value)
+const savingTrip = computed(() => props.loading || coverPending.value || coverBusy.value)
 const saveDisabled = computed(() => savingTrip.value || !hasChanges.value || !tripFields.value.name || !startDate.value || !endDate.value)
 
 
@@ -125,9 +141,11 @@ function resetFormFromProps() {
     timezone.value = 'Asia/Taipei'
     description.value = ''
   }
+  initialFields.value = draftFields.value
 }
 
 watch(() => props.visible, (visible) => {
+  discardPrompt.value = false
   if (visible && !props.hasConflict) resetFormFromProps()
 }, { immediate: true })
 
@@ -141,6 +159,20 @@ watch(
 watch(startDate, (start) => {
   if (start && endDate.value < start) endDate.value = start
 })
+
+function handleClose() {
+  if (props.loading || coverBusy.value) return
+  if (!props.coverRetry && (initialFields.value !== draftFields.value || coverPicker.value?.isUploading || newCover.value.length)) {
+    discardPrompt.value = true
+    return
+  }
+  emit('cancel')
+}
+
+function discardChanges() {
+  discardPrompt.value = false
+  emit('cancel')
+}
 
 function handleSubmit() {
   if (savingTrip.value || props.coverRetry || !hasChanges.value) return
@@ -183,13 +215,14 @@ function handleSubmit() {
 
 <template>
   <AppDialogFrame
+    v-bind="$attrs"
     :visible="visible"
-    :busy="loading"
+    :busy="loading || coverBusy"
     class="trip-editor"
     labelled-by="trip-dialog-title"
     panel-class="editor-dialog"
     :initial-focus="isEdit ? undefined : '#trip-name-input'"
-    @close="emit('cancel')"
+    @close="handleClose"
   >
       <header class="dialog-header">
         <h3 id="trip-dialog-title" class="dialog-title">{{ coverRetry ? '設定手記封面' : dialogTitle }}</h3>
@@ -197,8 +230,8 @@ function handleSubmit() {
           type="button"
           class="close-button"
           aria-label="關閉視窗"
-          :disabled="loading"
-          @click="emit('cancel')"
+          :disabled="loading || coverBusy"
+          @click="handleClose"
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="18" y1="6" x2="6" y2="18" />
@@ -230,7 +263,7 @@ function handleSubmit() {
       </div>
 
       <footer v-if="coverRetry" class="dialog-footer cover-retry-actions">
-        <button type="button" class="btn btn-secondary" :disabled="loading" @click="emit('cancel')">先前往手記</button>
+        <button type="button" class="btn btn-secondary" :disabled="loading" @click="handleClose">先前往手記</button>
         <button type="button" class="btn btn-primary" :disabled="loading" :aria-busy="loading" @click="emit('retry-cover')">
           {{ loading ? '設定中' : '重試封面' }}
         </button>
@@ -294,29 +327,32 @@ function handleSubmit() {
         <JournalNote id="trip-description" v-model="description" kind="trip" label="旅行隨筆／備忘回憶" placeholder="記下旅程的初衷、夥伴或沿途感受…" :disabled="loading" />
 
         <section class="cover-editor" aria-label="手記封面">
-          <div class="cover-editor-heading"><h4>手記封面</h4><button v-if="isEdit && currentCover" type="button" class="btn-link" :disabled="loading || coverBusy" @click="chooseCover(null)">移除</button></div>
+          <div class="cover-editor-heading"><h4>手記封面</h4><button v-if="isEdit && currentCover" type="button" class="btn-link" :disabled="loading || coverBusy || coverPending" @click="saveCover(null)">移除</button></div>
           <img v-if="isEdit && currentCover" :src="`/api/v1/photos/${currentCover}/thumbnail`" class="cover-preview" alt="目前手記封面" />
-          <PhotoPicker v-if="isEdit" ref="coverPicker" :compact="true" :multiple="false" :max-photos="1" :disabled="loading || coverBusy" button-text="上傳封面" @upload-complete="uploadCover" />
-          <PhotoPicker v-else ref="coverPicker" v-model:photos="newCover" :compact="true" :multiple="false" :max-photos="1" :disabled="loading" button-text="上傳封面" />
-          <details v-if="isEdit" @toggle="loadAlbum"><summary>從旅程相簿選擇</summary><div class="cover-options"><button v-for="photo in albumPhotos" :key="photo.id" type="button" :disabled="loading || coverBusy" :aria-label="`選為封面：${photo.caption || '相簿照片'}`" :aria-pressed="currentCover === photo.id" @click="chooseCover(photo.id)"><img :src="photo.thumbnail_url" :alt="photo.caption || '相簿照片'" loading="lazy" /></button></div></details>
-          <p v-if="coverError" role="alert" class="cover-error">{{ coverError }}</p>
+          <PhotoPicker :key="coverSession" ref="coverPicker" v-model:photos="newCover" :compact="true" :multiple="false" :max-photos="1" :disabled="loading || coverBusy" button-text="上傳封面" />
+          <details v-if="isEdit" @toggle="loadAlbum"><summary>從旅程相簿選擇</summary><div class="cover-options"><button v-for="photo in albumPhotos" :key="photo.id" type="button" :disabled="loading || coverBusy || coverPending" :aria-label="`選為封面：${photo.caption || '相簿照片'}`" :aria-pressed="currentCover === photo.id" @click="saveCover(photo.id)"><img :src="photo.thumbnail_url" :alt="photo.caption || '相簿照片'" loading="lazy" /></button></div></details>
+          <p v-if="coverError" role="alert" class="cover-error">
+            {{ coverError }}
+            <button v-if="isEdit && newCover[0]?.status === 'ready'" type="button" class="btn-link" :disabled="loading || coverBusy" @click="saveCover(newCover[0].id, true)">重試設定封面</button>
+          </p>
         </section>
         </div>
         <footer class="dialog-footer dialog-icon-actions">
           <button
             type="button"
             class="btn btn-secondary"
-            :disabled="loading"
+            :disabled="loading || coverBusy"
             aria-label="返回" title="返回"
-            @click="emit('cancel')"
+            @click="handleClose"
           >
             <AppIcon name="back" />
           </button>
           <button
             type="submit"
             class="btn btn-primary editor-save"
+            :class="{ 'is-photo-pending': coverPending || coverBusy }"
             :disabled="saveDisabled"
-            :aria-label="coverUploading ? '上傳封面中' : loading ? '儲存中' : isEdit ? '儲存修改' : '建立旅程'"
+            :aria-label="coverPending || coverBusy ? '等待照片處理' : loading ? '儲存中' : isEdit ? '儲存修改' : '建立旅程'"
             :title="isEdit ? '儲存修改' : '建立旅程'"
             :aria-busy="savingTrip"
           >
@@ -326,6 +362,9 @@ function handleSubmit() {
         </footer>
       </form>
   </AppDialogFrame>
+  <ConfirmDialog :visible="visible && discardPrompt" title="放棄手記修改？"
+    message="尚未儲存的內容和待加入的照片會清除。" cancel-text="繼續編輯" confirm-text="放棄修改"
+    @cancel="discardPrompt = false" @confirm="discardChanges" />
 </template>
 
 <style scoped src="./TripDialog.css"></style>

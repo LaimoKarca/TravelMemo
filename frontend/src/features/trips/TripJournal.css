@@ -10,6 +10,7 @@
 .album-toggle small { color: var(--color-subtle); margin-left: .4rem; }
 .album-toggle svg.is-open { transform: rotate(180deg); }
 .album-header .album-toggle { min-height: var(--size-control); border: 0; background: none; gap: .5rem; margin-right: auto; font: inherit; white-space: nowrap; }
+.album-upload-status { grid-column: 1 / -1; font-size: var(--font-meta); color: var(--color-subtle); }
 @media(max-width: 480px) { .album-header { gap: .35rem; } .album-header :deep(.picker-buttons-row) { gap: .3rem; } .album-toggle { font-size: .85rem !important; } }
 .custom-cover-action { display: flex; align-items: center; gap: .5rem; font-size: .8rem; color: var(--color-subtle); }
 .empty-filtered-trips { padding: 2rem 0; color: var(--color-subtle); }

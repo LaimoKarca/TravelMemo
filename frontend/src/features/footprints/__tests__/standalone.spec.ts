@@ -1,12 +1,14 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import EventDialog from '@/features/footprints/EventDialog.vue'
+import PhotoPicker from '@/features/media/PhotoPicker.vue'
 import SourceDetailModal from '@/features/recall/SourceDetailModal.vue'
 import * as search from '@/api/search'
 import * as photos from '@/api/photos'
 import * as travel from '@/api/travel'
 import StandaloneFootprints from '@/features/footprints/StandaloneFootprints.vue'
 import type { Event } from '@/types/travel'
+import type { PhotoDTO } from '@/types/photo'
 
 const footprint: Event = {
   id: 'sunset', trip_id: null, position: null, place_id: 'coast', place_name: '海邊堤防',
@@ -18,6 +20,41 @@ enableAutoUnmount(afterEach)
 afterEach(() => vi.restoreAllMocks())
 
 describe('日常足跡', () => {
+  it('點卡片與地名都能開啟同一筆足跡，地圖和選單保持獨立', async () => {
+    const entry = { ...footprint, city: '高雄', time: '16:10', map_url: 'https://maps.app.goo.gl/example' }
+    vi.spyOn(travel, 'listStandaloneEvents').mockResolvedValue({ items: [entry], next_offset: null })
+    const wrapper = mount(StandaloneFootprints)
+    await flushPromises()
+    for (const target of ['.daily-entry', '.daily-notes', '.daily-time', '.daily-city', '.daily-name']) {
+      await wrapper.get(target).trigger('click')
+    }
+    await wrapper.get('.daily-entry a').trigger('click')
+    await wrapper.get('.daily-menu-trigger').trigger('click')
+    expect(wrapper.emitted('view')).toEqual(Array.from({ length: 5 }, () => [entry]))
+    expect(wrapper.find('.daily-menu').exists()).toBe(true)
+  })
+
+  it('重試加入照片時沿用已建立的足跡與照片', async () => {
+    vi.spyOn(travel, 'listStandaloneEvents').mockResolvedValue({ items: [], next_offset: null })
+    const create = vi.spyOn(travel, 'createStandaloneEvent').mockResolvedValue(footprint)
+    const photo = { id: 'staged', status: 'ready' } as PhotoDTO
+    const bind = vi.spyOn(photos, 'bindPhoto').mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce(photo)
+    const wrapper = mount(StandaloneFootprints)
+    await flushPromises()
+    await wrapper.get('.quick-record').trigger('click')
+    const dialog = wrapper.getComponent(EventDialog)
+    await dialog.get('#event-place-name').setValue(footprint.place_name)
+    dialog.getComponent(PhotoPicker).vm.$emit('update:photos', [photo])
+    await dialog.get('form').trigger('submit')
+    await flushPromises()
+    expect(dialog.get('[role="alert"]').text()).toContain('足跡已儲存')
+    expect(dialog.find('form').exists()).toBe(false)
+    await dialog.get('.dialog-footer .btn-primary').trigger('click')
+    await flushPromises()
+    expect(create).toHaveBeenCalledTimes(1)
+    expect(bind.mock.calls).toEqual([[photo.id, 'event', footprint.id], [photo.id, 'event', footprint.id]])
+    expect(wrapper.emitted('jump')).toEqual([[{ tripId: null, eventId: footprint.id }]])
+  })
   it('搜尋列只有在有條件時才顯示清除，並可還原未篩選的清單', async () => {
     const list = vi.spyOn(travel, 'listStandaloneEvents').mockResolvedValue({ items: [footprint], next_offset: null })
     const wrapper = mount(StandaloneFootprints, { attachTo: document.body })
@@ -103,6 +140,21 @@ describe('日常足跡', () => {
     expect(button.text()).toBe('前往足跡')
     await button.trigger('click')
     expect(wrapper.emitted('jump')).toEqual([[{ tripId: null, eventId: footprint.id }]])
+  })
+
+  it('在足跡頁隱藏重複跳轉，重新讀到手記歸屬時仍可跳轉', async () => {
+    vi.spyOn(photos, 'listPhotos').mockResolvedValue({ items: [] })
+    const get = vi.spyOn(search, 'getEvent').mockResolvedValue(footprint)
+    const wrapper = mount(SourceDetailModal, { props: { visible: true, eventId: footprint.id, onFootprintsPage: true } })
+    await flushPromises()
+    expect(wrapper.find('.jump-btn').exists()).toBe(false)
+    await wrapper.setProps({ visible: false })
+    get.mockResolvedValue({ ...footprint, trip_id: 'trip-a' })
+    await wrapper.setProps({ visible: true, initialEvent: footprint })
+    await flushPromises()
+    expect(wrapper.get('.jump-btn').text()).toBe('前往手記')
+    await wrapper.get('.jump-btn').trigger('click')
+    expect(wrapper.emitted('jump')).toEqual([[{ tripId: 'trip-a', eventId: footprint.id }]])
   })
 
   it('能定位不在第一頁的足跡並繼續載入', async () => {

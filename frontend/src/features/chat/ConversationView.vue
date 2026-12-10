@@ -12,6 +12,7 @@ import type {
   Citation,
   MessageStatus,
   PhotoCitation,
+  RecallCandidate,
   RecallFeedback
 } from '@/types/conversation'
 import type { PhotoDTO } from '@/types/photo'
@@ -48,9 +49,47 @@ const activeConversationId = ref<string | null>(null)
 const messages = ref<Message[]>([])
 const latestAssistantId = computed(() => messages.value.findLast(message => message.role === 'assistant')?.id)
 
+function editableRecall(message: Message) {
+  const session = message.recall_session
+  return message.id === latestAssistantId.value && session?.status !== 'confirmed' ? session : undefined
+}
+
+function matchesCandidate(citation: Citation, candidate: RecallCandidate) {
+  return citation.state === 'current' && citation.event_id === candidate.event_id && citation.version === candidate.version
+}
+
+function footprintRows(message: Message) {
+  const session = editableRecall(message)
+  const rows: { key: string; citation?: Citation; candidate?: RecallCandidate; reversible?: boolean }[] = message.citations.map(citation => ({
+    key: `source-${citation.event_id}-${citation.version}`,
+    citation,
+    candidate: session?.candidates.find(candidate => matchesCandidate(citation, candidate))
+  }))
+  for (const candidate of session?.candidates ?? []) {
+    if (!rows.some(row => row.candidate === candidate)) rows.push({ key: `candidate-${candidate.event_id}`, candidate })
+  }
+  for (const candidate of session?.reversible ?? []) {
+    const existing = rows.find(row => row.citation && !row.candidate && matchesCandidate(row.citation, candidate))
+    if (existing) Object.assign(existing, { candidate, reversible: true })
+    else rows.push({ key: `excluded-${candidate.event_id}`, candidate, reversible: true })
+  }
+  return rows
+}
+
+function visibleMessageContent(message: Message) {
+  const candidate = editableRecall(message)?.candidates[0]
+  if (!candidate || !message.citations.some(citation => matchesCandidate(citation, candidate))) return message.content
+  const content = message.content.replace(/[\s「」『』“”]/gu, '').replace(/[?？]$/u, '')
+  const place = candidate.place_name.replace(/[\s「」『』“”]/gu, '')
+  const prompts = [`${place}是這筆足跡嗎`, `是${place}這筆足跡嗎`, `你指的是${place}嗎`, `您指的是${place}嗎`, `是${place}嗎`]
+  return prompts.includes(content) ? '請確認這筆足跡。' : message.content
+}
+
 const loadingConversations = ref(false)
 const loadingMessages = ref(false)
 const sendingMessage = ref(false)
+const reconnecting = ref(false)
+const composerPhotoPicker = ref<InstanceType<typeof PhotoPicker> | null>(null)
 
 const isHistoryOpen = ref(false)
 const activeConversation = computed(() => {
@@ -256,6 +295,9 @@ const hasPendingStagedPhotos = computed(() =>
   stagedChatPhotos.value.some(p => p.status === 'pending' || p.status === 'processing')
 )
 const hasUnreadyStagedPhotos = computed(() => stagedChatPhotos.value.some(p => p.status !== 'ready'))
+const canSendFeedback = computed(() => !loadingMessages.value && !sendingMessage.value && !activeDraft.value.submitting)
+const canSendMessage = computed(() => canSendFeedback.value && !activeDraft.value.uploading && !hasUnreadyStagedPhotos.value
+  && Boolean(inputContent.value.trim() || stagedChatPhotos.value.length))
 const hasFailedOrBlockedStagedPhotos = computed(() =>
   stagedChatPhotos.value.some(p => p.status === 'failed' || p.status === 'blocked')
 )
@@ -266,6 +308,7 @@ onBeforeUnmount(() => {
   stopRequestPolling()
   stopChatPhotoPoll()
   window.removeEventListener('online', reconnectRequest)
+  window.removeEventListener('offline', markRequestDisconnected)
 })
 
 // Generation counter to invalidate stale loads when switching or on create/delete
@@ -285,7 +328,10 @@ onMounted(async () => {
   try { saved = localStorage.getItem(storageKey()) } catch { /* Storage is optional. */ }
   if (saved && conversations.value.some(c => c.id === saved)) await selectConversation(saved)
   else rememberConversation(null)
-  if (active) window.addEventListener('online', reconnectRequest)
+  if (active) {
+    window.addEventListener('online', reconnectRequest)
+    window.addEventListener('offline', markRequestDisconnected)
+  }
 })
 
 async function fetchConversations() {
@@ -412,6 +458,10 @@ function stopRequestPolling() {
   if (requestTimer) clearTimeout(requestTimer)
   requestTimer = null
   pendingRequest = null
+  reconnecting.value = false
+}
+function markRequestDisconnected() {
+  if (pendingRequest) reconnecting.value = true
 }
 function reconnectRequest() {
   if (pendingRequest) void pollRequest(pendingRequest.conversationId, pendingRequest.requestId, requestGeneration)
@@ -430,6 +480,7 @@ function trackRequest(id: string, rid: string) {
   if (pendingRequest) return
   sendingMessage.value = true
   pendingRequest = { conversationId: id, requestId: rid }
+  reconnecting.value = !navigator.onLine
   void pollRequest(id, rid, requestGeneration)
 }
 
@@ -448,6 +499,7 @@ async function pollRequest(id: string, rid: string, generation: number) {
     if (!isCurrent()) return
     const history = await listMessages(id)
     if (!isCurrent()) return
+    reconnecting.value = false
     const optimistic = messages.value.find(m => m.id === 'pending-' + rid)
     messages.value = history.items || []
     if (optimistic && !messages.value.some(m => m.role === 'user' && m.content === optimistic.content && m.created_at >= optimistic.created_at) && (job.status === 'queued' || job.status === 'running')) messages.value.push(optimistic)
@@ -472,6 +524,7 @@ async function pollRequest(id: string, rid: string, generation: number) {
       return
     }
     // An interrupted connection does not cancel work or create another request.
+    if (isCurrent()) reconnecting.value = true
   } finally {
     if (pollingRequest === request) pollingRequest = null
   }
@@ -482,7 +535,7 @@ async function handleSendMessage(feedback?: RecallFeedback) {
   const text = draft.text
   const content = feedback ? '' : text.trim()
   const photos = feedback ? [] : [...draft.photos]
-  if ((!feedback && !content && !photos.length) || loadingMessages.value || sendingMessage.value || draft.submitting || draft.uploading || hasUnreadyStagedPhotos.value) return
+  if (feedback ? !canSendFeedback.value : !canSendMessage.value) return
   stopRequestPolling()
   const generation = requestGeneration
   const session = getCsrfToken()
@@ -708,7 +761,7 @@ function handleCitationClick(citation: Citation) {
 
             <!-- Natural text in open stream -->
             <div class="message-content">
-              {{ msg.content }}
+              {{ visibleMessageContent(msg) }}
             </div>
 
             <!-- Attached Photos (User or Assistant) -->
@@ -728,6 +781,7 @@ function handleCitationClick(citation: Citation) {
                   :aria-label="`檢視照片：${photo.caption || '照片'}`"
                   @click="openLightbox(photo, msg.photos || [])"
                   @keydown.enter="openLightbox(photo, msg.photos || [])"
+                  @keydown.space.prevent="openLightbox(photo, msg.photos || [])"
                 >
                   <img
                     :src="photo.thumbnail_url || photo.url"
@@ -746,42 +800,38 @@ function handleCitationClick(citation: Citation) {
               </div>
             </div>
 
-            <!-- Citations: Flat text rows right below answer (No nested source cards) -->
             <div
-              v-if="msg.role === 'assistant' && msg.citations && msg.citations.length > 0"
+              v-if="msg.role === 'assistant' && (msg.citations.length || editableRecall(msg)?.candidates.length || editableRecall(msg)?.reversible.length)"
               class="citations-container"
             >
-              <span class="citations-heading">足跡來源</span>
+              <span class="citations-heading">{{ msg.citations.length ? '足跡來源' : '本次回憶候選' }}</span>
               <div class="citations-flat-list">
                 <div
-                  v-for="cite in msg.citations"
-                  :key="cite.event_id"
-                  class="citation-card citation-row"
-                  :class="{ 'is-deleted': cite.state === 'deleted' }"
+                  v-for="row in footprintRows(msg)"
+                  :key="row.key"
+                  :class="{ 'citation-card citation-row': row.citation, 'is-deleted': row.citation?.state === 'deleted', 'recall-feedback-row': row.candidate }"
                 >
-                  <button v-if="cite.state !== 'deleted'" type="button" class="source-link" @click="handleCitationClick(cite)">{{ cite.place_name }} <span class="cite-date">{{ cite.date }}</span></button>
-                  <span v-else class="deleted-source">{{ cite.place_name }} <span class="cite-date">{{ cite.date }}</span></span>
-                  <small v-if="cite.state !== 'current'" class="source-note">{{ cite.state === 'changed' ? '已更新' : '已刪除' }}</small>
-                  <LocationLink v-if="cite.state === 'current' && cite.map_url" :location="cite" show-label />
-                  <TemporalPath v-if="cite.state === 'current' && cite.temporal_evidence" :evidence="cite.temporal_evidence" />
+                  <template v-if="row.citation">
+                    <button v-if="row.citation.state !== 'deleted'" type="button" class="source-link recall-place" @click="handleCitationClick(row.citation)">{{ row.citation.place_name }} <span class="cite-date">{{ row.citation.date }} {{ row.candidate?.time }} {{ row.candidate?.trip_name }}</span></button>
+                    <span v-else class="deleted-source">{{ row.citation.place_name }} <span class="cite-date">{{ row.citation.date }}</span></span>
+                    <small v-if="row.citation.state !== 'current'" class="source-note">{{ row.citation.state === 'changed' ? '已更新' : '已刪除' }}</small>
+                    <LocationLink v-if="row.citation.state === 'current' && row.citation.map_url" :location="row.citation" show-label />
+                  </template>
+                  <span v-else-if="row.candidate" class="recall-place">{{ row.candidate.place_name }} <small>{{ row.candidate.date }} {{ row.candidate.time }} {{ row.candidate.trip_name }}</small></span>
+                  <div v-if="row.candidate && msg.recall_session" class="recall-actions">
+                    <button v-if="row.reversible" type="button" class="btn btn-secondary recall-action" :disabled="!canSendFeedback"
+                      @click="handleSendMessage({ session_id: msg.recall_session.id, action: row.candidate.exclusion_scope === 'trip' ? 'restore_trip' : 'restore_event', subject_id: row.candidate.exclusion_scope === 'trip' ? row.candidate.trip_id ?? undefined : row.candidate.event_id })">撤回略過</button>
+                    <template v-else>
+                      <button v-if="msg.recall_session.confirmable !== false" type="button" class="btn btn-secondary recall-action recall-confirm" :disabled="!canSendFeedback"
+                        @click="handleSendMessage({ session_id: msg.recall_session.id, action: 'confirm_event', subject_id: row.candidate.event_id })">是這筆</button>
+                      <button type="button" class="btn btn-secondary recall-action" :disabled="!canSendFeedback"
+                        @click="handleSendMessage({ session_id: msg.recall_session.id, action: 'exclude_event', subject_id: row.candidate.event_id })">略過</button>
+                    </template>
+                  </div>
+                  <TemporalPath v-if="row.citation?.state === 'current' && row.citation.temporal_evidence" :evidence="row.citation.temporal_evidence" />
                 </div>
               </div>
             </div>
-
-            <section v-if="msg.id === latestAssistantId && msg.recall_session && msg.recall_session.status !== 'confirmed'" class="recall-feedback" aria-label="本次回憶候選">
-              <div v-for="candidate in msg.recall_session.candidates" :key="candidate.event_id" class="recall-feedback-row">
-                <span>{{ candidate.place_name }} <small>{{ candidate.date }} {{ candidate.time }} {{ candidate.trip_name }}</small></span>
-                <button v-if="msg.recall_session.confirmable !== false" type="button" class="source-link" :disabled="sendingMessage"
-                  @click="handleSendMessage({ session_id: msg.recall_session.id, action: 'confirm_event', subject_id: candidate.event_id })">是這筆</button>
-                <button type="button" class="source-link" :disabled="sendingMessage"
-                  @click="handleSendMessage({ session_id: msg.recall_session.id, action: 'exclude_event', subject_id: candidate.event_id })">略過</button>
-              </div>
-              <div v-for="candidate in msg.recall_session.reversible" :key="candidate.event_id" class="recall-feedback-row">
-                <span>{{ candidate.place_name }} <small>{{ candidate.trip_name }}</small></span>
-                <button type="button" class="source-link" :disabled="sendingMessage"
-                  @click="handleSendMessage({ session_id: msg.recall_session.id, action: candidate.exclusion_scope === 'trip' ? 'restore_trip' : 'restore_event', subject_id: candidate.exclusion_scope === 'trip' ? candidate.trip_id ?? undefined : candidate.event_id })">撤回略過</button>
-              </div>
-            </section>
 
             <div v-if="msg.trip_citations?.length" class="trip-citations">
               <button v-for="trip in msg.trip_citations" :key="trip.trip_id" type="button" class="trip-source-link" :disabled="trip.state === 'deleted'" @click="emit('open-trip', trip.trip_id)">{{ trip.name }} <small>{{ trip.start_date }} — {{ trip.end_date }}{{ trip.state === 'changed' ? '・已更新' : trip.state === 'deleted' ? '・已刪除' : '' }}</small></button>
@@ -803,6 +853,7 @@ function handleCitationClick(citation: Citation) {
                   :aria-label="`檢視引用照片：${pCite.caption || '手記照片'}`"
                   @click="openCitationPhoto(pCite)"
                   @keydown.enter="openCitationPhoto(pCite)"
+                  @keydown.space.prevent="openCitationPhoto(pCite)"
                 >
                   <img
                     :src="pCite.thumbnail_url || pCite.url"
@@ -853,7 +904,8 @@ function handleCitationClick(citation: Citation) {
             <span class="message-role-label">手記助理</span>
             <div class="assistant-thinking-row">
               <div class="page-spinner-sm ui-spinner" aria-hidden="true"></div>
-              <span class="thinking-text">正在翻閱旅程手記並檢索證據...</span>
+              <span class="thinking-text">{{ reconnecting ? '連線中斷，正在重新取得這次回覆…' : '正在翻閱旅程手記並檢索證據…' }}</span>
+              <button v-if="reconnecting" type="button" class="btn-link" @click="reconnectRequest">立即重新查詢</button>
             </div>
           </div>
         </div>
@@ -863,6 +915,7 @@ function handleCitationClick(citation: Citation) {
           <form class="chat-form" @submit.prevent="handleSendMessage()">
             <div class="composer-picker-row">
               <PhotoPicker
+                ref="composerPhotoPicker"
                 :key="activeConversationId ?? 'new'"
                 v-model:photos="stagedChatPhotos"
                 :begin-upload="beginComposerUpload"
@@ -876,12 +929,12 @@ function handleCitationClick(citation: Citation) {
               />
 
               <div v-if="activeDraft.uploadError" class="staged-alert-hint" role="alert">{{ activeDraft.uploadError }}</div>
-              <div v-else-if="hasPendingStagedPhotos" class="reading-indicator" role="status" aria-live="polite">
+              <div v-if="hasPendingStagedPhotos && !composerPhotoPicker?.statusTimedOut" class="reading-indicator" role="status" aria-live="polite">
                 <div class="page-spinner-sm ui-spinner" aria-hidden="true"></div>
                 <span class="reading-text">正在識別照片內容...</span>
               </div>
 
-              <div v-else-if="hasFailedOrBlockedStagedPhotos" class="staged-alert-hint" role="alert">
+              <div v-if="hasFailedOrBlockedStagedPhotos" class="staged-alert-hint" role="alert">
                   <span>照片未就緒，請重試或移除無法識別的照片</span>
               </div>
             </div>
@@ -904,7 +957,7 @@ function handleCitationClick(citation: Citation) {
               type="submit"
               class="btn btn-primary send-btn"
               :aria-label="sendingMessage ? '回覆中' : '發送'"
-              :disabled="sendingMessage || loadingMessages || activeDraft.submitting || activeDraft.uploading || hasUnreadyStagedPhotos || (!inputContent.trim() && stagedChatPhotos.length === 0)"
+              :disabled="!canSendMessage"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="22" y1="2" x2="11" y2="13" />

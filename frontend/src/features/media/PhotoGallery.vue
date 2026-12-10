@@ -119,12 +119,13 @@ function movePhoto(idx: number, direction: 'left' | 'right') {
 
 // Bounded polling for photos in 'pending' | 'processing' state
 let pollTimer: ReturnType<typeof setTimeout> | null = null
-let pollCount = 0
+const pollCount = ref(0)
 const MAX_POLLS = 10
 
 const hasPendingPhotos = computed(() => {
   return props.photos.some((p) => p.status === 'pending' || p.status === 'processing')
 })
+const pollTimedOut = computed(() => hasPendingPhotos.value && pollCount.value >= MAX_POLLS)
 
 function checkAndSchedulePoll() {
   if (pollTimer) {
@@ -132,16 +133,26 @@ function checkAndSchedulePoll() {
     pollTimer = null
   }
 
-  if (!hasPendingPhotos.value || pollCount >= MAX_POLLS) {
+  if (!hasPendingPhotos.value || pollTimedOut.value) {
     return
   }
 
   // Backoff: 2s, 3s, 4s, up to 8s
-  const delay = Math.min(2000 + pollCount * 1000, 8000)
+  const delay = Math.min(2000 + pollCount.value * 1000, 8000)
   pollTimer = setTimeout(() => {
-    pollCount++
-    emit('refresh')
+    pollTimer = null
+    if (!props.loading) {
+      pollCount.value++
+      emit('refresh')
+    }
+    checkAndSchedulePoll()
   }, delay)
+}
+
+function checkStatusAgain() {
+  pollCount.value = 0
+  emit('refresh')
+  checkAndSchedulePoll()
 }
 
 watch(
@@ -150,7 +161,7 @@ watch(
     if (pending) {
       checkAndSchedulePoll()
     } else {
-      pollCount = 0
+      pollCount.value = 0
       if (pollTimer) {
         clearTimeout(pollTimer)
         pollTimer = null
@@ -179,6 +190,9 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="photo-gallery-root">
+    <p v-if="pollTimedOut && !loading" class="empty-hint" role="status">
+      已暫停自動查詢照片狀態。<button type="button" class="btn-link" @click="checkStatusAgain">重新查詢</button>
+    </p>
     <!-- Loading skeleton -->
     <div v-if="loading" class="gallery-loading" role="status" aria-live="polite">
       <div class="page-spinner" aria-hidden="true"></div>
@@ -233,10 +247,10 @@ onBeforeUnmount(() => {
           <div
             v-if="photo.status === 'processing' || photo.status === 'pending'"
             class="thumb-status-overlay status-overlay-processing"
-            title="AI 分析處理中"
+            :title="pollTimedOut ? '等待查詢照片狀態' : 'AI 分析處理中'"
           >
-            <span class="spinner-small ui-spinner ui-spinner--current" aria-hidden="true"></span>
-            <span class="status-overlay-text">分析中</span>
+            <span v-if="!pollTimedOut" class="spinner-small ui-spinner ui-spinner--current" aria-hidden="true"></span>
+            <span class="status-overlay-text">{{ pollTimedOut ? '待查詢' : '分析中' }}</span>
           </div>
 
           <!-- Failed Overlay -->

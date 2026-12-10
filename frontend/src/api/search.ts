@@ -9,6 +9,7 @@ export async function searchRecall(payload: SearchPayload): Promise<SearchRespon
     body.photo_ids = payload.photo_ids
   }
   if (payload.trip_id) body.trip_id = payload.trip_id
+  if (payload.record_scope) body.record_scope = payload.record_scope
   if (payload.date_from) body.date_from = payload.date_from
   if (payload.date_to) body.date_to = payload.date_to
   if (payload.city) body.city = payload.city

@@ -209,11 +209,11 @@
   min-height: auto;
 }
 
-/* Results Toolbar: Limit placed in results context per brief */
 .results-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: var(--space-control);
 }
 
@@ -223,23 +223,10 @@
   color: var(--color-ink);
 }
 
-.toolbar-limit-group {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.limit-label {
-  font-size: 0.75rem;
+.applied-search, .search-photo-hint {
+  font-size: var(--font-meta);
   color: var(--color-subtle);
-  white-space: nowrap;
-}
-
-.filter-limit-select {
-  width: auto;
-  min-height: var(--size-control);
-  padding: 4px var(--space-control);
-  font-size: 0.75rem;
+  overflow-wrap: anywhere;
 }
 
 /* Clarification Card */

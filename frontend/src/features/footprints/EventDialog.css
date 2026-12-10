@@ -39,9 +39,6 @@
   padding: 0;
   cursor: pointer;
 }
-.event-save.is-photo-pending { position: relative; }
-.event-save.is-photo-pending::before { content: ''; position: absolute; inset: 0; background: #fff2; pointer-events: none; }
-.event-save.is-photo-pending .ui-spinner { position: relative; }
 .event-editor { --dialog-width: 600px; }
 @media (min-width: 1024px) { .event-editor { --dialog-width: 40rem; } }
 

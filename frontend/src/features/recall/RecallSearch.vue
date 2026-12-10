@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import TemporalPath from '@/components/ui/TemporalPath.vue'
-import { onBeforeUnmount, reactive, ref, toRefs } from 'vue'
+import { computed, onBeforeUnmount, reactive, ref, toRefs } from 'vue'
 import type { EventDestination, Trip } from '@/types/travel'
 import { createRecallState, type RecallState, type SearchItem, type SearchPayload, type SearchPhotoItem } from '@/types/search'
 import type { PhotoDTO } from '@/types/photo'
@@ -27,12 +27,16 @@ const emit = defineEmits<{
 const state = props.state ?? reactive(createRecallState())
 const {
   query, selectedTripId, selectedCity, selectedCategory, dateFrom, dateTo, searchLimit,
-  showFilters, searchResult, photoResultsOpen, footprintResultsOpen, searchPhotos
+  showFilters, searchResult, appliedSearch, photoResultsOpen, footprintResultsOpen, searchPhotos
 } = toRefs(state)
 const loading = ref(false)
 const errorMessage = ref('')
 const sourceMenu = ref<InstanceType<typeof PhotoSourceMenu> | null>(null)
 const searchPhotoPickerRef = ref<InstanceType<typeof PhotoPicker> | null>(null)
+const waitingForPhotos = computed(() => Boolean(searchPhotoPickerRef.value?.isUploading)
+  || searchPhotos.value.some(photo => photo.status !== 'ready'))
+const canSearch = computed(() => !loading.value && !waitingForPhotos.value
+  && Boolean(query.value.trim() || searchPhotos.value.length))
 
 // Lightbox for photo search results
 const viewerVisible = ref(false)
@@ -63,12 +67,8 @@ let searchGeneration = 0
 onBeforeUnmount(() => { searchGeneration++ })
 
 async function handleSearch() {
+  if (!canSearch.value) return
   const trimmed = query.value.trim()
-  if (!trimmed && searchPhotos.value.length === 0) {
-    errorMessage.value = '請輸入欲搜尋的關鍵字或選取照片。'
-    return
-  }
-
   const currentGen = ++searchGeneration
   errorMessage.value = ''
   loading.value = true
@@ -85,6 +85,10 @@ async function handleSearch() {
   if (selectedTripId.value === ':standalone') payload.record_scope = 'standalone'
   else if (selectedTripId.value === ':trip') payload.record_scope = 'trip'
   else if (selectedTripId.value) payload.trip_id = selectedTripId.value
+  const scope = payload.record_scope === 'standalone' ? '日常足跡'
+    : payload.record_scope === 'trip' ? '旅行手記'
+      : payload.trip_id ? props.trips.find(trip => trip.id === payload.trip_id)?.name ?? '指定手記' : '全部回憶'
+  const applied = { scope, limit: searchLimit.value }
   if (selectedCity.value.trim()) payload.city = selectedCity.value.trim()
   if (selectedCategory.value.trim()) payload.category = selectedCategory.value.trim()
   if (dateFrom.value) payload.date_from = dateFrom.value
@@ -96,7 +100,8 @@ async function handleSearch() {
       return
     }
     searchResult.value = res
-    photoResultsOpen.value = false
+    appliedSearch.value = applied
+    photoResultsOpen.value = Boolean(res.photo_items?.length) && (res.items.length === 0 || !trimmed)
     footprintResultsOpen.value = true
   } catch (err: any) {
     if (currentGen !== searchGeneration) {
@@ -125,6 +130,7 @@ function handleResetFilters() {
   photoResultsOpen.value = false
   footprintResultsOpen.value = true
   searchResult.value = null
+  appliedSearch.value = null
   loading.value = false
 }
 
@@ -167,7 +173,7 @@ function handleResetFilters() {
           <button
             type="submit"
             class="btn btn-primary search-submit-btn"
-            :disabled="loading || searchPhotos.some(p => p.status !== 'ready') || (!query.trim() && searchPhotos.length === 0)"
+            :disabled="!canSearch"
           >
             <AppIcon name="search" />
             <span class="sr-only">{{ loading ? '搜尋中...' : '搜尋' }}</span>
@@ -182,6 +188,8 @@ function handleResetFilters() {
         :max-photos="4"
         @selection-finished="sourceMenu?.close()"
       />
+      <p v-if="searchPhotoPickerRef?.isUploading" class="search-photo-hint" role="status">上傳完成前暫停搜尋。</p>
+      <p v-else-if="waitingForPhotos" class="search-photo-hint" role="status">照片可用後就能搜尋。若要只搜尋文字，可先移除照片。</p>
       <!-- Collapsible Additional Filters Grid (v-show preserves DOM access for tests/a11y) -->
       <div v-show="showFilters" id="recall-filters" class="filters-grid">
         <!-- Trip scope stays with the other collapsible filters. -->
@@ -246,6 +254,14 @@ function handleResetFilters() {
           </div>
         </div>
 
+        <div class="filter-col">
+          <label for="filter-limit" class="filter-label">搜尋筆數上限</label>
+          <select id="filter-limit" v-model.number="searchLimit" class="form-input filter-limit-select" :disabled="loading">
+            <option :value="10">10 筆</option>
+            <option :value="20">20 筆</option>
+            <option :value="50">50 筆</option>
+          </select>
+        </div>
         <div class="reset-wrap">
           <button
             type="button"
@@ -264,31 +280,20 @@ function handleResetFilters() {
     </div>
 
     <!-- Clarification Prompt from Search Service -->
-    <div v-if="searchResult && searchResult.clarification" class="clarification-card" role="region" aria-label="搜尋澄清說明">
+    <div v-if="!loading && searchResult?.clarification" class="clarification-card" role="region" aria-label="搜尋澄清說明">
       <div class="clarification-content">
         <h4 class="clarification-title">搜尋建議與釐清</h4>
         <p class="clarification-text">{{ searchResult.clarification }}</p>
       </div>
     </div>
 
-    <p v-if="searchResult?.recall_summary && !searchResult.clarification" role="status">
+    <p v-if="!loading && searchResult?.recall_summary && !searchResult.clarification" role="status">
       {{ searchResult.recall_summary }}
     </p>
 
-    <!-- Results Context Toolbar: Limit moved to results context per brief -->
-    <div class="results-toolbar">
-      <span class="results-count">
-        搜尋結果
-      </span>
-
-      <div class="toolbar-limit-group">
-        <label for="filter-limit" class="filter-label limit-label">顯示上限</label>
-        <select id="filter-limit" v-model.number="searchLimit" class="form-input filter-limit-select" :disabled="loading">
-          <option :value="10">10 筆</option>
-          <option :value="20">20 筆</option>
-          <option :value="50">50 筆</option>
-        </select>
-      </div>
+    <div v-if="!loading && searchResult" class="results-toolbar" role="status">
+      <span class="results-count">{{ errorMessage ? '上一次的搜尋結果' : '搜尋結果' }}</span>
+      <span v-if="appliedSearch" class="applied-search">{{ appliedSearch.scope }} · 上限 {{ appliedSearch.limit }} 筆</span>
     </div>
 
     <!-- Loading State -->
@@ -300,7 +305,7 @@ function handleResetFilters() {
     <!-- Results Container -->
     <div v-else-if="searchResult" class="results-container">
       <!-- Empty Results -->
-      <div v-if="searchResult.items.length === 0 && !searchResult.recall_summary && (!searchResult.photo_items || searchResult.photo_items.length === 0)" class="empty-results">
+      <div v-if="searchResult.items.length === 0 && !searchResult.recall_summary && !searchResult.clarification && (!searchResult.photo_items || searchResult.photo_items.length === 0)" class="empty-results">
         <div class="empty-icon" aria-hidden="true">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8" />

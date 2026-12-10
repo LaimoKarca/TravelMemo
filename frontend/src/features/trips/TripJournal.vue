@@ -104,6 +104,10 @@ const currentTripPhotos = ref<PhotoDTO[]>([])
 const currentTripCoverId = ref<string | null>(null)
 const albumOpen = ref(false)
 const loadingTripPhotos = ref(false)
+const albumUploadIds = ref(new Set<string>())
+const albumUploadPhotos = computed(() => currentTripPhotos.value.filter(photo => albumUploadIds.value.has(photo.id)))
+const albumAnalyzing = computed(() => albumUploadPhotos.value.filter(photo => photo.status === 'pending' || photo.status === 'processing').length)
+const albumAnalysisIssues = computed(() => albumUploadPhotos.value.filter(photo => photo.status === 'failed' || photo.status === 'blocked').length)
 const brokenCoverIds = reactive(new Map<string, string>())
 const editingCoverId = computed(() => {
   if (!editingTrip.value) return null
@@ -111,7 +115,6 @@ const editingCoverId = computed(() => {
   const item = trips.value.find(trip => trip.id === id)
   return item ? item.cover_photo_id : currentTrip.value?.id === id ? currentTripCoverId.value : null
 })
-const tripPhotoPickerRef = ref<any>(null)
 
 // Lightbox for timeline event photos
 const timelineViewerVisible = ref(false)
@@ -142,6 +145,7 @@ const tripModalError = ref('')
 const tripModalConflict = ref(false)
 
 const showEventModal = ref(false)
+const eventDialog = ref<InstanceType<typeof EventDialog> | null>(null)
 const editingEvent = ref<Event | null>(null)
 const eventModalError = ref('')
 const eventModalConflict = ref(false)
@@ -288,6 +292,7 @@ async function selectTrip(tripId: string) {
   currentTrip.value = null
   currentEvents.value = []
   currentTripPhotos.value = []
+  albumUploadIds.value.clear()
   currentTripCoverId.value = null
   highlightedEventId.value = null
   albumOpen.value = false
@@ -337,21 +342,14 @@ async function fetchTripPhotos(tripId: string) {
 }
 
 async function handleTripPhotoUploaded(photo: PhotoDTO) {
-  if (currentTrip.value) {
-    try {
-      await bindPhoto(photo.id, 'trip', currentTrip.value.id)
-      currentTripPhotos.value.push(photo)
-      showAlert('已新增照片至旅程相簿。', 'success')
-      // Clear staged preview after successful bind (without deleting bound photo)
-      // Avoid showing the same image in both the picker and album.
-      tripPhotoPickerRef.value?.removePhoto(photo.id)
-      if (tripPhotoPickerRef.value?.stagedPhotos?.length === 0) {
-        tripPhotoPickerRef.value?.clear()
-      }
-    } catch (err: any) {
-      showAlert(err instanceof ApiError ? err.detail : '新增照片至旅程相簿失敗。', 'error')
-    }
-  }
+  const tripId = currentTrip.value?.id
+  if (!tripId) return
+  const generation = detailGeneration
+  const bound = await bindPhoto(photo.id, 'trip', tripId)
+  if (generation !== detailGeneration || activeTripId.value !== tripId) return
+  albumUploadIds.value.add(bound.id)
+  currentTripPhotos.value = [...currentTripPhotos.value.filter(item => item.id !== bound.id), bound]
+  if (loadingTripPhotos.value) void fetchTripPhotos(tripId)
 }
 
 async function handleCoverUpdated(payload: { tripId: string; photoId: string | null }) {
@@ -594,7 +592,9 @@ async function handleEventSubmit(
   payload: CreateEventPayload | UpdateEventPayload,
   stagedPhotoIds: string[] = []
 ) {
-  if (!currentTrip.value) return
+  const tripId = currentTrip.value?.id
+  if (!tripId || actionInProgress.value) return
+  const generation = detailGeneration
   actionInProgress.value = true
   eventModalError.value = ''
   eventModalConflict.value = false
@@ -602,25 +602,18 @@ async function handleEventSubmit(
   try {
     if (editingEvent.value) {
       const updated = await updateEvent(editingEvent.value.id, payload as UpdateEventPayload)
+      if (generation !== detailGeneration) return
       showAlert(`已更新旅行足跡「${updated.place_name}」`, 'success')
       showEventModal.value = false
-      await selectTrip(currentTrip.value.id)
-        } else {
-      const created = await createEvent(currentTrip.value.id, payload as CreateEventPayload)
-      if (stagedPhotoIds && stagedPhotoIds.length > 0) {
-        for (const pId of stagedPhotoIds) {
-          try {
-            await bindPhoto(pId, 'event', created.id)
-          } catch {
-            // Non-blocking bind error
-          }
-        }
-      }
-      showAlert(`已記錄旅行足跡「${created.place_name}」`, 'success')
-      showEventModal.value = false
-      await selectTrip(currentTrip.value.id)
-        }
+      await selectTrip(tripId)
+    } else {
+      const created = await createEvent(tripId, payload as CreateEventPayload)
+      if (generation !== detailGeneration) return
+      if (stagedPhotoIds.length && !await eventDialog.value?.attachCreatedPhotos(created, stagedPhotoIds)) return
+      await finishCreatedEvent(created)
+    }
   } catch (err: any) {
+    if (generation !== detailGeneration) return
     if (err instanceof ApiError && err.status === 409) {
       eventModalConflict.value = true
       eventModalError.value = err.detail || '此處旅途足跡已在其他地方更新。'
@@ -630,6 +623,13 @@ async function handleEventSubmit(
   } finally {
     actionInProgress.value = false
   }
+}
+
+async function finishCreatedEvent(event: Event) {
+  if (!currentTrip.value || event.trip_id !== currentTrip.value.id) return
+  showEventModal.value = false
+  await selectTrip(event.trip_id)
+  showAlert(`已記錄旅行足跡「${event.place_name}」`, 'success')
 }
 
 async function refreshEventFromModal() {
@@ -909,7 +909,10 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
       <section class="trip-gallery-block" aria-label="旅程相簿">
           <div class="album-header photo-control-heading">
           <button type="button" class="album-toggle" :aria-expanded="albumOpen" @click="albumOpen = !albumOpen"><span>旅程相簿 <small>{{ currentTripPhotos.length }}</small></span><AppIcon name="chevron" :class="{ 'is-open': albumOpen }" /></button>
-          <PhotoPicker ref="tripPhotoPickerRef" :native-picker="true" :compact="true" :multiple="true" button-text="加入相簿照片" @upload-complete="handleTripPhotoUploaded" />
+          <PhotoPicker :key="currentTrip.id" :native-picker="true" :compact="true" :multiple="true" button-text="加入相簿照片" :attach-photo="handleTripPhotoUploaded" @upload-start="albumUploadIds.clear()" />
+          <div v-if="albumUploadPhotos.length" class="album-upload-status" role="status">
+            已加入 {{ albumUploadPhotos.length }} 張<span v-if="albumAnalyzing">，{{ albumAnalyzing }} 張分析中</span><span v-if="albumAnalysisIssues">，{{ albumAnalysisIssues }} 張未能分析</span>
+          </div>
         </div>
         <div v-show="albumOpen">
         <PhotoGallery
@@ -1094,6 +1097,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
                     :aria-label="`檢視足跡照片：${ep.caption || '照片'}`"
                     @click="openTimelinePhotoViewer(ep.id)"
                     @keydown.enter="openTimelinePhotoViewer(ep.id)"
+                    @keydown.space.prevent="openTimelinePhotoViewer(ep.id)"
                   >
                     <img
                       :src="ep.thumbnail_url || ep.url"
@@ -1131,6 +1135,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
 
   <EventDialog
     v-if="currentTrip"
+    ref="eventDialog"
     :visible="showEventModal"
     :trip="currentTrip"
     :event="editingEvent"
@@ -1143,6 +1148,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
     @cancel="showEventModal = false"
     @notice="(message, type) => showAlert(message, type)"
     @photo-deleted="handlePhotoDeleted"
+    @attachments-finished="finishCreatedEvent"
   />
 
   <ConfirmDialog

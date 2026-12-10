@@ -8,6 +8,13 @@ describe('Search API Client', () => {
     vi.restoreAllMocks()
   })
 
+  it.each(['standalone', 'trip'] as const)('sends the selected %s scope to the search API', async recordScope => {
+    const fetchMock = vi.fn().mockResolvedValue(new Response('{}', { headers: { 'content-type': 'application/json' } }))
+    globalThis.fetch = fetchMock
+    await searchRecall({ query: '清水寺', record_scope: recordScope })
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toEqual({ query: '清水寺', record_scope: recordScope })
+  })
+
   it('searchRecall sends POST /api/v1/search with contract payload', async () => {
     setCsrfToken('mock-search-token')
     const mockResponse = {

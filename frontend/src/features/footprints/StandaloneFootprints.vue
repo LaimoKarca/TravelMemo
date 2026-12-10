@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ApiError } from '@/api/auth'
-import { bindPhoto } from '@/api/photos'
 import { createStandaloneEvent, deleteEvent, getEvent, listStandaloneEvents, updateEvent } from '@/api/travel'
 import type { CreateEventPayload, Event, EventDestination, UpdateEventPayload } from '@/types/travel'
 import AppIcon from '@/components/ui/AppIcon.vue'
@@ -36,6 +35,7 @@ const error = ref('')
 const loading = ref(false)
 const loadingFocus = ref(false)
 const editorOpen = ref(false)
+const eventDialog = ref<InstanceType<typeof EventDialog> | null>(null)
 const editing = ref<Event | null>(null)
 const busy = ref(false)
 const editorError = ref('')
@@ -120,6 +120,11 @@ async function loadPage(append = false) {
 
 function message(err: unknown, fallback: string) { return err instanceof ApiError ? err.detail : fallback }
 function clearFocus() { focused.value = null; emit('unfocus') }
+
+function openFromCard(click: MouseEvent, event: Event) {
+  if (click.target instanceof Element && click.target.closest('button, a')) return
+  emit('view', event)
+}
 function applyFilters() {
   if (dateFrom.value && dateTo.value && dateFrom.value > dateTo.value) {
     filtersOpen.value = true
@@ -207,20 +212,23 @@ async function save(payload: CreateEventPayload | UpdateEventPayload, photos: st
     const event = previous
       ? await updateEvent(previous.id, payload as UpdateEventPayload)
       : await createStandaloneEvent(payload)
-    const bindings = await Promise.allSettled(photos.map(id => bindPhoto(id, 'event', event.id)))
     if (!active) return
-    editorOpen.value = false
-    if (!previous) { resetFilters(); emit('jump', { tripId: null, eventId: event.id }) }
-    else {
-      if (focused.value?.id === event.id) focused.value = event
-      await loadPage()
-    }
-    const failed = bindings.filter(result => result.status === 'rejected').length
-    emit('notice', failed ? `足跡已儲存，${failed} 張照片未能加入。可在編輯時重新加入。` : '足跡已儲存。', failed ? 'error' : 'success')
+    if (photos.length && !await eventDialog.value?.attachCreatedPhotos(event, photos)) return
+    await finishSave(event)
   } catch (err) {
     editorConflict.value = err instanceof ApiError && err.status === 409
     editorError.value = message(err, '無法儲存足跡。')
   } finally { busy.value = false }
+}
+
+async function finishSave(event: Event) {
+  editorOpen.value = false
+  if (!editing.value) { resetFilters(); emit('jump', { tripId: null, eventId: event.id }) }
+  else {
+    if (focused.value?.id === event.id) focused.value = event
+    await loadPage()
+  }
+  emit('notice', '足跡已儲存。', 'success')
 }
 async function remove() {
   const event = deleting.value
@@ -288,7 +296,7 @@ function closeAttach(stale: boolean) {
     <div ref="listRef" :aria-busy="loading || loadingFocus">
       <section v-for="[date, entries] in groups" :key="date" class="daily-group">
         <h3>{{ date }}</h3>
-        <article v-for="event in entries" :key="event.id" :data-focused="focusId === event.id" class="daily-entry" tabindex="-1">
+        <article v-for="event in entries" :key="event.id" :data-focused="focusId === event.id" class="daily-entry" tabindex="-1" @click="openFromCard($event, event)">
           <div class="daily-entry-heading">
             <div class="daily-identity">
               <button type="button" class="daily-name" @click="emit('view', event)">{{ event.place_name }}</button>
@@ -321,7 +329,7 @@ function closeAttach(stale: boolean) {
       <span v-else>載入更多</span>
     </button>
     <span v-if="loadingMore" class="sr-only" role="status">載入更多足跡中…</span>
-    <EventDialog :visible="editorOpen" :event="editing" :categories="categories" :loading="busy" :error-message="editorError" :has-conflict="editorConflict" @submit="save" @refresh="refreshEdit" @cancel="editorOpen = false" @notice="(message, type) => emit('notice', message, type)" @photo-deleted="emit('photo-deleted', $event)" />
+    <EventDialog ref="eventDialog" :visible="editorOpen" :event="editing" :categories="categories" :loading="busy" :error-message="editorError" :has-conflict="editorConflict" @submit="save" @refresh="refreshEdit" @cancel="editorOpen = false" @notice="(message, type) => emit('notice', message, type)" @photo-deleted="emit('photo-deleted', $event)" @attachments-finished="finishSave" />
     <ConfirmDialog :visible="!!deleting" :target-key="deleting?.id" title="刪除日常足跡" :message="`刪除「${deleting?.place_name || ''}」？`" :loading="busy" confirmation-mode="keyword" confirm-text="刪除足跡" @confirm="remove" @cancel="deleting = null" />
     <AttachFootprintDialog v-if="attaching" :event="attaching" @close="closeAttach" @attached="attached" />
   </section>

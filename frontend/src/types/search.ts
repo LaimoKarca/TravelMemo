@@ -63,6 +63,7 @@ export function createRecallState() {
     searchLimit: 10,
     showFilters: false,
     searchResult: null as SearchResponse | null,
+    appliedSearch: null as { scope: string; limit: number } | null,
     photoResultsOpen: false,
     footprintResultsOpen: true,
     searchPhotos: [] as PhotoDTO[]

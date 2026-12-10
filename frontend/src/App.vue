@@ -16,7 +16,7 @@ import {
 } from '@/api/auth'
 import type { User } from '@/types/auth'
 
-type AuthStep = 'loading_session' | 'email' | 'otp' | 'welcome'
+type AuthStep = 'loading_session' | 'session_error' | 'email' | 'otp' | 'welcome'
 
 const currentStep = ref<AuthStep>('loading_session')
 const user = ref<User | null>(null)
@@ -43,8 +43,7 @@ function clearAlert() {
   alertMessage.value = ''
 }
 
-// Check session on page load
-onMounted(async () => {
+onMounted(() => {
   setUnauthorizedHandler(() => {
     // Only reset session if user was actually signed in (welcome step)
     if (currentStep.value === 'welcome' && user.value) {
@@ -53,7 +52,11 @@ onMounted(async () => {
       setAlert('您的登入狀態已過期，請重新登入。', 'info')
     }
   })
+  void checkSession()
+})
 
+async function checkSession() {
+  currentStep.value = 'loading_session'
   try {
     const session = await getMe()
     if (session && session.user) {
@@ -62,10 +65,10 @@ onMounted(async () => {
     } else {
       currentStep.value = 'email'
     }
-  } catch (err) {
-    currentStep.value = 'email'
+  } catch {
+    currentStep.value = 'session_error'
   }
-})
+}
 
 // Step 1: Submit email to request OTP
 async function handleRequestCode(targetEmail: string) {
@@ -178,6 +181,10 @@ async function handleLogout() {
           <div v-if="currentStep === 'loading_session'" class="loading-state" role="status" aria-live="polite">
             <div class="page-spinner ui-spinner ui-spinner--page" aria-hidden="true"></div>
             <p class="loading-text">正在確認登入狀態...</p>
+          </div>
+          <div v-else-if="currentStep === 'session_error'" class="loading-state">
+            <p role="alert">目前無法確認登入狀態，請檢查連線後重試。</p>
+            <button type="button" class="btn btn-primary" @click="checkSession">重新查詢登入狀態</button>
           </div>
 
           <LoginForm

@@ -36,6 +36,7 @@ export interface RecallFeedback {
 }
 export interface RecallCandidate {
   event_id: string
+  version?: number
   trip_id: string | null
   trip_name: string | null
   place_name: string

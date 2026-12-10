@@ -16,6 +16,7 @@ const props = defineProps<{
   visible: boolean
   eventId?: string | null
   initialEvent?: SearchEvent | null
+  onFootprintsPage?: boolean
 }>()
 
 const emit = defineEmits<{
@@ -194,7 +195,7 @@ function handleJump() {
 
       </div>
 
-      <footer v-if="currentEvent && !isDeleted" class="dialog-footer">
+      <footer v-if="currentEvent && !isDeleted && (!onFootprintsPage || currentEvent.trip_id)" class="dialog-footer">
         <button
           v-if="currentEvent && !isDeleted"
           type="button"

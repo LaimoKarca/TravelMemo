@@ -94,6 +94,8 @@ export async function request<T>(
     let errorMsg = '發生未預期的伺服器錯誤，請稍後再試。'
     if (data && typeof data.detail === 'string') {
       errorMsg = data.detail
+    } else if (path === '/photos' && response.status === 413) {
+      errorMsg = '這張照片超過上傳大小限制。'
     } else if (response.status === 401) {
       errorMsg = '驗證碼錯誤或已過期，請重新輸入或索取驗證碼。'
     } else if (response.status === 404) {
