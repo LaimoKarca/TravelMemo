@@ -346,3 +346,7 @@
 @media(max-width: 350px) {
   .mobile-user-email { max-width: 70px; }
 }
+
+.account-actions { display: flex; align-items: stretch; gap: .35rem; }
+.account-actions .logout-button { flex: 1; min-width: 0; width: auto; }
+.account-actions .admin-button { flex-shrink: 0; padding: .35rem .5rem; font-size: .8125rem; }

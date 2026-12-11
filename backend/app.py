@@ -250,12 +250,24 @@ def create_app(
             samesite="lax",
             path="/",
         )
-        return {"user": user, "csrf_token": csrf}
+        return {"user": auth.public_user(user), "csrf_token": csrf}
 
     @app.get("/api/v1/auth/me")
     def me(request: Request):
         session = auth.session(request.cookies.get("travelmemo_session"))
-        return {"user": session["user"], "csrf_token": session["csrf_token"]}
+        return {"user": auth.public_user(session["user"]), "csrf_token": session["csrf_token"]}
+
+    @app.get("/api/v1/admin/members")
+    def admin_members(request: Request):
+        return {"items": auth.list_members(request.cookies.get("travelmemo_session"))}
+
+    @app.post("/api/v1/admin/members")
+    def admin_add_member(body: EmailInput, request: Request):
+        return {"items": auth.add_member(
+            request.cookies.get("travelmemo_session"),
+            request.headers.get("X-CSRF-Token", ""),
+            str(body.email).casefold(),
+        )}
 
     @app.post("/api/v1/auth/logout", status_code=204)
     def logout(request: Request):

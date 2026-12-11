@@ -9,6 +9,7 @@ import type { PhotoDTO } from '@/types/photo'
 import { ApiError } from '@/api/auth'
 import AppIcon from '@/components/ui/AppIcon.vue'
 import PhotoGallery from '@/features/media/PhotoGallery.vue'
+import FootprintShare from '@/features/footprints/FootprintShare.vue'
 import LocationLink from '@/features/footprints/LocationLink.vue'
 import { mapsDestination, textAddress } from '@/utils/maps'
 
@@ -27,6 +28,7 @@ const emit = defineEmits<{
 const loading = ref(false)
 const errorMessage = ref('')
 const currentEvent = ref<SearchEvent | null>(null)
+const sharing = ref<SearchEvent | null>(null)
 const isDeleted = ref(false)
 const photos = ref<PhotoDTO[]>([])
 const loadingPhotos = ref(false)
@@ -37,6 +39,7 @@ let loadEventGen = 0
 watch(
   () => [props.visible, props.eventId, props.initialEvent] as const,
   async ([visible, id, initEvt]) => {
+    sharing.value = null
     if (visible) {
       errorMessage.value = ''
       isDeleted.value = false
@@ -195,6 +198,7 @@ function handleJump() {
 
       </div>
 
+      <button v-if="currentEvent && !loading && !isDeleted && !errorMessage" class="btn btn-secondary" type="button" @click="sharing = currentEvent">分享足跡</button>
       <footer v-if="currentEvent && !isDeleted && (!onFootprintsPage || currentEvent.trip_id)" class="dialog-footer">
         <button
           v-if="currentEvent && !isDeleted"
@@ -211,6 +215,7 @@ function handleJump() {
         </button>
       </footer>
   </AppDialogFrame>
+  <FootprintShare v-if="sharing" :event="sharing" @close="sharing = null" />
 </template>
 
 <style scoped src="./SourceDetailModal.css"></style>

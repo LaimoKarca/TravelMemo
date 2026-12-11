@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     app_env: str = "development"
     public_url: str = "http://localhost:5173"
     allowed_emails: str = ""
+    admin_email: str = ""
     session_secret: str = Field(min_length=32, repr=False)
     session_days: int = Field(default=7, ge=1, le=30)
     cookie_secure: bool = False
@@ -90,6 +91,9 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def validate_environment(self):
+        self.admin_email = self.admin_email.strip().casefold()
+        if self.admin_email and self.admin_email not in self.emails:
+            raise ValueError("ADMIN_EMAIL must be an explicitly allowed email")
         for value in self.trusted_proxy_ips.split(","):
             if value.strip():
                 ip_address(value.strip())

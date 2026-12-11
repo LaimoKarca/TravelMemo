@@ -35,6 +35,7 @@ import AppIcon from '@/components/ui/AppIcon.vue'
 import AppSearchBar from '@/components/ui/AppSearchBar.vue'
 import { getTripStatus } from '@/utils/timezones'
 import FootprintAssistant from '@/features/footprints/FootprintAssistant.vue'
+import FootprintShare from '@/features/footprints/FootprintShare.vue'
 import TripDialog from './TripDialog.vue'
 import EventDialog from '@/features/footprints/EventDialog.vue'
 import LocationLink from '@/features/footprints/LocationLink.vue'
@@ -59,6 +60,8 @@ function clearAlert() {
 }
 
 const highlightedEventId = ref<string | null>(null)
+const sharingEvent = ref<Event | null>(null)
+watch(() => props.active, active => { if (!active) sharingEvent.value = null })
 
 // Loading states
 const loadingTrips = ref(false)
@@ -1074,6 +1077,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
                     <LocationLink :location="evt" mode="saved-map" />
                     <button type="button" class="icon-button event-delete" :disabled="actionInProgress" :aria-label="`刪除足跡：${evt.place_name}`" title="刪除足跡" @click="promptDeleteEvent(evt)"><AppIcon name="trash" /></button>
                     <button type="button" class="icon-button" :disabled="actionInProgress" :aria-label="`編輯足跡：${evt.place_name}`" title="編輯足跡" @click="openEditEventModal(evt)"><AppIcon name="edit" /></button>
+                    <button type="button" class="icon-button" :disabled="actionInProgress" :aria-label="`分享足跡：${evt.place_name}`" title="分享足跡" @click="sharingEvent = evt"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/></svg></button>
                   </div>
                 </div>
 
@@ -1164,6 +1168,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
     @cancel="confirmDialogVisible = false"
   />
 
+  <FootprintShare v-if="sharingEvent" :event="sharingEvent" @close="sharingEvent = null" />
   <PhotoViewer
     :visible="timelineViewerVisible"
     :photos="currentTripPhotos"

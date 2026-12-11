@@ -30,12 +30,59 @@ class AuthService:
         tx.put(key, {"hits": hits + [now], "expires_at": now + window})
         return True
 
+    # A small private invitation set, serialized with the existing auth lock.
+    # Existing .env entries remain valid; adding an invite never writes .env.
+    INVITATIONS_KEY = "admin:invited-emails:v1"
+
+    def _invites(self, tx):
+        return (tx.get(self.INVITATIONS_KEY) or {}).get("entries", {})
+
+    def _eligible(self, tx, email):
+        return email in self.settings.emails or email in self._invites(tx)
+
+    def public_user(self, user):
+        owner = getattr(self.settings, "admin_email", "")
+        return {**user, "is_admin": bool(owner and user["email"] == owner
+                                       and owner in self.settings.emails)}
+
+    def _require_admin(self, tx, token, csrf=None, write=False):
+        record = self._session_record(tx, token)
+        if not self.public_user(record["user"])["is_admin"]:
+            raise AuthError(403, "沒有管理員權限。")
+        if write and (not csrf or not hmac.compare_digest(record["csrf_token"], csrf)):
+            raise AuthError(403, "登入驗證已變更，請重新整理頁面。")
+        return record["user"]
+
+    def _members(self, tx):
+        invites = self._invites(tx)
+        return [
+            {"email": email, "source": "configured" if email in self.settings.emails else "invited",
+             "invited_at": invites.get(email, {}).get("invited_at")}
+            for email in sorted(self.settings.emails | set(invites))
+        ]
+
+    def list_members(self, token):
+        with self.store.atomic() as tx:
+            self._require_admin(tx, token)
+            return self._members(tx)
+
+    def add_member(self, token, csrf, email):
+        with self.store.atomic() as tx:
+            actor = self._require_admin(tx, token, csrf, write=True)
+            if not self._eligible(tx, email):
+                invites = self._invites(tx)
+                invites[email] = {"invited_at": self.clock(), "invited_by": actor["id"]}
+                tx.put(self.INVITATIONS_KEY, {"entries": invites})
+            return self._members(tx)
+
     def request_code(self, email, ip):
         now = self.clock()
         key = "otp:" + self.digest(email)
         code = f"{secrets.randbelow(1000000):06d}"
         error = None
+        eligible = False
         with self.store.atomic() as tx:
+            eligible = self._eligible(tx, email)
             ip_ok = self.bucket(tx, "send-ip:" + ip, self.settings.ip_hourly_limit, now)
             mail_ok = self.bucket(tx, "send-email:" + email, self.settings.email_hourly_limit, now)
             cooldown_ok = self.bucket(
@@ -43,7 +90,7 @@ class AuthService:
             )
             if not ip_ok or not mail_ok or not cooldown_ok:
                 error = AuthError(429, "請稍後再要求驗證碼。")
-            elif email in self.settings.emails:
+            elif eligible:
                 tx.put(
                     key,
                     {
@@ -55,7 +102,7 @@ class AuthService:
                 )
         if error:
             raise error
-        if email in self.settings.emails:
+        if eligible:
             try:
                 self.sender(email, code)
             except (OSError, smtplib.SMTPException, AuthError):
@@ -78,7 +125,7 @@ class AuthService:
             record = tx.get(key)
             if (
                 not throttled
-                and email in self.settings.emails
+                and self._eligible(tx, email)
                 and record
                 and record["expires_at"] > now
                 and record["attempts"] < self.settings.otp_attempts
@@ -105,17 +152,20 @@ class AuthService:
             raise AuthError(401, "驗證碼無效或已過期，請重新確認。")
         return result
 
-    def session(self, token):
+    def _session_record(self, tx, token):
         if token and len(token) <= 128:
-            with self.store.atomic() as tx:
-                record = tx.get("session:" + self.digest(token))
-                if (
-                    record
-                    and record["expires_at"] > self.clock()
-                    and record["user"]["email"] in self.settings.emails
-                ):
-                    return record
+            record = tx.get("session:" + self.digest(token))
+            if (
+                record
+                and record["expires_at"] > self.clock()
+                and self._eligible(tx, record["user"]["email"])
+            ):
+                return record
         raise AuthError(401, "請先登入。")
+
+    def session(self, token):
+        with self.store.atomic() as tx:
+            return self._session_record(tx, token)
 
     def logout(self, token, csrf):
         record = self.session(token)

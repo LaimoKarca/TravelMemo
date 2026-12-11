@@ -6,6 +6,7 @@ import { createRecallState, type SearchItem, type SearchEvent } from '@/types/se
 import type { ChatWorkspaceState, Citation } from '@/types/conversation'
 import StatusAlert from '@/components/ui/StatusAlert.vue'
 import AppIcon from '@/components/ui/AppIcon.vue'
+import AdminPanel from '@/features/auth/AdminPanel.vue'
 import BrandMark from '@/components/ui/BrandMark.vue'
 import TravelDivider from '@/components/ui/TravelDivider.vue'
 import TripJournal from '@/features/trips/TripJournal.vue'
@@ -23,6 +24,8 @@ const emit = defineEmits<{
   (e: 'logout'): void
 }>()
 
+const adminOpen = ref(false)
+watch(() => props.user.is_admin, allowed => { if (!allowed) adminOpen.value = false })
 const navPress = ref<{ tab: WorkspaceTab; sequence: number } | null>(null)
 const recallState = reactive(createRecallState())
 const chatWorkspace = reactive<ChatWorkspaceState>({ drafts: new Map(), conversations: [] })
@@ -52,7 +55,7 @@ const TABS: WorkspaceTabItem[] = [
   { id: 'trips', label: '旅行手記', shortLabel: '手記', tabId: 'workspace-tab-trips', panelId: 'workspace-panel-trips' },
   { id: 'footprints', label: '日常足跡', shortLabel: '足跡', tabId: 'workspace-tab-footprints', panelId: 'workspace-panel-footprints' },
   { id: 'search', label: '回憶搜尋', shortLabel: '搜尋', tabId: 'workspace-tab-search', panelId: 'workspace-panel-search' },
-  { id: 'chat', label: 'AI 助理', shortLabel: 'AI', tabId: 'workspace-tab-chat', panelId: 'workspace-panel-chat' }
+  { id: 'chat', label: 'AI 回憶助理', shortLabel: 'AI', tabId: 'workspace-tab-chat', panelId: 'workspace-panel-chat' }
 ]
 
 const tabButtonRefs = ref<(HTMLButtonElement | null)[]>([])
@@ -221,6 +224,8 @@ function clearAlert() {
           <span class="user-email">{{ accountName }}</span>
         </div>
 
+        <div class="account-actions">
+          <button v-if="user.is_admin === true" type="button" class="btn btn-secondary admin-button" aria-label="管理員後台" title="管理員後台" :disabled="loggingOut || journal?.actionInProgress" @click="adminOpen = true">管理</button>
         <button
           type="button"
           class="btn btn-secondary logout-button"
@@ -230,6 +235,7 @@ function clearAlert() {
           <span v-if="loggingOut" class="spinner-small ui-spinner ui-spinner--maple" aria-hidden="true"></span>
           <span>{{ loggingOut ? '登出中...' : '登出手記' }}</span>
         </button>
+        </div>
       </div>
 
       <!-- Softened feathered organic boundary with sparse tiny maple leaf accents -->
@@ -241,6 +247,7 @@ function clearAlert() {
       <button type="button" class="mobile-brand brand-home" aria-label="返回旅行手記" @click="backToTripList"><BrandMark /><span class="brand-title">TravelMemo</span></button>
       <div class="mobile-user-row">
         <span class="mobile-user-email">{{ accountName }}</span>
+        <button v-if="user.is_admin === true" type="button" class="icon-button admin-button" aria-label="管理員後台" title="管理員後台" :disabled="loggingOut || journal?.actionInProgress" @click="adminOpen = true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6l8-4z"/><path d="m9 12 2 2 4-4"/></svg></button>
         <button
           type="button"
           class="icon-button logout-button mobile-logout"
@@ -341,6 +348,7 @@ function clearAlert() {
       </button>
     </nav>
 
+    <AdminPanel v-if="adminOpen && user.is_admin === true" @close="adminOpen = false" />
     <SourceDetailModal
       :visible="showSourceModal"
       :event-id="sourceModalEventId"

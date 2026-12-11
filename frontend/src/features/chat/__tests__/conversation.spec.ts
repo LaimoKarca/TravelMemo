@@ -99,7 +99,7 @@ describe('ConversationView', () => {
     await flushPromises()
 
     // Title exists, but usage disclosure and tokens/quota are removed
-    expect(wrapper.text()).toContain('AI 旅程助理')
+    expect(wrapper.text()).toContain('AI 回憶助理')
     expect(wrapper.find('.usage-disclosure').exists()).toBe(false)
     expect(wrapper.text()).not.toContain('今日用量')
     expect(wrapper.text()).not.toContain('消耗 Tokens')

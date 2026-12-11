@@ -634,7 +634,7 @@ function handleCitationClick(citation: Citation) {
     <!-- Top Header: Title & Collapsed History -->
     <header class="conversation-header">
       <div class="header-main-row">
-        <h2 class="view-title workspace-page-title">AI 旅程助理</h2>
+        <h2 class="view-title workspace-page-title">AI 回憶助理</h2>
         <button
           type="button"
           class="btn btn-secondary btn-new-conv"

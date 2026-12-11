@@ -7,6 +7,7 @@ const props = withDefaults(
     visible: boolean
     title: string
     message: string
+    errorMessage?: string
     confirmText?: string
     cancelText?: string
     loading?: boolean
@@ -78,6 +79,7 @@ watch(() => props.loading, (value, previous) => { if (previous && !value) submit
 
       <div class="dialog-body">
         <p class="dialog-message">{{ message }}</p>
+        <p v-if="errorMessage" class="dialog-message" role="alert">{{ errorMessage }}</p>
         <label v-if="confirmationMode && confirmationMode !== 'none'" class="confirmation-input-label">
           <span>{{ confirmationMode === 'name' ? '輸入完整手記名稱' : '輸入 DELETE 或「刪除」' }}</span>
           <input v-model="confirmationInput" class="form-input" type="text" :aria-label="confirmationMode === 'name' ? '輸入完整手記名稱' : '輸入 DELETE 或刪除'" :maxlength="confirmationMode === 'name' ? 200 : 20" autocomplete="off" autocapitalize="off" :spellcheck="false" :disabled="loading || submitted" @keydown.enter.prevent="!$event.isComposing && handleConfirm()" />

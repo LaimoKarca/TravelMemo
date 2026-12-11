@@ -139,6 +139,15 @@ describe('TripWorkspace and Travel Components', () => {
     document.body.innerHTML = ''
   })
 
+  it('only displays the administrator entry for a server-authorized user', async () => {
+    const ordinary = mount(TripWorkspace, { props: { user: mockUser } })
+    await flushPromises()
+    expect(ordinary.find('.admin-button').exists()).toBe(false)
+    const admin = mount(TripWorkspace, { props: { user: { ...mockUser, is_admin: true } } })
+    await flushPromises()
+    expect(admin.findAll('.admin-button')).toHaveLength(2)
+  })
+
   it('restores the journal and scroll position across tabs, then returns to the list on an explicit repeat', async () => {
     const wrapper = mount(TripWorkspace, { props: { user: mockUser } })
     await flushPromises()
@@ -350,6 +359,7 @@ describe('TripWorkspace and Travel Components', () => {
     const actions = card.findAll('.event-header-actions button')
     expect(actions[0].attributes('aria-label')).toContain('刪除')
     expect(actions[1].attributes('aria-label')).toContain('編輯')
+    expect(actions[2].attributes('aria-label')).toContain('分享')
     await actions[0].trigger('click')
     const confirmation = wrapper.findAllComponents(ConfirmDialog).find(dialog => dialog.props('visible'))
     expect(confirmation).toBeDefined()
@@ -643,7 +653,7 @@ describe('TripWorkspace and Travel Components', () => {
     await flushPromises()
 
     const navTabs = wrapper.findAll('.nav-tab-btn')
-    expect(navTabs.map(tab => tab.text())).toEqual(['旅行手記', '日常足跡', '回憶搜尋', 'AI 助理'])
+    expect(navTabs.map(tab => tab.text())).toEqual(['旅行手記', '日常足跡', '回憶搜尋', 'AI 回憶助理'])
     expect(wrapper.findAll('.mobile-nav-btn').map(tab => tab.text())).toEqual(['手記', '足跡', '搜尋', 'AI'])
 
     // Initially in trips tab

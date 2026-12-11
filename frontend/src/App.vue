@@ -6,6 +6,7 @@ import LoginForm from '@/features/auth/LoginForm.vue'
 import OtpForm from '@/features/auth/OtpForm.vue'
 import TripWorkspace from '@/app/workspace/TripWorkspace.vue'
 import StatusAlert from '@/components/ui/StatusAlert.vue'
+import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
 import {
   requestCode,
   verifyCode,
@@ -33,6 +34,8 @@ const requestingCode = ref(false)
 const verifyingCode = ref(false)
 const resendingCode = ref(false)
 const loggingOut = ref(false)
+const logoutConfirm = ref(false)
+const logoutError = ref('')
 
 function setAlert(message: string, type: 'error' | 'success' | 'info' = 'info') {
   alertMessage.value = message
@@ -47,6 +50,7 @@ onMounted(() => {
   setUnauthorizedHandler(() => {
     // Only reset session if user was actually signed in (welcome step)
     if (currentStep.value === 'welcome' && user.value) {
+      logoutConfirm.value = false
       user.value = null
       currentStep.value = 'email'
       setAlert('您的登入狀態已過期，請重新登入。', 'info')
@@ -132,22 +136,34 @@ function handleBackToEmail() {
 }
 
 // Logout
+function requestLogout() {
+  if (loggingOut.value) return
+  logoutError.value = ''
+  logoutConfirm.value = true
+}
+
 async function handleLogout() {
+  if (!logoutConfirm.value || loggingOut.value) return
+  logoutError.value = ''
   clearAlert()
   loggingOut.value = true
 
   try {
     await apiLogout()
+    logoutConfirm.value = false
     user.value = null
     currentStep.value = 'email'
     setAlert('您已安全登出。', 'info')
   } catch (err: any) {
-    const msg = err instanceof ApiError ? err.detail : '登出過程中發生問題，已清除本機會話。'
+    const msg = err instanceof ApiError ? err.detail : '登出失敗，請檢查連線後再試。'
     if (err instanceof ApiError && err.status === 401) {
+      logoutConfirm.value = false
       user.value = null
       currentStep.value = 'email'
+      setAlert('您的登入狀態已過期，請重新登入。', 'info')
+    } else {
+      logoutError.value = msg
     }
-    setAlert(msg, 'error')
   } finally {
     loggingOut.value = false
   }
@@ -162,7 +178,18 @@ async function handleLogout() {
         :key="user.id"
         :user="user"
         :logging-out="loggingOut"
-        @logout="handleLogout"
+        @logout="requestLogout"
+      />
+      <ConfirmDialog
+        :visible="logoutConfirm"
+        title="登出 TravelMemo"
+        message="要登出 TravelMemo 嗎？"
+        :error-message="logoutError"
+        confirm-text="登出"
+        :danger="false"
+        :loading="loggingOut"
+        @cancel="logoutConfirm = false"
+        @confirm="handleLogout"
       />
     </template>
 

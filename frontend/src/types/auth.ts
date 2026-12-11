@@ -1,6 +1,7 @@
 export interface User {
   id: string | number
   email: string
+  is_admin?: boolean
 }
 
 export interface AuthSession {
