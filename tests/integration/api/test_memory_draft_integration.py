@@ -23,7 +23,7 @@ def test_quick_draft_auth_audio_errors_and_source_after_draft_delete(tmp_path):
         assert client.get(root).status_code == 401
 
         def login(email):
-            assert client.post("/api/v1/auth/request-code", json={"email": email}).status_code == 200
+            assert client.post("/api/v1/auth/request-code", json={"email": email}).status_code == 202
             response = client.post("/api/v1/auth/verify-code", json={"email": email, "code": codes[email]})
             assert response.status_code == 200, response.text
             return {"X-CSRF-Token": response.json()["csrf_token"]}
