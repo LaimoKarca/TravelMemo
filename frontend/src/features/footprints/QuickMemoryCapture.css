@@ -19,3 +19,6 @@
 .capture-body .record-action { min-height: 48px; }
 .capture-body .capture-help { text-align: center; }
 @media (prefers-reduced-motion: reduce) { .record-meter span { height: 6px; } }
+
+.capture-controls .btn-primary { min-width: 160px; min-height: 54px; justify-content: center; gap: 12px; }
+.stop-mark { width: 15px; height: 15px; background: currentColor; border-radius: 3px; }

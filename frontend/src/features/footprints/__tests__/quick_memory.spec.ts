@@ -65,6 +65,8 @@ describe('voice shortcut', () => {
       ondataavailable!: (event: { data: Blob }) => void
       onstop!: () => void
       start() { this.state = 'recording' }
+      pause() { this.state = 'paused' }
+      resume() { this.state = 'recording' }
       stop() {
         this.state = 'inactive'
         this.ondataavailable({ data: new Blob(['clip']) })
@@ -102,6 +104,20 @@ describe('voice shortcut', () => {
     await flushPromises()
     expect(uploadMemoryAudio).toHaveBeenCalledTimes(2)
     expect(vi.mocked(uploadMemoryAudio).mock.calls[0]).toEqual(vi.mocked(uploadMemoryAudio).mock.calls[1])
+    host.unmount()
+  })
+
+  it('can resume or discard voice when switching to text without uploading', async () => {
+    microphone()
+    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    await flushPromises()
+    await host.get('.utility-actions .btn-link').trigger('click')
+    await host.get('.cancel-action').trigger('click')
+    await host.get('.utility-actions .btn-link').trigger('click')
+    await host.get('.confirmation-backdrop .btn-danger').trigger('click')
+    await flushPromises()
+    expect(host.find('#quick-memory-text').exists()).toBe(true)
+    expect(uploadMemoryAudio).not.toHaveBeenCalled()
     host.unmount()
   })
 

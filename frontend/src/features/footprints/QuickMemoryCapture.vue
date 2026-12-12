@@ -9,6 +9,15 @@ import { createMemoryDraft, uploadMemoryAudio, type MemoryDraft } from '@/api/me
 const props = defineProps<{ transcribeOnly?: boolean; textOnly?: boolean }>()
 const emit = defineEmits<{ close: []; uploading: []; failed: []; saved: [draft: MemoryDraft] }>()
 const discard = ref(false)
+function askToType() {
+  if (!recording.value) return switchToText()
+  if (recorder?.state === 'recording' && typeof recorder.pause === 'function') recorder.pause()
+  discard.value = true
+}
+function continueCapture() {
+  discard.value = false
+  if (recording.value && recorder?.state === 'paused') recorder.resume()
+}
 function switchToText() {
   cancelled = true
   stopRecording()
@@ -89,7 +98,7 @@ function stopRecording(reason: 'stop' | 'interrupt' = 'stop') {
 }
 
 function foregroundChanged() {
-  if (document.hidden && recording.value) stopRecording('interrupt')
+  if (document.hidden && recording.value && !discard.value) stopRecording('interrupt')
 }
 
 function cancelCapture() {
@@ -145,6 +154,7 @@ async function startRecording() {
       if (current !== recorder) return
       cleanStream()
       if (!alive || cancelled) return
+      const pendingDiscard = discard.value
       discard.value = false
       if (!stopping) interrupted.value = true
       recording.value = false
@@ -152,7 +162,7 @@ async function startRecording() {
       else if (!size) error.value = '沒有取得音訊，請再錄一次。'
       else {
         audio.value = new Blob(chunks, { type: (current.mimeType || mimeType).split(';')[0] })
-        if (!props.transcribeOnly) void save()
+        if (!props.transcribeOnly && !pendingDiscard) void save()
       }
     }
     current.start(250)
@@ -161,6 +171,7 @@ async function startRecording() {
     elapsed.value = 0
     recording.value = true
     timer = setInterval(() => {
+      if (recorder?.state === 'paused') { startedAt = Date.now() - elapsed.value * 1000; return }
       elapsed.value = Math.min(maxSeconds, Math.floor((Date.now() - startedAt) / 1000))
       if (elapsed.value >= maxSeconds) stopRecording()
     }, 200)
@@ -225,13 +236,13 @@ onBeforeUnmount(() => {
       <p v-if="recording" class="capture-prompt" role="status">{{ elapsed >= 80 ? '即將自動停止' : '正在聆聽，說說剛剛發生的事吧' }}</p>
       <audio v-if="playback" :src="playback" controls aria-label="試聽錄音" />
       <div v-if="!text.trim()" class="capture-controls">
-        <button v-if="recording" type="button" class="btn btn-primary record-action" @click="stopRecording()">■　停止錄音</button>
+        <button v-if="recording" type="button" class="btn btn-primary record-action" @click="stopRecording()"><span class="stop-mark" aria-hidden="true"></span>停止錄音</button>
         <button v-else-if="!audio || transcribeOnly" type="button" class="btn btn-secondary record-action" :disabled="opening || saving" @click="startRecording">
           <AppIcon name="mic" />{{ opening ? '等候麥克風權限…' : audio ? '重新錄音' : '開始錄音' }}
         </button>
         <button v-if="audio && !recording && transcribeOnly" type="button" class="btn btn-link" :disabled="saving" @click="audio = null">移除錄音</button>
       </div>
-      <p v-if="!text.trim() && !audio" class="capture-help">每次最長 90 秒</p>
+      <p v-if="!text.trim() && !audio && !recording" class="capture-help">每次最長 90 秒</p>
       <p v-if="audio || recording" class="capture-help">{{ transcribeOnly ? '儲存後送交語音轉錄。' : '停止或中斷後自動上傳，AI 會轉錄並整理成草稿。' }}收到伺服器確認前，關閉頁面可能遺失錄音。</p>
       <p v-if="saving" role="status">{{ audio ? '正在上傳錄音…' : '正在儲存文字…' }}</p>
       <p v-if="error" role="alert">{{ error }}</p>
@@ -240,12 +251,12 @@ onBeforeUnmount(() => {
       <button v-if="recording || opening" type="button" class="btn btn-secondary" @click="cancelCapture">取消錄音</button>
       <button v-else type="button" class="btn btn-secondary" :disabled="saving" @click="close">取消</button>
       <button v-if="!transcribeOnly && !typing && !audio && !opening" type="button" class="btn btn-link"
-        @click="recording ? discard = true : switchToText()">改用文字</button>
+        @click="askToType()">改用文字</button>
       <button v-if="(typing || audio || transcribeOnly) && !recording && !opening" type="button" class="btn btn-primary" :disabled="blocked || (!text.trim() && !audio)" @click="save">{{ audio && !transcribeOnly ? '重試上傳' : '儲存草稿' }}</button>
     </footer>
   </AppDialogFrame>
-  <ConfirmDialog :visible="discard" title="放棄這段記憶？" message="尚未儲存的內容會遺失。"
-    cancel-text="繼續編輯" confirm-text="放棄" @cancel="discard = false" @confirm="recording ? switchToText() : emit('close')" />
+  <ConfirmDialog :visible="discard" :title="recording ? '放棄錄音，改用文字？' : '放棄這段記憶？'" message="尚未儲存的內容會遺失。"
+    :cancel-text="recording ? '繼續錄音' : '繼續編輯'" :confirm-text="recording ? '放棄並改用文字' : '放棄'" @cancel="continueCapture" @confirm="recording ? switchToText() : emit('close')" />
 </template>
 
 <style scoped src="./QuickMemoryCapture.css"></style>
