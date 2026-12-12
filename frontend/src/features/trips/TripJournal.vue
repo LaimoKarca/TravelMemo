@@ -12,6 +12,7 @@ import type {
 import {
   listTrips,
   createTrip,
+  getEvent,
   getTrip,
   updateTrip,
   deleteTrip,
@@ -49,6 +50,7 @@ const trips = defineModel<TripListItem[]>('trips', { required: true })
 const emit = defineEmits<{
   notice: [message: string, type: 'error' | 'success' | 'info']
   'clear-notice': []
+  'quick-memory': []
 }>()
 
 function showAlert(message: string, type: 'error' | 'success' | 'info' = 'info') {
@@ -61,7 +63,23 @@ function clearAlert() {
 
 const highlightedEventId = ref<string | null>(null)
 const sharingEvent = ref<Event | null>(null)
-watch(() => props.active, active => { if (!active) sharingEvent.value = null })
+const shareLoading = ref(false)
+let shareRequest = 0
+watch(() => props.active, active => {
+  if (!active) { sharingEvent.value = null; shareRequest++; shareLoading.value = false }
+})
+async function openShare(id: string) {
+  if (shareLoading.value) return
+  const request = ++shareRequest
+  const tripId = activeTripId.value
+  shareLoading.value = true
+  try {
+    const current = await getEvent(id)
+    if (shareRequest === request && props.active && current.trip_id === tripId && activeTripId.value === tripId) sharingEvent.value = current
+  } catch (err) {
+    if (shareRequest === request && activeTripId.value === tripId) showAlert(err instanceof ApiError ? err.detail : '無法讀取最新足跡，請稍後再試。', 'error')
+  } finally { if (shareRequest === request) shareLoading.value = false }
+}
 
 // Loading states
 const loadingTrips = ref(false)
@@ -95,6 +113,7 @@ const visibleTrips = computed(() => {
 const activeTripId = ref<string | null>(null)
 const currentTrip = ref<Trip | null>(null)
 const showFootprintAssistant = ref(false)
+const selectedTripDraft = ref<string>()
 watch(() => [props.active, activeTripId.value], () => { showFootprintAssistant.value = false })
 async function handleFootprintsSaved() {
   if (activeTripId.value) await selectTrip(activeTripId.value)
@@ -697,7 +716,15 @@ async function openTrip(tripId: string, eventId?: string) {
   document.getElementById(`event-${eventId}`)?.scrollIntoView?.({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' })
 }
 
-defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
+async function openTripDraft(tripId: string, draftId: string) {
+  await openTrip(tripId)
+  if (props.active && currentTrip.value?.id === tripId) {
+    selectedTripDraft.value = draftId
+    showFootprintAssistant.value = true
+  }
+}
+const canQuickRecord = computed(() => !activeTripId.value && !actionInProgress.value)
+defineExpose({ openTrip, openTripDraft, backToTripList, handlePhotoDeleted, actionInProgress, canQuickRecord })
 
 </script>
 
@@ -716,6 +743,8 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
       <!-- Confident short page heading without filler subtitles per brief -->
       <div class="section-header">
         <h2 class="section-title workspace-page-title">我的旅行手記</h2>
+        <div class="trip-list-actions">
+        <button type="button" class="btn btn-secondary quick-memory-desktop" @click="emit('quick-memory')"><AppIcon name="mic" />快速記憶</button>
         <button
           type="button"
           class="btn btn-primary create-trip-btn"
@@ -729,6 +758,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
           </svg>
           <span>建立</span>
         </button>
+        </div>
       </div>
 
       <form class="trip-library-tools" role="search" :aria-busy="loadingTrips" @submit.prevent>
@@ -876,7 +906,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
               </svg>
               <span>記錄足跡</span>
             </button>
-            <button type="button" class="btn btn-secondary ai-record-btn" :disabled="actionInProgress" @click="showFootprintAssistant = true"><AppIcon name="wand" /><span>AI 幫我記</span></button>
+            <button type="button" class="btn btn-secondary ai-record-btn" :disabled="actionInProgress" @click="selectedTripDraft = undefined; showFootprintAssistant = true"><AppIcon name="wand" /><span>AI 幫我記</span></button>
           </div>
         </nav>
 
@@ -1077,7 +1107,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
                     <LocationLink :location="evt" mode="saved-map" />
                     <button type="button" class="icon-button event-delete" :disabled="actionInProgress" :aria-label="`刪除足跡：${evt.place_name}`" title="刪除足跡" @click="promptDeleteEvent(evt)"><AppIcon name="trash" /></button>
                     <button type="button" class="icon-button" :disabled="actionInProgress" :aria-label="`編輯足跡：${evt.place_name}`" title="編輯足跡" @click="openEditEventModal(evt)"><AppIcon name="edit" /></button>
-                    <button type="button" class="icon-button" :disabled="actionInProgress" :aria-label="`分享足跡：${evt.place_name}`" title="分享足跡" @click="sharingEvent = evt"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/></svg></button>
+                    <button type="button" class="icon-button" :disabled="actionInProgress || shareLoading" :aria-label="`分享足跡：${evt.place_name}`" title="分享足跡" @click="openShare(evt.id)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/></svg></button>
                   </div>
                 </div>
 
@@ -1119,7 +1149,7 @@ defineExpose({ openTrip, backToTripList, handlePhotoDeleted, actionInProgress })
     </section>
   </div>
 
-  <FootprintAssistant v-if="currentTrip && activeTripId" :key="currentTrip.id" :visible="showFootprintAssistant" :trip="currentTrip" :categories="uniqueCategories" @close="showFootprintAssistant = false" @saved="handleFootprintsSaved" />
+  <FootprintAssistant v-if="currentTrip && activeTripId" :key="currentTrip.id" :visible="showFootprintAssistant" :draft-id="selectedTripDraft" :trip="currentTrip" :categories="uniqueCategories" @close="showFootprintAssistant = false" @saved="handleFootprintsSaved" />
 
   <!-- Dialogs remain proper modals -->
   <TripDialog

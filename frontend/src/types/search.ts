@@ -1,9 +1,11 @@
 import type { Event } from './travel'
 import type { PhotoDTO } from './photo'
 import type { TemporalEvidence } from './temporalEvidence'
+import type { DraftSource } from '@/api/memoryDraft'
 
 export interface SearchEvent extends Event {
   trip_name?: string
+  has_memory_source?: boolean
 }
 
 export interface SearchRelation {
@@ -39,11 +41,13 @@ export interface SearchPayload {
   city?: string
   category?: string
   limit?: number
+  include_drafts?: boolean
 }
 
 export interface SearchResponse {
   items: SearchItem[]
   photo_items?: SearchPhotoItem[]
+  draft_items?: DraftSource[]
   clarification: string | null
   vector_status: string
   recall_status?: 'answered' | 'insufficient_evidence' | 'needs_clarification' | 'unavailable'
@@ -61,6 +65,7 @@ export function createRecallState() {
     dateFrom: '',
     dateTo: '',
     searchLimit: 10,
+    includeDrafts: true,
     showFilters: false,
     searchResult: null as SearchResponse | null,
     appliedSearch: null as { scope: string; limit: number } | null,

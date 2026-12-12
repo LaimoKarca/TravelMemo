@@ -142,6 +142,23 @@ class FootprintStore:
                 """, trip=trip_id, owner=owner).single()
             return self._decode(row["d"]) if row else None
 
+    def list_records(self, owner, trip_id=None):
+        """List active drafts attached to journals still owned by this account."""
+        if self.driver is None:
+            with self.lock:
+                return copy.deepcopy([
+                    record for record in self.records.values()
+                    if record["owner_id"] == owner and record["status"] != "committed"
+                    and (trip_id is None or record["trip_id"] == trip_id)
+                    and self.repository.get_trip(owner, record["trip_id"])
+                ])
+        with self.driver.session(database=self.database) as session:
+            return [self._decode(row["d"]) for row in session.run("""
+                MATCH (t:Trip {owner_id:$owner})-[:HAS_FOOTPRINT_DRAFT]->(d:FootprintDraft {owner_id:$owner})
+                WHERE ($trip IS NULL OR t.id=$trip) AND d.trip_id=t.id AND d.status <> 'committed'
+                RETURN properties(d) AS d
+                """, owner=owner, trip=trip_id)]
+
     def _mutate(self, owner, trip_id, draft_id, change):
         if self.driver is None:
             with self.lock:

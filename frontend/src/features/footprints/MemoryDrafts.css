@@ -1,0 +1,16 @@
+.memory-drafts { max-width: 680px; margin: 0 auto; display: grid; gap: 16px; }
+.memory-heading, .memory-actions, .memory-suggestion { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.memory-heading h2 { margin: 0; }
+.memory-list { list-style: none; margin: 0; padding: 0; }
+.memory-list button { display: grid; gap: 4px; width: 100%; text-align: start; padding: 12px; border: 0; border-bottom: 1px solid var(--color-divider); background: transparent; color: var(--color-ink); cursor: pointer; }
+.memory-list button:hover { background: var(--color-paper); }
+.memory-list strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.memory-list small, .memory-detail > p { color: var(--color-subtle); }
+.memory-detail, .memory-event[open] { display: grid; gap: 10px; }
+.memory-event { border-block: 1px solid var(--color-divider); padding: 12px 0; }
+.memory-event summary, .memory-detail summary { cursor: pointer; }
+.memory-event fieldset { min-width: 0; padding: 0; border: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 12px; }
+.memory-event label:last-child { grid-column: 1 / -1; }
+.memory-event .form-input { margin-top: 4px; }
+.memory-delete { justify-self: start; }
+.preserve-lines { white-space: pre-wrap; overflow-wrap: anywhere; }

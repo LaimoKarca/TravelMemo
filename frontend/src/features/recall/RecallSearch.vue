@@ -6,6 +6,8 @@ import { createRecallState, type RecallState, type SearchItem, type SearchPayloa
 import type { PhotoDTO } from '@/types/photo'
 import { searchRecall } from '@/api/search'
 import { ApiError } from '@/api/auth'
+import type { DraftSource } from '@/api/memoryDraft'
+import DraftSources from './DraftSources.vue'
 import PhotoPicker from '@/features/media/PhotoPicker.vue'
 import PhotoSourceMenu from '@/features/media/PhotoSourceMenu.vue'
 import AppSearchBar from '@/components/ui/AppSearchBar.vue'
@@ -22,12 +24,13 @@ const props = defineProps<{
 const emit = defineEmits<{
   (e: 'view-source', item: SearchItem): void
   (e: 'jump-trip', payload: EventDestination): void
+  (e: 'view-draft', item: DraftSource): void
 }>()
 
 const state = props.state ?? reactive(createRecallState())
 const {
   query, selectedTripId, selectedCity, selectedCategory, dateFrom, dateTo, searchLimit,
-  showFilters, searchResult, appliedSearch, photoResultsOpen, footprintResultsOpen, searchPhotos
+  showFilters, searchResult, appliedSearch, photoResultsOpen, footprintResultsOpen, searchPhotos, includeDrafts
 } = toRefs(state)
 const loading = ref(false)
 const errorMessage = ref('')
@@ -77,6 +80,7 @@ async function handleSearch() {
     query: trimmed,
     limit: searchLimit.value
   }
+  if (includeDrafts.value === false) payload.include_drafts = false
 
   if (searchPhotos.value.length > 0) {
     payload.photo_ids = searchPhotos.value.map((p) => p.id)
@@ -192,6 +196,7 @@ function handleResetFilters() {
       <p v-else-if="waitingForPhotos" class="search-photo-hint" role="status">照片可用後就能搜尋。若要只搜尋文字，可先移除照片。</p>
       <!-- Collapsible Additional Filters Grid (v-show preserves DOM access for tests/a11y) -->
       <div v-show="showFilters" id="recall-filters" class="filters-grid">
+        <label class="draft-filter"><input v-model="includeDrafts" type="checkbox" /> 包含未確認草稿</label>
         <!-- Trip scope stays with the other collapsible filters. -->
         <div class="trip-selector-wrap">
           <label for="filter-trip" class="filter-label">回憶來源</label>
@@ -305,7 +310,7 @@ function handleResetFilters() {
     <!-- Results Container -->
     <div v-else-if="searchResult" class="results-container">
       <!-- Empty Results -->
-      <div v-if="searchResult.items.length === 0 && !searchResult.recall_summary && !searchResult.clarification && (!searchResult.photo_items || searchResult.photo_items.length === 0)" class="empty-results">
+      <div v-if="searchResult.items.length === 0 && !searchResult.recall_summary && !searchResult.clarification && !searchResult.photo_items?.length && !searchResult.draft_items?.length" class="empty-results">
         <div class="empty-icon" aria-hidden="true">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8" />
@@ -320,6 +325,7 @@ function handleResetFilters() {
       </div>
 
       <!-- Matched Photos Section -->
+      <DraftSources v-if="searchResult.draft_items?.length" title="相符的未確認草稿" :items="searchResult.draft_items" @pick="emit('view-draft', $event)" />
       <div v-if="searchResult.photo_items && searchResult.photo_items.length > 0" class="photo-results-section">
         <h3 class="result-section-title"><button type="button" class="result-section-toggle" :aria-expanded="photoResultsOpen" aria-controls="photo-results" @click="photoResultsOpen = !photoResultsOpen"><span>相符照片記憶 ({{ searchResult.photo_items.length }})</span><AppIcon name="chevron" :class="{ 'is-open': photoResultsOpen }" /></button></h3>
         <div v-show="photoResultsOpen" id="photo-results" class="photo-results-grid">

@@ -304,7 +304,7 @@ class MemoryTravelRepository:
             }
         return self.categories[cat_id]["name"]
 
-    def create_event(self, owner_id: str, trip_id: str, data: dict) -> dict:
+    def create_event(self, owner_id: str, trip_id: str, data: dict, *, before_event_id: str | None = None) -> dict:
         with self.lock:
             trip = self.trips.get(trip_id)
             if not trip or trip.get("owner_id") != owner_id:
@@ -314,9 +314,6 @@ class MemoryTravelRepository:
             if data["date"] < trip["start_date"] or data["date"] > trip["end_date"]:
                 raise TravelValidationError("事件日期必須在旅程日期範圍內。")
 
-            place = self._resolve_place_on_create(owner_id, data)
-            cat_name = self._resolve_category(owner_id, data["category"])
-
             # Find existing events sorted by position
             trip_events = [
                 e
@@ -325,8 +322,11 @@ class MemoryTravelRepository:
             ]
             trip_events.sort(key=lambda e: (e.get("position", 0), e["id"]))
 
-            insert_idx = find_event_insert_index(trip_events, data["date"])
+            insert_idx = (validate_attachment(data, trip, trip_events, before_event_id)
+                          if before_event_id else find_event_insert_index(trip_events, data["date"]))
 
+            place = self._resolve_place_on_create(owner_id, data)
+            cat_name = self._resolve_category(owner_id, data["category"])
             event_id = str(uuid4())
             new_event = {
                 "id": event_id,
@@ -971,30 +971,36 @@ class Neo4jTravelRepository:
             trip = self._locked_trip(tx, owner_id, trip_id) if trip_id else None
             if trip and not trip["start_date"] <= data["date"] <= trip["end_date"]:
                 raise TravelValidationError("事件日期必須在旅程日期範圍內。")
-            place, cat_id = self._event_links(tx, owner_id, data)
-            event = {"id": str(uuid4()), "owner_id": owner_id, "trip_id": trip_id,
+            event = self._write_event(tx, owner_id, trip_id, trip, data)
+            tx.commit()
+            return event
+
+    def _write_event(self, tx, owner_id, trip_id, trip, data, *, before_event_id=None):
+        rows = self._trip_event_rows(tx, owner_id, trip_id) if trip else []
+        position = None
+        if trip:
+            position = (validate_attachment(data, trip, rows, before_event_id)
+                        if before_event_id else find_event_insert_index(rows, data["date"]))
+        place, cat_id = self._event_links(tx, owner_id, data)
+        event = {"id": str(uuid4()), "owner_id": owner_id, "trip_id": trip_id,
                      "created_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="microseconds"),
                      "record_scope": "trip" if trip else "standalone",
                      "timezone": normalize_timezone(trip.get("timezone", "Asia/Taipei") if trip else data.get("timezone", "Asia/Taipei")),
                      "place_id": place["id"], "place_name": place["name"], "city": place.get("city", ""),
                      **stored_location(place), "category": data.get("category", "未分類"),
                      "date": data["date"], "time": data.get("time"), "notes": data.get("notes", ""),
-                     "position": None, "version": 1, "embedding_status": "pending", "embedded_version": 0}
-            rows = self._trip_event_rows(tx, owner_id, trip_id) if trip else []
-            if trip:
-                event["position"] = find_event_insert_index(rows, event["date"])
-                rows.insert(event["position"], event)
-            tx.run("""MATCH (u:User {id:$owner})
+                     "position": position, "version": 1, "embedding_status": "pending", "embedded_version": 0}
+        tx.run("""MATCH (u:User {id:$owner})
                       MATCH (p:Place {id:$place, owner_id:$owner}), (c:Category {id:$category, owner_id:$owner})
                       CREATE (e:Event) SET e=$event
                       CREATE (u)-[:OWNS_EVENT]->(e), (e)-[:AT]->(p), (e)-[:HAS_CATEGORY]->(c)""",
                    owner=owner_id, place=place["id"], category=cat_id, event=event).consume()
-            if trip:
-                tx.run("""MATCH (t:Trip {id:$trip, owner_id:$owner}), (e:Event {id:$event, owner_id:$owner})
+        if trip:
+            rows.insert(position, event)
+            tx.run("""MATCH (t:Trip {id:$trip, owner_id:$owner}), (e:Event {id:$event, owner_id:$owner})
                           CREATE (t)-[:HAS_EVENT]->(e)""", trip=trip_id, event=event["id"], owner=owner_id).consume()
-                self._set_trip_order(tx, owner_id, trip_id, rows)
-            tx.commit()
-            return format_event(event)
+            self._set_trip_order(tx, owner_id, trip_id, rows)
+        return format_event(event)
 
     @optimistic_write
     def update_event(self, owner_id: str, event_id: str, data: dict) -> dict:

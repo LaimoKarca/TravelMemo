@@ -14,6 +14,9 @@ import RecallSearch from '@/features/recall/RecallSearch.vue'
 import SourceDetailModal from '@/features/recall/SourceDetailModal.vue'
 import StandaloneFootprints from '@/features/footprints/StandaloneFootprints.vue'
 import ConversationView from '@/features/chat/ConversationView.vue'
+import QuickMemoryCapture from '@/features/footprints/QuickMemoryCapture.vue'
+import MemoryDrafts from '@/features/footprints/MemoryDrafts.vue'
+import type { DraftSource, MemoryDraft } from '@/api/memoryDraft'
 
 const props = defineProps<{
   user: User
@@ -64,6 +67,7 @@ function setTabRef(el: any, index: number) {
 }
 
 function switchTab(tab: WorkspaceTab) {
+  if (tab !== 'footprints' || activeTab.value === 'footprints') draftsOpen.value = false
   if (tab !== 'footprints') focusedStandaloneId.value = null
   if (tab === 'trips' && activeTab.value === 'trips') {
     backToTripList()
@@ -124,7 +128,29 @@ function handleViewCitation(cite: Citation) {
 
 const trips = ref<TripListItem[]>([])
 const journal = ref<InstanceType<typeof TripJournal> | null>(null)
+const draftsOpen = ref(false)
+const draftSource = ref<DraftSource | null>(null)
+const captureOpen = ref(false)
+const quickRecordAvailable = computed(() => !showSourceModal.value && !adminOpen.value && !captureOpen.value
+  && (activeTab.value === 'trips' ? journal.value?.canQuickRecord : activeTab.value === 'footprints' && !draftsOpen.value))
 const accountName = computed(() => props.user.email.split('@')[0])
+
+function openDrafts(source: DraftSource | null = null) {
+  switchTab('footprints')
+  focusedStandaloneId.value = null
+  draftSource.value = source
+  draftsOpen.value = true
+  if (workspaceMain.value) workspaceMain.value.scrollTop = 0
+}
+function savedCapture(draft: MemoryDraft) {
+  captureOpen.value = false
+  openDrafts({ id: draft.id, source: 'quick_memory', version: draft.version, state: 'current' })
+}
+async function openTripDraft(tripId: string, draftId: string) {
+  switchTab('trips')
+  await nextTick()
+  await journal.value?.openTripDraft(tripId, draftId)
+}
 
 function backToTripList() {
   tripScrollTop = 0
@@ -135,6 +161,7 @@ function backToTripList() {
 }
 
 async function handleJumpToTrip(payload: EventDestination) {
+  draftsOpen.value = false
   if (!payload.tripId) {
     if (!payload.eventId) return
     switchTab('footprints')
@@ -264,7 +291,7 @@ function clearAlert() {
     <main ref="workspaceMain" class="workspace-main" :class="{ 'is-chat-tab': activeTab === 'chat' }">
       <div
         class="workspace-content-pane"
-        :class="{ 'is-chat-pane': activeTab === 'chat' }"
+        :class="{ 'is-chat-pane': activeTab === 'chat', 'has-quick-memory': quickRecordAvailable }"
       >
         <!-- Global Alert Notification Area -->
         <StatusAlert :message="alertMessage" :type="alertType" :notice-key="alertSequence" floating @dismiss="clearAlert" />
@@ -275,10 +302,12 @@ function clearAlert() {
           :active="activeTab === 'trips'"
           @notice="showAlert"
           @clear-notice="clearAlert"
+          @quick-memory="captureOpen = true"
         />
 
         <div v-if="activeTab === 'footprints'" id="workspace-panel-footprints" role="tabpanel" aria-labelledby="workspace-tab-footprints" class="tabpanel-container workspace-panel-enter" tabindex="0">
-          <StandaloneFootprints :focus-id="focusedStandaloneId" @view="handleViewEvent" @jump="handleJumpToTrip" @notice="showAlert" @unfocus="focusedStandaloneId = null" @photo-deleted="journal?.handlePhotoDeleted($event)" />
+          <MemoryDrafts v-if="draftsOpen" :source="draftSource" @close="draftsOpen = false" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
+          <StandaloneFootprints v-else :focus-id="focusedStandaloneId" @view="handleViewEvent" @jump="handleJumpToTrip" @notice="showAlert" @unfocus="focusedStandaloneId = null" @photo-deleted="journal?.handlePhotoDeleted($event)" @drafts="openDrafts()" @quick-memory="captureOpen = true" />
         </div>
 
         <!-- Recall Search View -->
@@ -294,6 +323,7 @@ function clearAlert() {
             :trips="trips"
             :state="recallState"
             @view-source="handleViewSearchSource"
+            @view-draft="openDrafts"
             @jump-trip="handleJumpToTrip"
           />
         </div>
@@ -312,11 +342,15 @@ function clearAlert() {
             :workspace="chatWorkspace"
             @open-trip="id => handleJumpToTrip({ tripId: id })"
             @view-citation="handleViewCitation"
+            @view-draft="openDrafts"
             @jump-trip="handleJumpToTrip"
           />
         </div>
       </div>
     </main>
+
+    <button v-if="quickRecordAvailable" type="button" class="btn btn-primary quick-memory-mobile" @click="captureOpen = true"><AppIcon name="mic" />快速記憶</button>
+    <QuickMemoryCapture v-if="captureOpen" @close="captureOpen = false" @saved="savedCapture" />
 
     <!-- Mobile bottom navigation -->
     <nav class="mobile-bottom-nav" aria-label="行動快捷功能">

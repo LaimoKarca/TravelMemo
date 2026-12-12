@@ -10,6 +10,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, ValidationError
 
+from backend.core.model_usage import audit_owner, call_model
 from backend.retrieval.directional_retrieval import normalize_hint
 
 logger = logging.getLogger(__name__)
@@ -46,11 +47,12 @@ class ExpansionOutput(BaseModel):
 class OpenAIRecallExpansion:
     """Use the same Responses structured-output interface as the assistant."""
 
-    def __init__(self, api_key, model, *, timeout=8.0, client_factory=None):
+    def __init__(self, api_key, model, *, timeout=8.0, client_factory=None, usage_settings=None):
         self.api_key = api_key
         self.model = model
         self.timeout = timeout
         self.client_factory = client_factory
+        self.usage_settings = usage_settings
 
     def __call__(self, question, clues):
         from openai import OpenAI
@@ -60,7 +62,8 @@ class OpenAIRecallExpansion:
         with (self.client_factory or OpenAI)(
             api_key=self.api_key, timeout=self.timeout, max_retries=0,
         ) as client:
-            response = client.responses.parse(
+            response = call_model(
+                self.usage_settings, None, "recall_expansion", client.responses.parse,
                 model=self.model, instructions=_INSTRUCTIONS,
                 input=json.dumps({"question": question, "user_clues": clues}, ensure_ascii=False),
                 text_format=ExpansionOutput, store=False, reasoning={"effort": "none"},
@@ -87,11 +90,12 @@ class RecallExpansion:
             if (cached := self.cache.get(key)) and cached[0] > now:
                 self.cache.move_to_end(key)
                 return cached[1]
-        _, question, _, clues = key
+        owner, question, _, clues = key
         output = None
         try:
             if 0 < len(question) <= 1200:
-                response = self.provider(question, clues)
+                with audit_owner(owner):
+                    response = self.provider(question, clues)
                 if response is not None:
                     output = ExpansionOutput.model_validate(response)
                     if len(output.terms) > 9:

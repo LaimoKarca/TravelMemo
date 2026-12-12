@@ -1,6 +1,8 @@
 FROM python:3.12.16-slim-bookworm
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
 WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
 COPY requirements.lock.txt ./
 RUN pip install -r requirements.lock.txt
 COPY pyproject.toml main.py README.md LICENSE ./
@@ -8,7 +10,8 @@ COPY backend ./backend
 COPY experiments ./experiments
 COPY examples ./examples
 RUN pip install --no-deps . && useradd --uid 10001 --create-home app \
-    && mkdir -p /app/data/models /app/media && chown -R app:app /app/data /app/media
+    && mkdir -p /app/data/models /app/media /app/model-usage /app/memory-audio \
+    && chown -R app:app /app/data /app/media /app/model-usage /app/memory-audio
 USER app
 EXPOSE 8000
 CMD ["python", "main.py", "serve", "--host", "0.0.0.0", "--port", "8000"]

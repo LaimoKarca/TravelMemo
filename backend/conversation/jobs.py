@@ -11,10 +11,10 @@ from uuid import UUID
 from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, ConfigDict
 
+from backend.auth.dependencies import authenticate
 from backend.auth.service import AuthError
 from backend.conversation.service import Message, MessageCreate
 from backend.conversation.store import CURRENT_CHAT_REQUEST
-from backend.auth.dependencies import authenticate
 
 logger = logging.getLogger(__name__)
 
@@ -177,7 +177,7 @@ class ChatJobService:
         encoded = json.dumps(payload, sort_keys=True, ensure_ascii=False)
         previous = self.store.get(owner, cid, rid)
         if previous:
-            if previous["payload"] != encoded:
+            if MessageCreate.model_validate_json(previous["payload"]).model_dump() != payload:
                 raise HTTPException(409, "此請求識別碼已用於另一則問題。")
             return self._dto(previous)
         if payload["photo_ids"]:
@@ -188,7 +188,7 @@ class ChatJobService:
         record = self.store.create({"key": f"{owner}:{cid}:{rid}", "id": rid, "owner_id": owner,
                                         "conversation_id": cid, "payload": encoded, "status": "queued",
                                         "created_at": now, "updated_at": now})
-        if record["payload"] != encoded:
+        if MessageCreate.model_validate_json(record["payload"]).model_dump() != payload:
             raise HTTPException(409, "此請求識別碼已用於另一則問題。")
         return self._dto(record)
 

@@ -3,12 +3,13 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { ApiError } from '@/api/auth'
 import { attachEventToTrip, getTrip, listTrips } from '@/api/travel'
 import type { Event, Trip, TripDetailResponse } from '@/types/travel'
+import type { DraftDestination } from '@/api/memoryDraft'
 import { normalizeTimezoneInput } from '@/utils/timezones'
 import AppIcon from '@/components/ui/AppIcon.vue'
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
 import TrailLoader from '@/components/ui/TrailLoader.vue'
 
-const props = defineProps<{ event: Event }>()
+const props = defineProps<{ event: Pick<Event, 'place_name' | 'date' | 'timezone'> & Partial<Pick<Event, 'id' | 'version'>>; submitAttachment?: (destination: DraftDestination) => Promise<Event> }>()
 const emit = defineEmits<{ close: [stale: boolean]; attached: [Event] }>()
 const trips = ref<Trip[]>([])
 const query = ref('')
@@ -99,10 +100,12 @@ async function submit() {
   saving.value = true
   saveError.value = ''
   try {
-    const event = await attachEventToTrip(props.event.id, {
+    const destination = {
       trip_id: detail.value.trip.id, trip_version: detail.value.trip.version,
-      version: props.event.version, before_event_id: before.value || null,
-    })
+      before_event_id: before.value || null,
+    }
+    const event = props.submitAttachment ? await props.submitAttachment(destination)
+      : await attachEventToTrip(props.event.id!, { ...destination, version: props.event.version! })
     if (active) emit('attached', event)
   } catch (err) {
     if (err instanceof ApiError && err.status === 409) {

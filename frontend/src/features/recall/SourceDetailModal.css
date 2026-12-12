@@ -199,3 +199,6 @@
     min-height: 44px;
   }
 }
+.memory-source { padding-block: 10px; border-top: 1px solid var(--color-divider); }
+.memory-source summary { cursor: pointer; }
+.memory-source p { white-space: pre-wrap; overflow-wrap: anywhere; }

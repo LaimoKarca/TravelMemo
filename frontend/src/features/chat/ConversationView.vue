@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import type { DraftSource } from '@/api/memoryDraft'
+import DraftSources from '@/features/recall/DraftSources.vue'
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
 import AppIcon from '@/components/ui/AppIcon.vue'
 import TemporalPath from '@/components/ui/TemporalPath.vue'
@@ -39,6 +41,7 @@ function rememberConversation(id: string | null) {
 const emit = defineEmits<{
   (e: 'open-trip', tripId: string): void
   (e: 'view-citation', citation: Citation): void
+  (e: 'view-draft', item: DraftSource): void
   (e: 'jump-trip', payload: { tripId: string; eventId: string }): void
 }>()
 
@@ -833,6 +836,7 @@ function handleCitationClick(citation: Citation) {
               </div>
             </div>
 
+            <DraftSources v-if="msg.role === 'assistant' && msg.draft_items?.length" title="未確認草稿中提到" :items="msg.draft_items" @pick="emit('view-draft', $event)" />
             <div v-if="msg.trip_citations?.length" class="trip-citations">
               <button v-for="trip in msg.trip_citations" :key="trip.trip_id" type="button" class="trip-source-link" :disabled="trip.state === 'deleted'" @click="emit('open-trip', trip.trip_id)">{{ trip.name }} <small>{{ trip.start_date }} — {{ trip.end_date }}{{ trip.state === 'changed' ? '・已更新' : trip.state === 'deleted' ? '・已刪除' : '' }}</small></button>
             </div>

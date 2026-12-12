@@ -11,6 +11,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from backend.auth.service import AuthError
 from backend.auth.dependencies import authenticate
+from backend.core.model_usage import call_model
 from backend.llm.safety import evaluate_deterministic_regex, normalize_safety_text
 
 logger = logging.getLogger(__name__)
@@ -76,7 +77,7 @@ class WritingService:
                 raise HTTPException(429, "AI 正在處理其他內容，請稍後再試。")
             self._active_owners.add(owner_id)
         try:
-            result = self._generate(draft)
+            result = self._generate(owner_id, draft)
             if result.decision == "block":
                 raise HTTPException(400, "這段內容無法潤飾，請保留旅程描述後再試。")
             output = result.text.strip()
@@ -93,7 +94,7 @@ class WritingService:
             with self._lock:
                 self._active_owners.discard(owner_id)
 
-    def _generate(self, draft: PolishInput) -> PolishOutput:
+    def _generate(self, owner_id: str, draft: PolishInput) -> PolishOutput:
         factory = self.client_factory
         if factory is None:
             from openai import OpenAI
@@ -104,7 +105,7 @@ class WritingService:
         with factory(
             api_key=self.settings.openai_api_key, timeout=timeout, max_retries=0
         ) as client:
-            response = client.responses.parse(
+            response = call_model(self.settings, owner_id, "writing_polish", client.responses.parse,
                 model=getattr(self.settings, "openai_model", "gpt-6-luna"),
                 instructions=POLISH_INSTRUCTIONS,
                 input=json.dumps({"kind": draft.kind, "draft": draft.text}, ensure_ascii=False),

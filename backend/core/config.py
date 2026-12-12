@@ -39,6 +39,7 @@ class Settings(BaseSettings):
     openai_model: str = "gpt-6-luna"
     openai_timeout: float = Field(default=45, ge=1, le=180)
     openai_max_output_tokens: int = Field(default=2000, ge=128, le=10000)
+    model_usage_log_path: str = ""
     footprint_assist_max_output_tokens: int = Field(default=6000, ge=1000, le=10000)
     footprint_assist_concurrency: int = Field(default=2, ge=1, le=4)
     ai_user_concurrency: int = Field(default=1, ge=1, le=10)
@@ -50,6 +51,7 @@ class Settings(BaseSettings):
     conversation_prompt_max_chars: int = Field(default=24000, ge=18000, le=50000)
     vision_model: str = ""
     media_root: str = "data/media"
+    memory_draft_audio_root: str = ""
     media_upload_max_bytes: int = Field(default=20 * 1024 * 1024, ge=1024)
     media_max_pixels: int = Field(default=50_000_000, ge=1_000_000, le=100_000_000)
     media_max_dimension: int = Field(default=2048, ge=512, le=4096)

@@ -11,29 +11,31 @@ from typing import Any, Literal
 from fastapi import APIRouter, HTTPException, Request, Response
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from backend.recall.adaptive_recall import AdaptiveRecallB
-from backend.conversation.assistant_tools import AssistantTools, is_greeting, standalone_question
-from backend.auth.service import AuthError, AuthService
-from backend.conversation.context_memory import pack_prompt, prepare_memory
-from backend.conversation.store import MemoryConversationStore
 from backend.auth.dependencies import authenticate as authenticate_dep
-from backend.retrieval.directional_retrieval import classify_recall_intent
-from backend.recall.evidence_sufficiency import (
-    reported_relation_supported,
-    reported_values_supported,
-    select_factual_candidates,
-)
-from backend.llm.client import BaseLLM, LLMResult, OpenAILLM
-from backend.travel.locations import location_reference
-from backend.photos.conversation import handle_photo_conversation, resolve_photo_references
+from backend.auth.service import AuthError, AuthService
+from backend.conversation.assistant_tools import AssistantTools, is_greeting, standalone_question
+from backend.conversation.context_memory import pack_prompt, prepare_memory
 from backend.conversation.recall_session import (
     RecallFeedback,
     RecallInteraction,
     RecallSession,
     RecallStateSummary,
 )
+from backend.conversation.store import MemoryConversationStore
+from backend.core.model_usage import audit_owner
+from backend.llm.client import BaseLLM, LLMResult, OpenAILLM
 from backend.llm.safety import SafetyUnavailable, check_request
+from backend.photos.conversation import handle_photo_conversation, resolve_photo_references
+from backend.recall.adaptive_recall import AdaptiveRecallB
+from backend.recall.evidence_sufficiency import (
+    reported_relation_supported,
+    reported_values_supported,
+    select_factual_candidates,
+)
 from backend.recall.temporal_recall import RecallResult, TemporalEvidence, TemporalRecall
+from backend.retrieval.directional_retrieval import classify_recall_intent
+from backend.retrieval.drafts import DraftItem, DraftRecall
+from backend.travel.locations import location_reference
 
 logger = logging.getLogger(__name__)
 
@@ -114,6 +116,7 @@ class MessageCreate(BaseModel):
     photo_ids: list[str] = Field(default_factory=list, max_length=4)
     review_photo_id: str | None = Field(default=None)
     recall_feedback: RecallFeedback | None = None
+    include_drafts: bool = True
 
     @model_validator(mode="after")
     def validate_content_or_photos(self) -> "MessageCreate":
@@ -184,6 +187,7 @@ class Message(BaseModel):
     trip_citations: list[TripCitation] = Field(default_factory=list)
     answer_scope: Literal["memory", "image", "mixed", "general"] = "memory"
     recall_session: RecallStateSummary | None = Field(default=None, exclude_if=lambda value: value is None)
+    draft_items: list[DraftItem] = Field(default_factory=list, exclude_if=lambda value: not value)
 
 
 class MessageListResponse(BaseModel):
@@ -214,6 +218,7 @@ class ConversationService:
         *,
         evidence_gate: bool = False,
         temporal_recall: TemporalRecall | None = None,
+        draft_recall: DraftRecall | None = None,
     ):
         self.settings = settings
         self.search_service = search_service
@@ -223,6 +228,7 @@ class ConversationService:
         self.photo_analyzer = photo_analyzer or getattr(photo_service, "analyzer", None)
         self.evidence_gate = evidence_gate
         self.temporal_recall = temporal_recall
+        self.draft_recall = draft_recall
         self.recall_interaction = RecallInteraction(temporal_recall) if temporal_recall is not None else None
         self.model_name = getattr(settings, "openai_model", "gpt-6-luna")
         self.timeout = float(getattr(settings, "openai_timeout", 45.0))
@@ -246,6 +252,7 @@ class ConversationService:
                 model=self.model_name,
                 timeout=self.timeout,
                 max_output_tokens=self.max_output_tokens,
+                usage_settings=settings,
             )
         self.adaptive_recall = None
         self.adaptive_interaction = None
@@ -557,6 +564,8 @@ class ConversationService:
                 state.candidates = [row for row in state.candidates if interaction.current(owner_id, row)]
                 state.seen = {key: row for key, row in state.seen.items() if interaction.current(owner_id, row)}
                 result_messages[-1]["recall_session"] = state.public()
+            if self.draft_recall and msg.get("draft_references"):
+                result_messages[-1]["draft_items"] = self.draft_recall.verified(owner_id, msg["draft_references"])
         return result_messages
 
     def _verify_trip_citation(self, owner_id, citation):
@@ -662,6 +671,25 @@ class ConversationService:
         review_photo_id: str | None = None,
         recall_feedback: RecallFeedback | dict | None = None,
         *,
+        include_drafts: bool = True,
+        evidence_trace: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        with audit_owner(owner_id):
+            return self._post_message(
+                owner_id, conversation_id, content, photo_ids, review_photo_id, recall_feedback,
+                include_drafts=include_drafts, evidence_trace=evidence_trace,
+            )
+
+    def _post_message(
+        self,
+        owner_id: str,
+        conversation_id: str,
+        content: str = "",
+        photo_ids: list[str] | None = None,
+        review_photo_id: str | None = None,
+        recall_feedback: RecallFeedback | dict | None = None,
+        *,
+        include_drafts: bool = True,
         evidence_trace: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         # 1. Verify conversation exists and belongs to owner
@@ -698,9 +726,23 @@ class ConversationService:
             finally:
                 product_calls[stage] = (count + 1, elapsed + (time.perf_counter() - started) * 1000)
 
+        def save_answer(owner_id, conversation_id, role, content, **options):
+            if (
+                self.draft_recall and include_drafts and not feedback and not pids
+                and content_val.strip() and options.get("answer_scope", "memory") == "memory"
+            ):
+                filters = {"record_scope": "standalone"} if standalone_question(content_val) else None
+                items = self.draft_recall.search(owner_id, content_val, filters=filters)
+                if items:
+                    options["draft_references"] = self.draft_recall.references(items)
+            saved = self.store.add_message(owner_id, conversation_id, role, content, **options)
+            if self.draft_recall and saved and saved.get("draft_references"):
+                saved["draft_items"] = self.draft_recall.verified(owner_id, saved["draft_references"])
+            return saved
+
         def decide(reason: str, status: str, message: str, citations=None, recall_state=None):
             trace["decision_reason"] = reason
-            saved = self.store.add_message(
+            saved = save_answer(
                 owner_id, conversation_id, "assistant", message, status=status,
                 citations=citations or [], created_at=self._iso_now(),
                 **({"recall_state": recall_state.model_dump(mode="json")} if recall_state else {}),
@@ -828,7 +870,7 @@ class ConversationService:
                     review_photo_id=review_photo_id,
                 )
                 if needs_photo_clarify:
-                    return self.store.add_message(
+                    return save_answer(
                         owner_id=owner_id,
                         conversation_id=conversation_id,
                         role="assistant",
@@ -897,7 +939,7 @@ class ConversationService:
 
             if is_greeting(content_val):
                 trace["decision_reason"] = "greeting"
-                return self.store.add_message(owner_id, conversation_id, "assistant",
+                return save_answer(owner_id, conversation_id, "assistant",
                     "嗨！今天想翻翻哪段旅程？也可以問我有哪些旅行手記，或傳張照片一起回想。",
                     status="answered", created_at=self._iso_now(), answer_scope="general")
             continuing_b = self.adaptive_interaction and (
@@ -962,7 +1004,7 @@ class ConversationService:
 
             if needs_clarify:
                 trace["decision_reason"] = "unresolved_reference"
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1011,7 +1053,7 @@ class ConversationService:
             # If search returned clarification directly (e.g. ambiguous direction query)
             if search_result.get("clarification"):
                 trace["decision_reason"] = "search_clarification"
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1120,7 +1162,7 @@ class ConversationService:
             if not candidates_map:
                 trace["decision_reason"] = "no_candidates"
                 # 無有效引用不得呈現有把握答案；缺證據不用LLM補造
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1176,7 +1218,7 @@ class ConversationService:
                 )
             except ValueError:
                 trace["decision_reason"] = "prompt_budget_unavailable"
-                return self.store.add_message(
+                return save_answer(
                     owner_id=owner_id, conversation_id=conversation_id,
                     role="assistant", content="問題或手記內容過長，請縮短問題或指定較小的查詢範圍。",
                     status="unavailable", citations=[], created_at=self._iso_now(),
@@ -1213,7 +1255,7 @@ class ConversationService:
 
             if llm_res.status == "unavailable":
                 trace["decision_reason"] = "generation_unavailable"
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1226,7 +1268,7 @@ class ConversationService:
 
             if llm_res.status == "needs_clarification":
                 trace["decision_reason"] = "model_clarification"
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1239,7 +1281,7 @@ class ConversationService:
 
             if llm_res.status == "insufficient_evidence":
                 trace["decision_reason"] = "model_insufficient_evidence"
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1256,7 +1298,7 @@ class ConversationService:
             # 3. Recheck versions from search_service at response completion; if ANY event is missing or changed -> fail closed
             if not llm_res.cited_event_ids:
                 trace["decision_reason"] = "missing_citations"
-                assistant_msg = self.store.add_message(
+                assistant_msg = save_answer(
                     owner_id=owner_id,
                     conversation_id=conversation_id,
                     role="assistant",
@@ -1272,7 +1314,7 @@ class ConversationService:
                 if eid not in candidates_map:
                     trace["decision_reason"] = "citation_not_supplied"
                     # ANY cited ID not in current evidence -> fail closed
-                    assistant_msg = self.store.add_message(
+                    assistant_msg = save_answer(
                         owner_id=owner_id,
                         conversation_id=conversation_id,
                         role="assistant",
@@ -1289,7 +1331,7 @@ class ConversationService:
                 if cur_event is None:
                     trace["decision_reason"] = "citation_deleted"
                     # Concurrent delete or missing -> fail closed
-                    assistant_msg = self.store.add_message(
+                    assistant_msg = save_answer(
                         owner_id=owner_id,
                         conversation_id=conversation_id,
                         role="assistant",
@@ -1309,7 +1351,7 @@ class ConversationService:
                 if cur_ver != snapshot_ver:
                     trace["decision_reason"] = "citation_changed"
                     # Concurrent update -> fail closed
-                    assistant_msg = self.store.add_message(
+                    assistant_msg = save_answer(
                         owner_id=owner_id,
                         conversation_id=conversation_id,
                         role="assistant",
@@ -1348,7 +1390,7 @@ class ConversationService:
                         if not is_rel_valid:
                             trace["decision_reason"] = "relation_changed"
                             # Concurrent reordering or changed relationship -> fail closed!
-                            assistant_msg = self.store.add_message(
+                            assistant_msg = save_answer(
                                 owner_id=owner_id,
                                 conversation_id=conversation_id,
                                 role="assistant",
@@ -1418,7 +1460,7 @@ class ConversationService:
                     return decide("unsupported_value", "insufficient_evidence", "回答中的部分細節無法從已引用的足跡確認。")
             trace["decision_reason"] = "supported_citations"
             trace["supported_citation_ids"] = [citation["event_id"] for citation in valid_citations]
-            assistant_msg = self.store.add_message(
+            assistant_msg = save_answer(
                 owner_id=owner_id,
                 conversation_id=conversation_id,
                 role="assistant",
@@ -1508,6 +1550,7 @@ def create_conversation_router(
             photo_ids=body.photo_ids,
             review_photo_id=body.review_photo_id,
             recall_feedback=body.recall_feedback,
+            include_drafts=body.include_drafts,
         )
         return msg
 

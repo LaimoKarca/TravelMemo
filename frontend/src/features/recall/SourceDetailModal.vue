@@ -12,6 +12,7 @@ import PhotoGallery from '@/features/media/PhotoGallery.vue'
 import FootprintShare from '@/features/footprints/FootprintShare.vue'
 import LocationLink from '@/features/footprints/LocationLink.vue'
 import { mapsDestination, textAddress } from '@/utils/maps'
+import { getMemoryEventSource, type MemoryEventSource } from '@/api/memoryDraft'
 
 const props = defineProps<{
   visible: boolean
@@ -33,6 +34,9 @@ const isDeleted = ref(false)
 const photos = ref<PhotoDTO[]>([])
 const loadingPhotos = ref(false)
 const photoError = ref(false)
+const memorySource = ref<MemoryEventSource | null>(null)
+const loadingMemory = ref(false)
+const memoryError = ref('')
 
 let loadEventGen = 0
 
@@ -40,6 +44,9 @@ watch(
   () => [props.visible, props.eventId, props.initialEvent] as const,
   async ([visible, id, initEvt]) => {
     sharing.value = null
+    memorySource.value = null
+    loadingMemory.value = false
+    memoryError.value = ''
     if (visible) {
       errorMessage.value = ''
       isDeleted.value = false
@@ -113,6 +120,19 @@ async function loadPhotos(id: string, generation: number) {
   } finally {
     if (generation === loadEventGen) loadingPhotos.value = false
   }
+}
+
+async function revealMemory() {
+  if (!currentEvent.value || loadingMemory.value || memorySource.value) return
+  const ticket = loadEventGen
+  loadingMemory.value = true
+  memoryError.value = ''
+  try {
+    const source = await getMemoryEventSource(currentEvent.value.id)
+    if (ticket === loadEventGen) memorySource.value = source
+  } catch {
+    if (ticket === loadEventGen) memoryError.value = '暫時無法載入原始記憶，請重試。'
+  } finally { if (ticket === loadEventGen) loadingMemory.value = false }
 }
 
 function handleClose() {
@@ -194,6 +214,17 @@ function handleJump() {
           <p class="notes-text">{{ currentEvent.notes }}</p>
         </div>
         <p v-if="photoError" role="status">暫時無法載入照片。</p>
+        <details v-if="!loading && !errorMessage && currentEvent.has_memory_source" class="memory-source" @toggle="($event.target as HTMLDetailsElement).open && revealMemory()">
+          <summary>查看原始記憶</summary>
+          <p v-if="loadingMemory" role="status">正在讀取來源…</p>
+          <p v-if="memoryError" role="alert">{{ memoryError }} <button type="button" class="btn-link" @click="revealMemory">重試</button></p>
+          <template v-if="memorySource">
+            <p>{{ memorySource.original_text }}</p>
+            <template v-if="memorySource.corrected_text !== memorySource.original_text">
+              <strong>修正後的記憶</strong><p>{{ memorySource.corrected_text }}</p>
+            </template>
+          </template>
+        </details>
         <PhotoGallery v-if="!currentEvent.trip_id && (loadingPhotos || photos.length)" :key="currentEvent.id" :photos="photos" :loading="loadingPhotos" :can-delete="false" :can-edit-caption="false" @refresh="loadPhotos(currentEvent.id, loadEventGen)" />
 
       </div>

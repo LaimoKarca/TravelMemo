@@ -18,6 +18,8 @@ const emit = defineEmits<{
   notice: [string, 'success' | 'error']
   unfocus: []
   'photo-deleted': [string]
+  drafts: []
+  'quick-memory': []
 }>()
 const queryInput = ref('')
 const filtersOpen = ref(false)
@@ -265,7 +267,11 @@ function closeAttach(stale: boolean) {
   <section class="daily" aria-labelledby="daily-title">
     <header class="daily-header">
       <h2 id="daily-title" class="workspace-page-title">日常足跡</h2>
-      <button type="button" class="btn btn-primary quick-record" aria-label="記錄日常足跡" title="記錄日常足跡" @click="openEditor(null)"><AppIcon name="plus" /></button>
+      <div class="daily-actions">
+        <button type="button" class="btn btn-secondary quick-memory-desktop" @click="emit('quick-memory')"><AppIcon name="mic" />快速記憶</button>
+        <button type="button" class="btn btn-secondary" @click="emit('drafts')">草稿</button>
+        <button type="button" class="btn btn-primary quick-record" aria-label="記錄日常足跡" title="記錄日常足跡" @click="openEditor(null)"><AppIcon name="plus" /></button>
+      </div>
     </header>
     <form role="search" aria-label="搜尋日常足跡" novalidate @submit.prevent="applyFilters">
       <AppSearchBar v-model="queryInput" lead="submit" custom-clear :maxlength="200" label="搜尋足跡" placeholder="搜尋足跡…">

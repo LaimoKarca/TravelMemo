@@ -1,6 +1,7 @@
 """Private footprint drafts: generation proposes data; only confirmation writes events."""
 
 import asyncio
+from contextlib import nullcontext
 import datetime
 import json
 import logging
@@ -12,6 +13,7 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_valida
 
 from backend.auth.service import AuthError
 from backend.auth.dependencies import authenticate
+from backend.core.model_usage import audit_owner, observe_model
 from backend.travel.locations import MAX_MAP_URL_LENGTH, parse_location
 from backend.llm.safety import evaluate_deterministic_regex, normalize_safety_text
 from backend.travel.api import EventCreate
@@ -146,11 +148,19 @@ class GenerationOutput(BaseModel):
 
 
 class FootprintGenerator:
-    def __init__(self, settings: Any, client_factory=None):
+    def __init__(self, settings: Any, client_factory=None, observe=observe_model):
         self.settings = settings
         self.client_factory = client_factory
+        self.observe = observe
 
     def generate(self, trip: dict, record_date: str, text: str) -> GenerationOutput:
+        return self._generate({"trip": {k: trip.get(k) for k in ("name", "start_date", "end_date", "timezone")},
+                               "record_date": record_date, "description": text}, purpose="trip_draft_organize")
+
+    def generate_unassigned(self, owner: str, record_date: str, timezone: str, text: str) -> GenerationOutput:
+        return self._generate({"trip": None, "record_date": record_date, "timezone": timezone, "description": text}, owner)
+
+    def _generate(self, payload, owner=None, *, purpose="memory_draft_organize"):
         if not getattr(self.settings, "openai_api_key", ""):
             raise RuntimeError("AI unavailable")
         factory = self.client_factory
@@ -159,16 +169,19 @@ class FootprintGenerator:
 
             factory = OpenAI
         timeout = min(90.0, float(getattr(self.settings, "openai_timeout", 45)))
-        with factory(api_key=self.settings.openai_api_key, timeout=timeout, max_retries=0) as client:
+        model = getattr(self.settings, "openai_model", "gpt-6-luna")
+        with (factory(api_key=self.settings.openai_api_key, timeout=timeout, max_retries=0) as client,
+              (self.observe(self.settings, owner, purpose, model) if self.observe else nullcontext(None)) as measured):
             result = client.responses.parse(
-                model=getattr(self.settings, "openai_model", "gpt-6-luna"),
+                model=model,
                 instructions=GENERATE_INSTRUCTIONS,
-                input=json.dumps({"trip": {k: trip.get(k) for k in ("name", "start_date", "end_date", "timezone")},
-                                  "record_date": record_date, "description": text}, ensure_ascii=False),
+                input=json.dumps(payload, ensure_ascii=False),
                 text_format=GenerationOutput, store=False, timeout=timeout,
                 max_output_tokens=min(10000, max(1000, int(getattr(self.settings, "footprint_assist_max_output_tokens", 6000)))),
                 reasoning={"effort": "low"},
             )
+            if measured is not None:
+                measured.response = result
             if not isinstance(result.output_parsed, GenerationOutput):
                 raise TypeError("Invalid structured output")
             return result.output_parsed
@@ -317,7 +330,8 @@ class FootprintAssistant:
         try:
             trip = self._trip(owner, trip_id)
             self._check_date(trip, claimed["record_date"])
-            result = self.generator.generate(trip, claimed["record_date"], claimed["text"])
+            with audit_owner(owner):
+                result = self.generator.generate(trip, claimed["record_date"], claimed["text"])
             result = GenerationOutput.model_validate(result)
             if result.decision == "block":
                 error = "這段內容無法整理，請保留旅程描述後再試。"

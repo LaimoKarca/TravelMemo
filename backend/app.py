@@ -36,6 +36,7 @@ def create_app(
     photo_service=None,
     photo_analyzer=None,
     footprint_generator=None,
+    memory_draft_service=None,
 ):
     settings = settings or get_settings()
     owned = store is None
@@ -45,6 +46,8 @@ def create_app(
     from backend.conversation.service import ConversationService, create_conversation_router
     from backend.conversation.store import MemoryConversationStore, Neo4jConversationStore
     from backend.travel.footprint_assist import FootprintAssistant, create_footprint_router
+    from backend.travel.memory_drafts import MemoryDraftService, create_memory_draft_router
+    from backend.retrieval.drafts import DraftRecall
     from backend.photos.analysis import PhotoAnalysisWorker
     from backend.photos.search import PhotoSearchService
     from backend.photos.store import MemoryPhotoStore, Neo4jPhotoStore
@@ -74,6 +77,7 @@ def create_app(
 
         expansion = RecallExpansion(OpenAIRecallExpansion(
             settings.openai_api_key, settings.openai_model, timeout=min(8.0, settings.openai_timeout),
+            usage_settings=settings,
         ))
     if temporal_enabled or structured or expansion is not None:
         temporal_recall = TemporalRecall(
@@ -95,14 +99,16 @@ def create_app(
     photo_search = PhotoSearchService(settings, photo_service, embedder=shared_embedder)
     photo_worker = PhotoAnalysisWorker(settings, photo_service, analyzer=photo_analyzer, embedder=shared_embedder)
     search_service.photo_search = photo_search
+    footprints = FootprintAssistant(settings, travel_repository, generator=footprint_generator)
+    memory_drafts = memory_draft_service or MemoryDraftService(settings, travel_repository)
+    draft_recall = DraftRecall(memory_drafts, footprints.store)
     conversations = ConversationService(
         settings, search_service, conversation_store, clock=clock, llm=llm,
-        temporal_recall=temporal_recall,
+        temporal_recall=temporal_recall, draft_recall=draft_recall,
     )
     conversations.photo_service = photo_service
     conversations.photo_analyzer = photo_worker.analyzer
     chat_jobs = ChatJobService(conversations)
-    footprints = FootprintAssistant(settings, travel_repository, generator=footprint_generator)
 
     async def cleanup():
         while True:
@@ -127,13 +133,16 @@ def create_app(
         await asyncio.to_thread(chat_jobs.initialize)
         await chat_jobs.start()
         await asyncio.to_thread(footprints.initialize)
+        await asyncio.to_thread(memory_drafts.initialize)
         await footprints.start()
+        await memory_drafts.start()
         if owned:
             tasks.append(asyncio.create_task(search_service.run_worker()))
             tasks.append(asyncio.create_task(photo_worker.run_worker()))
         try:
             yield
         finally:
+            await memory_drafts.stop()
             await footprints.stop()
             await chat_jobs.stop()
             for task in tasks:
@@ -157,7 +166,9 @@ def create_app(
     app.state.search = search_service
     app.state.chat_jobs = chat_jobs
     app.state.footprints = footprints
+    app.state.memory_drafts = memory_drafts
     app.include_router(create_footprint_router(auth, footprints))
+    app.include_router(create_memory_draft_router(auth, memory_drafts))
     app.include_router(create_chat_job_router(auth, chat_jobs))
     app.include_router(create_writing_router(auth, WritingService(settings)))
     app.state.conversations = conversations
@@ -269,6 +280,14 @@ def create_app(
             str(body.email).casefold(),
         )}
 
+    @app.delete("/api/v1/admin/members")
+    def admin_remove_member(body: EmailInput, request: Request):
+        return {"items": auth.remove_member(
+            request.cookies.get("travelmemo_session"),
+            request.headers.get("X-CSRF-Token", ""),
+            str(body.email).casefold(),
+        )}
+
     @app.post("/api/v1/auth/logout", status_code=204)
     def logout(request: Request):
         auth.logout(request.cookies.get("travelmemo_session"), request.headers.get("X-CSRF-Token"))
@@ -284,7 +303,8 @@ def create_app(
 
     app.include_router(create_travel_router(auth, travel_repository, photo_service=photo_service))
     app.include_router(create_search_router(auth, search_service, photo_search=photo_search,
-                                            temporal_recall=temporal_recall))
+                                            temporal_recall=temporal_recall, draft_recall=draft_recall,
+                                            event_source=memory_drafts.event_source))
     app.include_router(create_photo_router(auth, photo_service))
     app.include_router(create_conversation_router(auth, conversations))
     return app

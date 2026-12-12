@@ -350,3 +350,8 @@
 .account-actions { display: flex; align-items: stretch; gap: .35rem; }
 .account-actions .logout-button { flex: 1; min-width: 0; width: auto; }
 .account-actions .admin-button { flex-shrink: 0; padding: .35rem .5rem; font-size: .8125rem; }
+.quick-memory-mobile { display: none; }
+@media (max-width: 768px) {
+  .workspace-content-pane.has-quick-memory { padding-bottom: calc(130px + env(safe-area-inset-bottom, 0px)); }
+  .quick-memory-mobile { display: inline-flex; align-items: center; gap: 7px; position: fixed; bottom: calc(65px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); z-index: 9; min-height: 44px; border-radius: 999px; box-shadow: var(--shadow-md); white-space: nowrap; }
+}

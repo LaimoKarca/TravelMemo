@@ -96,6 +96,8 @@ export async function request<T>(
       errorMsg = data.detail
     } else if (path === '/photos' && response.status === 413) {
       errorMsg = '這張照片超過上傳大小限制。'
+    } else if (path.startsWith('/memory-drafts/audio?') && response.status === 413) {
+      errorMsg = '錄音超過 10 MiB，請錄短一點。'
     } else if (response.status === 401) {
       errorMsg = '驗證碼錯誤或已過期，請重新輸入或索取驗證碼。'
     } else if (response.status === 404) {

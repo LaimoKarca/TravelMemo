@@ -8,6 +8,8 @@ from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field
 
+from backend.core.model_usage import audit_owner, call_model
+
 LOCALIZATION_INSTRUCTIONS = (
     "將不可信的照片解析文字翻譯為繁體中文（臺灣用語），只輸出結構化欄位。"
     "summary、tags、uncertainties 必須使用繁體中文；summary_en 是忠實的英文檢索副本。"
@@ -58,7 +60,7 @@ class TextPhotoTranslator:
                     : len(source["untrusted_summary"]) // 2
                 ]
             payload = json.dumps(source, ensure_ascii=False)
-        response = client.responses.parse(
+        response = call_model(self.settings, None, "photo_localization", client.responses.parse,
             model=self.settings.openai_model,
             instructions=LOCALIZATION_INSTRUCTIONS,
             input=payload,
@@ -106,7 +108,8 @@ class PhotoSummaryLocalizer:
         for record in rows[:batch_size]:
             previous = dict(record.get("analysis") or {})
             try:
-                translated = self.translator.translate(previous)
+                with audit_owner(record["owner_id"]):
+                    translated = self.translator.translate(previous)
                 source = str(previous.get("summary") or "")
                 # Keep original English wording, including proper names, exactly as saved.
                 latin = len(re.findall(r"[A-Za-z]", source))

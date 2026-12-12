@@ -1,0 +1,9 @@
+.draft-sources { display: grid; gap: 6px; margin: 12px 0; padding-block: 8px; border-block-start: 1px solid var(--color-divider); }
+.draft-sources h3, .draft-sources p { margin: 0; }
+.draft-sources h3 { font-size: .94rem; color: var(--color-ink-secondary); }
+.draft-sources ul { list-style: none; margin: 0; padding: 0; }
+.draft-sources li { padding: 8px 0; overflow-wrap: anywhere; }
+.draft-sources li + li { border-top: 1px solid var(--color-divider); }
+.draft-sources small { color: var(--color-subtle); }
+.draft-sources p { white-space: pre-wrap; }
+.draft-sources button { min-height: 36px; padding-inline: 0; }

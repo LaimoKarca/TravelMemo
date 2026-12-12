@@ -1,0 +1,6 @@
+.share-content { display: grid; gap: 0.8rem; padding: 1rem; overflow-y: auto; }
+.share-content label { display: block; }
+.share-content textarea, .share-content select { display: block; width: 100%; margin-top: .4rem; }
+.share-preview { width: 100%; height: auto; max-height: 55vh; object-fit: contain; }
+.share-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.share-limit { color: var(--color-error-text); }

@@ -6,9 +6,10 @@ from typing import Any, Literal
 from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-from backend.auth.service import AuthError, AuthService
 from backend.auth.dependencies import authenticate
+from backend.auth.service import AuthError, AuthService
 from backend.recall.temporal_recall import TemporalEvidence, TemporalRecall
+from backend.retrieval.drafts import DraftItem, DraftRecall
 from backend.travel.api import Event
 
 
@@ -23,6 +24,7 @@ class SearchInput(BaseModel):
     city: str | None = Field(default=None, max_length=200)
     category: str | None = Field(default=None, max_length=200)
     limit: int = Field(default=10, ge=1, le=50)
+    include_drafts: bool = True
 
     @field_validator("query")
     @classmethod
@@ -80,16 +82,19 @@ class SearchResponse(BaseModel):
     recall_summary: str | None = Field(default=None, exclude_if=lambda value: value is None)
     range_complete: bool | None = Field(default=None, exclude_if=lambda value: value is None)
     total_matches: int | None = Field(default=None, exclude_if=lambda value: value is None)
+    draft_items: list[DraftItem] = Field(default_factory=list, exclude_if=lambda value: not value)
 
 
 class EventDetailResponse(Event):
     model_config = ConfigDict(extra="forbid")
     trip_name: str | None = None
+    has_memory_source: bool = False
 
 
 def create_search_router(
     auth: AuthService, service: Any, prefix: str = "/api/v1", photo_search: Any = None, *,
-    temporal_recall: TemporalRecall | None = None,
+    temporal_recall: TemporalRecall | None = None, draft_recall: DraftRecall | None = None,
+    event_source=None,
 ) -> APIRouter:
     router = APIRouter(prefix=prefix)
 
@@ -133,6 +138,8 @@ def create_search_router(
             res = service.search(owner_id=owner_id, query=query, filters=filters, limit=body.limit, **mode)
         if photo_search is not None:
             res["photo_items"] = photo_search.search(owner_id, query, limit=body.limit, **filters)
+        if draft_recall is not None and body.include_drafts and body.query:
+            res["draft_items"] = draft_recall.search(owner_id, body.query, filters=filters, limit=body.limit)
         return res
 
     @router.get("/search/status")
@@ -140,12 +147,14 @@ def create_search_router(
         owner_id = _auth(request, write=False)
         return service.index_status(owner_id)
 
-    @router.get("/events/{id}", response_model=EventDetailResponse)
+    @router.get("/events/{id}", response_model=EventDetailResponse, response_model_exclude_unset=True)
     def get_event(id: str, request: Request):
         owner_id = _auth(request, write=False)
         event_dict = service.get_event(owner_id, id)
         if not event_dict:
             raise HTTPException(status_code=404, detail="找不到指定的事件。")
+        if event_source is not None and event_source(owner_id, id) is not None:
+            return {**event_dict, "has_memory_source": True}
         return event_dict
 
     return router

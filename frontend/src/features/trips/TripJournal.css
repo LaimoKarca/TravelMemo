@@ -686,3 +686,5 @@
 .event-tags { min-width: 0; flex-wrap: wrap; }
 .event-category-pill { overflow-wrap: anywhere; }
 .timezone-notice { font-size: .8rem; color: var(--color-subtle); }
+.trip-list-actions { display: flex; align-items: center; gap: 8px; }
+@media (max-width: 768px) { .trip-list-actions .quick-memory-desktop { display: none; } }

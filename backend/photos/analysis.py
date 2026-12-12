@@ -13,6 +13,8 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
+from backend.core.model_usage import audit_owner, call_model
+
 logger = logging.getLogger(__name__)
 
 VISION_ANALYZER_INSTRUCTIONS = (
@@ -134,6 +136,9 @@ class OpenAIVisionAnalyzer:
 
     def analyze(self, path: Path | str, question: str = "") -> dict[str, Any]:
         """Analyzes an image at the given path, returning structured analysis and safety."""
+        return self._analyze(path, question=question, action="photo_analysis")
+
+    def _analyze(self, path: Path | str, *, question: str, action: str) -> dict[str, Any]:
         image_path = Path(path)
         if not image_path.is_file():
             raise FileNotFoundError(f"Image file not found: {image_path}")
@@ -166,7 +171,7 @@ class OpenAIVisionAnalyzer:
         else:
             input_content.append({"type": "input_text", "text": "Analyze this photo."})
 
-        response = client.responses.parse(
+        response = call_model(self.settings, None, action, client.responses.parse,
             model=self.model,
             instructions=VISION_ANALYZER_INSTRUCTIONS,
             input=[{"role": "user", "content": input_content}],
@@ -198,7 +203,7 @@ class OpenAIVisionAnalyzer:
 
     def review(self, path: Path | str, question: str = "") -> dict[str, Any]:
         """Optional single review call sharing the analysis contract."""
-        return self.analyze(path, question=question)
+        return self._analyze(path, question=question, action="photo_review")
 
 
 def _validate_internal_path(stored_path: Any, media_root: Path) -> Path:
@@ -401,10 +406,11 @@ class PhotoAnalysisWorker:
                 }
             else:
                 try:
-                    try:
-                        result = self.analyzer.analyze(valid_path)
-                    except TypeError:
-                        result = self.analyzer.analyze(valid_path, "")
+                    with audit_owner(owner_id):
+                        try:
+                            result = self.analyzer.analyze(valid_path)
+                        except TypeError:
+                            result = self.analyzer.analyze(valid_path, "")
                 except Exception as exc:  # noqa: BLE001
                     logger.warning("Photo analysis execution error: %s", type(exc).__name__)
                     if hasattr(store, "fail_analysis"):

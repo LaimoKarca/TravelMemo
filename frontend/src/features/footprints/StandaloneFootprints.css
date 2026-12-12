@@ -43,3 +43,5 @@
 .daily-empty { display: grid; justify-items: center; gap: .55rem; padding: 2.75rem .5rem; color: var(--color-subtle); }
 .daily-empty > svg { width: 2rem; height: 2rem; color: var(--color-maple); }
 .load-more { display: flex; justify-content: center; min-width: 7rem; margin: 1rem auto 0; }
+.daily-actions { display: flex; align-items: center; gap: 8px; }
+@media (max-width: 768px) { .daily-actions .quick-memory-desktop { display: none; } }

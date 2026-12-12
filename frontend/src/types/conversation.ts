@@ -91,6 +91,7 @@ export interface Message {
   photo_citations?: PhotoCitation[]
   answer_scope?: AnswerScope
   trip_citations?: TripCitation[]
+  draft_items?: DraftSource[]
   recall_session?: RecallSession
 }
 
@@ -126,3 +127,4 @@ export interface UsageMeResponse {
   daily_limit: number
   model: string
 }
+import type { DraftSource } from '@/api/memoryDraft'

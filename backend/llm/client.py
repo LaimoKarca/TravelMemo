@@ -8,6 +8,7 @@ from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
+from backend.core.model_usage import call_model
 from backend.llm.safety import SafetyDecision, SafetyReason, SafetyUnavailable
 
 logger = logging.getLogger(__name__)
@@ -142,6 +143,7 @@ class OpenAILLM(BaseLLM):
         max_output_tokens: int = 2000,
         safety_timeout: float = 15.0,
         safety_max_output_tokens: int = 512,
+        usage_settings: Any = None,
     ):
         self.api_key = api_key
         self.model = model
@@ -149,6 +151,7 @@ class OpenAILLM(BaseLLM):
         self.max_output_tokens = max_output_tokens
         self.safety_timeout = safety_timeout
         self.safety_max_output_tokens = safety_max_output_tokens
+        self.usage_settings = usage_settings
         self._last_safety_input_tokens: int = 0
         self._last_safety_output_tokens: int = 0
 
@@ -162,7 +165,7 @@ class OpenAILLM(BaseLLM):
             raise RuntimeError("Configuration B provider is unavailable")
         try:
             with OpenAI(api_key=self.api_key, timeout=self.timeout, max_retries=0) as client:
-                response = client.responses.parse(
+                response = call_model(self.usage_settings, None, "recall_adaptive_answer", client.responses.parse,
                     model="gpt-6-luna",
                     instructions=PROMPT,
                     input=json.dumps(packet, ensure_ascii=False),
@@ -197,7 +200,7 @@ class OpenAILLM(BaseLLM):
                 timeout=self.timeout,
                 max_retries=0,
             ) as client:
-                response = client.responses.parse(
+                response = call_model(self.usage_settings, None, "recall_answer", client.responses.parse,
                     model=self.model,
                     instructions=instructions,
                     input=input_text,
@@ -248,7 +251,7 @@ class OpenAILLM(BaseLLM):
         try:
             from openai import OpenAI
             with OpenAI(api_key=self.api_key, timeout=min(self.timeout, 45), max_retries=0) as client:
-                response = client.responses.create(
+                response = call_model(self.usage_settings, None, "recall_tool_selection", client.responses.create,
                     model=self.model, store=False, max_output_tokens=512,
                     reasoning={"effort": "low"}, parallel_tool_calls=False,
                     instructions=("Select read-only tools to answer this travel journal question. "
@@ -291,7 +294,7 @@ class OpenAILLM(BaseLLM):
                 timeout=self.safety_timeout,
                 max_retries=0,
             ) as client:
-                response = client.responses.parse(
+                response = call_model(self.usage_settings, None, "recall_safety", client.responses.parse,
                     model=self.model,
                     instructions=SAFETY_CLASSIFIER_INSTRUCTIONS,
                     input=text,
@@ -345,7 +348,7 @@ class OpenAILLM(BaseLLM):
                 timeout=effective_timeout,
                 max_retries=0,
             ) as client:
-                response = client.responses.parse(
+                response = call_model(self.usage_settings, None, "recall_title", client.responses.parse,
                     model=self.model,
                     instructions=TITLE_SUMMARIZER_INSTRUCTIONS,
                     input=text,
@@ -411,7 +414,7 @@ class OpenAILLM(BaseLLM):
                 timeout=effective_timeout,
                 max_retries=0,
             ) as client:
-                response = client.responses.parse(
+                response = call_model(self.usage_settings, None, "recall_history_summary", client.responses.parse,
                     model=self.model,
                     instructions=CONTEXT_SUMMARY_INSTRUCTIONS,
                     input=input_text,

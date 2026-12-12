@@ -8,8 +8,10 @@ import { ApiError } from '@/api/auth'
 import { useDialogFocus } from '@/components/ui/useDialogFocus'
 import AppIcon from '@/components/ui/AppIcon.vue'
 import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
+import QuickMemoryCapture from './QuickMemoryCapture.vue'
+import { getMemoryDraft, linkMemoryDraftToTrip, type MemoryDraft } from '@/api/memoryDraft'
 
-const props = defineProps<{ visible: boolean; trip: Trip; categories?: string[] }>()
+const props = defineProps<{ visible: boolean; trip: Trip; categories?: string[]; draftId?: string }>()
 const emit = defineEmits<{ (e: 'close'): void; (e: 'saved'): void }>()
 const panel = ref<HTMLElement | null>(null)
 const draft = ref<FootprintDraft | null>(null)
@@ -25,6 +27,10 @@ const error = ref('')
 const dirty = ref(false)
 const conflict = ref(false)
 const success = ref(false)
+const voiceOpen = ref(false)
+const voiceDraft = ref<MemoryDraft | null>(null)
+const voiceChecking = ref(false)
+const voiceLinking = ref(false)
 const confirmAction = ref<'regenerate' | 'discard' | 'reload' | 'leave' | null>(null)
 const busy = computed(() => draft.value?.status === 'queued' || draft.value?.status === 'running')
 const selected = computed(() => items.value.filter(i => i.selected))
@@ -39,6 +45,7 @@ let debounce: ReturnType<typeof setTimeout> | null = null
 let saveTask: Promise<void> | null = null
 let commitRequest: string | null = null
 let generateRequest: string | null = null
+let voiceTimer: ReturnType<typeof setTimeout> | undefined
 
 function invalid(item: FootprintItem) {
   if (!item.place_name?.trim()) return '請補上地點名稱'
@@ -116,7 +123,11 @@ async function load() {
   error.value = ''
   conflict.value = false
   try {
-    const [context, existing] = await Promise.all([getTrip(props.trip.id), api.latestFootprintDrafts(props.trip.id)])
+    const requested = props.draftId
+    const [context, existing] = await Promise.all([
+      getTrip(props.trip.id),
+      requested ? api.getFootprintDraft(props.trip.id, requested).then(item => ({ items: [item] })) : api.latestFootprintDrafts(props.trip.id),
+    ])
     if (!alive || generation !== version) return
     tripInfo.value = context.trip
     if (existing.items.length) adopt(existing.items[0])
@@ -199,16 +210,53 @@ function move(index: number, delta: number) {
 async function close() {
   try { if (!success.value) await flushSave(); emit('close') } catch (err) { report(err); confirmAction.value = 'leave' }
 }
+async function checkVoice() {
+  if (!voiceDraft.value || voiceChecking.value) return
+  clearTimeout(voiceTimer)
+  const id = voiceDraft.value.id
+  const ticket = generation
+  voiceChecking.value = true
+  try {
+    const result = await getMemoryDraft(id)
+    if (!alive || ticket !== generation || voiceDraft.value?.id !== id) return
+    voiceDraft.value = result
+    if (result.status === 'transcribing') voiceTimer = setTimeout(() => void checkVoice(), 1800)
+  } catch (err) { if (alive && ticket === generation) report(err) }
+  finally { if (alive) voiceChecking.value = false }
+}
+function receivedVoice(result: MemoryDraft) {
+  voiceOpen.value = false
+  voiceDraft.value = result
+  if (result.status === 'transcribing') void checkVoice()
+}
+async function applyVoice() {
+  if (!voiceDraft.value?.text.trim() || busy.value || committing.value) return
+  const voice = voiceDraft.value
+  const transcript = voice.text.trim()
+  const combined = description.value.includes(transcript) ? description.value : [description.value.trim(), transcript].filter(Boolean).join('\n\n')
+  if (combined.length > 10000) { error.value = '加入這段轉錄後會超過 10,000 字，請先縮短手記描述。'; return }
+  if (!recordDate.value) { error.value = '先選擇手記內的記錄日期，錄音已保留在草稿。'; return }
+  description.value = combined
+  change()
+  voiceLinking.value = true
+  try {
+    await flushSave()
+    if (!draft.value) return
+    await linkMemoryDraftToTrip(voice.id, { version: voice.version, trip_id: props.trip.id, trip_draft_id: draft.value.id })
+    if (voiceDraft.value?.id === voice.id) voiceDraft.value = null
+  } catch (err) { report(err) }
+  finally { voiceLinking.value = false }
+}
 watch(() => props.visible, (visible) => {
   stopPoll()
-  if (!visible) generation++
+  if (!visible) { generation++; clearTimeout(voiceTimer) }
   else if (!dirty.value) void load()
 }, { immediate: true })
 const { level } = useDialogFocus(() => props.visible, panel, {
-  close: () => { if (!confirmAction.value) void close() },
+  close: () => { if (!confirmAction.value && !voiceOpen.value) void close() },
   initial: () => '.assist-header button'
 })
-onBeforeUnmount(() => { alive = false; generation++; stopPoll(); if (debounce) clearTimeout(debounce) })
+onBeforeUnmount(() => { alive = false; generation++; stopPoll(); clearTimeout(voiceTimer); if (debounce) clearTimeout(debounce) })
 </script>
 
 <template>
@@ -222,6 +270,12 @@ onBeforeUnmount(() => { alive = false; generation++; stopPoll(); if (debounce) c
           <template v-else>
             <div class="record-day"><label for="assist-date">記錄日期</label><input id="assist-date" v-model="recordDate" type="date" class="form-input" :min="tripInfo.start_date" :max="tripInfo.end_date" :disabled="busy || loading || committing" @change="change" /></div>
             <label for="assist-description" class="description-label">說說這一天去了哪裡</label>
+            <button type="button" class="btn btn-secondary" :disabled="busy || loading || committing || voiceDraft?.status === 'transcribing'" @click="voiceOpen = true"><AppIcon name="mic" />錄音輸入</button>
+            <div v-if="voiceDraft" class="generate-row" role="status">
+              <small>{{ voiceDraft.status === 'transcribing' ? '已存成草稿，正在轉錄' : voiceDraft.status === 'failed' ? '轉錄未完成，可從草稿頁重試。' : '轉錄完成' }}</small>
+              <button v-if="voiceDraft.text" type="button" class="btn-link" :disabled="busy || committing || voiceLinking" @click="applyVoice">加入這本手記的描述</button>
+              <button v-else-if="voiceDraft.status === 'transcribing'" type="button" class="btn-link" :disabled="voiceChecking" @click="checkVoice">更新轉錄狀態</button>
+            </div>
             <textarea id="assist-description" v-model="description" class="form-input assist-description" rows="5" maxlength="10000" placeholder="早上去清水寺散步，下午在河邊喝抹茶，靠窗的座位能看到河景…" :disabled="busy || loading || committing" @input="change" />
             <div class="generate-row"><small>{{ saving ? '儲存草稿中…' : dirty ? '尚未儲存' : draft ? '草稿已保留' : '先選日期，再描述行程' }}</small><button type="button" class="btn btn-secondary" :disabled="busy || loading || committing || conflict || !recordDate || !description.trim()" @click="generate"><AppIcon name="wand" />{{ items.length ? '重新整理' : '整理成足跡' }}</button></div>
             <div v-if="busy || loading" class="assist-progress" role="status"><span class="assist-spinner ui-spinner"></span><span>{{ busy ? '正在整理，關閉後也能回來接續' : '正在讀取…' }}</span></div>
@@ -248,6 +302,7 @@ onBeforeUnmount(() => { alive = false; generation++; stopPoll(); if (debounce) c
     </div>
   </Teleport>
   <ConfirmDialog :style="{ zIndex: 1200 }" :visible="!!confirmAction" title="確認草稿操作" :message="confirmMessage" @confirm="confirm" @cancel="confirmAction = null" />
+  <QuickMemoryCapture v-if="visible && voiceOpen" transcribe-only @close="voiceOpen = false" @saved="receivedVoice" />
 </template>
 
 <style scoped src="./FootprintAssistant.css"></style>

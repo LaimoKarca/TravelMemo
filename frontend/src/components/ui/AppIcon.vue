@@ -1,6 +1,7 @@
 <script setup lang="ts">
-defineProps<{ name: 'image' | 'refresh' | 'wand' | 'search' | 'chevron' | 'plus' | 'filter' | 'logout' | 'edit' | 'trash' | 'camera' | 'pin' | 'map' | 'jump' | 'save' | 'back' | 'close' | 'more' | 'book-in' }>()
+defineProps<{ name: 'image' | 'refresh' | 'wand' | 'search' | 'chevron' | 'plus' | 'filter' | 'logout' | 'edit' | 'trash' | 'camera' | 'pin' | 'map' | 'jump' | 'save' | 'back' | 'close' | 'more' | 'book-in' | 'mic' }>()
 const paths = {
+  mic: 'M10 6a3 3 0 1 1 6 0v6a3 3 0 1 1-6 0ZM6 11v1a7 7 0 0 0 14 0v-1m-7 8v4m-3 0h6',
   more: 'M5 12h.01M12 12h.01M19 12h.01',
   map: 'm3 6 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM9 3v17M17 6v17',
   'book-in': 'M20 12v9H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h2M3 18a3 3 0 0 1 3-3h14M14 2v9m-4-4 4 4 4-4',

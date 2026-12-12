@@ -8,6 +8,7 @@ from typing import Any
 from fastapi import HTTPException
 
 from backend.conversation.assistant_tools import standalone_question
+from backend.core.model_usage import audit_owner
 from backend.llm.client import BaseLLM, LLMResult
 from backend.travel.locations import location_reference
 
@@ -270,7 +271,8 @@ def maybe_review_photo(
     try:
         if hasattr(photo_service, "content"):
             img_path = photo_service.content(owner_id, target_id, thumbnail=False)
-            reviewed = analyzer.review(img_path, question=query)
+            with audit_owner(owner_id):
+                reviewed = analyzer.review(img_path, question=query)
             if not isinstance(reviewed, dict):
                 logger.warning("Photo review returned malformed non-dict output")
                 return photo_record

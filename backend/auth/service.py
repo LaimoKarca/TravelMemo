@@ -37,8 +37,18 @@ class AuthService:
     def _invites(self, tx):
         return (tx.get(self.INVITATIONS_KEY) or {}).get("entries", {})
 
-    def _eligible(self, tx, email):
-        return email in self.settings.emails or email in self._invites(tx)
+    def _grant_id(self, tx, email):
+        if email in self.settings.emails:
+            return "configured"
+        invitation = self._invites(tx).get(email)
+        if invitation is None:
+            return None
+        # Invites from before grant tracking remain eligible for fresh codes.
+        return invitation.get("grant_id") or "legacy:" + self.digest(email)
+
+    def _record_matches_grant(self, tx, email, record):
+        grant_id = self._grant_id(tx, email)
+        return grant_id is not None and record.get("grant_id", "configured") == grant_id
 
     def public_user(self, user):
         owner = getattr(self.settings, "admin_email", "")
@@ -69,10 +79,25 @@ class AuthService:
     def add_member(self, token, csrf, email):
         with self.store.atomic() as tx:
             actor = self._require_admin(tx, token, csrf, write=True)
-            if not self._eligible(tx, email):
-                invites = self._invites(tx)
-                invites[email] = {"invited_at": self.clock(), "invited_by": actor["id"]}
+            invites = self._invites(tx)
+            if email not in self.settings.emails and email not in invites:
+                invites[email] = {
+                    "invited_at": self.clock(),
+                    "invited_by": actor["id"],
+                    "grant_id": secrets.token_urlsafe(24),
+                }
                 tx.put(self.INVITATIONS_KEY, {"entries": invites})
+            return self._members(tx)
+
+    def remove_member(self, token, csrf, email):
+        with self.store.atomic() as tx:
+            self._require_admin(tx, token, csrf, write=True)
+            if email in self.settings.emails:
+                raise AuthError(409, "此信箱由伺服器設定管理，無法在這裡撤銷。")
+            invites = self._invites(tx)
+            if invites.pop(email, None) is not None:
+                tx.put(self.INVITATIONS_KEY, {"entries": invites})
+                tx.delete("otp:" + self.digest(email))
             return self._members(tx)
 
     def request_code(self, email, ip):
@@ -80,9 +105,8 @@ class AuthService:
         key = "otp:" + self.digest(email)
         code = f"{secrets.randbelow(1000000):06d}"
         error = None
-        eligible = False
         with self.store.atomic() as tx:
-            eligible = self._eligible(tx, email)
+            grant_id = self._grant_id(tx, email)
             ip_ok = self.bucket(tx, "send-ip:" + ip, self.settings.ip_hourly_limit, now)
             mail_ok = self.bucket(tx, "send-email:" + email, self.settings.email_hourly_limit, now)
             cooldown_ok = self.bucket(
@@ -90,11 +114,12 @@ class AuthService:
             )
             if not ip_ok or not mail_ok or not cooldown_ok:
                 error = AuthError(429, "請稍後再要求驗證碼。")
-            elif eligible:
+            elif grant_id is not None:
                 tx.put(
                     key,
                     {
                         "digest": self.digest(email + ":" + code),
+                        "grant_id": grant_id,
                         "attempts": 0,
                         "issued_at": now,
                         "expires_at": now + self.settings.otp_seconds,
@@ -102,14 +127,15 @@ class AuthService:
                 )
         if error:
             raise error
-        if eligible:
+        if grant_id is not None:
             try:
                 self.sender(email, code)
             except (OSError, smtplib.SMTPException, AuthError):
                 # Do not delete a newer challenge issued by another request.
                 with self.store.atomic() as tx:
                     current = tx.get(key)
-                    if current and current["digest"] == self.digest(email + ":" + code):
+                    if (current and current["digest"] == self.digest(email + ":" + code)
+                            and current.get("grant_id") == grant_id):
                         tx.delete(key)
                 raise AuthError(503, "驗證碼暫時無法寄送，請稍後再試。") from None
 
@@ -125,8 +151,8 @@ class AuthService:
             record = tx.get(key)
             if (
                 not throttled
-                and self._eligible(tx, email)
                 and record
+                and self._record_matches_grant(tx, email, record)
                 and record["expires_at"] > now
                 and record["attempts"] < self.settings.otp_attempts
             ):
@@ -142,6 +168,7 @@ class AuthService:
                         {
                             "user": user,
                             "csrf_token": csrf,
+                            "grant_id": record.get("grant_id", "configured"),
                             "expires_at": now + self.settings.session_days * 86400,
                         },
                     )
@@ -158,7 +185,7 @@ class AuthService:
             if (
                 record
                 and record["expires_at"] > self.clock()
-                and self._eligible(tx, record["user"]["email"])
+                and self._record_matches_grant(tx, record["user"]["email"], record)
             ):
                 return record
         raise AuthError(401, "請先登入。")

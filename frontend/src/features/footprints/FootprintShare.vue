@@ -10,6 +10,7 @@ import { shareText, renderShareCard } from './footprintShare'
 const props = defineProps<{ event: Event | null }>()
 const emit = defineEmits<{ close: [] }>()
 const notes = ref('')
+const notesCount = computed(() => Array.from(notes.value).length)
 const includeAddress = ref(false)
 const includeInvitation = ref(false)
 const photos = ref<PhotoDTO[]>([])
@@ -123,7 +124,8 @@ onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
     <div v-if="event" class="share-content">
       <strong>{{ event.place_name }}</strong>
       <p>{{ event.date }} {{ event.city }}</p>
-      <label>分享心得（可選取或編輯摘要）<textarea v-model="notes" class="form-input" rows="4" /></label>
+      <label>分享心得（可選取或編輯摘要）<textarea v-model="notes" class="form-input" rows="4" aria-describedby="share-notes-count" /></label>
+      <p id="share-notes-count" :class="{ 'share-limit': notesCount > 1000 }">圖片心得 {{ notesCount }}／1,000 字<span v-if="notesCount > 1000">。請縮短摘要或改用複製文字。</span></p>
       <label v-if="textAddress(event.address)"><input v-model="includeAddress" type="checkbox"> 包含詳細地址</label>
       <label><input v-model="includeInvitation" type="checkbox"> 附上 TravelMemo 首頁邀請</label>
       <label>照片（選填）
@@ -133,7 +135,7 @@ onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
         </select>
       </label>
       <p v-if="photoError" role="status">{{ photoError }}</p>
-      <button type="button" class="btn btn-primary" :disabled="rendering" @click="generate">{{ rendering ? '正在產生…' : '產生分享圖片' }}</button>
+      <button type="button" class="btn btn-primary" :disabled="rendering || notesCount > 1000" @click="generate">{{ rendering ? '正在產生…' : '產生分享圖片' }}</button>
       <img v-if="previewUrl" :src="previewUrl" class="share-preview" alt="實際匯出的 PNG 預覽">
       <div class="share-actions" v-if="imageFile">
         <button v-if="canShareImage" type="button" class="btn btn-primary" @click="shareImage">分享圖片</button>
@@ -145,10 +147,4 @@ onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
     </div>
   </AppDialogFrame>
 </template>
-<style scoped>
-.share-content { display: grid; gap: 0.8rem; padding: 1rem; overflow-y: auto; }
-.share-content label { display: block; }
-.share-content textarea, .share-content select { display: block; width: 100%; margin-top: .4rem; }
-.share-preview { width: 100%; height: auto; max-height: 55vh; object-fit: contain; }
-.share-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
-</style>
+<style scoped src="./FootprintShare.css"></style>
