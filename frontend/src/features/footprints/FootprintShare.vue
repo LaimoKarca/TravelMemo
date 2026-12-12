@@ -13,7 +13,26 @@ const emit = defineEmits<{ close: [] }>()
 const notes = ref('')
 const notesCount = computed(() => Array.from(notes.value).length)
 const includeAddress = ref(false)
-const includeInvitation = ref(false)
+const manualCopy = ref(false)
+const content = ref<HTMLElement | null>(null)
+watch(() => Boolean(props.event), (visible, _, cleanup) => {
+  if (!visible) return
+  const layers = [document.documentElement, document.body,
+    ...Array.from(document.querySelectorAll<HTMLElement>('.workspace-main, .dialog-card *'))]
+    .filter(el => !el.closest('.share-panel') && (el === document.documentElement || el === document.body ||
+      el.matches('.workspace-main') || /auto|scroll/.test(getComputedStyle(el).overflowY)))
+  const restore = layers.map(el => {
+    const { overflowY, overscrollBehaviorY } = el.style
+    const top = el.scrollTop
+    el.style.overflowY = 'hidden'
+    el.style.overscrollBehaviorY = 'none'
+    return () => {
+      Object.assign(el.style, { overflowY, overscrollBehaviorY })
+      el.scrollTop = top
+    }
+  })
+  cleanup(() => restore.forEach(fn => fn()))
+}, { immediate: true })
 const photos = ref<PhotoDTO[]>([])
 const selectedPhoto = ref('')
 const loadingPhotos = ref(false)
@@ -22,6 +41,7 @@ const previewActions = ref<HTMLElement | null>(null)
 const previewUrl = ref('')
 const imageFile = ref<File | null>(null)
 const error = ref('')
+let copyTimer: ReturnType<typeof setTimeout> | undefined
 const notice = ref('')
 const rendering = ref(false)
 let generation = 0
@@ -32,7 +52,7 @@ const payload = computed(() => props.event ? {
   city: props.event.city || '',
   address: includeAddress.value ? textAddress(props.event.address) || '' : '',
   notes: notes.value,
-  invitation: includeInvitation.value ? window.location.origin + '/' : ''
+  invitation: window.location.origin + '/'
 } : null)
 const copyContent = computed(() => payload.value ? shareText(payload.value) : '')
 const canShareImage = computed(() => {
@@ -48,7 +68,6 @@ watch(() => props.event, async event => {
   const seq = ++photoGeneration
   notes.value = event?.notes || ''
   includeAddress.value = false
-  includeInvitation.value = false
   selectedPhoto.value = ''
   photos.value = []
   photoError.value = ''
@@ -65,6 +84,7 @@ watch(() => props.event, async event => {
   }
 }, { immediate: true })
 watch([payload, selectedPhoto], () => {
+  manualCopy.value = false
   generation++
   clearPreview()
   error.value = ''
@@ -96,7 +116,7 @@ async function generate() {
     previewUrl.value = URL.createObjectURL(blob)
     await nextTick()
     previewActions.value?.querySelector('button')?.focus({ preventScroll: true })
-    previewActions.value?.scrollIntoView?.({ block: 'nearest' })
+    if (content.value) content.value.scrollTop = content.value.scrollHeight
   } catch {
     if (seq === generation) error.value = '無法產生圖片，請縮短心得或取消照片後再試。'
   } finally {
@@ -118,20 +138,27 @@ function download() {
   a.click()
 }
 async function copy() {
-  try { await navigator.clipboard.writeText(copyContent.value); notice.value = '已複製文字。' }
-  catch { error.value = '無法自動複製，請手動選取下方文字。' }
+  manualCopy.value = false
+  notice.value = error.value = ''
+  clearTimeout(copyTimer)
+  try {
+    await navigator.clipboard.writeText(copyContent.value)
+    notice.value = '已複製文字。'
+    copyTimer = setTimeout(() => { notice.value = '' }, 2200)
+  }
+  catch { manualCopy.value = true; error.value = '無法自動複製，請手動選取下方文字。' }
 }
-onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
+onBeforeUnmount(() => { clearTimeout(copyTimer); generation++; photoGeneration++; clearPreview() })
 </script>
 <template>
-  <AppDialogFrame :visible="Boolean(event)" label="分享足跡" initial-focus=".share-close" @close="emit('close')">
+  <Teleport to="body">
+  <AppDialogFrame panel-class="share-panel" :visible="Boolean(event)" label="分享足跡" initial-focus=".share-close" @close="emit('close')">
     <header class="utility-heading"><h3>分享足跡</h3><button type="button" class="icon-button share-close" aria-label="關閉" title="關閉" @click="emit('close')"><AppIcon name="close" /></button></header>
-    <div v-if="event" class="share-content">
+    <div v-if="event" ref="content" class="share-content">
       <div class="share-place"><strong>{{ event.place_name }}</strong><span>{{ event.date }}{{ event.city ? ' · ' + event.city : '' }}</span></div>
       <label>分享心得（可選取或編輯摘要）<textarea v-model="notes" class="form-input" rows="4" aria-describedby="share-notes-count" /></label>
       <p id="share-notes-count" :class="{ 'share-limit': notesCount > 1000 }">圖片心得 {{ notesCount }}／1,000 字<span v-if="notesCount > 1000">。請縮短摘要或改用複製文字。</span></p>
       <label class="share-toggle" v-if="textAddress(event.address)"><input v-model="includeAddress" type="checkbox"> 包含詳細地址</label>
-      <label class="share-toggle"><input v-model="includeInvitation" type="checkbox"> 附上 TravelMemo 首頁邀請</label>
       <label>照片（選填）
         <select v-model="selectedPhoto" class="form-input" :disabled="loadingPhotos">
           <option value="">不包含照片</option>
@@ -145,10 +172,11 @@ onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
         <button v-if="canShareImage" type="button" class="btn btn-primary" @click="shareImage">分享圖片</button>
         <button type="button" class="btn btn-secondary" @click="download">下載 PNG</button>
       </div>
-      <label>文字分享預覽<textarea class="form-input" readonly rows="5" :value="copyContent" /></label>
-      <button type="button" class="btn btn-secondary" @click="copy">複製文字</button>
+      <button type="button" class="btn btn-secondary" @click="copy">複製分享文字</button>
       <p v-if="notice" role="status">{{ notice }}</p><p v-if="error" role="alert">{{ error }}</p>
+      <textarea v-if="manualCopy" aria-label="手動複製文字" class="form-input" readonly rows="4" :value="copyContent" />
     </div>
   </AppDialogFrame>
+  </Teleport>
 </template>
 <style scoped src="./FootprintShare.css"></style>

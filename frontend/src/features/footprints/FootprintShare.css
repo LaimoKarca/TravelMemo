@@ -1,4 +1,4 @@
-.share-content { display: grid; gap: 0.8rem; padding: 1rem; overflow-y: auto; }
+.share-content { display: grid; min-height: 0; align-content: start; gap: 0.8rem; padding: 1rem; overflow-y: auto; }
 .share-content label { display: block; }
 .share-content textarea, .share-content select { display: block; width: 100%; margin-top: .4rem; }
 .share-preview { width: 100%; height: auto; max-height: 55vh; object-fit: contain; }
@@ -10,7 +10,11 @@
 .share-place span, #share-notes-count:not(.share-limit) { font-size: var(--font-meta); color: var(--color-subtle); }
 #share-notes-count { text-align: right; margin-top: -.5rem; }
 .share-content .share-toggle { display: flex; gap: .6rem; align-items: center; min-height: 44px; cursor: pointer; }
-.share-toggle + .share-toggle { margin-top: -.8rem; }
+
 .share-toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--color-primary); }
 .share-actions { scroll-margin-bottom: 1rem; }
 .share-actions .btn { flex: 1; white-space: nowrap; }
+
+.utility-heading { touch-action: pinch-zoom; flex-shrink: 0; }
+.share-content textarea { font-size: max(16px, 1rem); }
+.share-content p { margin-block: 0; }

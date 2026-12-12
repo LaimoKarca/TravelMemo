@@ -13,7 +13,7 @@ export function shareText(data: SharePayload): string {
     [data.date, data.city].filter(Boolean).join(' · '),
     data.address,
     data.notes,
-    data.invitation ? '一起來使用 TravelMemo 吧！\n' + data.invitation : ''
+    'TravelMemo\n' + data.invitation
   ].filter(Boolean).join('\n\n')
 }
 
@@ -27,8 +27,11 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): strin
     const chars = segmenter ? Array.from(segmenter.segment(paragraph), part => part.segment) : Array.from(paragraph)
     for (const char of chars) {
       if (line && ctx.measureText(line + char).width > width) {
-        lines.push(line)
-        line = char
+        const tail = line.match(/(?:\d+(?:[.,]\d+)*|[（「『【])$/u)?.[0]
+        const carry = tail && tail !== line && (/[元年月日點人公里分秒折%％\d]/u.test(char) || /[（「『【]/u.test(tail))
+          ? tail : /^[，。！？；：、）」』】…]/u.test(char) ? Array.from(line).at(-1)! : ''
+        lines.push(line.slice(0, line.length - carry.length))
+        line = carry + char
       } else line += char
     }
     // Keep short captions balanced, including trailing emoji and punctuation.
@@ -37,7 +40,9 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): strin
       const previous = segmenter ? Array.from(segmenter.segment(lines[last]), part => part.segment) : Array.from(lines[last])
       while (previous.length > 1 && ctx.measureText(line).width < ctx.measureText(previous.join('')).width) {
         const next = previous.at(-1)! + line
-        if (ctx.measureText(next).width > width) break
+        if (/^[，。！？；：、）」』】…]/u.test(next) || /[（「『【]$/u.test(previous.at(-2)!) ||
+            (/\d$/u.test(previous.at(-2)!) && /^[元年月日點人公里分秒折%％\d]/u.test(next)) ||
+            ctx.measureText(next).width > width) break
         line = next
         previous.pop()
       }
@@ -50,7 +55,9 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): strin
 
 export async function renderShareCard(data: SharePayload, image?: ImageBitmap): Promise<Blob> {
   if (Array.from(data.notes).length > 1000) throw new Error('notes too long')
-  await document.fonts?.ready
+  const logo = new Image()
+  logo.src = '/travelmemo-mark.svg'
+  await Promise.all([document.fonts?.ready, logo.decode()])
   const canvas = document.createElement('canvas')
   const ctx = canvas.getContext('2d')
   if (!ctx) throw new Error('canvas unavailable')
@@ -62,20 +69,19 @@ export async function renderShareCard(data: SharePayload, image?: ImageBitmap): 
     { text: data.place, font: '700 72px ' + font, line: 96, color: ink, gap: 20 },
     { text: data.address, font: '34px ' + font, line: 52, color: muted, gap: 20 },
     { text: data.notes, font: '46px ' + font, line: 72, color: ink, gap: 36 },
-    { text: data.invitation ? '一起來使用 TravelMemo 吧！\n' + data.invitation : '', font: '32px ' + font, line: 48, color: muted, gap: 24 }
   ].map(b => { ctx.font = b.font; return { ...b, lines: b.text ? wrap(ctx, b.text, contentWidth) : [] } })
   const scale = image ? Math.min(contentWidth / image.width, 1080 / image.height) : 0
   const photoHeight = image ? Math.round(image.height * scale) : 0
   const bodyHeight = blocks.reduce((n,b) => n + (b.lines.length ? b.lines.length * b.line + b.gap : 0), 0)
     + (image ? photoHeight + 40 : 0)
-  const height = Math.max(640, margin + bodyHeight + 138)
+  const height = Math.max(640, margin + bodyHeight + 168)
   if (height > 6000) throw new Error('card too tall')
   canvas.width = width
   canvas.height = height
   ctx.fillStyle = '#FAF5EA'
   ctx.fillRect(0, 0, width, height)
   ctx.textBaseline = 'top'
-  let y = (height - 138 - bodyHeight + margin) / 2
+  let y = (height - 168 - bodyHeight + margin) / 2
   for (const [index, block] of blocks.entries()) {
     if (block.lines.length) {
       ctx.font = block.font
@@ -94,19 +100,28 @@ export async function renderShareCard(data: SharePayload, image?: ImageBitmap): 
   }
 
   // A short trail leads to the signature, outside the personal content.
-  const baseline = height - 88
-  ctx.fillStyle = maple
-  ctx.font = '600 34px ' + font
+  const baseline = height - 102
+  const right = width - margin - 110
+  const url = data.invitation.replace(/^https?:\/\//, '').replace(/\/$/, '')
+  ctx.drawImage(logo, width - margin - 90, baseline - 45, 90, 90)
   ctx.textAlign = 'right'
   ctx.textBaseline = 'middle'
-  ctx.fillText('TravelMemo', width - margin, baseline)
-  const end = width - margin - ctx.measureText('TravelMemo').width - 44
+  ctx.fillStyle = maple
+  ctx.font = '700 40px ' + font
+  ctx.fillText('TravelMemo', right, baseline - 23)
+  const brandWidth = ctx.measureText('TravelMemo').width
+  ctx.fillStyle = muted
+  ctx.font = '32px ' + font
+  const linkWidth = Math.min(610, ctx.measureText(url).width)
+  ctx.fillText(url, right, baseline + 25, 610)
+  ctx.fillStyle = maple
+  const end = right - Math.max(brandWidth, linkWidth) - 44
   ctx.strokeStyle = '#C2A48C'
   ctx.lineWidth = 3
   ctx.setLineDash([9, 11])
   ctx.beginPath()
   ctx.moveTo(margin, baseline)
-  ctx.bezierCurveTo(290, baseline - 62, 420, baseline + 58, end, baseline)
+  ctx.bezierCurveTo(margin + (end - margin) * .35, baseline - 62, margin + (end - margin) * .65, baseline + 58, end, baseline)
   ctx.stroke()
   for (const x of [margin, end]) {
     ctx.beginPath()
