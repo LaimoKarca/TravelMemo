@@ -274,7 +274,7 @@
   padding: 1rem 0;
   display: flex;
   flex-direction: column;
-  gap: var(--space-section);
+  gap: 1rem;
   width: 100%;
   min-height: 0;
 }
@@ -346,6 +346,17 @@
   letter-spacing: 0.04em;
 }
 
+.message-card.message-user {
+  align-self: flex-end;
+  width: fit-content;
+  max-width: 86%;
+  box-sizing: border-box;
+  padding: .5rem .8rem;
+  border-radius: 14px 14px 4px 14px;
+  background: var(--color-maple-subtle);
+  overflow-wrap: anywhere;
+}
+.message-user .message-header { justify-content: flex-end; }
 .message-user .message-role-label {
   color: var(--color-maple);
 }
@@ -827,7 +838,7 @@
 
   .messages-stream {
     padding: var(--space-control) 0;
-    gap: var(--space-section);
+    gap: 1rem;
   }
 }
 

@@ -176,7 +176,7 @@ function handleResetFilters() {
           </button>
           <button
             type="submit"
-            class="btn btn-primary search-submit-btn"
+            class="icon-button search-submit-btn"
             :disabled="!canSearch"
           >
             <AppIcon name="search" />

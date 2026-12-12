@@ -188,18 +188,7 @@
   color: var(--color-subtle);
 }
 
-.trip-meta-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: auto;
-  padding-top: 0.25rem;
-}
-
-.trip-tz-text {
-  font-size: 0.6875rem;
-  color: var(--color-subtle);
-}
+.trip-title-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
 
 .trip-card-actions {
   display: flex;

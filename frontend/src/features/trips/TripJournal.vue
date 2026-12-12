@@ -817,17 +817,8 @@ defineExpose({ openTrip, openTripDraft, backToTripList, handlePhotoDeleted, acti
           </div>
           <div class="trip-card-content">
             <span class="trip-date">{{ trip.start_date }} ~ {{ trip.end_date }}</span>
-            <h3 class="trip-name">{{ trip.name }}</h3>
-
-            <p v-if="trip.description" class="trip-desc">
-              {{ trip.description }}
-            </p>
-            <p v-else class="trip-desc is-empty">
-              未填寫隨筆備忘
-            </p>
-
-            <div class="trip-meta-row">
-              <span class="trip-tz-text">{{ trip.timezone }}</span>
+            <div class="trip-title-row">
+              <h3 class="trip-name">{{ trip.name }}</h3>
               <div class="trip-card-actions" @click.stop @keydown.stop>
                 <button
                   type="button"
@@ -855,6 +846,12 @@ defineExpose({ openTrip, openTripDraft, backToTripList, handlePhotoDeleted, acti
                 </button>
               </div>
             </div>
+            <p v-if="trip.description" class="trip-desc">
+              {{ trip.description }}
+            </p>
+            <p v-else class="trip-desc is-empty">
+              未填寫隨筆備忘
+            </p>
           </div>
 
         </article>

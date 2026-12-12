@@ -527,7 +527,10 @@
 .trip-selector-wrap { display: flex; flex-direction: column; gap: .35rem; }
 .empty-title, .empty-desc { text-wrap: pretty; }
 
-.search-submit-btn.btn {
+.search-submit-btn {
+  background: transparent;
+  border: 0;
+  color: var(--color-maple);
   display: grid;
   place-items: center;
   flex: 0 0 var(--size-control);
