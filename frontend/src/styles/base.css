@@ -227,3 +227,9 @@ input.form-input[type="time"]::-webkit-date-and-time-value { min-width: 0; text-
   input:not(.otp-input):not([type=file]):not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit]),
   select, textarea { font-size: max(16px, 1rem) !important; }
 }
+
+body { touch-action: manipulation; }
+.dialog-icon-actions > .btn:only-child { grid-column: 1 / -1; }
+@media (pointer: coarse) {
+  body :is(input, select, textarea).form-input { font-size: max(16px, 1rem); }
+}

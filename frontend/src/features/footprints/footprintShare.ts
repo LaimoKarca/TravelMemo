@@ -66,23 +66,38 @@ export async function renderShareCard(data: SharePayload, image?: ImageBitmap): 
   const maple = '#A45030', ink = '#382F28', muted = '#6C5B4D'
   const blocks = [
     { text: [data.date.replaceAll('-', '.'), data.city].filter(Boolean).join('  ·  '), font: '500 36px ' + font, line: 52, color: maple, gap: 20 },
-    { text: data.place, font: '700 72px ' + font, line: 96, color: ink, gap: 20 },
+    { text: data.place, font: '700 68px "Songti TC", "PMingLiU", serif', line: 96, color: ink, gap: 20 },
     { text: data.address, font: '34px ' + font, line: 52, color: muted, gap: 20 },
     { text: data.notes, font: '46px ' + font, line: 72, color: ink, gap: 36 },
   ].map(b => { ctx.font = b.font; return { ...b, lines: b.text ? wrap(ctx, b.text, contentWidth) : [] } })
-  const scale = image ? Math.min(contentWidth / image.width, 1080 / image.height) : 0
+  const scale = image ? Math.min(contentWidth / image.width, 1300 / image.height) : 0
   const photoHeight = image ? Math.round(image.height * scale) : 0
   const bodyHeight = blocks.reduce((n,b) => n + (b.lines.length ? b.lines.length * b.line + b.gap : 0), 0)
-    + (image ? photoHeight + 40 : 0)
+    + (image ? photoHeight + 56 : 0)
   const height = Math.max(640, margin + bodyHeight + 168)
   if (height > 6000) throw new Error('card too tall')
   canvas.width = width
   canvas.height = height
-  ctx.fillStyle = '#FAF5EA'
+  ctx.fillStyle = '#EDE5D8'
   ctx.fillRect(0, 0, width, height)
+  ctx.save()
+  ctx.shadowColor = 'rgba(64,42,25,.18)'
+  ctx.shadowBlur = 18
+  ctx.shadowOffsetY = 6
+  ctx.fillStyle = '#FFFCF5'
+  ctx.fillRect(22, 20, width - 44, height - 44)
+  ctx.restore()
   ctx.textBaseline = 'top'
   let y = (height - 168 - bodyHeight + margin) / 2
-  for (const [index, block] of blocks.entries()) {
+  if (image) {
+    const w = image.width * scale
+    const x = (width - w) / 2
+    ctx.drawImage(image, x, y, w, photoHeight)
+    ctx.strokeStyle = 'rgba(62,42,18,.13)'
+    ctx.strokeRect(x, y, w, photoHeight)
+    y += photoHeight + 56
+  }
+  for (const block of blocks) {
     if (block.lines.length) {
       ctx.font = block.font
       ctx.fillStyle = block.color
@@ -92,11 +107,7 @@ export async function renderShareCard(data: SharePayload, image?: ImageBitmap): 
       }
       y += block.gap
     }
-    if (index === 2 && image) {
-      const w = image.width * scale
-      ctx.drawImage(image, (width - w) / 2, y + 8, w, photoHeight)
-      y += photoHeight + 40
-    }
+
   }
 
   // A short trail leads to the signature, outside the personal content.

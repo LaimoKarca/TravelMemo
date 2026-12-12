@@ -2,7 +2,7 @@
 .share-content label { display: block; }
 .share-content textarea, .share-content select { display: block; width: 100%; margin-top: .4rem; }
 .share-preview { width: 100%; height: auto; max-height: 55vh; object-fit: contain; }
-.share-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.share-actions { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
 .share-limit { color: var(--color-error-text); }
 
 .share-content { grid-template-columns: minmax(0, 1fr); overscroll-behavior: contain; }
@@ -13,7 +13,8 @@
 
 .share-toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--color-primary); }
 .share-actions { scroll-margin-bottom: 1rem; }
-.share-actions .btn { flex: 1; white-space: nowrap; }
+.share-actions > .btn { display: flex; align-items: center; gap: .4rem; white-space: nowrap; padding-inline: .2rem; }
+@media (max-width: 520px) { .share-actions > .btn { flex-direction: column; gap: .2rem; font-size: .875rem; } }
 
 .utility-heading { touch-action: pinch-zoom; flex-shrink: 0; }
 .share-content textarea { font-size: max(16px, 1rem); }

@@ -128,15 +128,6 @@
   text-align: right;
 }
 
-.dialog-footer {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  padding: 0;
-  flex: 0 0 auto;
-  background-color: var(--color-paper);
-}
-
 .jump-btn {
   display: inline-flex;
   gap: 0.5rem;
@@ -188,16 +179,6 @@
     padding-block: var(--space-group);
   }
 
-  .dialog-footer {
-    padding: 0;
-    flex-direction: column-reverse;
-  }
-
-  .dialog-footer .btn {
-    width: 100%;
-    justify-content: center;
-    min-height: 44px;
-  }
 }
 .memory-source { padding-block: 10px; border-top: 1px solid var(--color-divider); }
 .memory-source summary { cursor: pointer; }

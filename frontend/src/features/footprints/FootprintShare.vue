@@ -55,6 +55,7 @@ const payload = computed(() => props.event ? {
   invitation: window.location.origin + '/'
 } : null)
 const copyContent = computed(() => payload.value ? shareText(payload.value) : '')
+const shareSupported = typeof navigator.share === "function" && typeof navigator.canShare === "function"
 const canShareImage = computed(() => {
   if (!imageFile.value || !navigator.share || !navigator.canShare) return false
   try { return navigator.canShare({ files: [imageFile.value] }) } catch { return false }
@@ -115,7 +116,11 @@ async function generate() {
     imageFile.value = new File([blob], 'TravelMemo.png', { type: 'image/png' })
     previewUrl.value = URL.createObjectURL(blob)
     await nextTick()
-    previewActions.value?.querySelector('button')?.focus({ preventScroll: true })
+    const actions = previewActions.value
+    const primary = actions?.querySelector<HTMLButtonElement>('.btn-primary:enabled')
+    const downloadButton = actions?.querySelector<HTMLButtonElement>('[data-download]')
+    const focusTarget = primary ?? downloadButton
+    focusTarget?.focus({ preventScroll: true })
     if (content.value) content.value.scrollTop = content.value.scrollHeight
   } catch {
     if (seq === generation) error.value = '無法產生圖片，請縮短心得或取消照片後再試。'
@@ -156,10 +161,10 @@ onBeforeUnmount(() => { clearTimeout(copyTimer); generation++; photoGeneration++
     <header class="utility-heading"><h3>分享足跡</h3><button type="button" class="icon-button share-close" aria-label="關閉" title="關閉" @click="emit('close')"><AppIcon name="close" /></button></header>
     <div v-if="event" ref="content" class="share-content">
       <div class="share-place"><strong>{{ event.place_name }}</strong><span>{{ event.date }}{{ event.city ? ' · ' + event.city : '' }}</span></div>
-      <label>分享心得（可選取或編輯摘要）<textarea v-model="notes" class="form-input" rows="4" aria-describedby="share-notes-count" /></label>
+      <label>分享心得<textarea v-model="notes" class="form-input" rows="4" aria-describedby="share-notes-count" /></label>
       <p id="share-notes-count" :class="{ 'share-limit': notesCount > 1000 }">圖片心得 {{ notesCount }}／1,000 字<span v-if="notesCount > 1000">。請縮短摘要或改用複製文字。</span></p>
       <label class="share-toggle" v-if="textAddress(event.address)"><input v-model="includeAddress" type="checkbox"> 包含詳細地址</label>
-      <label>照片（選填）
+      <label>照片
         <select v-model="selectedPhoto" class="form-input" :disabled="loadingPhotos">
           <option value="">不包含照片</option>
           <option v-for="(photo, i) in photos" :key="photo.id" :value="photo.id">{{ photo.caption || '照片 ' + (i+1) }}</option>
@@ -168,14 +173,14 @@ onBeforeUnmount(() => { clearTimeout(copyTimer); generation++; photoGeneration++
       <p v-if="photoError" role="status">{{ photoError }}</p>
       <button type="button" class="btn btn-primary" :disabled="rendering || notesCount > 1000" @click="generate">{{ rendering ? '正在產生…' : '產生分享圖片' }}</button>
       <img v-if="previewUrl" :src="previewUrl" class="share-preview" alt="實際匯出的 PNG 預覽">
-      <div ref="previewActions" class="share-actions" v-if="imageFile">
-        <button v-if="canShareImage" type="button" class="btn btn-primary" @click="shareImage">分享圖片</button>
-        <button type="button" class="btn btn-secondary" @click="download">下載 PNG</button>
-      </div>
-      <button type="button" class="btn btn-secondary" @click="copy">複製分享文字</button>
       <p v-if="notice" role="status">{{ notice }}</p><p v-if="error" role="alert">{{ error }}</p>
       <textarea v-if="manualCopy" aria-label="手動複製文字" class="form-input" readonly rows="4" :value="copyContent" />
     </div>
+    <footer v-if="event" ref="previewActions" class="dialog-icon-actions share-actions">
+      <button type="button" class="btn btn-secondary" aria-label="複製分享文字" @click="copy"><AppIcon name="copy" />複製文字</button>
+      <button type="button" class="btn btn-secondary" :disabled="!imageFile" data-download @click="download"><AppIcon name="download" />下載 PNG</button>
+      <button v-if="shareSupported" type="button" class="btn btn-primary" :disabled="!canShareImage" @click="shareImage"><AppIcon name="share" />分享圖片</button>
+    </footer>
   </AppDialogFrame>
   </Teleport>
 </template>

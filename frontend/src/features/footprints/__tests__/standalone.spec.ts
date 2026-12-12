@@ -20,6 +20,19 @@ enableAutoUnmount(afterEach)
 afterEach(() => vi.restoreAllMocks())
 
 describe('日常足跡', () => {
+  it('從選單分享前先取得最新足跡', async () => {
+    vi.spyOn(travel, 'listStandaloneEvents').mockResolvedValue({ items: [footprint], next_offset: null })
+    vi.spyOn(travel, 'getEvent').mockResolvedValue({ ...footprint, version: 2, notes: '新心得' })
+    vi.spyOn(photos, 'listPhotos').mockResolvedValue({ items: [] })
+    const host = mount(StandaloneFootprints)
+    await flushPromises()
+    await host.get('.daily-menu-trigger').trigger('click')
+    await host.findAll('.daily-menu button').find(b => b.text() === '分享足跡')!.trigger('click')
+    await flushPromises()
+    expect(host.emitted('view')).toBeUndefined()
+    expect((document.querySelector('.share-content textarea') as HTMLTextAreaElement).value).toBe('新心得')
+  })
+
   it('點卡片與地名都能開啟同一筆足跡，地圖和選單保持獨立', async () => {
     const entry = { ...footprint, city: '高雄', time: '16:10', map_url: 'https://maps.app.goo.gl/example' }
     vi.spyOn(travel, 'listStandaloneEvents').mockResolvedValue({ items: [entry], next_offset: null })

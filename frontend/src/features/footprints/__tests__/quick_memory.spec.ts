@@ -1,9 +1,13 @@
 import { flushPromises, mount } from '@vue/test-utils'
 import { afterEach, describe, expect, it, vi } from 'vitest'
+import MemoryDrafts from '../MemoryDrafts.vue'
+import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
+import * as drafts from '@/api/memoryDraft'
 import QuickMemoryCapture from '../QuickMemoryCapture.vue'
 import { createMemoryDraft, uploadMemoryAudio } from '@/api/memoryDraft'
 
 vi.mock('@/api/memoryDraft', () => ({
+  listMemoryDrafts: vi.fn(), deleteMemoryDraft: vi.fn(),
   createMemoryDraft: vi.fn(),
   uploadMemoryAudio: vi.fn(),
 }))
@@ -15,6 +19,26 @@ afterEach(() => {
 })
 
 describe('QuickMemoryCapture', () => {
+  it('列表取消刪除不開啟草稿，確認時使用選中版本', async () => {
+    const row = { id: 'one', fields: {}, status: 'ready', version: 3, text: '夜市', created_at: '2026-12-12' } as drafts.MemoryDraft
+    vi.spyOn(drafts, 'listMemoryDrafts').mockResolvedValueOnce({ items: [row] }).mockResolvedValue({ items: [] })
+    const remove = vi.spyOn(drafts, 'deleteMemoryDraft').mockResolvedValue(undefined)
+    const host = mount(MemoryDrafts, { props: { source: null } })
+    await flushPromises()
+    await host.get('.row-delete').trigger('click')
+    const dialog = host.findAllComponents(ConfirmDialog).find(d => d.props('visible'))!
+    dialog.vm.$emit('cancel')
+    await flushPromises()
+    expect(remove).not.toHaveBeenCalled()
+    await host.get('.row-delete').trigger('click')
+    dialog.vm.$emit('confirm')
+    await flushPromises()
+    expect(remove).toHaveBeenCalledWith('one', 3)
+    expect(host.emitted('pick')).toBeUndefined()
+    expect(host.find('.row-delete').exists()).toBe(false)
+    host.unmount()
+  })
+
   it('protects typed content from accidental dismissal and recording', async () => {
     const host = mount(QuickMemoryCapture, { props: { textOnly: true }, attachTo: document.body })
     await host.get('textarea').setValue('路上遇到了老朋友')

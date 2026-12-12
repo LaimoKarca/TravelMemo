@@ -1,7 +1,7 @@
 .capture-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 16px; }
 .capture-body p { margin: 0; }
-.capture-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.record-action { display: inline-flex; align-items: center; gap: 7px; }
+.capture-controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+.record-action { width: 100%; justify-content: center; display: inline-flex; align-items: center; gap: 7px; }
 .capture-time { padding: 8px 0; color: var(--color-primary); font-size: 2rem; font-variant-numeric: tabular-nums; }
 .capture-help { color: var(--color-subtle); font-size: var(--font-meta); }
 

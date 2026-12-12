@@ -12,7 +12,7 @@ import AttachFootprintDialog from './AttachFootprintDialog.vue'
 
 const props = defineProps<{ source: DraftSource | null; refresh?: number; uploading?: boolean }>()
 const emit = defineEmits<{
-  create: []; pick: [draft: DraftSource | null]; saved: [destination: EventDestination]
+  record: []; create: []; pick: [draft: DraftSource | null]; saved: [destination: EventDestination]
   'open-trip-draft': [id: string, draftId: string]
 }>()
 const drafts = ref<MemoryDraft[]>([])
@@ -26,7 +26,7 @@ const error = ref('')
 const notice = ref('')
 const loading = ref(false)
 const busy = ref(false)
-const confirmDelete = ref(false)
+const confirmDelete = ref<MemoryDraft | null>(null)
 const discardEdits = ref(false)
 const attaching = ref(false)
 const recordingStatus = computed(() => draft.value?.status === 'transcribing' || draft.value?.status === 'organizing')
@@ -188,14 +188,22 @@ async function convertStandalone() {
   finally { busy.value = false }
 }
 async function remove() {
-  if (!draft.value || busy.value) return
+  const target = confirmDelete.value
+  if (!target || busy.value) return
   busy.value = true
   try {
-    await api.deleteMemoryDraft(draft.value.id, draft.value.version)
-    confirmDelete.value = false
-    emit('pick', null)
+    await api.deleteMemoryDraft(target.id, target.version)
+    confirmDelete.value = null
+    if (props.source) emit('pick', null)
+    else {
+      clearTimeout(pollTimer)
+      error.value = ''
+      drafts.value = drafts.value.filter(row => row.id !== target.id)
+      if (nextOffset.value !== null) nextOffset.value = drafts.value.length
+      await load(++generation, true)
+    }
   } catch (err) {
-    confirmDelete.value = false
+    confirmDelete.value = null
     error.value = message(err)
   } finally { busy.value = false }
 }
@@ -210,7 +218,7 @@ async function prepareLeave() {
   if (error.value) heading.value?.focus()
   return !error.value && !changed.value
 }
-defineExpose({ prepareLeave })
+defineExpose({ prepareLeave, canRecord: computed(() => !busy.value && !confirmDelete.value && !props.uploading) })
 async function back() {
   if (!await prepareLeave()) return
   if (props.source) emit('pick', null)
@@ -230,13 +238,14 @@ function formattedDate(value: string) {
     <header class="memory-heading">
       <button v-if="source" type="button" class="icon-button" aria-label="返回" title="返回" :disabled="busy" @click="back"><AppIcon name="back" /></button>
       <h2 id="memory-drafts-title" ref="heading" class="workspace-page-title" tabindex="-1">記憶草稿</h2>
+      <button v-if="!source" class="btn btn-secondary quick-memory-desktop" type="button" :disabled="uploading" @click="emit('record')"><AppIcon name="mic" />快速記憶</button>
       <button v-if="!source" class="btn btn-secondary new-text" type="button" :disabled="uploading" @click="emit('create')">＋ 寫一筆</button>
     </header>
     <div v-if="!source" class="memory-help">
       <button class="btn-link" type="button" :aria-expanded="helpOpen" @click="toggleHelp">怎麼說，AI 會記得更清楚？ {{ helpOpen ? '−' : '＋' }}</button>
       <template v-if="helpOpen">
-        <p>像跟朋友聊天一樣，說說和誰、什麼時候、在哪裡、做了什麼，還有當下的感受。</p>
-        <p>「今天下午和朋友在臺中吃牛肉串，老闆多送了我們一串，下次還想去。」</p>
+        <p>像跟朋友聊天一樣，說說和誰、什麼時候、在哪裡、做了什麼、吃了什麼，還有當下的感受。</p>
+        <p>「今天晚上六點半，我和阿翔去臺中逢甲夜市的阿明炭烤牛肉串，點了兩串牛肉和一份烤杏鮑菇，總共花了 180 元。牛肉很嫩，炭香很濃，雖然排了快半小時，下次還想來！」</p>
         <p>記得多少就說多少。停止錄音後，AI 會在這裡幫你整理。</p>
       </template>
     </div>
@@ -248,7 +257,7 @@ function formattedDate(value: string) {
     </p>
 
     <template v-if="!loading && !source">
-      <p v-if="!drafts.length && !error && !uploading">目前沒有快速記憶。可從手記或足跡首頁開始記錄。</p>
+      <p v-if="!drafts.length && !error && !uploading">目前沒有快速記憶。點「快速記憶」錄音，或選「寫一筆」輸入文字。</p>
       <ul v-else class="memory-list">
         <li v-for="row in drafts" :key="row.id">
           <button type="button" @click="pick(row)">
@@ -256,6 +265,9 @@ function formattedDate(value: string) {
             <span v-if="row.fields.place_name && row.text" class="memory-excerpt">{{ row.text }}</span>
             <small>{{ formattedDate(row.created_at) }} · {{ labels[row.status] }}{{ row.interrupted ? " · 錄音中斷" : "" }}</small>
           </button>
+          <button v-if="!['transcribing', 'organizing'].includes(row.status)" type="button" class="row-delete"
+            :disabled="busy" :aria-label="`刪除草稿：${row.fields.place_name || row.text || formattedDate(row.created_at)}`"
+            @click="confirmDelete = row"><AppIcon name="trash" /></button>
         </li>
       </ul>
       <button v-if="nextOffset !== null" type="button" class="btn btn-secondary" :disabled="busy" @click="loadMore">載入更多草稿</button>
@@ -294,20 +306,20 @@ function formattedDate(value: string) {
             <label>心得<textarea v-model="fields.notes" class="form-input" rows="4" maxlength="20000" /></label>
           </fieldset>
           <p v-if="!canCommit">填寫地點與到訪日期後即可轉存。也可只保留草稿。</p>
-          <div class="memory-actions">
+          <div class="dialog-icon-actions memory-transfer">
             <button type="button" class="btn btn-primary" :disabled="busy || !canCommit" @click="convertStandalone">存為日常足跡</button>
             <button type="button" class="btn btn-secondary" :disabled="busy || !canCommit" @click="attaching = true">收進手記</button>
           </div>
         </details>
       </template>
       <p v-else-if="draft.status === 'committed'" class="preserve-lines">{{ sourceText }}</p>
-      <button v-if="!recordingStatus" type="button" class="btn-link memory-delete" :disabled="busy" @click="confirmDelete = true"><AppIcon name="trash" />刪除草稿</button>
+      <button v-if="!recordingStatus" type="button" class="btn-link memory-delete" :disabled="busy" @click="confirmDelete = draft"><AppIcon name="trash" />刪除草稿</button>
     </article>
 
     <AttachFootprintDialog v-if="attaching" :event="attachment" :submit-attachment="convert" @close="attaching = false" @attached="eventSaved" />
     <ConfirmDialog :visible="discardEdits" title="放棄尚未儲存的修改？" message="將還原至上次儲存的草稿。"
       confirm-text="放棄修改" cancel-text="繼續編輯" @confirm="restoreDraft" @cancel="discardEdits = false" />
-    <ConfirmDialog :visible="confirmDelete" title="刪除草稿？" message="草稿會被刪除，已轉存的足跡仍會保留。" confirm-text="刪除" :loading="busy" @confirm="remove" @cancel="confirmDelete = false" />
+    <ConfirmDialog :visible="!!confirmDelete" title="刪除草稿？" :message="`將刪除「${(confirmDelete?.fields.place_name || confirmDelete?.text || '語音記憶').slice(0, 20)}」。已轉存的足跡仍會保留。`" confirm-text="刪除" :loading="busy" @confirm="remove" @cancel="confirmDelete = null" />
   </section>
 </template>
 

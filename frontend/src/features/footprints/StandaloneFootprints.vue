@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import FootprintShare from './FootprintShare.vue'
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ApiError } from '@/api/auth'
 import { createStandaloneEvent, deleteEvent, getEvent, listStandaloneEvents, updateEvent } from '@/api/travel'
@@ -42,6 +43,18 @@ const busy = ref(false)
 const editorError = ref('')
 const editorConflict = ref(false)
 const deleting = ref<Event | null>(null)
+const shared = ref<Event | null>(null)
+let shareRequest = 0
+async function openShare(id: string) {
+  closeMenu(true)
+  const request = ++shareRequest
+  try {
+    const latest = await getEvent(id)
+    if (request === shareRequest) shared.value = latest
+  } catch (err) {
+    if (request === shareRequest) emit('notice', message(err, '無法讀取最新足跡。'), 'error')
+  }
+}
 const attaching = ref<Event | null>(null)
 const listRef = ref<HTMLElement | null>(null)
 const filterButton = ref<HTMLButtonElement | null>(null)
@@ -81,7 +94,7 @@ function toggleMenu(event: MouseEvent, id: string) {
   if (openMenuId.value === id) { closeMenu(); return }
   menuTrigger = event.currentTarget as HTMLButtonElement
   const bottomNavHeight = document.querySelector('.mobile-bottom-nav')?.getBoundingClientRect().height ?? 0
-  menuAbove.value = window.innerHeight - bottomNavHeight - menuTrigger.getBoundingClientRect().bottom < 150
+  menuAbove.value = window.innerHeight - bottomNavHeight - menuTrigger.getBoundingClientRect().bottom < 216
   openMenuId.value = id
 }
 
@@ -180,6 +193,7 @@ onMounted(() => {
   void loadPage()
 })
 onBeforeUnmount(() => {
+  shareRequest++
   active = false
   pageGeneration++
   focusGeneration++
@@ -319,6 +333,7 @@ function closeAttach(stale: boolean) {
                 @click="toggleMenu($event, event.id)"><AppIcon name="more" /></button>
               <div v-if="openMenuId === event.id" :id="`daily-menu-${event.id}`" class="daily-menu ui-menu-enter" :class="{ 'opens-up': menuAbove }">
                 <button type="button" @click="closeMenu(true); openEditor(event)"><AppIcon name="edit" />編輯</button>
+                <button type="button" @click="openShare(event.id)"><AppIcon name="share" />分享足跡</button>
                 <button type="button" @click="closeMenu(true); attaching = event"><AppIcon name="book-in" />收進手記</button>
                 <button type="button" class="daily-delete" @click="closeMenu(true); deleting = event"><AppIcon name="trash" />刪除</button>
               </div>
@@ -335,6 +350,7 @@ function closeAttach(stale: boolean) {
     <span v-if="loadingMore" class="sr-only" role="status">載入更多足跡中…</span>
     <EventDialog ref="eventDialog" :visible="editorOpen" :event="editing" :categories="categories" :loading="busy" :error-message="editorError" :has-conflict="editorConflict" @submit="save" @refresh="refreshEdit" @cancel="editorOpen = false" @notice="(message, type) => emit('notice', message, type)" @photo-deleted="emit('photo-deleted', $event)" @attachments-finished="finishSave" />
     <ConfirmDialog :visible="!!deleting" :target-key="deleting?.id" title="刪除日常足跡" :message="`刪除「${deleting?.place_name || ''}」？`" :loading="busy" confirmation-mode="keyword" confirm-text="刪除足跡" @confirm="remove" @cancel="deleting = null" />
+    <FootprintShare v-if="shared" :event="shared" @close="shared = null" />
     <AttachFootprintDialog v-if="attaching" :event="attaching" @close="closeAttach" @attached="attached" />
   </section>
 </template>

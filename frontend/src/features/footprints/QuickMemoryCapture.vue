@@ -238,7 +238,7 @@ onBeforeUnmount(() => {
       <div v-if="!text.trim()" class="capture-controls">
         <button v-if="recording" type="button" class="btn btn-primary record-action" @click="stopRecording()"><span class="stop-mark" aria-hidden="true"></span>停止錄音</button>
         <button v-else-if="!audio || transcribeOnly" type="button" class="btn btn-secondary record-action" :disabled="opening || saving" @click="startRecording">
-          <AppIcon name="mic" />{{ opening ? '等候麥克風權限…' : audio ? '重新錄音' : '開始錄音' }}
+          <span v-if="opening" class="spinner-small ui-spinner" aria-hidden="true"></span><AppIcon v-else name="mic" />{{ opening ? '等候麥克風權限…' : audio ? '重新錄音' : '開始錄音' }}
         </button>
         <button v-if="audio && !recording && transcribeOnly" type="button" class="btn btn-link" :disabled="saving" @click="audio = null">移除錄音</button>
       </div>
@@ -247,7 +247,7 @@ onBeforeUnmount(() => {
       <p v-if="saving" role="status">{{ audio ? '正在上傳錄音…' : '正在儲存文字…' }}</p>
       <p v-if="error" role="alert">{{ error }}</p>
     </div>
-    <footer class="utility-actions">
+    <footer class="utility-actions dialog-icon-actions">
       <button v-if="recording || opening" type="button" class="btn btn-secondary" @click="cancelCapture">取消錄音</button>
       <button v-else type="button" class="btn btn-secondary" :disabled="saving" @click="close">取消</button>
       <button v-if="!transcribeOnly && !typing && !audio && !opening" type="button" class="btn btn-link"

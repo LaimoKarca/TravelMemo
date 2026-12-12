@@ -423,7 +423,7 @@ onBeforeUnmount(() => { photoSession.value++ })
         <div class="dialog-form-body">
           <p role="alert">足跡已儲存，{{ pendingAttachments.photoIds.length }} 張照片已上傳但未能加入。</p>
         </div>
-        <footer class="dialog-footer">
+        <footer class="dialog-footer dialog-icon-actions">
           <button type="button" class="btn btn-secondary" :disabled="loading || retryingAttachments" @click="handleCancel">先完成</button>
           <button type="button" class="btn btn-primary" :disabled="loading || retryingAttachments" :aria-busy="retryingAttachments" @click="retryAttachments">重新加入照片</button>
         </footer>

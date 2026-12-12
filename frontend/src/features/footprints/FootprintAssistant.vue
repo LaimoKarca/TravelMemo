@@ -297,7 +297,7 @@ onBeforeUnmount(() => { alive = false; generation++; stopPoll(); clearTimeout(vo
           </template>
           <datalist id="assist-categories"><option v-for="category in categories" :key="category" :value="category" /></datalist>
         </main>
-        <footer class="assist-footer"><button v-if="!success && (draft || description)" type="button" class="btn-link" :disabled="busy || loading || committing || saving" @click="confirmAction = 'discard'">放棄草稿</button><span v-else></span><button v-if="!success" type="button" class="btn btn-primary" :disabled="!canCommit" @click="commit">{{ committing ? '加入中…' : `加入 ${selected.length} 筆足跡` }}</button><button v-else type="button" class="btn btn-primary" @click="close">回到手記</button></footer>
+        <footer class="assist-footer dialog-icon-actions"><button v-if="!success && (draft || description)" type="button" class="btn btn-secondary" :disabled="busy || loading || committing || saving" @click="confirmAction = 'discard'">放棄草稿</button><button v-if="!success" type="button" class="btn btn-primary" :disabled="!canCommit" @click="commit">{{ committing ? '加入中…' : `加入 ${selected.length} 筆足跡` }}</button><button v-else type="button" class="btn btn-primary" @click="close">回到手記</button></footer>
       </aside>
     </div>
   </Teleport>

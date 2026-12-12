@@ -262,7 +262,7 @@ function handleSubmit() {
         {{ clientValidationError || errorMessage }}
       </div>
 
-      <footer v-if="coverRetry" class="dialog-footer cover-retry-actions">
+      <footer v-if="coverRetry" class="dialog-footer cover-retry-actions dialog-icon-actions">
         <button type="button" class="btn btn-secondary" :disabled="loading" @click="handleClose">先前往手記</button>
         <button type="button" class="btn btn-primary" :disabled="loading" :aria-busy="loading" @click="emit('retry-cover')">
           {{ loading ? '設定中' : '重試封面' }}

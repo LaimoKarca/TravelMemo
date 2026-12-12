@@ -138,7 +138,8 @@ const listVersion = ref(0)
 const draftSource = ref<DraftSource | null>(null)
 const captureOpen = ref(false)
 const quickRecordAvailable = computed(() => !showSourceModal.value && !adminOpen.value && !captureOpen.value
-  && (activeTab.value === 'trips' ? journal.value?.canQuickRecord : activeTab.value === 'footprints'))
+  && (activeTab.value === 'trips' ? journal.value?.canQuickRecord : activeTab.value === 'footprints'
+    || (activeTab.value === 'drafts' && !draftSource.value && draftEditor.value?.canRecord)))
 const accountName = computed(() => props.user.email.split('@')[0])
 
 function openDrafts(source: DraftSource | null = null) {
@@ -329,7 +330,7 @@ function clearAlert() {
           <StandaloneFootprints :focus-id="focusedStandaloneId" @view="handleViewEvent" @jump="handleJumpToTrip" @notice="showAlert" @unfocus="focusedStandaloneId = null" @photo-deleted="journal?.handlePhotoDeleted($event)" @quick-memory="captureOpen = true" />
         </div>
         <div v-if="activeTab === 'drafts'" id="workspace-panel-drafts" role="tabpanel" aria-labelledby="workspace-tab-drafts" class="tabpanel-container workspace-panel-enter" tabindex="0">
-          <MemoryDrafts ref="draftEditor" :refresh="listVersion" :uploading="uploading" :source="draftSource" @create="textCapture = captureOpen = true" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
+          <MemoryDrafts ref="draftEditor" :refresh="listVersion" :uploading="uploading" :source="draftSource" @record="captureOpen = true" @create="textCapture = captureOpen = true" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
         </div>
 
         <!-- Recall Search View -->

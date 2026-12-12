@@ -229,10 +229,10 @@ function handleJump() {
 
       </div>
 
-      <button v-if="currentEvent && !loading && !isDeleted && !errorMessage" class="btn btn-secondary" type="button" @click="sharing = currentEvent">分享足跡</button>
-      <footer v-if="currentEvent && !isDeleted && (!onFootprintsPage || currentEvent.trip_id)" class="dialog-footer">
+      <footer v-if="currentEvent && !loading && !isDeleted && !errorMessage" class="dialog-icon-actions">
+        <button class="btn btn-secondary" type="button" @click="sharing = currentEvent">分享足跡</button>
         <button
-          v-if="currentEvent && !isDeleted"
+          v-if="!onFootprintsPage || currentEvent.trip_id"
           type="button"
           class="btn btn-primary jump-btn"
           @click="handleJump"
