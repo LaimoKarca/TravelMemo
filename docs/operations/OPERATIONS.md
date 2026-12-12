@@ -11,6 +11,8 @@
 調整後重啟 API。已移除信箱的既有工作階段會於後續請求失效；資料不會自動刪除。
 登入錯誤不顯示信箱是否在名單內。新碼使舊碼失效；驗證失敗次數會保存，不因回傳錯誤而回滾。
 
+可在私人環境設定 `ADMIN_EMAIL`，填入 `ALLOWED_EMAILS` 內的唯一管理員信箱。管理員從工作區的「管理」新增或撤銷資料庫邀請。此操作立即生效。設定檔中的信箱在管理介面只供查看。撤銷及重新邀請後，先前的驗證碼與 Cookie 均不可再用。
+
 `SESSION_SECRET` 至少 32 字元；可用 `python -c "import secrets; print(secrets.token_urlsafe(48))"`
 產生。變更秘密會使工作階段與未使用驗證碼失效。
 驗證碼預設 600 秒、重寄 60 秒、最多五次猜測。寄碼每信箱每小時五次、每 IP 二十次；
@@ -34,7 +36,9 @@
 
 若要在本機開發時攔截信件進行除錯，可執行 `powershell -File deploy/start-dev.ps1 -CaptureMail`；此指令僅在啟動程序中覆寫 SMTP 環境變數導向 Mailpit，停止該程序後不影響 `.env` 設定。
 
-OpenAI 預設模型設定為 `gpt-6-luna`，API Key 保留在 `.env`。
+OpenAI 預設模型設定為 `gpt-6-luna`，API Key 保留在 `.env`。錄音轉文字預設使用 `gpt-transcribe`。自架 API 容器內需有 `ffprobe`；正式 Compose 將錄音放在私有暫存卷，與照片卷及媒體備份分開。成功轉錄後清除音檔，失敗音檔最多保存 24 小時供重試。
+
+正式 Compose 預設將模型用量寫到私有的 `model-usage-data` 卷。以 `MODEL_USAGE_LOG_PATH` 指定本機 JSONL 路徑；留空可關閉。紀錄只含實際模型呼叫的時間、用途、耗時、狀態及可取得的用量，不含輸入內容、輸出或憑證。
 對話與引用操作見 [回憶搜尋與 AI 對話](../features/RECALL.md)。本版支援文字手記及圖片解析，
 圖片保存限制、相簿與看圖搜尋見 [圖片手記](../features/PHOTOS.md)。
 

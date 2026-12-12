@@ -94,3 +94,21 @@ NEXT 只連接同一使用者、同一旅程內相鄰的紀錄，保留方向、
 確認時核對勾選內容、草稿版本與最新 Trip 版本，衝突回傳 409 並保留草稿供檢查。
 選定事件、新 Place、Category、NEXT 與確認結果在單一交易保存，Trip 版本增加一次。
 同日既有事件保持順序，新事件按預覽順序接在其後；重送已確認草稿會回傳原結果，不會再建立一批事件。助手不修改既有事件。
+
+## 快速記憶草稿
+
+基底路徑為 `/memory-drafts`。所有紀錄按登入帳號隔離，寫入需要 CSRF。文字、原始轉錄、編輯欄位與 AI 建議分開保存。
+
+| 方法與路徑 | 用途 |
+| --- | --- |
+| `GET /` | 列出本人的草稿，回傳 `{items,next_offset}`。 |
+| `POST /` | 以 `{text,request_id}` 建立文字草稿。 |
+| `POST /audio?request_id=…` | 接收二進位音檔，回傳 202 及轉錄狀態。音訊上限為 90 秒與 10 MiB。 |
+| `GET /{id}`、`PATCH /{id}` | 讀取或以 `{version,text?,fields?}` 修改草稿。 |
+| `POST /{id}/organize`、`POST /{id}/retry-audio` | 以 `{version,request_id}` 排入整理或音訊重試。 |
+| `POST /{id}/link-trip` | 原始轉錄已保存到本人手記草稿後，用 `{version,trip_id,trip_draft_id}` 關聯來源。 |
+| `POST /{id}/commit` | 資料確認後轉存一筆足跡。送出 `{version,request_id}`，收進手記時加上 `trip_id`、`trip_version` 及選填的 `before_event_id`。 |
+| `DELETE /{id}?version=N` | 刪除草稿及仍可用的音訊，已保存的足跡保留。 |
+| `GET /event-source/{event_id}` | 查詢本人足跡保存的快速記憶來源。無來源的本人足跡回傳 `null`。 |
+
+轉存時以同一筆資料庫交易確認版本及建立足跡。同一請求重送回傳原結果。未確認草稿沒有正式到訪時間或 NEXT，可留待日後編輯或搜尋。

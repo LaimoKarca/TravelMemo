@@ -34,6 +34,8 @@ Python 入口固定單一 API process，模型共用並限制編碼並行；不�
 文字 `query` 上限 500 字元。
 省略 `record_scope` 或填 `all` 會同時搜尋日常足跡與手記。使用 `standalone` 只查日常足跡，使用 `trip` 只查手記內的足跡及相簿。提供 `trip_id` 可限制在一本手記，不能同時指定 `standalone`。範圍條件在排名前生效，日常足跡不參與 NEXT 遍歷。
 
+搜尋、對話訊息及背景對話請求預設啟用 `include_drafts`，可傳 `false` 只取得既有結果。相符的草稿以選填的 `draft_items` 回傳，內含 `id`、`source`（`quick_memory` 或 `trip_draft`）、`version`、日期、選填的 `trip_id`、狀態及目前可顯示的 `text`。過期或失效的對話引用省略內文。`draft_items` 獨立於正式排名、模型證據與 NEXT。
+
 回應為 `{items, photo_items, clarification, vector_status}`：
 
 - `items` 每筆格式為 `{event,score,reasons,relation}`，`event` 是既有 Event 格式，沒有相鄰證據時 `relation` 為 `null`。
