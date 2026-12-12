@@ -243,7 +243,7 @@ onBeforeUnmount(() => {
         <button v-if="audio && !recording && transcribeOnly" type="button" class="btn btn-link" :disabled="saving" @click="audio = null">移除錄音</button>
       </div>
       <p v-if="!text.trim() && !audio && !recording" class="capture-help">每次最長 90 秒</p>
-      <p v-if="audio || recording" class="capture-help">{{ transcribeOnly ? '儲存後送交語音轉錄。' : '停止或中斷後自動上傳，AI 會轉錄並整理成草稿。' }}收到伺服器確認前，關閉頁面可能遺失錄音。</p>
+      <p v-if="audio || recording" class="capture-help">{{ transcribeOnly ? '儲存後送交語音轉錄。' : '停止或中斷後自動上傳，AI 會轉錄並整理成草稿。' }}<br>收到伺服器確認前，關閉頁面可能遺失錄音。</p>
       <p v-if="saving" role="status">{{ audio ? '正在上傳錄音…' : '正在儲存文字…' }}</p>
       <p v-if="error" role="alert">{{ error }}</p>
     </div>

@@ -17,7 +17,7 @@ export function shareText(data: SharePayload): string {
   ].filter(Boolean).join('\n\n')
 }
 
-function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
+function wrap(ctx: CanvasRenderingContext2D, text: string, width: number, balanceLastLine = true): string[] {
   const segmenter = typeof Intl.Segmenter === 'function'
     ? new Intl.Segmenter('zh-TW', { granularity: 'grapheme' }) : null
   return text.split(/\r?\n/).flatMap(paragraph => {
@@ -35,7 +35,7 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number): strin
       } else line += char
     }
     // Keep short captions balanced, including trailing emoji and punctuation.
-    if (lines.length && !paragraph.includes('://') && ctx.measureText(line).width < width * .35) {
+    if (balanceLastLine && lines.length && !paragraph.includes('://') && ctx.measureText(line).width < width * .35) {
       const last = lines.length - 1
       const previous = segmenter ? Array.from(segmenter.segment(lines[last]), part => part.segment) : Array.from(lines[last])
       while (previous.length > 1 && ctx.measureText(line).width < ctx.measureText(previous.join('')).width) {
@@ -68,8 +68,8 @@ export async function renderShareCard(data: SharePayload, image?: ImageBitmap): 
     { text: [data.date.replaceAll('-', '.'), data.city].filter(Boolean).join('  ·  '), font: '500 36px ' + font, line: 52, color: maple, gap: 20 },
     { text: data.place, font: '700 68px "Songti TC", "PMingLiU", serif', line: 96, color: ink, gap: 20 },
     { text: data.address, font: '34px ' + font, line: 52, color: muted, gap: 20 },
-    { text: data.notes, font: '46px ' + font, line: 72, color: ink, gap: 36 },
-  ].map(b => { ctx.font = b.font; return { ...b, lines: b.text ? wrap(ctx, b.text, contentWidth) : [] } })
+    { text: data.notes, balanceLastLine: false, font: '46px ' + font, line: 72, color: ink, gap: 36 },
+  ].map(b => { ctx.font = b.font; return { ...b, lines: b.text ? wrap(ctx, b.text, contentWidth, b.balanceLastLine) : [] } })
   const scale = image ? Math.min(contentWidth / image.width, 1300 / image.height) : 0
   const photoHeight = image ? Math.round(image.height * scale) : 0
   const bodyHeight = blocks.reduce((n,b) => n + (b.lines.length ? b.lines.length * b.line + b.gap : 0), 0)
