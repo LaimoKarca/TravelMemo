@@ -53,6 +53,23 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number, balanc
   })
 }
 
+export function drawNoteLine(ctx: CanvasRenderingContext2D, text: string, x: number, y: number, width: number) {
+  // Distribute spare space around CJK characters, keeping numbers and Latin words together.
+  const line = text.trim()
+  const runs = line.split(/([\p{Script=Han}\u3000-\u303f\uff01-\uff65]\p{M}*)/u).filter(Boolean)
+  const widths = runs.map(run => ctx.measureText(run).width)
+  const used = widths.reduce((sum, w) => sum + w, 0)
+  const gap = (width - used) / Math.max(1, runs.length - 1)
+  if (used < width * .85 || gap <= 0 || gap > 10 || runs.length < 2) {
+    ctx.fillText(line, x, y)
+    return
+  }
+  runs.forEach((run, i) => {
+    ctx.fillText(run, x, y)
+    x += widths[i] + gap
+  })
+}
+
 export async function renderShareCard(data: SharePayload, image?: ImageBitmap): Promise<Blob> {
   if (Array.from(data.notes).length > 1000) throw new Error('notes too long')
   const logo = new Image()
@@ -102,7 +119,8 @@ export async function renderShareCard(data: SharePayload, image?: ImageBitmap): 
       ctx.font = block.font
       ctx.fillStyle = block.color
       for (const line of block.lines) {
-        ctx.fillText(line, margin, y)
+        if (block.balanceLastLine === false) drawNoteLine(ctx, line, margin, y, contentWidth)
+        else ctx.fillText(line, margin, y)
         y += block.line
       }
       y += block.gap
