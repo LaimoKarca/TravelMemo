@@ -14,6 +14,19 @@ afterEach(() => {
 })
 
 describe('QuickMemoryCapture', () => {
+  it('protects typed content from accidental dismissal and recording', async () => {
+    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    await host.get('textarea').setValue('路上遇到了老朋友')
+    expect(host.find('.record-action').exists()).toBe(false)
+    await host.get('.utility-actions .btn-secondary').trigger('click')
+    expect(host.emitted('close')).toBeUndefined()
+    await host.get('.cancel-action').trigger('click')
+    expect(host.get('textarea').element.value).toBe('路上遇到了老朋友')
+    await host.get('textarea').setValue('')
+    expect(host.find('.record-action').exists()).toBe(true)
+    host.unmount()
+  })
+
   it('keeps a text draft after an uncertain response and retries without allocating a new request', async () => {
     vi.mocked(createMemoryDraft).mockRejectedValueOnce(new TypeError('interrupted')).mockResolvedValueOnce({
       id: 'draft-1', version: 1, status: 'editing', original_text: '遇到有趣的人', text: '遇到有趣的人',

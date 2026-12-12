@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
+import AppIcon from '@/components/ui/AppIcon.vue'
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
 import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
 import { request, ApiError } from '@/api/auth'
@@ -75,9 +76,9 @@ onBeforeUnmount(() => { active = false })
 </script>
 <template>
   <AppDialogFrame :visible="true" label="管理員後台" :busy="busy || pendingRemoval !== null" initial-focus=".admin-close" @close="emit('close')">
-    <header class="dialog-header">
+    <header class="utility-heading">
       <h3>管理員後台</h3>
-      <button type="button" class="btn btn-secondary admin-close" :disabled="busy" @click="emit('close')">返回 TravelMemo</button>
+      <button type="button" class="icon-button admin-close" aria-label="返回 TravelMemo" title="返回 TravelMemo" :disabled="busy" @click="emit('close')"><AppIcon name="close" /></button>
     </header>
     <div class="admin-content">
       <h4>邀請名單</h4>

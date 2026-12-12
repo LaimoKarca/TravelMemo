@@ -4,3 +4,13 @@
 .share-preview { width: 100%; height: auto; max-height: 55vh; object-fit: contain; }
 .share-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
 .share-limit { color: var(--color-error-text); }
+
+.share-content { grid-template-columns: minmax(0, 1fr); overscroll-behavior: contain; }
+.share-place { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem .75rem; overflow-wrap: anywhere; }
+.share-place span, #share-notes-count:not(.share-limit) { font-size: var(--font-meta); color: var(--color-subtle); }
+#share-notes-count { text-align: right; margin-top: -.5rem; }
+.share-content .share-toggle { display: flex; gap: .6rem; align-items: center; min-height: 44px; cursor: pointer; }
+.share-toggle + .share-toggle { margin-top: -.8rem; }
+.share-toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--color-primary); }
+.share-actions { scroll-margin-bottom: 1rem; }
+.share-actions .btn { flex: 1; white-space: nowrap; }

@@ -79,9 +79,12 @@ function switchTab(tab: WorkspaceTab) {
   }
 }
 
-function activateTab(tab: WorkspaceTab) {
+const draftEditor = ref<InstanceType<typeof MemoryDrafts> | null>(null)
+async function activateTab(tab: WorkspaceTab) {
+  if (draftEditor.value && !await draftEditor.value.prepareLeave()) return false
   navPress.value = { tab, sequence: (navPress.value?.sequence ?? 0) + 1 }
   switchTab(tab)
+  return true
 }
 
 async function handleTabKeydown(e: KeyboardEvent, currentIndex: number) {
@@ -98,7 +101,7 @@ async function handleTabKeydown(e: KeyboardEvent, currentIndex: number) {
 
   if (targetIndex !== -1) {
     e.preventDefault()
-    activateTab(TABS[targetIndex].id)
+    if (!await activateTab(TABS[targetIndex].id)) return
     await nextTick()
     tabButtonRefs.value[targetIndex]?.focus()
   }
@@ -152,6 +155,11 @@ async function openTripDraft(tripId: string, draftId: string) {
   await journal.value?.openTripDraft(tripId, draftId)
 }
 
+async function returnHome() {
+  if (draftEditor.value && !await draftEditor.value.prepareLeave()) return
+  draftsOpen.value = false
+  backToTripList()
+}
 function backToTripList() {
   tripScrollTop = 0
   activeTab.value = 'trips'
@@ -197,7 +205,7 @@ function clearAlert() {
     <!-- Desktop Left Navigation Sidebar (~208px) -->
     <aside class="workspace-sidebar" aria-label="工作區選單">
       <!-- App Brand Title -->
-      <button type="button" class="sidebar-brand brand-home" aria-label="返回旅行手記" @click="backToTripList">
+      <button type="button" class="sidebar-brand brand-home" aria-label="返回旅行手記" @click="returnHome">
         <BrandMark />
         <div class="brand-text-group">
           <span class="brand-title">TravelMemo</span>
@@ -271,7 +279,7 @@ function clearAlert() {
 
     <!-- Mobile Top Identity Bar -->
     <header class="mobile-topbar">
-      <button type="button" class="mobile-brand brand-home" aria-label="返回旅行手記" @click="backToTripList"><BrandMark /><span class="brand-title">TravelMemo</span></button>
+      <button type="button" class="mobile-brand brand-home" aria-label="返回旅行手記" @click="returnHome"><BrandMark /><span class="brand-title">TravelMemo</span></button>
       <div class="mobile-user-row">
         <span class="mobile-user-email">{{ accountName }}</span>
         <button v-if="user.is_admin === true" type="button" class="icon-button admin-button" aria-label="管理員後台" title="管理員後台" :disabled="loggingOut || journal?.actionInProgress" @click="adminOpen = true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6l8-4z"/><path d="m9 12 2 2 4-4"/></svg></button>
@@ -306,7 +314,7 @@ function clearAlert() {
         />
 
         <div v-if="activeTab === 'footprints'" id="workspace-panel-footprints" role="tabpanel" aria-labelledby="workspace-tab-footprints" class="tabpanel-container workspace-panel-enter" tabindex="0">
-          <MemoryDrafts v-if="draftsOpen" :source="draftSource" @close="draftsOpen = false" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
+          <MemoryDrafts ref="draftEditor" v-if="draftsOpen" :source="draftSource" @close="draftsOpen = false" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
           <StandaloneFootprints v-else :focus-id="focusedStandaloneId" @view="handleViewEvent" @jump="handleJumpToTrip" @notice="showAlert" @unfocus="focusedStandaloneId = null" @photo-deleted="journal?.handlePhotoDeleted($event)" @drafts="openDrafts()" @quick-memory="captureOpen = true" />
         </div>
 

@@ -28,3 +28,21 @@
 @media (prefers-reduced-motion: reduce) {
   .dialog-backdrop, .dialog-card { animation: none; }
 }
+
+.dialog-card > :deep(.utility-heading),
+.dialog-card > :deep(.utility-actions) {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  flex: none;
+  padding: .75rem 1rem;
+}
+.dialog-card > :deep(.utility-heading) {
+  justify-content: space-between;
+  min-height: 3.5rem;
+  border-bottom: 1px solid var(--color-divider);
+}
+.dialog-card > :deep(.utility-actions) {
+  justify-content: flex-end;
+  border-top: 1px solid var(--color-divider);
+}

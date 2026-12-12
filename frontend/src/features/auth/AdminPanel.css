@@ -30,3 +30,5 @@
   padding: .65rem 0;
   border-top: 1px solid var(--color-border-light);
 }
+
+.admin-content, .admin-form { grid-template-columns: minmax(0, 1fr); }

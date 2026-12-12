@@ -27,6 +27,7 @@ const notice = ref('')
 const loading = ref(false)
 const busy = ref(false)
 const confirmDelete = ref(false)
+const discardEdits = ref(false)
 const attaching = ref(false)
 const recordingStatus = computed(() => draft.value?.status === 'transcribing' || draft.value?.status === 'organizing')
 const changed = computed(() => draft.value && (sourceText.value !== draft.value.text || JSON.stringify(fields.value) !== JSON.stringify(draft.value.fields)))
@@ -58,6 +59,7 @@ function adopt(row: MemoryDraft) {
   fields.value = { ...row.fields }
   sourceText.value = row.text
 }
+watch(changed, dirty => { if (dirty) notice.value = '' })
 function schedulePoll(ticket: number) {
   pollTimer = setTimeout(() => void load(ticket, true), 1800)
 }
@@ -191,14 +193,27 @@ async function remove() {
     error.value = message(err)
   } finally { busy.value = false }
 }
-function back() {
-  if (busy.value) return
-  if (changed.value) {
-    void run('save').then(() => { if (!error.value) emit('pick', null) })
-    return
+async function prepareLeave() {
+  if (busy.value || attaching.value || confirmDelete.value || discardEdits.value) return false
+  if (!changed.value) return true
+  if (!sourceText.value.trim()) {
+    error.value = '記憶內容不能留白。請補上內容或放棄修改。'
+  } else {
+    await run('save')
   }
+  if (error.value) heading.value?.focus()
+  return !error.value && !changed.value
+}
+defineExpose({ prepareLeave })
+async function back() {
+  if (!await prepareLeave()) return
   if (props.source) emit('pick', null)
   else emit('close')
+}
+function restoreDraft() {
+  if (draft.value) adopt(draft.value)
+  discardEdits.value = false
+  error.value = ''
 }
 function formattedDate(value: string) {
   return new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', dateStyle: 'medium' }).format(new Date(value))
@@ -212,8 +227,10 @@ function formattedDate(value: string) {
       <h2 id="memory-drafts-title" ref="heading" class="workspace-page-title" tabindex="-1">{{ source ? '記憶草稿' : '草稿' }}</h2>
     </header>
     <p v-if="loading" role="status">正在讀取草稿…</p>
-    <p v-if="error" role="alert">{{ error }} <button v-if="!changed" type="button" class="btn-link" @click="load(generation)">重新讀取</button></p>
-    <p v-if="notice" role="status">{{ notice }}</p>
+    <p v-if="error" role="alert">{{ error }} <button v-if="!changed" type="button" class="btn-link" @click="load(generation)">重新讀取</button>
+      <button v-else type="button" class="btn btn-secondary" :disabled="busy" @click="discardEdits = true">放棄修改</button>
+    </p>
+
     <template v-if="!loading && !source">
       <p v-if="!drafts.length && !error">目前沒有快速記憶。可從手記或足跡首頁開始記錄。</p>
       <ul v-else class="memory-list">
@@ -232,7 +249,7 @@ function formattedDate(value: string) {
       <button v-if="tripDraft.status !== 'committed'" type="button" class="btn btn-primary" @click="emit('open-trip-draft', source.trip_id, tripDraft.id)">到手記繼續編輯</button>
     </article>
     <article v-else-if="draft && fields" class="memory-detail">
-      <p role="status">{{ labels[draft.status] }} · {{ formattedDate(draft.created_at) }}</p>
+      <p role="status">{{ notice || labels[draft.status] }} · {{ formattedDate(draft.created_at) }}</p>
       <p v-if="draft.error" role="alert">{{ draft.error }}</p>
       <button v-if="draft.can_retry_audio" type="button" class="btn btn-secondary" :disabled="busy" @click="run('retry-audio')">重試轉錄</button>
       <details v-if="draft.original_text && draft.original_text !== sourceText">
@@ -246,7 +263,7 @@ function formattedDate(value: string) {
           <button type="button" class="btn btn-secondary" :disabled="busy || !sourceText.trim()" @click="run('organize')">{{ draft.suggested ? '重新整理' : '整理成足跡' }}</button>
         </div>
         <details class="memory-event" :open="Boolean(draft.suggested || fields.place_name)">
-          <summary>足跡資料</summary>
+          <summary>足跡資料與轉存</summary>
           <div v-if="draft.suggested" class="memory-suggestion">
             <p>AI 建議：{{ draft.suggested.place_name || '地點待確認' }} {{ draft.suggested.date || '' }}</p>
             <button type="button" class="btn-link" :disabled="busy" @click="applySuggestion">套用建議</button>
@@ -258,7 +275,7 @@ function formattedDate(value: string) {
             <label>抵達時間<input v-model="fields.time" type="time" class="form-input" /></label>
             <label>時區<input v-model="fields.timezone" class="form-input" /></label>
             <label>分類<input v-model="fields.category" class="form-input" maxlength="200" /></label>
-            <label>地址或 Google Maps 連結<input v-model="fields.address" class="form-input" maxlength="2048" /></label>
+            <label class="memory-address">地址或 Google Maps 連結<input v-model="fields.address" class="form-input" maxlength="2048" /></label>
             <label>心得<textarea v-model="fields.notes" class="form-input" rows="4" maxlength="20000" /></label>
           </fieldset>
           <p v-if="!canCommit">填寫地點與到訪日期後即可轉存。也可只保留草稿。</p>
@@ -269,10 +286,12 @@ function formattedDate(value: string) {
         </details>
       </template>
       <p v-else-if="draft.status === 'committed'" class="preserve-lines">{{ sourceText }}</p>
-      <button v-if="!recordingStatus" type="button" class="btn-link memory-delete" :disabled="busy" @click="confirmDelete = true">刪除草稿</button>
+      <button v-if="!recordingStatus" type="button" class="btn-link memory-delete" :disabled="busy" @click="confirmDelete = true"><AppIcon name="trash" />刪除草稿</button>
     </article>
 
     <AttachFootprintDialog v-if="attaching" :event="attachment" :submit-attachment="convert" @close="attaching = false" @attached="eventSaved" />
+    <ConfirmDialog :visible="discardEdits" title="放棄尚未儲存的修改？" message="將還原至上次儲存的草稿。"
+      confirm-text="放棄修改" cancel-text="繼續編輯" @confirm="restoreDraft" @cancel="discardEdits = false" />
     <ConfirmDialog :visible="confirmDelete" title="刪除草稿？" message="草稿會被刪除，已轉存的足跡仍會保留。" confirm-text="刪除" :loading="busy" @confirm="remove" @cancel="confirmDelete = false" />
   </section>
 </template>

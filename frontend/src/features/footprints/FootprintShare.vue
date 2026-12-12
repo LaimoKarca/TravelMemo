@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
+import AppIcon from '@/components/ui/AppIcon.vue'
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
 import { listPhotos } from '@/api/photos'
 import type { Event } from '@/types/travel'
@@ -17,6 +18,7 @@ const photos = ref<PhotoDTO[]>([])
 const selectedPhoto = ref('')
 const loadingPhotos = ref(false)
 const photoError = ref('')
+const previewActions = ref<HTMLElement | null>(null)
 const previewUrl = ref('')
 const imageFile = ref<File | null>(null)
 const error = ref('')
@@ -92,6 +94,9 @@ async function generate() {
     if (seq !== generation || !props.event) return
     imageFile.value = new File([blob], 'TravelMemo.png', { type: 'image/png' })
     previewUrl.value = URL.createObjectURL(blob)
+    await nextTick()
+    previewActions.value?.querySelector('button')?.focus({ preventScroll: true })
+    previewActions.value?.scrollIntoView?.({ block: 'nearest' })
   } catch {
     if (seq === generation) error.value = '無法產生圖片，請縮短心得或取消照片後再試。'
   } finally {
@@ -120,14 +125,13 @@ onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
 </script>
 <template>
   <AppDialogFrame :visible="Boolean(event)" label="分享足跡" initial-focus=".share-close" @close="emit('close')">
-    <header class="dialog-header"><h3>分享足跡</h3><button type="button" class="btn btn-secondary share-close" @click="emit('close')">關閉</button></header>
+    <header class="utility-heading"><h3>分享足跡</h3><button type="button" class="icon-button share-close" aria-label="關閉" title="關閉" @click="emit('close')"><AppIcon name="close" /></button></header>
     <div v-if="event" class="share-content">
-      <strong>{{ event.place_name }}</strong>
-      <p>{{ event.date }} {{ event.city }}</p>
+      <div class="share-place"><strong>{{ event.place_name }}</strong><span>{{ event.date }}{{ event.city ? ' · ' + event.city : '' }}</span></div>
       <label>分享心得（可選取或編輯摘要）<textarea v-model="notes" class="form-input" rows="4" aria-describedby="share-notes-count" /></label>
       <p id="share-notes-count" :class="{ 'share-limit': notesCount > 1000 }">圖片心得 {{ notesCount }}／1,000 字<span v-if="notesCount > 1000">。請縮短摘要或改用複製文字。</span></p>
-      <label v-if="textAddress(event.address)"><input v-model="includeAddress" type="checkbox"> 包含詳細地址</label>
-      <label><input v-model="includeInvitation" type="checkbox"> 附上 TravelMemo 首頁邀請</label>
+      <label class="share-toggle" v-if="textAddress(event.address)"><input v-model="includeAddress" type="checkbox"> 包含詳細地址</label>
+      <label class="share-toggle"><input v-model="includeInvitation" type="checkbox"> 附上 TravelMemo 首頁邀請</label>
       <label>照片（選填）
         <select v-model="selectedPhoto" class="form-input" :disabled="loadingPhotos">
           <option value="">不包含照片</option>
@@ -137,7 +141,7 @@ onBeforeUnmount(() => { generation++; photoGeneration++; clearPreview() })
       <p v-if="photoError" role="status">{{ photoError }}</p>
       <button type="button" class="btn btn-primary" :disabled="rendering || notesCount > 1000" @click="generate">{{ rendering ? '正在產生…' : '產生分享圖片' }}</button>
       <img v-if="previewUrl" :src="previewUrl" class="share-preview" alt="實際匯出的 PNG 預覽">
-      <div class="share-actions" v-if="imageFile">
+      <div ref="previewActions" class="share-actions" v-if="imageFile">
         <button v-if="canShareImage" type="button" class="btn btn-primary" @click="shareImage">分享圖片</button>
         <button type="button" class="btn btn-secondary" @click="download">下載 PNG</button>
       </div>

@@ -1,14 +1,22 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import AppDialogFrame from '@/components/ui/AppDialogFrame.vue'
+import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
 import AppIcon from '@/components/ui/AppIcon.vue'
 import { ApiError } from '@/api/auth'
 import { createMemoryDraft, uploadMemoryAudio, type MemoryDraft } from '@/api/memoryDraft'
 
 const props = defineProps<{ transcribeOnly?: boolean }>()
 const emit = defineEmits<{ close: []; saved: [draft: MemoryDraft] }>()
+const discard = ref(false)
 const text = ref('')
 const audio = ref<Blob | null>(null)
+const playback = ref('')
+watch(audio, (blob, _, onCleanup) => {
+  playback.value = blob ? URL.createObjectURL(blob) : ''
+  const url = playback.value
+  if (url) onCleanup(() => URL.revokeObjectURL(url))
+})
 const recording = ref(false)
 const opening = ref(false)
 const saving = ref(false)
@@ -42,7 +50,7 @@ function foregroundChanged() {
 }
 
 async function startRecording() {
-  if (blocked.value) return
+  if (blocked.value || text.value.trim()) return
   error.value = ''
   const mimeType = typeof MediaRecorder === 'undefined' ? '' : choices.find(type => MediaRecorder.isTypeSupported(type))
   if (!navigator.mediaDevices?.getUserMedia || !mimeType) {
@@ -120,7 +128,8 @@ async function save() {
 }
 function close() {
   if (blocked.value) return
-  emit('close')
+  if (text.value.trim() || audio.value) discard.value = true
+  else emit('close')
 }
 document.addEventListener('visibilitychange', foregroundChanged)
 onBeforeUnmount(() => {
@@ -132,30 +141,34 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <AppDialogFrame :visible="true" label="快速記憶" :busy="blocked" initial-focus=".record-action" @close="close">
-    <header class="dialog-header"><h3>快速記憶</h3></header>
+  <AppDialogFrame :visible="true" :label="transcribeOnly ? '語音輸入' : '快速記憶'" :busy="blocked" initial-focus=".record-action" @close="close">
+    <header class="utility-heading"><h3>{{ transcribeOnly ? '語音輸入' : '快速記憶' }}</h3></header>
     <div class="capture-body">
       <template v-if="!transcribeOnly && !audio && !recording">
         <label for="quick-memory-text">今天記得什麼？</label>
-        <textarea id="quick-memory-text" v-model="text" class="form-input" rows="4" maxlength="10000" placeholder="我記得今天……" :disabled="saving" />
+        <textarea id="quick-memory-text" v-model="text" class="form-input" rows="4" maxlength="10000" placeholder="我記得今天……" :disabled="saving || opening" />
       </template>
       <p v-if="recording || audio" class="capture-time">{{ time }}</p>
-      <div class="capture-controls">
+      <audio v-if="playback" :src="playback" controls aria-label="試聽錄音" />
+      <div v-if="!text.trim()" class="capture-controls">
         <button v-if="recording" type="button" class="btn btn-primary record-action" @click="stopRecording">停止錄音</button>
         <button v-else type="button" class="btn btn-secondary record-action" :disabled="opening || saving" @click="startRecording">
-          <AppIcon name="mic" />{{ audio ? '重新錄音' : '開始錄音' }}
+          <AppIcon name="mic" />{{ opening ? '等候麥克風權限…' : audio ? '重新錄音' : '開始錄音' }}
         </button>
         <button v-if="audio && !recording" type="button" class="btn btn-link" :disabled="saving" @click="audio = null">移除錄音</button>
       </div>
+      <p v-if="!text.trim() && !audio" class="capture-help">每次最長 90 秒</p>
       <p v-if="audio || recording" class="capture-help">儲存會將音訊送交語音轉錄服務。收到伺服器確認前，關閉頁面可能遺失錄音。</p>
       <p v-if="saving" role="status">{{ audio ? '正在上傳錄音…' : '正在儲存文字…' }}</p>
       <p v-if="error" role="alert">{{ error }}</p>
     </div>
-    <footer class="dialog-actions">
+    <footer class="utility-actions">
       <button type="button" class="btn btn-secondary" :disabled="blocked" @click="close">取消</button>
       <button type="button" class="btn btn-primary" :disabled="blocked || (!text.trim() && !audio)" @click="save">儲存草稿</button>
     </footer>
   </AppDialogFrame>
+  <ConfirmDialog :visible="discard" title="放棄這段記憶？" message="尚未儲存的內容會遺失。"
+    cancel-text="繼續編輯" confirm-text="放棄" @cancel="discard = false" @confirm="emit('close')" />
 </template>
 
 <style scoped src="./QuickMemoryCapture.css"></style>
