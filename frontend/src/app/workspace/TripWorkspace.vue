@@ -16,7 +16,7 @@ import StandaloneFootprints from '@/features/footprints/StandaloneFootprints.vue
 import ConversationView from '@/features/chat/ConversationView.vue'
 import QuickMemoryCapture from '@/features/footprints/QuickMemoryCapture.vue'
 import MemoryDrafts from '@/features/footprints/MemoryDrafts.vue'
-import type { DraftSource, MemoryDraft } from '@/api/memoryDraft'
+import type { DraftSource } from '@/api/memoryDraft'
 
 const props = defineProps<{
   user: User
@@ -34,7 +34,7 @@ const recallState = reactive(createRecallState())
 const chatWorkspace = reactive<ChatWorkspaceState>({ drafts: new Map(), conversations: [] })
 
 // Workspace active tab navigation
-type WorkspaceTab = 'trips' | 'footprints' | 'search' | 'chat'
+type WorkspaceTab = 'trips' | 'footprints' | 'drafts' | 'search' | 'chat'
 const activeTab = ref<WorkspaceTab>('trips')
 const workspaceMain = ref<HTMLElement | null>(null)
 let tripScrollTop = 0
@@ -57,6 +57,7 @@ interface WorkspaceTabItem {
 const TABS: WorkspaceTabItem[] = [
   { id: 'trips', label: '旅行手記', shortLabel: '手記', tabId: 'workspace-tab-trips', panelId: 'workspace-panel-trips' },
   { id: 'footprints', label: '日常足跡', shortLabel: '足跡', tabId: 'workspace-tab-footprints', panelId: 'workspace-panel-footprints' },
+  { id: 'drafts', label: '記憶草稿', shortLabel: '草稿', tabId: 'workspace-tab-drafts', panelId: 'workspace-panel-drafts' },
   { id: 'search', label: '回憶搜尋', shortLabel: '搜尋', tabId: 'workspace-tab-search', panelId: 'workspace-panel-search' },
   { id: 'chat', label: 'AI 回憶助理', shortLabel: 'AI', tabId: 'workspace-tab-chat', panelId: 'workspace-panel-chat' }
 ]
@@ -67,7 +68,7 @@ function setTabRef(el: any, index: number) {
 }
 
 function switchTab(tab: WorkspaceTab) {
-  if (tab !== 'footprints' || activeTab.value === 'footprints') draftsOpen.value = false
+  draftSource.value = null
   if (tab !== 'footprints') focusedStandaloneId.value = null
   if (tab === 'trips' && activeTab.value === 'trips') {
     backToTripList()
@@ -131,23 +132,31 @@ function handleViewCitation(cite: Citation) {
 
 const trips = ref<TripListItem[]>([])
 const journal = ref<InstanceType<typeof TripJournal> | null>(null)
-const draftsOpen = ref(false)
+const textCapture = ref(false)
+const uploading = ref(false)
+const listVersion = ref(0)
 const draftSource = ref<DraftSource | null>(null)
 const captureOpen = ref(false)
 const quickRecordAvailable = computed(() => !showSourceModal.value && !adminOpen.value && !captureOpen.value
-  && (activeTab.value === 'trips' ? journal.value?.canQuickRecord : activeTab.value === 'footprints' && !draftsOpen.value))
+  && (activeTab.value === 'trips' ? journal.value?.canQuickRecord : activeTab.value === 'footprints'))
 const accountName = computed(() => props.user.email.split('@')[0])
 
 function openDrafts(source: DraftSource | null = null) {
-  switchTab('footprints')
+  switchTab('drafts')
   focusedStandaloneId.value = null
   draftSource.value = source
-  draftsOpen.value = true
   if (workspaceMain.value) workspaceMain.value.scrollTop = 0
 }
-function savedCapture(draft: MemoryDraft) {
-  captureOpen.value = false
-  openDrafts({ id: draft.id, source: 'quick_memory', version: draft.version, state: 'current' })
+function startUpload() {
+  uploading.value = true
+  openDrafts()
+}
+function closeCapture() {
+  captureOpen.value = textCapture.value = uploading.value = false
+}
+function savedCapture() {
+  closeCapture()
+  listVersion.value++
 }
 async function openTripDraft(tripId: string, draftId: string) {
   switchTab('trips')
@@ -157,7 +166,7 @@ async function openTripDraft(tripId: string, draftId: string) {
 
 async function returnHome() {
   if (draftEditor.value && !await draftEditor.value.prepareLeave()) return
-  draftsOpen.value = false
+  draftSource.value = null
   backToTripList()
 }
 function backToTripList() {
@@ -169,7 +178,7 @@ function backToTripList() {
 }
 
 async function handleJumpToTrip(payload: EventDestination) {
-  draftsOpen.value = false
+  draftSource.value = null
   if (!payload.tripId) {
     if (!payload.eventId) return
     switchTab('footprints')
@@ -235,6 +244,9 @@ function clearAlert() {
             <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
           </svg>
           <AppIcon v-else-if="t.id === 'footprints'" name="pin" />
+          <svg v-else-if="t.id === 'drafts'" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 3h14v12l-6 6H5zM13 21v-6h6M8 8h8M8 12h5" />
+          </svg>
           <svg v-else-if="t.id === 'search'" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="8" />
             <line x1="21" y1="21" x2="16.65" y2="16.65" />
@@ -314,8 +326,10 @@ function clearAlert() {
         />
 
         <div v-if="activeTab === 'footprints'" id="workspace-panel-footprints" role="tabpanel" aria-labelledby="workspace-tab-footprints" class="tabpanel-container workspace-panel-enter" tabindex="0">
-          <MemoryDrafts ref="draftEditor" v-if="draftsOpen" :source="draftSource" @close="draftsOpen = false" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
-          <StandaloneFootprints v-else :focus-id="focusedStandaloneId" @view="handleViewEvent" @jump="handleJumpToTrip" @notice="showAlert" @unfocus="focusedStandaloneId = null" @photo-deleted="journal?.handlePhotoDeleted($event)" @drafts="openDrafts()" @quick-memory="captureOpen = true" />
+          <StandaloneFootprints :focus-id="focusedStandaloneId" @view="handleViewEvent" @jump="handleJumpToTrip" @notice="showAlert" @unfocus="focusedStandaloneId = null" @photo-deleted="journal?.handlePhotoDeleted($event)" @quick-memory="captureOpen = true" />
+        </div>
+        <div v-if="activeTab === 'drafts'" id="workspace-panel-drafts" role="tabpanel" aria-labelledby="workspace-tab-drafts" class="tabpanel-container workspace-panel-enter" tabindex="0">
+          <MemoryDrafts ref="draftEditor" :refresh="listVersion" :uploading="uploading" :source="draftSource" @create="textCapture = captureOpen = true" @pick="draftSource = $event" @saved="handleJumpToTrip" @open-trip-draft="openTripDraft" />
         </div>
 
         <!-- Recall Search View -->
@@ -358,7 +372,7 @@ function clearAlert() {
     </main>
 
     <button v-if="quickRecordAvailable" type="button" class="btn btn-primary quick-memory-mobile" @click="captureOpen = true"><AppIcon name="mic" />快速記憶</button>
-    <QuickMemoryCapture v-if="captureOpen" @close="captureOpen = false" @saved="savedCapture" />
+    <QuickMemoryCapture v-if="captureOpen" :text-only="textCapture" @uploading="startUpload" @failed="uploading = false" @close="closeCapture" @saved="savedCapture" />
 
     <!-- Mobile bottom navigation -->
     <nav class="mobile-bottom-nav" aria-label="行動快捷功能">
@@ -378,7 +392,10 @@ function clearAlert() {
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
         </svg>
         <AppIcon v-else-if="t.id === 'footprints'" name="pin" />
-        <svg v-else-if="t.id === 'search'" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg v-else-if="t.id === 'drafts'" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 3h14v12l-6 6H5zM13 21v-6h6M8 8h8M8 12h5" />
+          </svg>
+          <svg v-else-if="t.id === 'search'" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8" />
           <line x1="21" y1="21" x2="16.65" y2="16.65" />
         </svg>

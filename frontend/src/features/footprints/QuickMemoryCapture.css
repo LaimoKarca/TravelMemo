@@ -11,3 +11,11 @@
 .capture-time { text-align: center; }
 .capture-body audio { width: 100%; }
 .capture-body audio + .capture-controls, .capture-time + .capture-controls { justify-content: center; }
+
+.record-meter { display: flex; justify-content: center; align-items: center; height: 72px; gap: 4px; }
+.record-meter span { width: 5px; border-radius: 4px; height: var(--level); background: var(--color-primary); }
+.capture-prompt { text-align: center; }
+.capture-time small { color: var(--color-subtle); font-size: 1rem; }
+.capture-body .record-action { min-height: 48px; }
+.capture-body .capture-help { text-align: center; }
+@media (prefers-reduced-motion: reduce) { .record-meter span { height: 6px; } }

@@ -4,6 +4,7 @@ import TripWorkspace from '@/app/workspace/TripWorkspace.vue'
 import TripDialog from '@/features/trips/TripDialog.vue'
 import EventDialog from '@/features/footprints/EventDialog.vue'
 import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
+import * as draftApi from '@/api/memoryDraft'
 import * as travelApi from '@/api/travel'
 import * as convApi from '@/api/conversation'
 import * as searchApi from '@/api/search'
@@ -104,6 +105,7 @@ enableAutoUnmount(afterEach)
 describe('TripWorkspace and Travel Components', () => {
   beforeEach(() => {
     vi.restoreAllMocks()
+    vi.spyOn(draftApi, 'listMemoryDrafts').mockResolvedValue({ items: [] })
     vi.spyOn(travelApi, 'listTrips').mockResolvedValue({ items: [...mockTrips] })
     vi.spyOn(travelApi, 'listStandaloneEvents').mockResolvedValue({ items: [], next_offset: null })
     vi.spyOn(travelApi, 'listPlaces').mockResolvedValue({ items: [...mockPlaces] })
@@ -653,8 +655,8 @@ describe('TripWorkspace and Travel Components', () => {
     await flushPromises()
 
     const navTabs = wrapper.findAll('.nav-tab-btn')
-    expect(navTabs.map(tab => tab.text())).toEqual(['旅行手記', '日常足跡', '回憶搜尋', 'AI 回憶助理'])
-    expect(wrapper.findAll('.mobile-nav-btn').map(tab => tab.text())).toEqual(['手記', '足跡', '搜尋', 'AI'])
+    expect(navTabs.map(tab => tab.text())).toEqual(['旅行手記', '日常足跡', '記憶草稿', '回憶搜尋', 'AI 回憶助理'])
+    expect(wrapper.findAll('.mobile-nav-btn').map(tab => tab.text())).toEqual(['手記', '足跡', '草稿', '搜尋', 'AI'])
 
     // Initially in trips tab
     expect(wrapper.find('.trip-list-section').exists()).toBe(true)
@@ -663,13 +665,13 @@ describe('TripWorkspace and Travel Components', () => {
     await flushPromises()
     expect(wrapper.find('#workspace-panel-footprints').exists()).toBe(true)
 
-    await navTabs[2].trigger('click')
+    await wrapper.get('#workspace-tab-search').trigger('click')
     await flushPromises()
     expect(wrapper.find('.recall-search-section').exists()).toBe(true)
     expect(wrapper.find('.trip-list-section').exists()).toBe(false)
 
     // Switch to AI Conversation tab
-    await navTabs[3].trigger('click')
+    await wrapper.get('#workspace-tab-chat').trigger('click')
     await flushPromises()
     expect(wrapper.find('.conversation-view-section').exists()).toBe(true)
     expect(wrapper.find('.recall-search-section').exists()).toBe(false)
@@ -696,8 +698,7 @@ describe('TripWorkspace and Travel Components', () => {
     expect(wrapper.get<HTMLElement>('#trip-day-2026-11-20').element.style.display).toBe('none')
 
     // Switch to Recall Search tab
-    const navTabs = wrapper.findAll('.nav-tab-btn')
-    await navTabs[2].trigger('click')
+    await wrapper.get('#workspace-tab-search').trigger('click')
     await flushPromises()
 
     // Trigger jump-trip event from RecallSearch component
@@ -721,7 +722,7 @@ describe('TripWorkspace and Travel Components', () => {
     expect(wrapper.get('button[aria-controls="trip-day-2026-11-20"]').attributes('aria-expanded')).toBe('true')
     expect(eventCard2.classes()).toContain('is-highlighted')
 
-    await navTabs[2].trigger('click')
+    await wrapper.get('#workspace-tab-search').trigger('click')
     const restored = wrapper.getComponent({ name: 'RecallSearch' })
     expect(restored.get<HTMLInputElement>('#search-query-input').element.value).toBe('金閣寺')
     expect(restored.get('[aria-controls="footprint-results"]').attributes('aria-expanded')).toBe('false')
@@ -755,7 +756,7 @@ describe('TripWorkspace and Travel Components', () => {
     expect(tablist.attributes('aria-label')).toBe('工作區功能切換')
 
     const tabs = wrapper.findAll('[role="tab"]')
-    expect(tabs.length).toBe(4)
+    expect(tabs.length).toBe(5)
 
     // Initial state: trips tab active, roving tabindex
     expect(tabs[0].attributes('aria-selected')).toBe('true')
@@ -766,9 +767,9 @@ describe('TripWorkspace and Travel Components', () => {
     expect(tabs[1].attributes('tabindex')).toBe('-1')
     expect(tabs[1].attributes('aria-controls')).toBe('workspace-panel-footprints')
 
-    expect(tabs[2].attributes('aria-selected')).toBe('false')
-    expect(tabs[2].attributes('tabindex')).toBe('-1')
-    expect(tabs[2].attributes('aria-controls')).toBe('workspace-panel-search')
+    expect(tabs[3].attributes('aria-selected')).toBe('false')
+    expect(tabs[3].attributes('tabindex')).toBe('-1')
+    expect(tabs[3].attributes('aria-controls')).toBe('workspace-panel-search')
 
     const initialPanel = wrapper.find('#workspace-panel-trips')
     expect(initialPanel.exists()).toBe(true)
@@ -786,21 +787,26 @@ describe('TripWorkspace and Travel Components', () => {
     expect(wrapper.find('#workspace-panel-footprints').exists()).toBe(true)
     expect(document.activeElement).toBe(tabs[1].element)
 
-    // Continue through search to chat.
+    expect(tabs[2].attributes('aria-controls')).toBe('workspace-panel-drafts')
     await tabs[1].trigger('keydown', { key: 'ArrowRight' })
     await flushPromises()
-
-    expect(tabs[2].attributes('aria-selected')).toBe('true')
-    expect(tabs[2].attributes('tabindex')).toBe('0')
-    expect(wrapper.find('#workspace-panel-search').exists()).toBe(true)
+    expect(wrapper.find('#workspace-panel-drafts').exists()).toBe(true)
     expect(document.activeElement).toBe(tabs[2].element)
+    // Continue through search to chat.
     await tabs[2].trigger('keydown', { key: 'ArrowRight' })
     await flushPromises()
-    expect(wrapper.find('#workspace-panel-chat').exists()).toBe(true)
+
+    expect(tabs[3].attributes('aria-selected')).toBe('true')
+    expect(tabs[3].attributes('tabindex')).toBe('0')
+    expect(wrapper.find('#workspace-panel-search').exists()).toBe(true)
     expect(document.activeElement).toBe(tabs[3].element)
+    await tabs[3].trigger('keydown', { key: 'ArrowRight' })
+    await flushPromises()
+    expect(wrapper.find('#workspace-panel-chat').exists()).toBe(true)
+    expect(document.activeElement).toBe(tabs[4].element)
 
     // ArrowRight on last tab wraps around to first tab (0)
-    await tabs[3].trigger('keydown', { key: 'ArrowRight' })
+    await tabs[4].trigger('keydown', { key: 'ArrowRight' })
     await flushPromises()
 
     expect(tabs[0].attributes('aria-selected')).toBe('true')
@@ -811,20 +817,20 @@ describe('TripWorkspace and Travel Components', () => {
     await tabs[0].trigger('keydown', { key: 'ArrowLeft' })
     await flushPromises()
 
+    expect(tabs[4].attributes('aria-selected')).toBe('true')
+    expect(tabs[4].attributes('tabindex')).toBe('0')
+    expect(document.activeElement).toBe(tabs[4].element)
+
+    // ArrowLeft from chat to search.
+    await tabs[4].trigger('keydown', { key: 'ArrowLeft' })
+    await flushPromises()
+
     expect(tabs[3].attributes('aria-selected')).toBe('true')
     expect(tabs[3].attributes('tabindex')).toBe('0')
     expect(document.activeElement).toBe(tabs[3].element)
 
-    // ArrowLeft from chat to search.
-    await tabs[3].trigger('keydown', { key: 'ArrowLeft' })
-    await flushPromises()
-
-    expect(tabs[2].attributes('aria-selected')).toBe('true')
-    expect(tabs[2].attributes('tabindex')).toBe('0')
-    expect(document.activeElement).toBe(tabs[2].element)
-
     // Home key jumps to first tab (0)
-    await tabs[2].trigger('keydown', { key: 'Home' })
+    await tabs[3].trigger('keydown', { key: 'Home' })
     await flushPromises()
 
     expect(tabs[0].attributes('aria-selected')).toBe('true')
@@ -835,9 +841,9 @@ describe('TripWorkspace and Travel Components', () => {
     await tabs[0].trigger('keydown', { key: 'End' })
     await flushPromises()
 
-    expect(tabs[3].attributes('aria-selected')).toBe('true')
-    expect(tabs[3].attributes('tabindex')).toBe('0')
-    expect(document.activeElement).toBe(tabs[3].element)
+    expect(tabs[4].attributes('aria-selected')).toBe('true')
+    expect(tabs[4].attributes('tabindex')).toBe('0')
+    expect(document.activeElement).toBe(tabs[4].element)
 
     wrapper.unmount()
   })

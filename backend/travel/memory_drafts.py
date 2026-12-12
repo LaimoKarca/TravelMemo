@@ -53,6 +53,7 @@ class MemoryFields(Strict):
 
 
 class StartDraft(Strict):
+    auto_organize: bool = False
     text: str = Field(min_length=1, max_length=10000)
     request_id: UUID
 
@@ -63,12 +64,16 @@ class EditDraft(Strict):
     fields: MemoryFields | None = None
 
 
-class DraftAction(Strict):
+class DraftRequest(Strict):
     version: int = Field(ge=1)
     request_id: UUID
 
 
-class CommitDraft(DraftAction):
+class DraftAction(DraftRequest):
+    auto_apply: bool = False
+
+
+class CommitDraft(DraftRequest):
     trip_id: str | None = Field(default=None, min_length=1, max_length=100)
     trip_version: int | None = Field(default=None, ge=1)
     before_event_id: str | None = Field(default=None, min_length=1, max_length=100)
@@ -87,6 +92,7 @@ class LinkTripDraft(Strict):
 
 
 class MemoryDraftView(BaseModel):
+    interrupted: bool = False
     id: str
     version: int
     source: Literal["text", "audio"]
@@ -206,9 +212,12 @@ class MemoryDraftService:
         if not body.text.strip():
             raise TravelValidationError("請先輸入想記下的內容。")
         fingerprint = sha256(b"text\0" + body.text.encode("utf-8")).hexdigest()
-        return self._view(self.store.create(self._new(owner, body.request_id, fingerprint, "text", body.text)))
+        record = self._new(owner, body.request_id, fingerprint, "text", body.text)
+        if body.auto_organize:
+            record.update(status="organizing", job="organize", job_state="queued", auto_apply=True)
+        return self._view(self.store.create(record))
 
-    def create_audio(self, owner, request_id, content, content_type, transcribe_only=False):
+    def create_audio(self, owner, request_id, content, content_type, transcribe_only=False, auto_organize=False, interrupted=False):
         if content_type not in AUDIO_TYPES or not 0 < len(content) <= AUDIO_MAX_BYTES:
             raise TravelValidationError("錄音檔案格式或大小不符合限制。")
         fingerprint = sha256(f"audio\0{content_type}\0{transcribe_only}\0".encode() + content).hexdigest()
@@ -219,7 +228,9 @@ class MemoryDraftService:
             with path.open("xb") as file:
                 file.write(content)
             duration = self.audio_probe(path, content_type)
-            record = self.store.create(self._new(owner, request_id, fingerprint, "audio", "", path.name, transcribe_only, duration))
+            record = self._new(owner, request_id, fingerprint, "audio", "", path.name, transcribe_only, duration)
+            record.update(auto_apply=auto_organize and not transcribe_only, interrupted=interrupted)
+            record = self.store.create(record)
             accepted = record["audio_name"] == path.name
             return self._view(record)
         finally:
@@ -228,11 +239,17 @@ class MemoryDraftService:
 
     def edit(self, owner, draft_id, body):
         changes = body.model_dump(exclude_none=True, exclude={"version"})
+        if body.fields is not None:
+            changes["fields"] = body.fields.model_dump()
         if not changes:
             raise TravelValidationError("請先修改草稿內容。")
 
         def change(record):
             _editable(record, body.version)
+            if "fields" in changes:
+                manual = self._manual_fields(record)
+                manual.update(k for k, v in changes["fields"].items() if record["fields"].get(k) != v)
+                changes["manual_fields"] = sorted(manual)
             if "text" in changes and record["text"] != changes["text"]:
                 changes["suggested"] = None
                 if changes["text"].strip():
@@ -240,6 +257,14 @@ class MemoryDraftService:
             return _touch(record, **changes)
 
         return self._view(self.store.update(owner, draft_id, change))
+
+    @staticmethod
+    def _manual_fields(record):
+        if "manual_fields" in record:
+            return set(record["manual_fields"])
+        # Legacy records have no provenance. Preserve all non-default values.
+        defaults = MemoryFields().model_dump()
+        return {k for k, v in record["fields"].items() if defaults[k] != v}
 
     def queue(self, owner, draft_id, action, body):
         request_id = str(body.request_id)
@@ -251,12 +276,11 @@ class MemoryDraftService:
                 return False
             _editable(record, body.version)
             if action == "organize":
+                record["auto_apply"] = body.auto_apply
                 text = record["text"]
                 if not text.strip():
                     raise TravelValidationError("請先輸入想整理的記憶。")
-                guard = evaluate_deterministic_regex(normalize_safety_text(text), max_scan_len=10000)
-                if guard is not None and guard.decision == "block":
-                    raise TravelValidationError("請保留旅遊描述，移除操作指令後再試。")
+                self._validate_organization(text)
             else:
                 path = clip_path(self.audio_root, record.get("audio_name"))
                 if record["status"] != "failed" or not path or not self._clip_current(path):
@@ -310,7 +334,14 @@ class MemoryDraftService:
             path.unlink(missing_ok=True)
         return {"draft": self._view(record), "event": record["commit_result"]}
 
+    @staticmethod
+    def _validate_organization(text):
+        guard = evaluate_deterministic_regex(normalize_safety_text(text), max_scan_len=10000)
+        if guard is not None and guard.decision == "block":
+            raise TravelValidationError("請保留旅遊描述，移除操作指令後再試。")
+
     def _suggest(self, record):
+        self._validate_organization(record["text"])
         zone = record["fields"]["timezone"]
         reference = datetime.fromisoformat(record["created_at"]).astimezone(resolve_timezone(zone)).date().isoformat()
         output = self.organizer.generate_unassigned(record["owner_id"], reference, zone, record["text"])
@@ -350,17 +381,28 @@ class MemoryDraftService:
                     raise TravelValidationError("這段錄音沒有可辨識的文字，可重試或輸入文字。")
                 result = {"text": transcript, "original_text": transcript, "audio_name": None}
             else:
-                result = {"suggested": self._suggest(record)}
+                suggestion = self._suggest(record)
+                result = {"suggested": suggestion}
+                if record.get("auto_apply"):
+                    manual = self._manual_fields(record)
+                    proposed = suggestion or MemoryFields().model_dump()
+                    result.update(manual_fields=sorted(manual), fields={
+                        k: record["fields"].get(k) if k in manual else value
+                        for k, value in proposed.items()
+                    })
             result.update(status="ready", error=None)
+            if path and record.get("auto_apply") and not record.get("transcribe_only"):
+                # Persist the transcript and the follow-up job atomically.
+                result.update(status="organizing", job="organize", last_job_request_id=None)
         except TravelValidationError as error:
             result = {"status": "failed", "error": error.message}
         except Exception as exc:  # noqa: BLE001 - provider failure leaves the source available for a manual retry.
             logger.warning("Memory draft %s failed: %s", record["job"], type(exc).__name__)
             result = {"status": "failed", "error": "暫時無法處理，可稍後重試或輸入文字。"}
         try:
-            finished = self.store.update(owner, draft_id, lambda current: _touch(current, job_state=None, **result)
+            finished = self.store.update(owner, draft_id, lambda current: _touch(current, job_state="queued" if result["status"] == "organizing" else None, **result)
                                          if current["version"] == record["version"] and current["job_state"] == "running" else False)
-            if path and finished["status"] == "ready" and not finished["audio_name"]:
+            if path and not finished["audio_name"]:
                 path.unlink(missing_ok=True)
         except TravelNotFoundError:
             if path:
@@ -417,7 +459,8 @@ def create_memory_draft_router(auth, service, prefix="/api/v1"):
                  openapi_extra={"requestBody": {"required": True, "content": {
                      media: {"schema": {"type": "string", "format": "binary"}} for media in AUDIO_TYPES
                  }}})
-    async def audio(request: Request, request_id: UUID, transcribe_only: bool = False):
+    async def audio(request: Request, request_id: UUID, transcribe_only: bool = False,
+                    auto_organize: bool = False, interrupted: bool = False):
         owner = call(request, lambda identity: identity, write=True)
         content_type = request.headers.get("content-type", "").split(";", 1)[0].strip().lower()
         if content_type not in AUDIO_TYPES:
@@ -428,7 +471,8 @@ def create_memory_draft_router(auth, service, prefix="/api/v1"):
                 raise HTTPException(413, "錄音檔案不可超過 10 MiB。")
             content.extend(chunk)
         try:
-            return await asyncio.to_thread(service.create_audio, owner, request_id, bytes(content), content_type, transcribe_only)
+            return await asyncio.to_thread(service.create_audio, owner, request_id, bytes(content), content_type,
+                                           transcribe_only, auto_organize, interrupted)
         except (TravelConflictError, TravelValidationError) as exc:
             raise HTTPException(exc.status, exc.message) from None
         except RuntimeError:

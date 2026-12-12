@@ -18,7 +18,6 @@ const emit = defineEmits<{
   notice: [string, 'success' | 'error']
   unfocus: []
   'photo-deleted': [string]
-  drafts: []
   'quick-memory': []
 }>()
 const queryInput = ref('')
@@ -269,7 +268,6 @@ function closeAttach(stale: boolean) {
       <h2 id="daily-title" class="workspace-page-title">日常足跡</h2>
       <div class="daily-actions">
         <button type="button" class="btn btn-secondary quick-memory-desktop" @click="emit('quick-memory')"><AppIcon name="mic" />快速記憶</button>
-        <button type="button" class="btn btn-secondary" @click="emit('drafts')">草稿</button>
         <button type="button" class="btn btn-primary quick-record" aria-label="記錄日常足跡" title="記錄日常足跡" @click="openEditor(null)"><AppIcon name="plus" /></button>
       </div>
     </header>

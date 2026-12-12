@@ -1,7 +1,7 @@
 import { flushPromises, mount } from '@vue/test-utils'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import QuickMemoryCapture from '../QuickMemoryCapture.vue'
-import { createMemoryDraft } from '@/api/memoryDraft'
+import { createMemoryDraft, uploadMemoryAudio } from '@/api/memoryDraft'
 
 vi.mock('@/api/memoryDraft', () => ({
   createMemoryDraft: vi.fn(),
@@ -10,12 +10,13 @@ vi.mock('@/api/memoryDraft', () => ({
 
 afterEach(() => {
   document.body.innerHTML = ''
+  vi.unstubAllGlobals()
   vi.clearAllMocks()
 })
 
 describe('QuickMemoryCapture', () => {
   it('protects typed content from accidental dismissal and recording', async () => {
-    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    const host = mount(QuickMemoryCapture, { props: { textOnly: true }, attachTo: document.body })
     await host.get('textarea').setValue('路上遇到了老朋友')
     expect(host.find('.record-action').exists()).toBe(false)
     await host.get('.utility-actions .btn-secondary').trigger('click')
@@ -33,7 +34,7 @@ describe('QuickMemoryCapture', () => {
       fields: { place_name: null, city: '', address: '', category: '其他', date: null, time: null, timezone: 'Asia/Taipei', notes: '' },
       suggested: null, created_at: '2026-12-12T10:00:00Z', updated_at: '2026-12-12T10:00:00Z',
     })
-    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    const host = mount(QuickMemoryCapture, { props: { textOnly: true }, attachTo: document.body })
     const text = document.body.querySelector<HTMLTextAreaElement>('#quick-memory-text')!
     const save = [...document.body.querySelectorAll<HTMLButtonElement>('button')].find(button => button.textContent?.trim() === '儲存草稿')!
     text.value = '遇到有趣的人'
@@ -44,10 +45,74 @@ describe('QuickMemoryCapture', () => {
     expect(text.value).toBe('遇到有趣的人')
     expect(document.body.querySelector('[role=alert]')?.textContent).toContain('尚未收到伺服器確認')
     expect(host.emitted('saved')).toBeUndefined()
-    save.click()
+    await host.get('.utility-actions .btn-primary').trigger('click')
     await flushPromises()
     expect(vi.mocked(createMemoryDraft).mock.calls[0]).toEqual(vi.mocked(createMemoryDraft).mock.calls[1])
     expect(host.emitted('saved')).toHaveLength(1)
+    host.unmount()
+  })
+})
+
+
+describe('voice shortcut', () => {
+  function microphone() {
+    const track = Object.assign(new EventTarget(), { stop: vi.fn() })
+    const getUserMedia = vi.fn(async () => ({ getTracks: () => [track], getAudioTracks: () => [track] }))
+    vi.stubGlobal('navigator', { mediaDevices: { getUserMedia } })
+    vi.stubGlobal('MediaRecorder', class {
+      static isTypeSupported() { return true }
+      state = 'inactive'
+      ondataavailable!: (event: { data: Blob }) => void
+      onstop!: () => void
+      start() { this.state = 'recording' }
+      stop() {
+        this.state = 'inactive'
+        this.ondataavailable({ data: new Blob(['clip']) })
+        queueMicrotask(() => this.onstop())
+      }
+    })
+    return { track, getUserMedia }
+  }
+
+  it.each([false, true])('automatically uploads once (interruption %s)', async interrupted => {
+    const { track, getUserMedia } = microphone()
+    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    await flushPromises()
+    expect(getUserMedia).toHaveBeenCalledOnce()
+    expect(host.text()).toContain('停止錄音')
+    if (interrupted) track.dispatchEvent(new Event('ended'))
+    else await host.get('.record-action').trigger('click')
+    await flushPromises()
+    expect(host.emitted('uploading')).toHaveLength(1)
+    expect(uploadMemoryAudio).toHaveBeenCalledOnce()
+    expect(vi.mocked(uploadMemoryAudio).mock.calls[0][3]).toBe(interrupted)
+    expect(track.stop).toHaveBeenCalled()
+    host.unmount()
+  })
+
+  it('reuses the same clip and request after an upload error', async () => {
+    microphone()
+    vi.mocked(uploadMemoryAudio).mockRejectedValueOnce(new Error('offline'))
+    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    await flushPromises()
+    await host.get('.record-action').trigger('click')
+    await flushPromises()
+    expect(host.emitted('failed')).toHaveLength(1)
+    await host.get('.utility-actions .btn-primary').trigger('click')
+    await flushPromises()
+    expect(uploadMemoryAudio).toHaveBeenCalledTimes(2)
+    expect(vi.mocked(uploadMemoryAudio).mock.calls[0]).toEqual(vi.mocked(uploadMemoryAudio).mock.calls[1])
+    host.unmount()
+  })
+
+  it('discards a cancelled recording', async () => {
+    microphone()
+    const host = mount(QuickMemoryCapture, { attachTo: document.body })
+    await flushPromises()
+    await host.get('.utility-actions .btn-secondary').trigger('click')
+    await flushPromises()
+    expect(uploadMemoryAudio).not.toHaveBeenCalled()
+    expect(host.emitted('close')).toHaveLength(1)
     host.unmount()
   })
 })

@@ -10,9 +10,9 @@ import AppIcon from '@/components/ui/AppIcon.vue'
 import ConfirmDialog from '@/components/ui/ConfirmDialog.vue'
 import AttachFootprintDialog from './AttachFootprintDialog.vue'
 
-const props = defineProps<{ source: DraftSource | null }>()
+const props = defineProps<{ source: DraftSource | null; refresh?: number; uploading?: boolean }>()
 const emit = defineEmits<{
-  close: []; pick: [draft: DraftSource | null]; saved: [destination: EventDestination]
+  create: []; pick: [draft: DraftSource | null]; saved: [destination: EventDestination]
   'open-trip-draft': [id: string, draftId: string]
 }>()
 const drafts = ref<MemoryDraft[]>([])
@@ -61,6 +61,7 @@ function adopt(row: MemoryDraft) {
 }
 watch(changed, dirty => { if (dirty) notice.value = '' })
 function schedulePoll(ticket: number) {
+  clearTimeout(pollTimer)
   pollTimer = setTimeout(() => void load(ticket, true), 1800)
 }
 async function load(ticket: number, background = false) {
@@ -73,8 +74,13 @@ async function load(ticket: number, background = false) {
     if (!source) {
       const result = await api.listMemoryDrafts()
       if (ticket !== generation) return
-      drafts.value = result.items
-      nextOffset.value = result.next_offset ?? null
+      if (background && drafts.value.length > result.items.length && result.next_offset != null) {
+        const updated = new Set(result.items.map(item => item.id))
+        drafts.value = [...result.items, ...drafts.value.filter(item => !updated.has(item.id))]
+      } else {
+        drafts.value = result.items
+        nextOffset.value = result.next_offset ?? null
+      }
       if (drafts.value.some(d => ['transcribing', 'organizing'].includes(d.status))) schedulePoll(ticket)
     } else if (source.source === 'trip_draft' && source.trip_id) {
       const result = await getFootprintDraft(source.trip_id, source.id)
@@ -104,7 +110,7 @@ async function loadMore() {
   } catch (err) { if (ticket === generation) error.value = message(err) }
   finally { busy.value = false }
 }
-watch(() => props.source, async () => {
+watch([() => props.source, () => props.source ? null : props.refresh], async () => {
   clearTimeout(pollTimer)
   const ticket = ++generation
   draft.value = null
@@ -114,7 +120,7 @@ watch(() => props.source, async () => {
   commitKey = undefined
   operationKey = undefined
   await nextTick()
-  heading.value?.focus()
+  if (ticket === generation && props.source) heading.value?.focus()
   if (ticket === generation) await load(ticket)
 }, { immediate: true })
 onBeforeUnmount(() => { generation++; clearTimeout(pollTimer) })
@@ -150,11 +156,11 @@ async function run(action: 'save' | 'organize' | 'retry-audio') {
   } catch (err) { if (ticket === generation) error.value = message(err) }
   finally { busy.value = false }
 }
-function applySuggestion() {
-  if (fields.value && draft.value?.suggested) {
-    fields.value = { ...fields.value, ...draft.value.suggested }
-    commitKey = undefined
-  }
+const helpOpen = ref(true)
+try { helpOpen.value = localStorage.getItem('memory-help') !== 'closed' } catch { /* Storage unavailable. */ }
+function toggleHelp() {
+  helpOpen.value = !helpOpen.value
+  try { localStorage.setItem('memory-help', helpOpen.value ? 'open' : 'closed') } catch { /* Session only. */ }
 }
 async function convert(destination?: DraftDestination): Promise<Event> {
   if (!draft.value) throw new Error('找不到草稿。')
@@ -208,7 +214,6 @@ defineExpose({ prepareLeave })
 async function back() {
   if (!await prepareLeave()) return
   if (props.source) emit('pick', null)
-  else emit('close')
 }
 function restoreDraft() {
   if (draft.value) adopt(draft.value)
@@ -223,21 +228,33 @@ function formattedDate(value: string) {
 <template>
   <section class="memory-drafts" aria-labelledby="memory-drafts-title">
     <header class="memory-heading">
-      <button type="button" class="icon-button" aria-label="返回" title="返回" :disabled="busy" @click="back"><AppIcon name="back" /></button>
-      <h2 id="memory-drafts-title" ref="heading" class="workspace-page-title" tabindex="-1">{{ source ? '記憶草稿' : '草稿' }}</h2>
+      <button v-if="source" type="button" class="icon-button" aria-label="返回" title="返回" :disabled="busy" @click="back"><AppIcon name="back" /></button>
+      <h2 id="memory-drafts-title" ref="heading" class="workspace-page-title" tabindex="-1">記憶草稿</h2>
+      <button v-if="!source" class="btn btn-secondary new-text" type="button" :disabled="uploading" @click="emit('create')">＋ 寫一筆</button>
     </header>
+    <div v-if="!source" class="memory-help">
+      <button class="btn-link" type="button" :aria-expanded="helpOpen" @click="toggleHelp">怎麼說，AI 會記得更清楚？ {{ helpOpen ? '−' : '＋' }}</button>
+      <template v-if="helpOpen">
+        <p>像跟朋友聊天一樣，說說和誰、什麼時候、在哪裡、做了什麼，還有當下的感受。</p>
+        <p>「今天下午和朋友在臺中吃牛肉串，老闆多送了我們一串，下次還想去。」</p>
+        <p>記得多少就說多少。停止錄音後，AI 會在這裡幫你整理。</p>
+      </template>
+    </div>
+    <p v-if="uploading" role="status"><span class="spinner-small ui-spinner ui-spinner--maple" aria-hidden="true"></span> 正在上傳，收到確認前請勿關閉頁面。</p>
+    <p v-else-if="refresh && !source && drafts.some(row => ['transcribing','organizing'].includes(row.status))" role="status">已收到，現在可以離開這個頁面。</p>
     <p v-if="loading" role="status">正在讀取草稿…</p>
     <p v-if="error" role="alert">{{ error }} <button v-if="!changed" type="button" class="btn-link" @click="load(generation)">重新讀取</button>
       <button v-else type="button" class="btn btn-secondary" :disabled="busy" @click="discardEdits = true">放棄修改</button>
     </p>
 
     <template v-if="!loading && !source">
-      <p v-if="!drafts.length && !error">目前沒有快速記憶。可從手記或足跡首頁開始記錄。</p>
+      <p v-if="!drafts.length && !error && !uploading">目前沒有快速記憶。可從手記或足跡首頁開始記錄。</p>
       <ul v-else class="memory-list">
         <li v-for="row in drafts" :key="row.id">
           <button type="button" @click="pick(row)">
             <strong>{{ row.fields.place_name || row.text || '語音記憶' }}</strong>
-            <small>{{ formattedDate(row.created_at) }} · {{ labels[row.status] }}</small>
+            <span v-if="row.fields.place_name && row.text" class="memory-excerpt">{{ row.text }}</span>
+            <small>{{ formattedDate(row.created_at) }} · {{ labels[row.status] }}{{ row.interrupted ? " · 錄音中斷" : "" }}</small>
           </button>
         </li>
       </ul>
@@ -250,6 +267,7 @@ function formattedDate(value: string) {
     </article>
     <article v-else-if="draft && fields" class="memory-detail">
       <p role="status">{{ notice || labels[draft.status] }} · {{ formattedDate(draft.created_at) }}</p>
+      <p v-if="draft.interrupted">錄音中斷，請檢查內容是否完整。</p>
       <p v-if="draft.error" role="alert">{{ draft.error }}</p>
       <button v-if="draft.can_retry_audio" type="button" class="btn btn-secondary" :disabled="busy" @click="run('retry-audio')">重試轉錄</button>
       <details v-if="draft.original_text && draft.original_text !== sourceText">
@@ -260,19 +278,16 @@ function formattedDate(value: string) {
         <textarea id="memory-corrected" v-model="sourceText" class="form-input" rows="5" maxlength="10000" :disabled="busy || attaching" />
         <div class="memory-actions">
           <button type="button" class="btn btn-primary" :disabled="busy || !changed || !sourceText.trim()" @click="run('save')">儲存草稿</button>
-          <button type="button" class="btn btn-secondary" :disabled="busy || !sourceText.trim()" @click="run('organize')">{{ draft.suggested ? '重新整理' : '整理成足跡' }}</button>
+          <button type="button" class="btn btn-secondary" :disabled="busy || !sourceText.trim()" @click="run('organize')">{{ draft.suggested ? 'AI 重新整理' : 'AI 整理' }}</button>
         </div>
         <details class="memory-event" :open="Boolean(draft.suggested || fields.place_name)">
           <summary>足跡資料與轉存</summary>
-          <div v-if="draft.suggested" class="memory-suggestion">
-            <p>AI 建議：{{ draft.suggested.place_name || '地點待確認' }} {{ draft.suggested.date || '' }}</p>
-            <button type="button" class="btn-link" :disabled="busy" @click="applySuggestion">套用建議</button>
-          </div>
+          <p v-if="draft.suggested">AI 整理結果可能有誤，轉存前請核對內容。</p>
           <fieldset :disabled="busy || attaching">
             <label>地點<input v-model="fields.place_name" class="form-input" maxlength="200" /></label>
             <label>城市<input v-model="fields.city" class="form-input" maxlength="200" /></label>
-            <label>日期<input v-model="fields.date" type="date" class="form-input" /></label>
-            <label>抵達時間<input v-model="fields.time" type="time" class="form-input" /></label>
+            <label>日期<input :value="fields.date" @input="fields.date = ($event.target as HTMLInputElement).value || null" type="date" class="form-input" /></label>
+            <label>抵達時間<input :value="fields.time" @input="fields.time = ($event.target as HTMLInputElement).value || null" type="time" class="form-input" /></label>
             <label>時區<input v-model="fields.timezone" class="form-input" /></label>
             <label>分類<input v-model="fields.category" class="form-input" maxlength="200" /></label>
             <label class="memory-address">地址或 Google Maps 連結<input v-model="fields.address" class="form-input" maxlength="2048" /></label>

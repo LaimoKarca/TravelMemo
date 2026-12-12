@@ -179,3 +179,71 @@ def test_real_ffprobe_accepts_webm_blob_and_rejects_mime_mismatch(tmp_path):
     assert 0.15 <= validate_audio(path, "audio/webm") <= 0.3
     with pytest.raises(TravelValidationError):
         validate_audio(path, "audio/mp4")
+
+
+def test_quick_audio_chains_once_and_keeps_interruption(setup):
+    service, _ = setup
+    service.transcriber.calls = 1
+    request = uuid4()
+    def upload():
+        return service.create_audio("owner", request, b"audio fixture", "audio/webm",
+                                    auto_organize=True, interrupted=True)
+    draft = upload()
+    service._run_one({**draft, "owner_id": "owner"})
+    queued = upload()
+    assert queued["status"] == "organizing" and queued["interrupted"]
+    assert queued["original_text"] and not list(service.audio_root.glob("clip-*"))
+    service._run_one({**queued, "owner_id": "owner"})
+    service._run_one({**queued, "owner_id": "owner"})
+    result = upload()
+    assert result["status"] == "ready" and result["fields"]["place_name"] == "市集"
+    assert service.transcriber.calls == 2 and result["version"] == 3
+
+
+def test_auto_apply_preserves_manual_edits_including_cleared_date(setup):
+    service, _ = setup
+    draft = service.create("owner", StartDraft(text="市集", request_id=uuid4(), auto_organize=True))
+    service._run_one({**draft, "owner_id": "owner"})
+    row = service.get("owner", draft["id"])
+    assert row["fields"]["date"]
+    fields = MemoryFields(**{**row["fields"], "place_name": "早市", "date": None})
+    edited_row = service.edit("owner", row["id"], EditDraft(version=row["version"], fields=fields, text="新的內容"))
+    task = service.queue("owner", row["id"], "organize", DraftAction(
+        version=edited_row["version"], request_id=uuid4(), auto_apply=True))
+    service._run_one({**task, "owner_id": "owner"})
+    row = service.get("owner", row["id"])
+    assert row["fields"]["place_name"] == "早市" and row["fields"]["date"] is None
+    assert row["fields"]["notes"] == "新的內容"
+    assert row["original_text"] == "市集"
+
+
+def test_trip_voice_never_triggers_single_organizer(setup):
+    service, _ = setup
+    service.transcriber.calls = 1
+    row = service.create_audio("owner", uuid4(), b"audio fixture", "audio/webm",
+                               transcribe_only=True, auto_organize=True)
+    service._run_one({**row, "owner_id": "owner"})
+    assert service.get("owner", row["id"])["status"] == "ready"
+    assert not service.store.jobs("queued", 1)
+
+
+def test_organizer_failure_retries_without_retranscribing(setup):
+    service, _ = setup
+    service.transcriber.calls = 1
+    row = service.create_audio("owner", uuid4(), b"audio fixture", "audio/webm", auto_organize=True)
+    service._run_one(service.store.jobs("queued", 1)[0])
+
+    def fail(*args):
+        raise RuntimeError("offline")
+
+    service.organizer = SimpleNamespace(generate_unassigned=fail)
+    service._run_one(service.store.jobs("queued", 1)[0])
+    failed = service.get("owner", row["id"])
+    assert failed["status"] == "failed" and failed["original_text"]
+    assert not failed["can_retry_audio"] and not service.store.jobs("queued", 1)
+    service.organizer = FixedOrganizer()
+    service.queue("owner", row["id"], "organize", DraftAction(
+        version=failed["version"], request_id=uuid4(), auto_apply=True))
+    service._run_one(service.store.jobs("queued", 1)[0])
+    result = service.get("owner", row["id"])
+    assert result["fields"]["place_name"] == "市集" and service.transcriber.calls == 2

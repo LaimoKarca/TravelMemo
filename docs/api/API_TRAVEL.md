@@ -102,7 +102,7 @@ NEXT 只連接同一使用者、同一旅程內相鄰的紀錄，保留方向、
 | 方法與路徑 | 用途 |
 | --- | --- |
 | `GET /` | 列出本人的草稿，回傳 `{items,next_offset}`。 |
-| `POST /` | 以 `{text,request_id}` 建立文字草稿。 |
+| `POST /` | 以 `{text,request_id,auto_organize?}` 建立文字草稿。 |
 | `POST /audio?request_id=…` | 接收二進位音檔，回傳 202 及轉錄狀態。音訊上限為 90 秒與 10 MiB。 |
 | `GET /{id}`、`PATCH /{id}` | 讀取或以 `{version,text?,fields?}` 修改草稿。 |
 | `POST /{id}/organize`、`POST /{id}/retry-audio` | 以 `{version,request_id}` 排入整理或音訊重試。 |
@@ -110,5 +110,9 @@ NEXT 只連接同一使用者、同一旅程內相鄰的紀錄，保留方向、
 | `POST /{id}/commit` | 資料確認後轉存一筆足跡。送出 `{version,request_id}`，收進手記時加上 `trip_id`、`trip_version` 及選填的 `before_event_id`。 |
 | `DELETE /{id}?version=N` | 刪除草稿及仍可用的音訊，已保存的足跡保留。 |
 | `GET /event-source/{event_id}` | 查詢本人足跡保存的快速記憶來源。無來源的本人足跡回傳 `null`。 |
+
+文字建立時可在 JSON 傳入 `auto_organize`，音訊上傳時以查詢參數傳入 `auto_organize` 與 `interrupted`。上述布林值預設為 false。快速記憶開啟自動整理，文字直接排入 `organizing`，音訊從 `transcribing` 成功後連同轉錄結果一併排入整理。`transcribe_only=true` 優先，保留手記單獨轉錄流程。回傳的 `interrupted` 標記中斷片段，與處理狀態分開。
+
+手動整理可在 JSON 加入 `auto_apply=true`。自動整理或指定自動套用時，`suggested` 保留建議，`fields` 更新未經使用者修改的欄位。未啟用時沿用只產生建議的行為。整理失敗可沿用已保存的轉錄重試。未經明確轉存不建立足跡。
 
 轉存時以同一筆資料庫交易確認版本及建立足跡。同一請求重送回傳原結果。未確認草稿沒有正式到訪時間或 NEXT，可留待日後編輯或搜尋。

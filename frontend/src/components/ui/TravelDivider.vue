@@ -8,9 +8,10 @@ withDefaults(
   }
 )
 const mobileLeaves = [
-  { left: '25%', rotation: '-10deg', size: 11 },
-  { left: '50%', rotation: '5deg', size: 10 },
-  { left: '75%', rotation: '12deg', size: 11 },
+  { left: '20%', rotation: '-10deg', size: 11 },
+  { left: '40%', rotation: '5deg', size: 10 },
+  { left: '60%', rotation: '-6deg', size: 10 },
+  { left: '80%', rotation: '12deg', size: 11 },
 ]
 </script>
 
