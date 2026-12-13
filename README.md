@@ -1,19 +1,53 @@
-# TravelMemo
+<h1 align="center">TravelMemo</h1>
 
-**把旅途中的每次到訪，整理成能回顧、能找回的個人回憶。**
+<p align="center">
+  <strong>記得去過哪裡，也記得那天為什麼笑。</strong><br>
+  A self-hosted travel journal with voice notes, photo search and AI recall.
+</p>
 
-TravelMemo 是可自行部署的旅遊回憶管理 Web App。你可以依旅程保存地點、日期與心得，
-透過時間軸重看走過的行程，並保留每次到訪之間的順序關係。
+<p align="center">
+  <a href="https://raw.githubusercontent.com/LaimoKarca/TravelMemo/main/docs/media/travelmemo.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/still.png">
+      <img src="docs/media/preview.webp" width="896" alt="快速記憶示範，從口述到 AI 整理成草稿。點圖開啟 46 秒產品短片">
+    </picture>
+  </a>
+</p>
 
-即使只記得「那天去完某個景點後的下一站」，也能結合文字、語意與圖關係尋找紀錄，
-再透過附來源引用的 AI 對話回顧旅程。
+<p align="center">
+  <a href="docs/media/travelmemo.mp4"><strong>▶ 46 秒產品短片</strong></a>　·　
+  <a href="docs/getting-started/GETTING_STARTED.md">快速啟動</a>　·　
+  <a href="docs/getting-started/DEMO_GUIDE.md">試用示範資料</a>　·　
+  <a href="docs/README.md">文件索引</a>
+</p>
 
-TravelMemo is a self-hosted travel memory app with private journals, event timelines,
-hybrid search, and evidence-backed AI conversations.
+## 「上次拜完月老，我們去哪裡吃飯啊？」
 
-[本機快速啟動](docs/getting-started/GETTING_STARTED.md) · [文件索引](docs/README.md) · [研究基礎](#研究基礎)
+旅行時，你用手機說幾句話、拍張照，就能把當下的記憶留下來。過了一陣子，忘了店名也沒關係。打開 TravelMemo，像問同行的朋友一樣問它，再點開來源看看當天的手記。
+
+<details>
+<summary><strong>看影片裡的答案</strong>　那天吃了什麼？</summary>
+
+**湯棧公益店的火鍋。** 從樂成宮出發，沿著手記裡的足跡順序，就能找到那一餐。若同一座廟去過好幾次，你還可以補充線索，或排除記錯的那次。
+
+</details>
+
+<details>
+<summary><strong>再問一句</strong>　那天還有什麼趣事？</summary>
+
+朋友連求了三次紅線，一次都沒求到。這種小事藏在心得裡，回頭翻到時，往往比餐廳名字更值得傳給朋友。
+
+</details>
 
 ## 功能介紹
+
+| 旅途中 | 回家後 | 想分享時 |
+| :--- | :--- | :--- |
+| **說幾句就好** | **從片段找回那一天** | **寄一張旅行小卡** |
+| 停止錄音後自動轉錄、整理。沒空確認地點，先留在草稿裡。 | 用照片、關鍵字或前後行程搜尋。回憶助理附上可點開的足跡來源。 | 挑一張照片、寫下心得，把單筆足跡做成 PNG，自己決定是否附上地址。 |
+
+<details>
+<summary>展開完整功能清單</summary>
 
 | 功能 | 說明 |
 | --- | --- |
@@ -46,13 +80,15 @@ hybrid search, and evidence-backed AI conversations.
 時間不詳可以留空；系統不會補造精確時間。NEXT 表示下一筆已記錄的到訪，
 不代表途中沒有其他未記錄的活動。
 
+</details>
+
 ## 如何使用
 
 1. 使用允許名單內的信箱取得驗證碼並登入。
 2. 建立一趟旅程，填入日期範圍與描述。
 3. 逐筆加入到訪地點與心得，或用「AI 幫我記」描述行程、核對草稿後批次加入。
 4. 從時間軸回顧旅程，補充內容，或用搜尋與篩選找出足跡。
-5. 到「回憶搜尋」輸入記得的線索，或開啟「AI 對話」追問，點來源回到原紀錄。
+5. 到「回憶搜尋」輸入記得的線索，或開啟「AI 回憶助理」追問，點來源回到原紀錄。
 
 若要公開提供服務，可依下方文件自行部署獨立站台，並透過信箱允許名單控制登入權限。
 
@@ -103,3 +139,9 @@ benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向�
 `.env`、秘密備份、`docs/reference/`、私人資料、原始研究資料、模型權重、本機測試產物及根目錄的 `.vscode/` 不隨原始碼公開。
 可公開重用的原創繁中示範手記、題庫與示意圖卡另放在 [examples/demo](examples/demo/)，用途見[示範指南](docs/getting-started/DEMO_GUIDE.md)。
 自行部署時請使用自己的服務帳密；公開設定範例見 [.env.example](.env.example)。
+
+### 影片與音樂
+
+[下載完整版 MP4](https://raw.githubusercontent.com/LaimoKarca/TravelMemo/main/docs/media/travelmemo.mp4) · [繁體中文字幕](docs/media/travelmemo.zh-TW.srt)
+
+影片以 Cedar 合成中文旁白，部分介面為展示而重排，草稿地名經人工校正。配樂〈Life of Riley〉由 [Kevin MacLeod](https://incompetech.com/) 創作，採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權，經節選、淡入淡出及混音。影片、預覽及其中的個人影像不適用程式碼的 MIT 授權。
