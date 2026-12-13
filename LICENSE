@@ -1,6 +1,48 @@
-MIT License
+TravelMemo 非商用授權條款 1.0
+TravelMemo Noncommercial License 1.0
 
 Copyright (c) 2026 LaimoKarca
+
+一、適用範圍
+
+本條款適用於隨附本條款發行、由 LaimoKarca 持有著作權的 TravelMemo
+程式碼與文件（以下稱「本作品」）。先前依 MIT 授權取得的版本仍適用
+該版本的授權。本條款不限制使用者依法享有的權利。
+
+二、允許的使用
+
+在遵守以下條件的前提下，著作權人免費授予任何人全球、非專屬的權利，
+得為非商業目的使用、執行、自行架設、重製、修改、改作、公開展示、
+公開傳輸及散布本作品或其修改版，包括原始碼及編譯後的形式。
+個人使用、教學、學術研究、公益活動及免費社群服務均可在非商業前提下進行。
+
+三、禁止商業使用
+
+不得將本作品的全部或部分、其複本或修改版用於以取得商業利益或金錢報酬
+為目的的活動。禁止用途包括出售、出租、收費代管、付費訂閱、廣告營利、
+整合至商業產品或服務，以及支援企業的營利業務。是否收費或使用者是否為
+公益組織，均非唯一判準。即使免費提供，也不得用於商業獲利或招攬業務。
+
+四、重製與分享
+
+重製或散布本作品或其實質部分時，須保留著作權聲明、本授權全文及相關
+第三方聲明。散布修改版時須明確標示已修改，不得對本作品另授商用權利，
+亦不得暗示原作者為修改版背書。本授權不要求公開自行修改的原始碼。
+
+五、例外與免責
+
+第三方程式、相依套件與另有授權標示的內容依各自條款使用。本授權不包含
+宣傳影片、預覽、個人照片、錄音、私人資料或商標權。違反本條款時，
+本條款授予的權利自動終止。於法律允許的範圍內，本作品按現狀提供，
+不附任何明示或默示擔保，著作權人不對使用本作品所生的損害負責。
+
+-------------------------------------------------------------------------------
+Third-party notice — applies only to the upstream benchmark code adapted in
+backend/retrieval/store.py (mixed_language_tokenize).
+
+MIT License
+
+Copyright (c) 2026 TravelMemo Benchmark Authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

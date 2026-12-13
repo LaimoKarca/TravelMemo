@@ -135,7 +135,17 @@ benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向�
 
 ## 授權與私人資料
 
-本專案以 [MIT License](LICENSE) 發佈，第三方依賴依各自授權使用。
+**原始碼公開，限非商用** · [TravelMemo 非商用授權條款 1.0](LICENSE)
+
+| 允許 | 禁止 |
+| --- | --- |
+| 非商用的個人自架、教學、學術研究、公益服務 | 販售、收費代管、付費訂閱、廣告營利 |
+| 非商用的重製、修改及再散布 | 整合至商業產品、用於營利業務或商業招攬 |
+
+重製及分享請保留著作權聲明、授權全文與第三方聲明，散布修改版時請標明修改。先前依 MIT 授權取得的版本仍適用原條款。上游程式和第三方依賴依各自授權使用。
+
+**Source available for noncommercial use only.** Noncommercial copying, modification and redistribution are permitted under the [license](LICENSE).
+
 `.env`、秘密備份、`docs/reference/`、私人資料、原始研究資料、模型權重、本機測試產物及根目錄的 `.vscode/` 不隨原始碼公開。
 可公開重用的原創繁中示範手記、題庫與示意圖卡另放在 [examples/demo](examples/demo/)，用途見[示範指南](docs/getting-started/DEMO_GUIDE.md)。
 自行部署時請使用自己的服務帳密；公開設定範例見 [.env.example](.env.example)。
@@ -144,4 +154,4 @@ benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向�
 
 [下載完整版 MP4](https://raw.githubusercontent.com/LaimoKarca/TravelMemo/main/docs/media/travelmemo.mp4) · [繁體中文字幕](docs/media/travelmemo.zh-TW.srt)
 
-影片以 Cedar 合成中文旁白，部分介面為展示而重排，草稿地名經人工校正。配樂〈Life of Riley〉由 [Kevin MacLeod](https://incompetech.com/) 創作，採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權，經節選、淡入淡出及混音。影片、預覽及其中的個人影像不適用程式碼的 MIT 授權。
+影片以 Cedar 合成中文旁白，部分介面為展示而重排，草稿地名經人工校正。配樂〈Life of Riley〉由 [Kevin MacLeod](https://incompetech.com/) 創作，採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權，經節選、淡入淡出及混音。影片、預覽及其中的個人影像不適用程式碼的非商用授權。
