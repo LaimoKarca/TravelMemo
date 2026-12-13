@@ -96,6 +96,10 @@ Neo4j 的 BM25 和向量搜尋結果不傳回向量內容或索引錯誤訊息�
 
 ### Configuration B 文字回憶
 
+「B」是研究中簡潔回答契約的代號。產品版（Configuration B + Product Extensions）沿用這套契約，另由伺服器管理多輪回饋與確定性答案回復。
+
+[文字回憶流程圖](../media/retrieval.svg)中的兩種排名分別衡量詞彙和語意相關性。系統以 RRF 融合名次，優先選取符合指定日期或手記的足跡，最多提供 10 筆給模型。當天若有更多紀錄，不能單憑這 10 筆斷言行程已列完整。
+
 程式預設關閉 Configuration B。若在本機直接啟動 Python API，可在 `.env` 設定 `ADAPTIVE_RECALL_B_ENABLED=true` 後重啟後端。正式 Compose 部署請依[功能旗標與回退](../deployment/DEPLOYMENT.md#configuration-b-功能旗標)設定並核對容器有效值。此旗標用於文字對話，回憶搜尋及照片依各自的流程運作。
 
 回答會優先核對你指明的日期與旅程。補充線索會延續目前的回憶。你可以排除候選、撤回排除，或點「是這筆」完成回憶。模型提出候選時，該候選仍待使用者確認。

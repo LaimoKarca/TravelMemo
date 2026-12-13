@@ -75,18 +75,11 @@ flowchart LR
 
 ## 技術架構
 
-```mermaid
-flowchart LR
-    U["Vue · 手機與桌面"] --> A
-    subgraph Host["自架環境"]
-        A["FastAPI · 工作階段與權限"] --> S["BM25 + E5 → RRF"]
-        S <--> G["Neo4j · 足跡、NEXT、向量"]
-        A --> V["引用與發布驗證"]
-    end
-    A -->|啟用對應 AI 功能時| M["OpenAI"]
-    M -->|回答草稿| V
-    V --> U
-```
+### 部署與資料流
+
+瀏覽器透過 HTTPS 連到 Cloudflare，請求經 Tunnel 轉送至 Nginx。Nginx 提供網頁，並將 `/api` 請求轉給 FastAPI。瀏覽器不直接存取資料庫或私人媒體卷。圖中箭頭表示請求方向。
+
+[![TravelMemo 部署架構，從瀏覽器、Cloudflare 到自架 Web、API、Neo4j、持久卷與外部服務](docs/media/architecture.svg)](docs/media/architecture.svg)
 
 **執行產品**需要 `frontend/`、`backend/` 和部署設定。`experiments/` 與 `research/` 供研究重現，啟動網站不需要執行實驗。
 
@@ -94,10 +87,30 @@ flowchart LR
 - **前端：** Vue 3、TypeScript、Vite。
 - **資料庫：** Neo4j Community，保存圖資料、對話與向量，使用內建 Vector Index。
 - **檢索：** multilingual-e5-small、BM25、RRF 融合與查詢導向 NEXT。
-- **AI：** OpenAI Responses API、結構化輸出與伺服器引用驗證；可選用 Configuration B 的文字回憶流程。
+- **AI：** OpenAI Responses API、結構化輸出與伺服器引用驗證。
 - **部署：** Docker Compose、Nginx、Cloudflare Tunnel。
 
 **哪些資料會離開主機？** E5 在本機編碼。使用 OpenAI 功能時，依操作送出語音片段、照片、待整理的文字，或問題、必要對話歷史及檢索證據。登入郵件由站方設定的 SMTP 服務寄送。未設定 OpenAI 金鑰仍可管理手記與使用本機搜尋。
+
+### 從一句話找回一段行程
+
+**回憶搜尋**讓你直接查看符合線索的紀錄。**AI 回憶助理**還會根據問題選取證據，判斷能否回答。下圖展示啟用「範圍優先取證」後的文字問答主流程，照片和未確認草稿另行處理。
+
+[![文字檢索流程，從 BM25 與 E5 排名、RRF 融合、範圍優先取證，到回答驗證與三種處置](docs/media/retrieval.svg)](docs/media/retrieval.svg)
+
+**為什麼第二站是木作廊？** 在這段示範行程中，紙藝館 → 海堤 → 木作廊。海堤確實在紙藝館之後，但只走了一段 NEXT。若模型答成海堤，產品必須能獨立確認起點、方向、站次與兩段合法關係，才能改答木作廊並附上來源。若有兩次造訪而無法確定起點，就需要再問一句。
+
+<details>
+<summary>研究代號與產品功能如何對照？</summary>
+
+| 名稱 | 用途 |
+| --- | --- |
+| Configuration B（研究版） | 以範圍優先取證搭配簡潔回答契約，固定提示詞、輸出格式和驗證規則，供實驗比較。 |
+| Configuration B + Product Extensions（產品版） | 在研究版基礎上管理多輪線索、排除與確認，重新核對來源權限和版本，並在條件充分時回復指定站次或當日清單。 |
+
+B 是回答配置的實驗代號。自架時由 `ADAPTIVE_RECALL_B_ENABLED` 控制這條文字對話路徑，程式預設關閉。進入生成步驟時只產生一次回答，安全檢查及對話標題等工作另計。詳見[回憶流程](docs/features/RECALL.md#configuration-b-文字回憶)與[部署設定](docs/deployment/DEPLOYMENT.md#configuration-b-功能旗標)。
+
+</details>
 
 <details>
 <summary>設計取捨與驗證方式</summary>
@@ -146,7 +159,7 @@ benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向�
 
 在前後站題上，RRF 與查詢導向 NEXT 的 MRR@50 分別為 0.160 和 0.578。換成語意題，RRF 反而較高（0.890 對 0.806）。這些數字只衡量合成題的檢索排名，不能用來估計真實使用者的回答成功率。
 
-研究版 Configuration B 及採用多輪任務管理與確定性答案回復的產品版本各有自己的驗證範圍。
+這組排名實驗沒有評估助理的回答品質。研究版的回答評分和產品版的操作驗收也各自記錄。
 檢索評估方法論與重現步驟見[檢索評估說明](docs/research/EVALUATION.md)。
 
 ## 授權與私人資料

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 686" width="960" height="686" role="img" aria-labelledby="title desc">
+<title id="title">部署架構與資料流</title>
+<desc id="desc">瀏覽器透過 Cloudflare Tunnel 連到 Nginx。FastAPI 讀寫 Neo4j 和私有檔案，按需求呼叫外部服務。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#417c75"/></marker></defs>
+<g font-family="Segoe UI, PingFang TC, Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+<rect x="1" y="1" width="958" height="684" rx="16" fill="#fbfaf5" stroke="#dddcd2"/>
+<text x="32" y="45" text-anchor="start" font-size="27" fill="#193c3b" font-weight="700">部署架構與資料流</text>
+<text x="928" y="43" text-anchor="end" font-size="17" fill="#115b56" font-weight="600">Docker Compose 部署範例</text>
+<rect x="32" y="70" width="260" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="162" y="106" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">手機 PWA ／ 桌面瀏覽器</text>
+<text x="162" y="135" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">手記、足跡、照片與對話</text>
+<rect x="350" y="70" width="260" height="87" rx="12" fill="#e3f1eb" stroke="#b6d8cb"/>
+<text x="480" y="106" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">Cloudflare</text>
+<text x="480" y="135" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">DNS、HTTPS 與邊緣防護</text>
+<rect x="668" y="70" width="260" height="87" rx="12" fill="#e3f1eb" stroke="#b6d8cb"/>
+<text x="798" y="106" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">Cloudflare Tunnel</text>
+<text x="798" y="135" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">透過主動建立的通道轉送</text>
+<path d="M292 114H346" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M610 114H664" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="16" y="192" width="928" height="306" rx="12" fill="#edf4f0" stroke="#cbddd6"/>
+<text x="34" y="225" text-anchor="start" font-size="19" fill="#115b56" font-weight="700">自架主機  /  Docker 私有網路</text>
+<path d="M798 157V245" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="668" y="249" width="260" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="798" y="285" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">Nginx  ·  Web</text>
+<text x="798" y="314" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">Vue 靜態檔、/api 反向代理</text>
+<rect x="350" y="249" width="260" height="87" rx="12" fill="#115b56" stroke="#115b56"/>
+<text x="480" y="285" text-anchor="middle" font-size="22" fill="white" font-weight="700">FastAPI  ·  API</text>
+<text x="480" y="314" text-anchor="middle" font-size="17" fill="#effff8" font-weight="400">工作階段、權限與背景任務</text>
+<rect x="32" y="249" width="260" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="162" y="285" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">Neo4j</text>
+<text x="162" y="314" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">事件、NEXT、草稿與對話</text>
+<path d="M668 292H614" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M350 292H296" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="32" y="386" width="260" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="162" y="422" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">資料庫持久卷</text>
+<text x="162" y="451" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">圖資料與索引</text>
+<rect x="350" y="386" width="260" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="480" y="422" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">主機內運算</text>
+<text x="480" y="451" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">BM25、E5 編碼與 RRF</text>
+<rect x="668" y="386" width="260" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="798" y="422" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">API 持久卷</text>
+<text x="798" y="451" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">模型、媒體、暫存音檔與用量</text>
+<path d="M162 336V382" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M480 336V382" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M545 336V360H798V382" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M415 336V360H321V548H255V567" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M610 315H639V548H705V567" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="480" y="530" text-anchor="middle" font-size="18" fill="#984429" font-weight="600">API 按功能連線至外部服務</text>
+<rect x="55" y="571" width="400" height="87" rx="12" fill="#fff1e6" stroke="#e7c4aa"/>
+<text x="255" y="607" text-anchor="middle" font-size="22" fill="#984429" font-weight="700">OpenAI  ·  HTTPS</text>
+<text x="255" y="636" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">語音轉錄、照片分析、草稿整理與回答</text>
+<rect x="505" y="571" width="400" height="87" rx="12" fill="#fff1e6" stroke="#e7c4aa"/>
+<text x="705" y="607" text-anchor="middle" font-size="22" fill="#984429" font-weight="700">SMTP 郵件服務</text>
+<text x="705" y="636" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">寄送登入驗證碼</text>
+</g></svg>

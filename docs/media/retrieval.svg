@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 824" width="960" height="824" role="img" aria-labelledby="title desc">
+<title id="title">文字回憶的檢索與回答流程</title>
+<desc id="desc">詞彙與語意排名融合後，優先選取符合日期或手記的足跡。驗證回答與來源後發布，必要時以合法路徑回復或請使用者澄清。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#417c75"/></marker></defs>
+<g font-family="Segoe UI, PingFang TC, Microsoft JhengHei, Noto Sans CJK TC, sans-serif">
+<rect x="1" y="1" width="958" height="822" rx="16" fill="#fbfaf5" stroke="#dddcd2"/>
+<text x="32" y="45" text-anchor="start" font-size="27" fill="#193c3b" font-weight="700">文字回憶的檢索與回答流程</text>
+<text x="928" y="43" text-anchor="end" font-size="17" fill="#115b56" font-weight="600">AI 回憶助理  /  啟用範圍優先取證時</text>
+<rect x="130" y="68" width="700" height="87" rx="12" fill="#115b56" stroke="#115b56"/>
+<text x="480" y="104" text-anchor="middle" font-size="22" fill="white" font-weight="700">「從紙藝館離開後，第二站是哪裡？」</text>
+<text x="480" y="133" text-anchor="middle" font-size="17" fill="#effff8" font-weight="400">依登入帳號限定資料，再套用有效前文、篩選條件與排除紀錄</text>
+<path d="M480 155V177H253V198" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M480 177H707V198" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="52" y="202" width="402" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="253" y="238" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">BM25  ·  詞彙排名</text>
+<text x="253" y="267" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">比對地名、店名、活動與筆記用詞</text>
+<rect x="506" y="202" width="402" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="707" y="238" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">E5  ·  語意排名</text>
+<text x="707" y="267" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">在主機上將問句編碼，找出相近描述</text>
+<path d="M253 289V308H480V328" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M707 289V308H480" fill="none" stroke="#417c75" stroke-width="2.5"/>
+<rect x="130" y="332" width="700" height="87" rx="12" fill="#e3f1eb" stroke="#b6d8cb"/>
+<text x="480" y="368" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">RRF 融合名次，再優先選取指定日期或手記的足跡</text>
+<text x="480" y="397" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">最多 10 筆，依手記與足跡順序排列，附來源欄位與日期覆蓋資訊</text>
+<path d="M480 419V451" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="130" y="455" width="700" height="87" rx="12" fill="#fff" stroke="#bed1cd"/>
+<text x="480" y="491" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">模型提出回答、澄清或缺證判斷</text>
+<text x="480" y="520" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">有足夠候選且封包符合限制時，產生一次結構化回覆</text>
+<path d="M480 542V574" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="130" y="578" width="700" height="87" rx="12" fill="#115b56" stroke="#115b56"/>
+<text x="480" y="614" text-anchor="middle" font-size="22" fill="white" font-weight="700">伺服器核對來源與回答條件</text>
+<text x="480" y="643" text-anchor="middle" font-size="17" fill="#effff8" font-weight="400">檢查權限與版本，依問題核對範圍、順序與合法 NEXT 路徑</text>
+<path d="M480 665V687H172V710" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M480 665V710" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M480 687H788V710" fill="none" stroke="#417c75" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="30" y="714" width="284" height="87" rx="12" fill="#e3f1eb" stroke="#b6d8cb"/>
+<text x="172" y="750" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">原回答通過</text>
+<text x="172" y="779" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">附引用，回到原足跡</text>
+<rect x="338" y="714" width="284" height="87" rx="12" fill="#e3f1eb" stroke="#b6d8cb"/>
+<text x="480" y="750" text-anchor="middle" font-size="22" fill="#193c3b" font-weight="700">能獨立證明時回復</text>
+<text x="480" y="779" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">限指定站次或完整當日清單</text>
+<rect x="646" y="714" width="284" height="87" rx="12" fill="#fff1e6" stroke="#e7c4aa"/>
+<text x="788" y="750" text-anchor="middle" font-size="22" fill="#984429" font-weight="700">仍有歧義或缺證</text>
+<text x="788" y="779" text-anchor="middle" font-size="17" fill="#415957" font-weight="400">請使用者補充，或說明限制</text>
+</g></svg>
