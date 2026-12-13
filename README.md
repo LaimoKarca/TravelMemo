@@ -2,6 +2,7 @@
 
 <p align="center">
   <strong>記得去過哪裡，也記得那天為什麼笑。</strong><br>
+  可自架的 AI 旅遊日記，支援語音筆記、照片搜尋與旅行時間軸。<br>
   A self-hosted travel journal with voice notes, photo search and AI recall.
 </p>
 
@@ -23,7 +24,7 @@
 
 ## 「上次拜完月老，我們去哪裡吃飯啊？」
 
-旅行時，你用手機說幾句話、拍張照，就能把當下的記憶留下來。過了一陣子，忘了店名也沒關係。打開 TravelMemo，像問同行的朋友一樣問它，再點開來源看看當天的手記。
+TravelMemo 是一款可自行部署的私人旅行手記 Web App。旅行時，用手機錄一段語音，AI 就會把口述整理成草稿。過了一陣子，忘了店名也沒關係。打開 TravelMemo，像問同行的朋友一樣問它，再點開來源看看當天的手記。
 
 <details>
 <summary><strong>看影片裡的答案</strong>　那天吃了什麼？</summary>
@@ -142,7 +143,7 @@ benchmark 專案提供實驗與可重現比較；TravelMemo 將此研究方向�
 | 非商用的個人自架、教學、學術研究、公益服務 | 販售、收費代管、付費訂閱、廣告營利 |
 | 非商用的重製、修改及再散布 | 整合至商業產品、用於營利業務或商業招攬 |
 
-重製及分享請保留著作權聲明、授權全文與第三方聲明，散布修改版時請標明修改。先前依 MIT 授權取得的版本仍適用原條款。上游程式和第三方依賴依各自授權使用。
+重製及分享請保留著作權聲明、授權全文與第三方聲明，散布修改版時請標明修改。上游程式和第三方依賴依各自授權使用。
 
 **Source available for noncommercial use only.** Noncommercial copying, modification and redistribution are permitted under the [license](LICENSE).
 
