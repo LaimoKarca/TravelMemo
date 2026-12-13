@@ -1,7 +1,7 @@
 import hashlib
 import hmac
+import logging
 import secrets
-import smtplib
 import time
 from uuid import NAMESPACE_URL, uuid5
 
@@ -72,7 +72,7 @@ class AuthService:
         ]
 
     def list_members(self, token):
-        with self.store.atomic() as tx:
+        with self.store.read() as tx:
             self._require_admin(tx, token)
             return self._members(tx)
 
@@ -100,44 +100,51 @@ class AuthService:
                 tx.delete("otp:" + self.digest(email))
             return self._members(tx)
 
-    def request_code(self, email, ip):
-        now = self.clock()
+    def request_code(self, email, ip, *, background=None):
         key = "otp:" + self.digest(email)
         code = f"{secrets.randbelow(1000000):06d}"
-        error = None
+        challenge_id = secrets.token_hex(16)
         with self.store.atomic() as tx:
+            now = self.clock()
+            # Roll back partial reservations when any limit rejects a send.
+            if not (
+                self.bucket(tx, "resend:" + email, 1, now, window=self.settings.resend_seconds)
+                and self.bucket(tx, "send-ip:" + ip, self.settings.ip_hourly_limit, now)
+                and self.bucket(tx, "send-email:" + email, self.settings.email_hourly_limit, now)
+            ):
+                raise AuthError(429, "請稍後再要求驗證碼。")
             grant_id = self._grant_id(tx, email)
-            ip_ok = self.bucket(tx, "send-ip:" + ip, self.settings.ip_hourly_limit, now)
-            mail_ok = self.bucket(tx, "send-email:" + email, self.settings.email_hourly_limit, now)
-            cooldown_ok = self.bucket(
-                tx, "resend:" + email, 1, now, window=self.settings.resend_seconds
-            )
-            if not ip_ok or not mail_ok or not cooldown_ok:
-                error = AuthError(429, "請稍後再要求驗證碼。")
-            elif grant_id is not None:
-                tx.put(
-                    key,
-                    {
-                        "digest": self.digest(email + ":" + code),
-                        "grant_id": grant_id,
-                        "attempts": 0,
-                        "issued_at": now,
-                        "expires_at": now + self.settings.otp_seconds,
-                    },
-                )
-        if error:
-            raise error
-        if grant_id is not None:
-            try:
-                self.sender(email, code)
-            except (OSError, smtplib.SMTPException, AuthError):
-                # Do not delete a newer challenge issued by another request.
-                with self.store.atomic() as tx:
-                    current = tx.get(key)
-                    if (current and current["digest"] == self.digest(email + ":" + code)
-                            and current.get("grant_id") == grant_id):
-                        tx.delete(key)
-                raise AuthError(503, "驗證碼暫時無法寄送，請稍後再試。") from None
+            if grant_id is None:
+                return
+            tx.put(key, {
+                "challenge_id": challenge_id,
+                "digest": self.digest(email + ":" + code),
+                "grant_id": grant_id,
+                "attempts": 0,
+                "issued_at": now,
+                "expires_at": now + self.settings.otp_seconds,
+            })
+
+        if background is None:
+            self._deliver(email, code, challenge_id)
+        else:
+            background.add_task(self._deliver, email, code, challenge_id)
+
+    def _deliver(self, email, code, challenge_id):
+        key = "otp:" + self.digest(email)
+        with self.store.read() as tx:
+            current = tx.get(key)
+            if (not current or current.get("challenge_id") != challenge_id
+                    or current["expires_at"] <= self.clock()
+                    or not self._record_matches_grant(tx, email, current)):
+                return
+        try:
+            self.sender(email, code)
+        except Exception as exc:
+            logging.getLogger(__name__).warning("OTP delivery failed: %s", type(exc).__name__)
+            with self.store.atomic() as tx:
+                if (tx.get(key) or {}).get("challenge_id") == challenge_id:
+                    tx.delete(key)
 
     def verify(self, email, code, ip):
         now = self.clock()
@@ -191,7 +198,7 @@ class AuthService:
         raise AuthError(401, "請先登入。")
 
     def session(self, token):
-        with self.store.atomic() as tx:
+        with self.store.read() as tx:
             return self._session_record(tx, token)
 
     def logout(self, token, csrf):

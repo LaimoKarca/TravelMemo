@@ -84,7 +84,7 @@ async function handleRequestCode(targetEmail: string) {
     const res = await requestCode(targetEmail)
     retryAfter.value = res.retry_after || 60
     currentStep.value = 'otp'
-    setAlert(res.message || '驗證碼已寄出，請查閱您的電子信箱。', 'success')
+    setAlert(res.message || '若此信箱符合登入資格，將會收到驗證碼。', 'success')
   } catch (err: any) {
     const msg = err instanceof ApiError ? err.detail : '索取驗證碼失敗，請稍後再試。'
     setAlert(msg, 'error')

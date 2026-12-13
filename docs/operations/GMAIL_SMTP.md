@@ -109,7 +109,7 @@ Get-Content -Raw -Encoding utf8 deploy/check-smtp.py | docker exec -i travelmemo
 | 應用程式密碼頁不可用 | 核對帳號、兩步驟驗證、機構政策、安全金鑰與進階保護限制 |
 | 認證失敗或登入階段斷線 | 核對完整寄件地址及應用程式密碼，移除分組空格，確認密碼未撤銷 |
 | 連線逾時 | 主機對 smtp.gmail.com 的 DNS、對外587連線與防火牆 |
-| 寄碼503 | 核對實際 API 的 SMTP 設定與認證；可查看 docker logs --tail 50 travelmemo-api-1 |
+| 寄碼 202 後未收到信 | 核對實際 API 的 SMTP 設定與認證；可查看 docker logs --tail 50 travelmemo-api-1 |
 | 畫面顯示已處理但收不到 | 查垃圾郵件、ALLOWED_EMAILS、寄送限額，並確認不是CaptureMail模式 |
 | Mailpit有信，真實信箱沒有 | 改用普通API啟動方式 |
 | 改設定後沒變 | 本機重啟API；Docker重建API，並核對設定檔位置 |

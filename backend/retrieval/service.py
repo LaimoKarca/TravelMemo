@@ -242,13 +242,13 @@ class SearchService:
             logger.info("Indexed %d pending events into vector store.", len(updates))
             return len(pending)
         except Exception as exc:  # noqa: BLE001
-            logger.warning("Failed processing pending embeddings: %s", exc)
+            logger.warning("Failed processing pending embeddings: %s", type(exc).__name__)
             failed = [
                 {
                     "id": ev["id"],
                     "owner_id": ev["owner_id"],
                     "version": ev["version"],
-                    "error": str(exc),
+                    "error": type(exc).__name__,
                 }
                 for ev in pending
             ]
@@ -279,7 +279,7 @@ class SearchService:
                 except asyncio.CancelledError:
                     raise
                 except Exception as exc:  # noqa: BLE001
-                    logger.warning("Error in embedding worker loop: %s", exc)
+                    logger.warning("Error in embedding worker loop: %s", type(exc).__name__)
                     await asyncio.sleep(poll_interval)
         except asyncio.CancelledError:
             self._running = False

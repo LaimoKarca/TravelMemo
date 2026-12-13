@@ -5,7 +5,7 @@ import json
 from contextlib import contextmanager
 from threading import RLock
 
-from neo4j import GraphDatabase
+from neo4j import READ_ACCESS, GraphDatabase
 
 
 class MemoryStore:
@@ -22,6 +22,11 @@ class MemoryStore:
             except Exception:
                 self.records = before
                 raise
+
+    @contextmanager
+    def read(self):
+        with self.lock:
+            yield self
 
     def get(self, key):
         return copy.deepcopy(self.records.get(key))
@@ -106,6 +111,14 @@ class Neo4jStore:
             ).consume()
             yield Neo4jTransaction(tx)
             tx.commit()
+
+    @contextmanager
+    def read(self):
+        with (
+            self.driver.session(database=self.database, default_access_mode=READ_ACCESS) as session,
+            session.begin_transaction() as tx,
+        ):
+            yield Neo4jTransaction(tx)
 
     def cleanup(self, now):
         with self.driver.session(database=self.database) as session:

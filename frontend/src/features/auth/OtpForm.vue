@@ -71,7 +71,7 @@ defineExpose({
     <div class="form-intro">
       <h2 class="form-title">輸入驗證碼</h2>
       <p class="form-desc">
-        我們已寄送 6 位數驗證碼至：<br />
+        請查看以下信箱的 6 位數驗證碼：<br />
         <strong class="target-email">{{ email }}</strong>
       </p>
     </div>

@@ -506,12 +506,12 @@ class Neo4jSearchStore:
           AND EXISTS {{
             MATCH (:User {{id: $owner_id}})-[:OWNS_EVENT]->(e)
           }}
-        RETURN e, score
-        ORDER BY score DESC, e.id ASC
+        RETURN e {{.*, embedding: null, embedding_error: null}} AS event, score
+        ORDER BY score DESC, event.id ASC
         """
         with self.driver.session(database=self.database) as session:
             records = session.run(cypher, parameters=params).data()
-            return [(dict(r["e"]), float(r["score"])) for r in records]
+            return [(dict(r["event"]), float(r["score"])) for r in records]
 
     def query_bm25(
         self,
@@ -530,8 +530,8 @@ class Neo4jSearchStore:
           AND ($date_to IS NULL OR e.date <= $date_to)
           AND ($city IS NULL OR e.city = $city)
           AND ($category IS NULL OR e.category = $category)
-        RETURN e
-        ORDER BY e.id ASC
+        RETURN e {.*, embedding: null, embedding_error: null} AS event
+        ORDER BY event.id ASC
         """
         params = {
             "owner_id": owner_id,
@@ -544,7 +544,7 @@ class Neo4jSearchStore:
         }
         with self.driver.session(database=self.database) as session:
             records = session.run(cypher, parameters=params).data()
-            all_events = [dict(r["e"]) for r in records]
+            all_events = [dict(r["event"]) for r in records]
 
         if not all_events:
             return []

@@ -67,7 +67,8 @@ docker exec travelmemo-api-1 python main.py rebuild-index
 
 正式模型目錄位於持久化的 model-data 資料卷。一般版本更新不需要重新下載。
 模型固定使用 384 維向量，使用 query:/passage: 前綴及正規化；長筆記完整保留，
-只有 E5 編碼受輸入長度限制，BM25 仍搜尋完整內容。
+只有 E5 編碼受輸入長度限制，BM25 仍搜尋完整內容，並按每次篩選後的足跡集合計算詞頻及文件頻率。
+Neo4j 的 BM25 和向量搜尋結果不傳回向量內容或索引錯誤訊息。
 
 若無法使用向量，先確認模型下載、API 日誌及 Neo4j 索引狀態。
 日誌不應包含完整私人筆記；失敗修復後可執行 rebuild-index。

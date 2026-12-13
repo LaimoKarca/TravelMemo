@@ -105,6 +105,11 @@ def test_real_neo4j_vector_ann_isolation_and_graph():
         vec_results_u1 = search_store.query_vector(user1, u1_ramen_vec, limit=10)
         returned_ids_u1 = [item[0]["id"] for item in vec_results_u1]
         assert e2_u1["id"] in returned_ids_u1
+        lexical = search_store.query_bm25(user1, "築地市場", include_zero_scores=True)
+        assert lexical
+        for event, _ in vec_results_u1 + lexical:
+            assert event["owner_id"] == user1
+            assert event.get("embedding") is None
         assert e1_u2["id"] not in returned_ids_u1
 
         # User 2 vector query MUST NOT return User 1's event!

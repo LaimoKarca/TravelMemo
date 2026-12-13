@@ -55,7 +55,7 @@ function handleSubmit() {
       :disabled="loading || !email.trim()"
     >
       <span v-if="loading" class="spinner ui-spinner ui-spinner--auth" aria-hidden="true"></span>
-      <span>{{ loading ? '寄送驗證碼中...' : '取得驗證碼' }}</span>
+      <span>{{ loading ? '正在申請驗證碼…' : '取得驗證碼' }}</span>
     </button>
   </form>
 </template>

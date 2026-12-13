@@ -108,6 +108,8 @@ class Settings(BaseSettings):
                 raise ValueError("VISION_MODEL must be GPT-5 or newer")
         if self.smtp_tls not in {"starttls", "ssl", "none"}:
             raise ValueError("SMTP_TLS must be starttls, ssl or none")
+        if self.smtp_tls == "none" and self.smtp_user and self.smtp_auth:
+            raise ValueError("SMTP authentication requires encrypted transport")
         if self.app_env not in {"development", "production"}:
             raise ValueError("APP_ENV must be development or production")
         if self.app_env == "production":

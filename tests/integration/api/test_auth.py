@@ -115,9 +115,29 @@ def test_smtp_failure_never_leaves_a_usable_code():
 
     with TestClient(create_app(settings, store, failed_send)) as client:
         response = issue(client)
-        assert response.status_code == 503
+        assert response.status_code == 202
+        outsider = client.post("/api/v1/auth/request-code", json={"email": "other@example.com"})
+        assert response.json() == outsider.json()
         assert "SMTP offline" not in response.text
         assert not any(key.startswith("otp:") for key in store.records)
+
+
+def test_resend_cooldown_does_not_consume_hourly_limits(setup):
+    client, sent, now, settings, _ = setup
+    settings.email_hourly_limit = settings.ip_hourly_limit = 2
+    assert issue(client).status_code == 202
+    for _ in range(5):
+        assert issue(client).status_code == 429
+    now[0] += settings.resend_seconds
+    assert issue(client).status_code == 202
+    now[0] += settings.resend_seconds
+    assert issue(client).status_code == 429
+    assert len(sent) == 2
+
+
+def test_no_cleartext_smtp_login():
+    with pytest.raises(ValueError, match="encrypted transport"):
+        Settings(_env_file=None, session_secret="x" * 40, smtp_tls="none", smtp_user="test")
 
 
 def test_session_expiry(setup):

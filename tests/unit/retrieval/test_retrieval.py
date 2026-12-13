@@ -505,7 +505,7 @@ def test_revision_mismatch_and_missing_fails(tmp_path):
         model_mismatch._ensure_loaded()
 
 
-def test_retry_cooldown_and_recovery():
+def test_retry_cooldown_and_recovery(caplog):
     class TemporarilyFailingEmbedder(MockEmbedder):
         def __init__(self):
             super().__init__()
@@ -545,6 +545,8 @@ def test_retry_cooldown_and_recovery():
     assert attempted == 1
     status = service.index_status("user-1")
     assert status["failed"] == 1
+    assert next(iter(repo.events.values()))["embedding_error"] == "RuntimeError"
+    assert "Temporary model loading timeout" not in caplog.text
     assert status["ready"] == 0
 
     # Immediate second attempt within cooldown period does NOT retry (no tight retry spin)

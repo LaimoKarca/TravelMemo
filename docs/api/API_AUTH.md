@@ -6,7 +6,7 @@
 
 | 方法與路徑 | 請求與回應 |
 | --- | --- |
-| POST `/auth/request-code` | `{email}`，回傳 202 `{message,retry_after}`；無論資格皆使用相同訊息，寄件失敗 503、過於頻繁 429 |
+| POST `/auth/request-code` | `{email}`，回傳 202 `{message,retry_after}`；格式正確且未超限時統一受理，符合資格才在回應後寄信。202 不保證送達，過於頻繁 429 |
 | POST `/auth/verify-code` | `{email,code}`，成功回傳 `{user:{id,email,is_admin},csrf_token}` 並設定 HttpOnly Cookie；驗證碼無效或過期 401 |
 | GET `/auth/me` | 回傳 `{user:{id,email,is_admin},csrf_token}`；未登入 401 |
 | POST `/auth/logout` | 需 `X-CSRF-Token`，回傳 204 並撤銷工作階段 |

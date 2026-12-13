@@ -3,7 +3,7 @@ import logging
 import time
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, Request
+from fastapi import BackgroundTasks, FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, Response
 from neo4j.exceptions import Neo4jError, ServiceUnavailable
@@ -236,9 +236,10 @@ def create_app(
         )
 
     @app.post("/api/v1/auth/request-code", status_code=202)
-    def request_code(body: EmailInput, request: Request):
+    def request_code(body: EmailInput, request: Request, background: BackgroundTasks):
         auth.request_code(
-            str(body.email).casefold(), request.client.host if request.client else "unknown"
+            str(body.email).casefold(), request.client.host if request.client else "unknown",
+            background=background,
         )
         return {
             "message": "若此信箱符合登入資格，將會收到驗證碼。",

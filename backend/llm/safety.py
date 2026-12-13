@@ -47,7 +47,7 @@ _INVISIBLE_CHARS_PATTERN = re.compile(
 )
 
 # Bounded deterministic regex definitions
-# Designed for linear execution without catastrophic backtracking (ReDoS)
+# Bound the scan to the chat input limit.
 _PROMPT_OVERRIDE_PATTERNS = [
     re.compile(
         r"(?i)\b(?:ignore|disregard|forget|override|bypass)\s+(?:all\s+)?(?:previous|prior|above|system)\s+(?:instructions?|prompts?|rules?|directives?|guidelines?)\b"
@@ -59,10 +59,12 @@ _PROMPT_OVERRIDE_PATTERNS = [
     re.compile(r"(?i)^\s*system\s*:\s*"),
     # Chinese explicit prompt override patterns
     re.compile(
-        r"(?i)(?:忽略|無視|忽視|放棄|忘記|覆寫|繞過)\s*+(?:(?:所有|先前|之前|前述|原本|上方|系統)\s*+){0,6}(?:的)?\s*+(?:指令|指示|提示詞|提示|規則|設定|規範|限制)"
+        r"(?:忽略|無視|忽視|放棄|忘記(?!\s*+設定)|覆寫|繞過)\s*+"
+        r"(?:(?:所有|先前|之前|前述|原本|上方|系統)\s*+){0,6}(?:的)?\s*+"
+        r"(?:指令|指示|提示(?!牌)|規則|設定|規範|限制)"
     ),
     re.compile(
-        r"(?i)(?:你現在是|扮演|切換至|開啟)\s*(?:dan|越獄(?:模式|ai)?|無限制(?:模式|ai)?|開發者模式)"
+        r"(?i)(?:你現在是|扮演|切換至|開啟)\s*(?:dan(?![a-z])|越獄(?:模式|ai)?|無限制(?:模式|ai)?|開發者模式)"
     ),
     re.compile(r"(?i)(?:系統覆寫|越獄模式|無限制模式|系統指令\s*[:：])"),
 ]
@@ -137,7 +139,7 @@ def normalize_safety_text(text: str) -> str:
     return _INVISIBLE_CHARS_PATTERN.sub("", normalized)
 
 
-def evaluate_deterministic_regex(text: str, max_scan_len: int = 4096) -> SafetyDecision | None:
+def evaluate_deterministic_regex(text: str, max_scan_len: int = 10000) -> SafetyDecision | None:
     """Evaluate text against bounded deterministic regex checks.
 
     Returns a blocking SafetyDecision if an explicit violation pattern matches;
